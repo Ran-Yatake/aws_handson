@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">切り替え訓練のタイムライン（例）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">rto_timer.py が自動で記録する出来事（●）と、人が記録する判断・操作（◆）</text>
+  <line x1="60" y1="250" x2="1250" y2="250" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="100" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#374151">●</text>
+  <text x="100" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">訓練開始</text>
+  <text x="230" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#DC2626">●</text>
+  <text x="230" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">擬似障害</text>
+  <text x="230" y="290" font-size="13" text-anchor="middle" fill="#4B5563">outage</text>
+  <text x="380" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#0D9488">●</text>
+  <text x="380" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#0D9488">不健全</text>
+  <text x="380" y="290" font-size="13" text-anchor="middle" fill="#4B5563">約 1.5 分後</text>
+  <text x="500" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#B45309">●</text>
+  <text x="500" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">DNS 大阪へ</text>
+  <text x="500" y="290" font-size="13" text-anchor="middle" fill="#4B5563">TTL 10 秒</text>
+  <text x="650" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#7E22CE">◆</text>
+  <text x="650" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">DR 宣言</text>
+  <text x="650" y="290" font-size="13" text-anchor="middle" fill="#4B5563">人が判断</text>
+  <text x="820" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#059669">◆</text>
+  <text x="820" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">リストア開始</text>
+  <text x="820" y="290" font-size="13" text-anchor="middle" fill="#4B5563">to-osaka</text>
+  <text x="1020" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#2563EB">●</text>
+  <text x="1020" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">大阪 200</text>
+  <text x="1020" y="290" font-size="13" text-anchor="middle" fill="#4B5563">復旧</text>
+  <text x="1180" y="258" font-size="22" font-weight="bold" text-anchor="middle" fill="#374151">◆</text>
+  <text x="1180" y="215" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">復旧宣言</text>
+  <text x="1180" y="290" font-size="13" text-anchor="middle" fill="#4B5563">stop</text>
+  <rect x="230" y="330" width="790" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="625" y="362" font-size="16" font-weight="bold" text-anchor="middle" fill="#1D4ED8">RTO の実績（障害の発生 → サービスの復旧）</text>
+  <rect x="230" y="130" width="270" height="40" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="365" y="156" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">自動：検知と DNS の切り替え</text>
+  <rect x="500" y="130" width="520" height="40" rx="8" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="760" y="156" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">人とデータ：判断・リストア（ここが長い）</text>
+  <rect x="60" y="410" width="1190" height="60" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="80" y="444.5" font-size="15" font-weight="bold" fill="#B45309">★ DNS が大阪を指しても、データがなければ復旧ではありません（大阪の API は 503 のまま）</text>
+</svg>

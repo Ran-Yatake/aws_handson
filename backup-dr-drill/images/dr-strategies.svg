@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="640" viewBox="0 0 1300 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">DR の 4 つの戦略</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">右へ行くほど RTO・RPO は小さく（速く・失わない）なるが、費用と複雑さが増える</text>
+  <rect x="40" y="120" width="290" height="320" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="185.0" y="233.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#059669">バックアップ&amp;リストア</text>
+  <text x="185.0" y="262.0" font-size="15" text-anchor="middle" fill="#374151">大阪にはバックアップだけ</text>
+  <text x="185.0" y="283.0" font-size="15" text-anchor="middle" fill="#374151">障害時にすべて作り直す</text>
+  <text x="185.0" y="304.0" font-size="15" text-anchor="middle" fill="#374151">RPO：数時間〜1 日</text>
+  <text x="185.0" y="325.0" font-size="15" text-anchor="middle" fill="#374151">RTO：数時間〜1 日</text>
+  <text x="185.0" y="346.0" font-size="15" text-anchor="middle" fill="#374151">費用：いちばん安い</text>
+  <circle cx="40" cy="120" r="15" fill="#1F2937"/>
+  <text x="40" y="125.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="350" y="120" width="290" height="320" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="495.0" y="233.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#B45309">パイロットライト</text>
+  <text x="495.0" y="262.0" font-size="15" text-anchor="middle" fill="#374151">核（データ・設定）だけ大阪に</text>
+  <text x="495.0" y="283.0" font-size="15" text-anchor="middle" fill="#374151">計算資源は最小か停止</text>
+  <text x="495.0" y="304.0" font-size="15" text-anchor="middle" fill="#374151">RPO：分〜時間</text>
+  <text x="495.0" y="325.0" font-size="15" text-anchor="middle" fill="#374151">RTO：数十分〜数時間</text>
+  <text x="495.0" y="346.0" font-size="15" text-anchor="middle" fill="#374151">費用：安い</text>
+  <circle cx="350" cy="120" r="15" fill="#1F2937"/>
+  <text x="350" y="125.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="660" y="120" width="290" height="320" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="805.0" y="233.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#C2410C">ウォームスタンバイ</text>
+  <text x="805.0" y="262.0" font-size="15" text-anchor="middle" fill="#374151">小さな本番一式が大阪で動く</text>
+  <text x="805.0" y="283.0" font-size="15" text-anchor="middle" fill="#374151">障害時に大きくする</text>
+  <text x="805.0" y="304.0" font-size="15" text-anchor="middle" fill="#374151">RPO：秒〜分</text>
+  <text x="805.0" y="325.0" font-size="15" text-anchor="middle" fill="#374151">RTO：分</text>
+  <text x="805.0" y="346.0" font-size="15" text-anchor="middle" fill="#374151">費用：中くらい</text>
+  <circle cx="660" cy="120" r="15" fill="#1F2937"/>
+  <text x="660" y="125.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="970" y="120" width="290" height="320" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1115.0" y="233.0" font-size="19" font-weight="bold" text-anchor="middle" fill="#B91C1C">マルチサイト</text>
+  <text x="1115.0" y="262.0" font-size="15" text-anchor="middle" fill="#374151">両方で本番が動いている</text>
+  <text x="1115.0" y="283.0" font-size="15" text-anchor="middle" fill="#374151">（アクティブ／アクティブ）</text>
+  <text x="1115.0" y="304.0" font-size="15" text-anchor="middle" fill="#374151">RPO：ほぼ 0</text>
+  <text x="1115.0" y="325.0" font-size="15" text-anchor="middle" fill="#374151">RTO：ほぼ 0</text>
+  <text x="1115.0" y="346.0" font-size="15" text-anchor="middle" fill="#374151">費用：高い</text>
+  <circle cx="970" cy="120" r="15" fill="#1F2937"/>
+  <text x="970" y="125.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="330" y="455" width="340" height="46" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <text x="500" y="484" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">▲ この教材（データはバックアップから）</text>
+  <line x1="60" y1="560" x2="1240" y2="560" stroke="#DC2626" stroke-width="4" marker-end="url(#arrR)"/>
+  <text x="650" y="545" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">費用・複雑さが増える ／ RTO・RPO が小さくなる</text>
+  <text x="650" y="600" font-size="16" text-anchor="middle" fill="#374151">「何分止まってよいか・何分のデータを失ってよいか」を業務と相談して決め、それに見合う戦略を選ぶ</text>
+</svg>

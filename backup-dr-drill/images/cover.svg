@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" rx="0" fill="#EFF6FF" stroke="#EFF6FF" stroke-width="0"/>
+  <rect x="0" y="550" width="1200" height="80" rx="0" fill="#DBEAFE" stroke="#DBEAFE" stroke-width="0"/>
+  <text x="600" y="100" font-size="46" font-weight="bold" text-anchor="middle" fill="#1F2937">バックアップと災害復旧（DR）訓練</text>
+  <text x="600" y="150" font-size="21" text-anchor="middle" fill="#1D4ED8">東京が止まっても戻せる仕組みを作る（株式会社ミナモ予約のインフラ担当になって）</text>
+  <rect x="70" y="220" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="190" y="277" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">守る</text>
+  <text x="190" y="307" font-size="16" text-anchor="middle" fill="#374151">AWS Backup・PITR</text>
+  <circle cx="90" cy="240" r="15" fill="#1F2937"/>
+  <text x="90" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="310" y1="280" x2="338" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="340" y="220" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="460" y="277" font-size="26" font-weight="bold" text-anchor="middle" fill="#B45309">戻す</text>
+  <text x="460" y="307" font-size="16" text-anchor="middle" fill="#374151">別名に戻して検証</text>
+  <circle cx="360" cy="240" r="15" fill="#1F2937"/>
+  <text x="360" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="580" y1="280" x2="608" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="220" width="240" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="730" y="277" font-size="26" font-weight="bold" text-anchor="middle" fill="#7E22CE">大阪へ移す</text>
+  <text x="730" y="307" font-size="16" text-anchor="middle" fill="#374151">クロスリージョン</text>
+  <circle cx="630" cy="240" r="15" fill="#1F2937"/>
+  <text x="630" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="850" y1="280" x2="878" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="880" y="220" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1000" y="277" font-size="26" font-weight="bold" text-anchor="middle" fill="#1D4ED8">切り替える</text>
+  <text x="1000" y="307" font-size="16" text-anchor="middle" fill="#374151">Route 53 フェイルオーバー</text>
+  <circle cx="900" cy="240" r="15" fill="#1F2937"/>
+  <text x="900" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <path d="M 1000 345 C 1000 420, 190 420, 190 352" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="600" y="440" font-size="16" text-anchor="middle" fill="#059669">訓練で時間を計り（RTO・RPO）、手順書を直して、次の訓練へ</text>
+  <text x="600" y="495" font-size="20" text-anchor="middle" fill="#1F2937">誤削除・データ破損・リージョン障害（擬似）を起こし、バックアップから戻し、大阪へ切り替える。</text>
+  <text x="600" y="527" font-size="20" font-weight="bold" text-anchor="middle" fill="#1F2937">「バックアップがある」ではなく「戻せることを確かめてある」状態を目指す</text>
+  <text x="600" y="597" font-size="15" text-anchor="middle" fill="#374151">AWS Backup ・ Amazon DynamoDB ・ Amazon S3 ・ Amazon Route 53 ・ Amazon API Gateway ・ AWS Lambda ・ AWS CDK</text>
+</svg>

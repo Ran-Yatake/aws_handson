@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="580" viewBox="0 0 1300 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">AWS Backup のしくみ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">プラン（いつ・どれだけ残す・どこへコピー）→ 割り当て（何を）→ ボールト（どこに保管）</text>
+  <rect x="40" y="130" width="280" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="180.0" y="179.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">バックアッププラン</text>
+  <text x="180.0" y="207.5" font-size="14" text-anchor="middle" fill="#374151">毎日 3:00（日本時間）</text>
+  <text x="180.0" y="227.5" font-size="14" text-anchor="middle" fill="#374151">3 日で自動で削除</text>
+  <text x="180.0" y="247.5" font-size="14" text-anchor="middle" fill="#374151">大阪へコピー（3 日）</text>
+  <circle cx="40" cy="130" r="15" fill="#1F2937"/>
+  <text x="40" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑧</text>
+  <rect x="40" y="330" width="280" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="180.0" y="369.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">リソースの割り当て</text>
+  <text x="180.0" y="397.5" font-size="14" text-anchor="middle" fill="#374151">予約のテーブル（DynamoDB）</text>
+  <text x="180.0" y="417.5" font-size="14" text-anchor="middle" fill="#374151">ロール ⑦ を使う</text>
+  <circle cx="40" cy="330" r="15" fill="#1F2937"/>
+  <text x="40" y="335.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑨</text>
+  <line x1="180" y1="280" x2="180" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="370" y="330" width="260" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="500.0" y="369.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">オンデマンド</text>
+  <text x="500.0" y="397.5" font-size="14" text-anchor="middle" fill="#374151">backup_now.py start</text>
+  <text x="500.0" y="417.5" font-size="14" text-anchor="middle" fill="#374151">「今すぐ」1 回取る</text>
+  <rect x="690" y="130" width="280" height="310" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="830.0" y="229.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">東京のボールト</text>
+  <text x="830.0" y="257.5" font-size="14" text-anchor="middle" fill="#374151">リカバリーポイント</text>
+  <text x="830.0" y="277.5" font-size="14" text-anchor="middle" fill="#374151">＝ある時点のバックアップ</text>
+  <text x="830.0" y="297.5" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="830.0" y="317.5" font-size="14" text-anchor="middle" fill="#374151">12/14 03:05</text>
+  <text x="830.0" y="337.5" font-size="14" text-anchor="middle" fill="#374151">12/15 03:04</text>
+  <text x="830.0" y="357.5" font-size="14" text-anchor="middle" fill="#374151">12/15 10:21（今すぐ）</text>
+  <circle cx="690" cy="130" r="15" fill="#1F2937"/>
+  <text x="690" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑥</text>
+  <line x1="320" y1="385" x2="368" y2="385" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="630" y1="385" x2="688" y2="385" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="320" y1="205" x2="688" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="505" y="195" font-size="13" text-anchor="middle" fill="#374151">スケジュールで実行</text>
+  <rect x="1010" y="130" width="260" height="310" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1140.0" y="239.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">大阪のボールト</text>
+  <text x="1140.0" y="267.5" font-size="14" text-anchor="middle" fill="#374151">コピーを受け取る</text>
+  <text x="1140.0" y="287.5" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="1140.0" y="307.5" font-size="14" text-anchor="middle" fill="#374151">12/14 03:05 のコピー</text>
+  <text x="1140.0" y="327.5" font-size="14" text-anchor="middle" fill="#374151">12/15 03:04 のコピー</text>
+  <text x="1140.0" y="347.5" font-size="14" text-anchor="middle" fill="#374151">12/15 10:21 のコピー</text>
+  <circle cx="1010" cy="130" r="15" fill="#1F2937"/>
+  <text x="1010" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑫</text>
+  <line x1="970" y1="285" x2="1008" y2="285" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="989" y="275" font-size="13" text-anchor="middle" fill="#9333EA">コピー</text>
+  <rect x="40" y="470" width="1230" height="90" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="60" y="502.0" font-size="15" font-weight="bold" fill="#B91C1C">Vault Lock（消せない設定）：この教材では使いません。コンプライアンスモードは猶予期間が過ぎると、</text>
+  <text x="60" y="537.0" font-size="15" font-weight="bold" fill="#B91C1C">だれも（ルートユーザーも AWS も）ロックを外せず、保持期間が終わるまでボールトを消せなくなります</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="660" viewBox="0 0 1300 660" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Route 53 で切り替えるしくみ（07 章）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">独自ドメインなし：プライベートホストゾーンの名前を、大阪の VPC の中の Lambda に引いてもらって観察する</text>
+  <rect x="40" y="130" width="300" height="150" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="190.0" y="179.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">ヘルスチェック ⑱</text>
+  <text x="190.0" y="207.5" font-size="14" text-anchor="middle" fill="#374151">東京・シンガポール・オレゴン</text>
+  <text x="190.0" y="227.5" font-size="14" text-anchor="middle" fill="#374151">の 3 か所から 30 秒ごと</text>
+  <text x="190.0" y="247.5" font-size="14" text-anchor="middle" fill="#374151">3 回続けて失敗 → 不健全</text>
+  <rect x="500" y="130" width="300" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="650.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1D4ED8">東京の API</text>
+  <text x="650.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">/prod/health</text>
+  <text x="650.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">スイッチ on なら 503</text>
+  <line x1="340" y1="205" x2="498" y2="205" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="419" y="195" font-size="13" text-anchor="middle" fill="#2563EB">HTTPS で確かめる</text>
+  <rect x="960" y="130" width="300" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1110.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">大阪の API</text>
+  <text x="1110.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">待機中</text>
+  <text x="1110.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">テーブルがあれば 200</text>
+  <rect x="40" y="320" width="760" height="300" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="346" font-size="16" font-weight="bold" fill="#0D9488">プライベートホストゾーン ⑰</text>
+  <rect x="70" y="370" width="330" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="235.0" y="409.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1D4ED8">PRIMARY ⑲</text>
+  <text x="235.0" y="437.5" font-size="14" text-anchor="middle" fill="#374151">api → 東京の API</text>
+  <text x="235.0" y="457.5" font-size="14" text-anchor="middle" fill="#374151">ヘルスチェック付き</text>
+  <rect x="440" y="370" width="330" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="605.0" y="409.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">SECONDARY ⑲</text>
+  <text x="605.0" y="437.5" font-size="14" text-anchor="middle" fill="#374151">api → 大阪の API</text>
+  <text x="605.0" y="457.5" font-size="14" text-anchor="middle" fill="#374151">PRIMARY が不健全のとき</text>
+  <path d="M 320 282 L 320 368" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="70" y="520" font-size="15" fill="#374151">答え方：PRIMARY が健全なら東京、不健全なら大阪を答える（TTL 10 秒）</text>
+  <text x="70" y="560" font-size="15" fill="#374151">名前は api.minamo-drill.internal。VPC の外（学生の PC）からは引けない</text>
+  <rect x="960" y="370" width="300" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1110.0" y="409.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">DNS の確認役 ⑳</text>
+  <text x="1110.0" y="437.5" font-size="14" text-anchor="middle" fill="#374151">大阪の VPC ⑯ の中の Lambda</text>
+  <text x="1110.0" y="457.5" font-size="14" text-anchor="middle" fill="#374151">名前を引いて答えを返す</text>
+  <line x1="958" y1="425" x2="802" y2="425" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="880" y="415" font-size="13" text-anchor="middle" fill="#374151">名前を引く</text>
+  <rect x="960" y="520" width="300" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1110.0" y="554.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">rto_timer.py watch</text>
+  <text x="1110.0" y="582.5" font-size="14" text-anchor="middle" fill="#374151">確認役を呼び、答えた先の</text>
+  <text x="1110.0" y="602.5" font-size="14" text-anchor="middle" fill="#374151">API を 10 秒ごとに確かめる</text>
+  <line x1="1110" y1="518" x2="1110" y2="482" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

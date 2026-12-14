@@ -161,4 +161,5 @@ security-auto-remediation/
 | [書類の自動読み取りと承認ワークフロー](../document-workflow/README.md) | Textract × Bedrock × Step Functions で読み取りと人の確認を作る |
 | [AI コールセンター](../ai-contact-center/README.md) | Amazon Connect × Lex × Contact Lens で予約窓口を自動化する |
 | [わざと壊して学ぶ 障害訓練](../chaos-drill/README.md) | ECS × Application Signals × AWS FIS で、障害に気づき・突き止め・強くする |
+| [バックアップと災害復旧（DR）訓練](../backup-dr-drill/README.md) | AWS Backup × クロスリージョン × Route 53 フェイルオーバーで東京から大阪へ戻す |
 | セキュリティ監視と自動対処（この教材） | Config × GuardDuty × EventBridge × Step Functions で、検知・通知・自動修復を作る |

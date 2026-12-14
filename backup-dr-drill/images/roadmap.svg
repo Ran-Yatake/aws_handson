@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">01〜09 章。04〜07 章が訓練の本番です（目安時間は合計 約 7 時間）</text>
+  <rect x="50" y="130" width="195" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="147.5" y="185.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">全体像</text>
+  <text x="147.5" y="213.0" font-size="14" text-anchor="middle" fill="#374151">RPO・RTO・4 つの戦略</text>
+  <text x="147.5" y="233.0" font-size="14" text-anchor="middle" fill="#374151">40 分</text>
+  <circle cx="50" cy="130" r="15" fill="#1F2937"/>
+  <text x="50" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="245" y1="200" x2="273" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="275" y="130" width="195" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="372.5" y="185.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">事前準備</text>
+  <text x="372.5" y="213.0" font-size="14" text-anchor="middle" fill="#374151">大阪のブートストラップ</text>
+  <text x="372.5" y="233.0" font-size="14" text-anchor="middle" fill="#374151">40 分</text>
+  <circle cx="275" cy="130" r="15" fill="#1F2937"/>
+  <text x="275" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="470" y1="200" x2="498" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="130" width="195" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="597.5" y="185.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#1D4ED8">インフラ構築</text>
+  <text x="597.5" y="213.0" font-size="14" text-anchor="middle" fill="#374151">スタック・データ投入</text>
+  <text x="597.5" y="233.0" font-size="14" text-anchor="middle" fill="#374151">60 分</text>
+  <circle cx="500" cy="130" r="15" fill="#1F2937"/>
+  <text x="500" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <line x1="695" y1="200" x2="723" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="725" y="130" width="195" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="822.5" y="185.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">バックアップを取る</text>
+  <text x="822.5" y="213.0" font-size="14" text-anchor="middle" fill="#374151">AWS Backup・コピー</text>
+  <text x="822.5" y="233.0" font-size="14" text-anchor="middle" fill="#374151">50 分</text>
+  <circle cx="725" cy="130" r="15" fill="#1F2937"/>
+  <text x="725" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="920" y1="200" x2="948" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="950" y="130" width="195" height="140" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1047.5" y="185.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">誤削除から戻す</text>
+  <text x="1047.5" y="213.0" font-size="14" text-anchor="middle" fill="#374151">PITR と AWS Backup</text>
+  <text x="1047.5" y="233.0" font-size="14" text-anchor="middle" fill="#374151">70 分</text>
+  <circle cx="950" cy="130" r="15" fill="#1F2937"/>
+  <text x="950" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <rect x="162" y="320" width="195" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="259.5" y="375.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">大阪へ戻す</text>
+  <text x="259.5" y="403.0" font-size="14" text-anchor="middle" fill="#374151">コピーからリストア</text>
+  <text x="259.5" y="423.0" font-size="14" text-anchor="middle" fill="#374151">50 分</text>
+  <circle cx="162" cy="320" r="15" fill="#1F2937"/>
+  <text x="162" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <line x1="357" y1="390" x2="385" y2="390" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="387" y="320" width="195" height="140" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="484.5" y="375.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">切り替え訓練</text>
+  <text x="484.5" y="403.0" font-size="14" text-anchor="middle" fill="#374151">フェイルオーバー・RTO</text>
+  <text x="484.5" y="423.0" font-size="14" text-anchor="middle" fill="#374151">90 分</text>
+  <circle cx="387" cy="320" r="15" fill="#1F2937"/>
+  <text x="387" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+  <line x1="582" y1="390" x2="610" y2="390" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="612" y="320" width="195" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="709.5" y="375.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">後片付け</text>
+  <text x="709.5" y="403.0" font-size="14" text-anchor="middle" fill="#374151">リカバリーポイントから</text>
+  <text x="709.5" y="423.0" font-size="14" text-anchor="middle" fill="#374151">40 分</text>
+  <circle cx="612" cy="320" r="15" fill="#1F2937"/>
+  <text x="612" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">08</text>
+  <line x1="807" y1="390" x2="835" y2="390" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="837" y="320" width="195" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="934.5" y="375.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">発展課題</text>
+  <text x="934.5" y="403.0" font-size="14" text-anchor="middle" fill="#374151">トラブルシューティング</text>
+  <text x="934.5" y="423.0" font-size="14" text-anchor="middle" fill="#374151">―</text>
+  <circle cx="837" cy="320" r="15" fill="#1F2937"/>
+  <text x="837" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <path d="M 1045 272 C 1045 300, 260 290, 260 318" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+</svg>

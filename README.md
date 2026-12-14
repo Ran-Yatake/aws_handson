@@ -27,6 +27,7 @@ AWS のサービスを組み合わせて、実際に動くシステムを作り�
 | [AI コールセンター](ai-contact-center/README.md) | Amazon Connect × Lex × Contact Lens |
 | [わざと壊して学ぶ障害訓練](chaos-drill/README.md) | Application Signals × AWS FIS |
 | [セキュリティ監視と自動対処](security-auto-remediation/README.md) | GuardDuty・Config × EventBridge × 自動修復 |
+| [バックアップと災害復旧（DR）訓練](backup-dr-drill/README.md) | AWS Backup × クロスリージョン × Route 53 フェイルオーバー |
 
 ## 使い方
 

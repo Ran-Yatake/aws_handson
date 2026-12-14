@@ -144,3 +144,4 @@ game-log-analytics/
 - [AI コールセンター（Amazon Connect × Lex）](../ai-contact-center/README.md)
 - [わざと壊して学ぶ障害訓練（Application Signals × AWS FIS）](../chaos-drill/README.md)
 - [セキュリティ監視と自動対処（GuardDuty・Config × 自動修復）](../security-auto-remediation/README.md)
+- [バックアップと災害復旧（DR）訓練（AWS Backup × クロスリージョン）](../backup-dr-drill/README.md)

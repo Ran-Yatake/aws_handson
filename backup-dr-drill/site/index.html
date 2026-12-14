@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ミナモ予約（架空のサービス）</title>
+<style>
+  body { font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; margin: 0; background: #F8FAFC; color: #1F2937; }
+  header { background: #0E7490; color: #fff; padding: 16px 24px; display: flex; align-items: center; gap: 16px; }
+  header h1 { margin: 0; font-size: 22px; }
+  .badge { padding: 4px 10px; border-radius: 999px; font-size: 13px; font-weight: bold; background: #E5E7EB; color: #374151; }
+  .badge.primary { background: #DBEAFE; color: #1D4ED8; }
+  .badge.dr { background: #FEF3C7; color: #B45309; }
+  .badge.down { background: #FEE2E2; color: #B91C1C; }
+  main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+  section { background: #fff; border: 1px solid #E5E7EB; border-radius: 12px; padding: 16px 20px; margin-bottom: 20px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { border-bottom: 1px solid #E5E7EB; padding: 6px 8px; text-align: left; }
+  th { background: #F3F4F6; }
+  form { display: grid; grid-template-columns: repeat(5, 1fr) auto; gap: 8px; }
+  input, select, button { font: inherit; padding: 6px 8px; }
+  button { background: #0E7490; color: #fff; border: none; border-radius: 6px; cursor: pointer; }
+  .msg { font-size: 14px; color: #4B5563; }
+  .err { color: #B91C1C; }
+  footer { text-align: center; font-size: 12px; color: #6B7280; margin: 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ミナモ予約</h1>
+  <span id="site" class="badge">確認中…</span>
+  <span class="msg" style="color:#E0F2FE">※ 架空の会社の学習用ページです</span>
+</header>
+<main>
+  <section>
+    <h2>予約する</h2>
+    <form id="form">
+      <select name="shop">
+        <option>ミナモ整体 港町店</option><option>ミナモ整体 駅前店</option>
+        <option>ミナモヘアサロン 本町店</option><option>ミナモ料理教室 北口店</option>
+      </select>
+      <input name="date" type="date" required>
+      <input name="time" type="time" value="10:00" required>
+      <input name="guestName" placeholder="お名前（架空）" required>
+      <input name="people" type="number" min="1" max="8" value="1">
+      <button type="submit">予約</button>
+    </form>
+    <p id="formMsg" class="msg"></p>
+  </section>
+  <section>
+    <h2>予約の一覧 <span id="count" class="msg"></span></h2>
+    <p id="listMsg" class="msg"></p>
+    <table>
+      <thead><tr><th>予約番号</th><th>お店</th><th>日付</th><th>時刻</th><th>お名前</th><th>人数</th><th>状態</th><th>作成リージョン</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </section>
+</main>
+<footer>株式会社ミナモ予約（架空）｜バックアップと DR の訓練用のサンプルです</footer>
+<script>
+  // API の URL は「#api=...」で受け取る（tools/site.py が付ける）
+  const params = new URLSearchParams(location.hash.slice(1));
+  const api = (params.get('api') || '').replace(/\/+$/, '');
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  async function health() {
+    const badge = $('site');
+    try {
+      const r = await fetch(api + '/health', { cache: 'no-store' });
+      const b = await r.json();
+      const label = b.site === 'dr' ? '大阪（DR）で運転中' : '東京（通常）で運転中';
+      badge.textContent = r.ok ? label : `${b.region || ''} 停止中（${b.status || r.status}）`;
+      badge.className = 'badge ' + (r.ok ? (b.site === 'dr' ? 'dr' : 'primary') : 'down');
+    } catch (e) {
+      badge.textContent = 'API に届きません';
+      badge.className = 'badge down';
+    }
+  }
+
+  async function load() {
+    $('listMsg').textContent = '';
+    try {
+      const r = await fetch(api + '/reservations', { cache: 'no-store' });
+      const b = await r.json();
+      if (!r.ok) { $('listMsg').innerHTML = `<span class="err">${esc(b.message || r.status)}</span>`; $('rows').innerHTML = ''; return; }
+      $('count').textContent = `（${b.count} 件・最大 100 件を表示）`;
+      $('rows').innerHTML = b.items.map((it) =>
+        `<tr><td>${esc(it.id)}</td><td>${esc(it.shop)}</td><td>${esc(it.date)}</td><td>${esc(it.time)}</td>` +
+        `<td>${esc(it.guestName)}</td><td>${esc(it.people)}</td><td>${esc(it.status)}</td><td>${esc(it.createdIn)}</td></tr>`).join('');
+    } catch (e) {
+      $('listMsg').innerHTML = '<span class="err">一覧を読めませんでした</span>';
+    }
+  }
+
+  $('form').addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const data = Object.fromEntries(new FormData(ev.target).entries());
+    data.people = Number(data.people || 1);
+    try {
+      const r = await fetch(api + '/reservations', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) });
+      const b = await r.json();
+      $('formMsg').innerHTML = r.ok ? `予約しました：${esc(b.id)}（${esc(b.createdIn)}）` : `<span class="err">${esc(b.message || r.status)}</span>`;
+      load();
+    } catch (e) {
+      $('formMsg').innerHTML = '<span class="err">送信できませんでした</span>';
+    }
+  });
+
+  if (!api) {
+    $('site').textContent = 'API の URL がありません（tools/site.py で開いてください）';
+    $('site').className = 'badge down';
+  } else {
+    health(); load();
+    setInterval(health, 10000);
+  }
+</script>
+</body>
+</html>

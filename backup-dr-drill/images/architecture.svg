@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">東京（BackupDrDrillPrimaryStack）と大阪（BackupDrDrillDrStack）。丸数字は CDK のコードの ①〜⑳ に対応</text>
+  <rect x="560" y="105" width="280" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="700.0" y="134.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">学生の PC</text>
+  <text x="700.0" y="162.5" font-size="14" text-anchor="middle" fill="#374151">tools/（Python）・ブラウザ</text>
+  <rect x="30" y="205" width="650" height="575" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="46" y="231" font-size="16" font-weight="bold" fill="#2563EB">東京 ap-northeast-1（Primary）</text>
+  <rect x="720" y="205" width="650" height="575" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="736" y="231" font-size="16" font-weight="bold" fill="#F59E0B">大阪 ap-northeast-3（DR）</text>
+  <rect x="60" y="250" width="280" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="200.0" y="289.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1D4ED8">予約 API</text>
+  <text x="200.0" y="317.5" font-size="14" text-anchor="middle" fill="#374151">API Gateway + Lambda</text>
+  <text x="200.0" y="337.5" font-size="14" text-anchor="middle" fill="#374151">/health・/reservations</text>
+  <circle cx="60" cy="250" r="15" fill="#1F2937"/>
+  <text x="60" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑤</text>
+  <rect x="370" y="250" width="280" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="510.0" y="289.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">擬似障害のスイッチ</text>
+  <text x="510.0" y="317.5" font-size="14" text-anchor="middle" fill="#374151">SSM パラメータ</text>
+  <text x="510.0" y="337.5" font-size="14" text-anchor="middle" fill="#374151">on なら 503 を返す</text>
+  <circle cx="370" cy="250" r="15" fill="#1F2937"/>
+  <text x="370" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">④</text>
+  <line x1="370" y1="305" x2="342" y2="305" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="60" y="400" width="280" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="200.0" y="444.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">予約のテーブル</text>
+  <text x="200.0" y="472.5" font-size="14" text-anchor="middle" fill="#374151">DynamoDB（オンデマンド）</text>
+  <text x="200.0" y="492.5" font-size="14" text-anchor="middle" fill="#374151">PITR：7 日まで戻せる</text>
+  <circle cx="60" cy="400" r="15" fill="#1F2937"/>
+  <text x="60" y="405.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">②</text>
+  <rect x="370" y="400" width="280" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="510.0" y="444.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">サイトのバケット</text>
+  <text x="510.0" y="472.5" font-size="14" text-anchor="middle" fill="#374151">S3（バージョニング）</text>
+  <text x="510.0" y="492.5" font-size="14" text-anchor="middle" fill="#374151">index.html・お知らせ</text>
+  <circle cx="370" cy="400" r="15" fill="#1F2937"/>
+  <text x="370" y="405.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">③</text>
+  <line x1="200" y1="360" x2="200" y2="398" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="60" y="570" width="590" height="180" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="355.0" y="624.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">AWS Backup（東京）</text>
+  <text x="355.0" y="652.5" font-size="14" text-anchor="middle" fill="#374151">プラン：毎日 3:00（日本時間）・3 日で削除 ⑧</text>
+  <text x="355.0" y="672.5" font-size="14" text-anchor="middle" fill="#374151">対象：予約のテーブル ⑨ ／ ロール ⑦</text>
+  <text x="355.0" y="692.5" font-size="14" text-anchor="middle" fill="#374151">ボールト：backup-dr-drill-tokyo-vault ⑥</text>
+  <text x="355.0" y="712.5" font-size="14" text-anchor="middle" fill="#374151">backup_now.py で「今すぐ」も取れる</text>
+  <circle cx="60" cy="570" r="15" fill="#1F2937"/>
+  <text x="60" y="575.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑧</text>
+  <line x1="200" y1="520" x2="200" y2="568" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="260" y="550" font-size="13" text-anchor="middle" fill="#374151">バックアップ</text>
+  <rect x="750" y="250" width="280" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="890.0" y="289.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">パイロットライト</text>
+  <text x="890.0" y="317.5" font-size="14" text-anchor="middle" fill="#374151">ふだんは最小限で待機</text>
+  <text x="890.0" y="337.5" font-size="14" text-anchor="middle" fill="#374151">データはバックアップから</text>
+  <rect x="1060" y="250" width="280" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1200.0" y="289.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1D4ED8">待機中の予約 API</text>
+  <text x="1200.0" y="317.5" font-size="14" text-anchor="middle" fill="#374151">API Gateway + Lambda</text>
+  <text x="1200.0" y="337.5" font-size="14" text-anchor="middle" fill="#374151">テーブルができるまで 503</text>
+  <circle cx="1060" cy="250" r="15" fill="#1F2937"/>
+  <text x="1060" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑮</text>
+  <rect x="750" y="400" width="280" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="890.0" y="444.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">レプリカのバケット</text>
+  <text x="890.0" y="472.5" font-size="14" text-anchor="middle" fill="#374151">S3（バージョニング）</text>
+  <text x="890.0" y="492.5" font-size="14" text-anchor="middle" fill="#374151">削除マーカーは届かない</text>
+  <circle cx="750" cy="400" r="15" fill="#1F2937"/>
+  <text x="750" y="405.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑬</text>
+  <rect x="1060" y="400" width="280" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1200.0" y="444.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">大阪のテーブル</text>
+  <text x="1200.0" y="472.5" font-size="14" text-anchor="middle" fill="#374151">06・07 章でリストアして作る</text>
+  <text x="1200.0" y="492.5" font-size="14" text-anchor="middle" fill="#374151">…-reservations-dr</text>
+  <line x1="1200" y1="360" x2="1200" y2="398" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="750" y="570" width="590" height="180" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1045.0" y="624.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">AWS Backup（大阪）</text>
+  <text x="1045.0" y="652.5" font-size="14" text-anchor="middle" fill="#374151">ボールト：backup-dr-drill-osaka-vault ⑫</text>
+  <text x="1045.0" y="672.5" font-size="14" text-anchor="middle" fill="#374151">東京からのコピーを受け取る（3 日で削除）</text>
+  <text x="1045.0" y="692.5" font-size="14" text-anchor="middle" fill="#374151">リストア用のロール ⑭</text>
+  <text x="1045.0" y="712.5" font-size="14" text-anchor="middle" fill="#374151">restore.py to-osaka で大阪にテーブルを作る</text>
+  <circle cx="750" cy="570" r="15" fill="#1F2937"/>
+  <text x="750" y="575.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑫</text>
+  <line x1="650" y1="460" x2="748" y2="460" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <rect x="681" y="437" width="38" height="18" rx="3" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  <text x="700" y="451" font-size="13" font-weight="bold" text-anchor="middle" fill="#EA580C">CRR</text>
+  <line x1="650" y1="660" x2="748" y2="660" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="675" y="637" width="50" height="18" rx="3" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="0"/>
+  <text x="700" y="651" font-size="13" font-weight="bold" text-anchor="middle" fill="#9333EA">コピー</text>
+  <path d="M 1300 570 L 1300 522" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="1312" y="552" font-size="13" fill="#059669">リストア</text>
+  <path d="M 560 140 L 310 140 L 310 248" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="420" y="130" font-size="13" text-anchor="middle" fill="#374151">ふだん</text>
+  <path d="M 840 140 L 1200 140 L 1200 248" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="1020" y="130" font-size="13" text-anchor="middle" fill="#374151">切り替えたあと</text>
+  <rect x="30" y="800" width="1340" height="140" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="46" y="826" font-size="16" font-weight="bold" fill="#0D9488">切り替えのしくみ（07 章で追加・BackupDrDrillDnsStack・大阪）</text>
+  <rect x="60" y="845" width="400" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="260.0" y="879.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">Route 53 ヘルスチェック ⑱</text>
+  <text x="260.0" y="907.0" font-size="14" text-anchor="middle" fill="#374151">世界の 3 か所から東京の /health を見張る</text>
+  <rect x="490" y="845" width="420" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="700.0" y="879.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">プライベートホストゾーン ⑰⑲</text>
+  <text x="700.0" y="907.0" font-size="14" text-anchor="middle" fill="#374151">api.minamo-drill.internal → 東京 / 大阪</text>
+  <rect x="940" y="845" width="400" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1140.0" y="879.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">DNS の確認役 Lambda ⑳</text>
+  <text x="1140.0" y="907.0" font-size="14" text-anchor="middle" fill="#374151">VPC ⑯ の中で名前を引いて答える</text>
+  <path d="M 60 885 L 16 885 L 16 330 L 58 330" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <line x1="460" y1="885" x2="488" y2="885" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="938" y1="885" x2="912" y2="885" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

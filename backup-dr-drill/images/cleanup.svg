@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">順番が大切：スイッチ → リカバリーポイントと戻したテーブル → スタック → 2 つのリージョンの確認 → 費用</text>
+  <rect x="40" y="130" width="200" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="140.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">スイッチを戻す</text>
+  <text x="140.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">failover.py recover</text>
+  <text x="140.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">訓練の記録を保存</text>
+  <circle cx="40" cy="130" r="15" fill="#1F2937"/>
+  <text x="40" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="240" y1="205" x2="268" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="270" y="130" width="200" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="370.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">ボールトを空に</text>
+  <text x="370.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">cleanup.py --yes</text>
+  <text x="370.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">リストアしたテーブルも</text>
+  <circle cx="270" cy="130" r="15" fill="#1F2937"/>
+  <text x="270" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="470" y1="205" x2="498" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="130" width="200" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="600.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">スタックを削除</text>
+  <text x="600.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">npx cdk destroy --all</text>
+  <text x="600.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">3 つ・15〜25 分</text>
+  <circle cx="500" cy="130" r="15" fill="#1F2937"/>
+  <text x="500" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="700" y1="205" x2="728" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="730" y="130" width="200" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="830.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1D4ED8">消し残りの確認</text>
+  <text x="830.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">東京と大阪の</text>
+  <text x="830.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">両方のコンソール</text>
+  <circle cx="730" cy="130" r="15" fill="#1F2937"/>
+  <text x="730" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="930" y1="205" x2="958" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="960" y="130" width="200" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1060.0" y="189.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">翌日に費用を確認</text>
+  <text x="1060.0" y="217.5" font-size="14" text-anchor="middle" fill="#374151">Cost Explorer</text>
+  <text x="1060.0" y="237.5" font-size="14" text-anchor="middle" fill="#374151">Backup・Route 53</text>
+  <circle cx="960" cy="130" r="15" fill="#1F2937"/>
+  <text x="960" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="40" y="320" width="1120" height="130" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="60" y="353.2" font-size="15" font-weight="bold" fill="#B91C1C">★ リカバリーポイントが 1 つでも残っていると、ボールトを削除できず DELETE_FAILED になります</text>
+  <text x="60" y="389.5" font-size="15" font-weight="bold" fill="#B91C1C">★ restore.py で作ったテーブルは cdk destroy では消えません（東京と大阪の両方を確認）</text>
+  <text x="60" y="425.8" font-size="15" font-weight="bold" fill="#B91C1C">★ Vault Lock は使っていません。もし自分でコンプライアンスモードを設定したら、講師に相談してください</text>
+</svg>

@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# 訓練の記録（tools/.drill/。ベースライン・RTO の記録など）
+tools/.drill/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 自分で記入した手順書・訓練記録（提出方法は講師の指示に従う）
+my-*.md
+drill-record-*.md
+
+.env
