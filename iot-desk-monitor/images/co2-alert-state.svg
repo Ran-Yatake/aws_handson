@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">CO2 アラートの状態遷移</text>
+
+  <!-- State: normal -->
+  <rect x="110" y="100" width="290" height="100" rx="24" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="155" cy="150" r="20" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <polyline points="145,150 153,158 166,142" fill="none" stroke="#059669" stroke-width="3"/>
+  <text x="275" y="148" font-size="26" font-weight="bold" fill="#1F2937" text-anchor="middle">正常</text>
+  <text x="275" y="178" font-size="14" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">alerting = false</text>
+
+  <!-- State: alert -->
+  <rect x="800" y="100" width="290" height="100" rx="24" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="822,166 842,132 862,166" fill="#DC2626"/>
+  <text x="842" y="162" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="970" y="148" font-size="26" font-weight="bold" fill="#1F2937" text-anchor="middle">換気が必要</text>
+  <text x="970" y="178" font-size="14" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">alerting = true</text>
+
+  <!-- transition normal -> alert -->
+  <line x1="400" y1="125" x2="797" y2="125" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="420" y="113" font-size="17" font-weight="bold" fill="#DC2626">CO2 &gt; 1000 ppm</text>
+  <rect x="600" y="95" width="30" height="20" rx="3" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <polyline points="600,97 615,107 630,97" fill="none" stroke="#DB2777" stroke-width="2"/>
+  <text x="638" y="112" font-size="15" font-weight="bold" fill="#DB2777">アラートメール</text>
+
+  <!-- transition alert -> normal -->
+  <line x1="800" y1="175" x2="403" y2="175" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="420" y="200" font-size="17" font-weight="bold" fill="#059669">CO2 &lt; 800 ppm</text>
+  <rect x="600" y="184" width="30" height="20" rx="3" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <polyline points="600,186 615,196 630,186" fill="none" stroke="#DB2777" stroke-width="2"/>
+  <text x="638" y="200" font-size="15" font-weight="bold" fill="#DB2777">回復メール</text>
+
+  <!-- self loops -->
+  <path d="M225,200 C205,258 325,258 305,203" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="265" y="272" font-size="14" fill="#4B5563" text-anchor="middle">800〜1000 は状態を維持</text>
+  <path d="M920,200 C900,258 1020,258 1000,203" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="960" y="272" font-size="14" fill="#4B5563" text-anchor="middle">800〜1000 は状態を維持</text>
+
+  <!-- Chart -->
+  <text x="150" y="302" font-size="17" font-weight="bold" fill="#1F2937">ヒステリシス：しきい値を2つにして通知のばたつきを防ぐ</text>
+
+  <!-- alert period shading -->
+  <rect x="365" y="320" width="492" height="170" fill="#FEE2E2" opacity="0.6"/>
+  <text x="611" y="340" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">アラート中</text>
+
+  <!-- axes -->
+  <line x1="150" y1="320" x2="150" y2="490" stroke="#374151" stroke-width="2"/>
+  <line x1="150" y1="490" x2="1000" y2="490" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="142" y="404" font-size="14" fill="#4B5563" text-anchor="end">CO2</text>
+  <text x="142" y="422" font-size="14" fill="#4B5563" text-anchor="end">(ppm)</text>
+  <text x="1000" y="514" font-size="14" fill="#4B5563" text-anchor="end">時間 →</text>
+
+  <!-- thresholds -->
+  <line x1="150" y1="398.6" x2="990" y2="398.6" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1000" y="403" font-size="14" font-weight="bold" fill="#DC2626">1000 ppm（アラート）</text>
+  <line x1="150" y1="444.3" x2="990" y2="444.3" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1000" y="449" font-size="14" font-weight="bold" fill="#059669">800 ppm（回復）</text>
+
+  <!-- CO2 line -->
+  <polyline fill="none" stroke="#7C3AED" stroke-width="3" stroke-linejoin="round"
+    points="160,467.1 201,453.4 242,432.9 283,414.6 324,403.1 365,387.1 406,371.1 447,341.4 488,357.4 529,387.1 570,403.1 611,391.7 652,407.7 693,400.9 734,421.4 775,432.9 816,439.7 857,453.4 898,446.6 939,437.4 980,442.0"/>
+
+  <!-- alert email marker -->
+  <circle cx="365" cy="387.1" r="7" fill="#DC2626" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="228" y="327" width="30" height="20" rx="3" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <polyline points="228,329 243,339 258,329" fill="none" stroke="#DB2777" stroke-width="2"/>
+  <text x="264" y="343" font-size="14" font-weight="bold" fill="#DB2777">アラートメール</text>
+  <line x1="262" y1="352" x2="357" y2="382" stroke="#DB2777" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- recovery email marker -->
+  <circle cx="857" cy="453.4" r="7" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
+  <rect x="846" y="463" width="30" height="20" rx="3" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <polyline points="846,465 861,475 876,465" fill="none" stroke="#DB2777" stroke-width="2"/>
+  <text x="882" y="479" font-size="14" font-weight="bold" fill="#DB2777">回復メール</text>
+
+  <!-- no extra notifications note -->
+  <text x="640" y="474" font-size="14" fill="#4B5563" text-anchor="middle">1000 前後で上下しても通知なし</text>
+</svg>

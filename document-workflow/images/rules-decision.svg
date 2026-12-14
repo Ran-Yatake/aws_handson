@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">規程のルールと行き先の決め方</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">1 つ 1 つのルールが「理由（issue）」と重大度を出し、いちばん重い重大度で行き先が決まる</text>
+  <rect x="40" y="112" width="700" height="88" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="56" y="136" font-size="14" fill="#DC2626" font-weight="bold">RETURN（規程上、精算できない）</text>
+  <text x="56" y="162" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">EXPIRED</text>
+  <text x="375" y="162" font-size="12" fill="#4B5563">使った日から 3 か月を過ぎた（M-01 3.）</text>
+  <text x="56" y="188" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DUPLICATE_FILE</text>
+  <text x="375" y="188" font-size="12" fill="#4B5563">同じファイルがすでに提出されている</text>
+  <rect x="40" y="212" width="700" height="244" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="56" y="236" font-size="14" fill="#D97706" font-weight="bold">REVIEW（人が確認する）</text>
+  <text x="56" y="262" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">MISSING_FIELD / LOW_CONFIDENCE</text>
+  <text x="375" y="262" font-size="12" fill="#4B5563">発行者・日付・合計が読めない・信頼度 85 未満</text>
+  <text x="56" y="288" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">LATE</text>
+  <text x="375" y="288" font-size="12" fill="#4B5563">翌月の第 5 営業日を過ぎた（遅延理由書）</text>
+  <text x="56" y="314" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">TOTAL_MISMATCH / ITEM_MISMATCH</text>
+  <text x="375" y="314" font-size="12" fill="#4B5563">明細の合計と合わない・数量 × 単価と合わない</text>
+  <text x="56" y="340" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">NEED_PRE_APPROVAL / EQUIPMENT</text>
+  <text x="375" y="340" font-size="12" fill="#4B5563">1 万円以上で事前承認なし・5 万円以上は備品申請</text>
+  <text x="56" y="366" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">OVER_LIMIT / NO_ATTENDEES</text>
+  <text x="375" y="366" font-size="12" fill="#4B5563">交際費 1 人 5,000 円（部長以上の主催 8,000 円）</text>
+  <text x="56" y="392" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">TAXI_REASON / RECEIPT_REQUIRED</text>
+  <text x="375" y="392" font-size="12" fill="#4B5563">タクシーの理由がない・3 万円以上で領収書がない</text>
+  <text x="56" y="418" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DUPLICATE_SUSPECT / LLM_UNAVAILABLE</text>
+  <text x="375" y="418" font-size="12" fill="#4B5563">撮り直しの疑い・生成 AI が使えなかった</text>
+  <text x="56" y="444" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DATE_IN_FUTURE / UNKNOWN_CATEGORY</text>
+  <text x="375" y="444" font-size="12" fill="#4B5563">日付が申請日より後・費用の種類がない</text>
+  <rect x="40" y="468" width="700" height="62" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="56" y="492" font-size="14" fill="#6B7280" font-weight="bold">INFO（表示だけ）</text>
+  <text x="56" y="518" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">REG_NUMBER_FORMAT / MISSING</text>
+  <text x="375" y="518" font-size="12" fill="#4B5563">登録番号（T + 13 桁）がない・形が違う</text>
+  <rect x="820" y="130" width="340" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="990.0" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">AUTO_RETURN</text>
+  <text x="990.0" y="182" font-size="13" fill="#4B5563" text-anchor="middle">RETURN が 1 つでもある</text>
+  <text x="990.0" y="202" font-size="13" fill="#4B5563" text-anchor="middle">→ 自動で差し戻し（メールで理由）</text>
+  <rect x="820" y="270" width="340" height="100" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="990.0" y="298" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">REVIEW</text>
+  <text x="990.0" y="322" font-size="13" fill="#4B5563" text-anchor="middle">REVIEW が 1 つでもある</text>
+  <text x="990.0" y="342" font-size="13" fill="#4B5563" text-anchor="middle">→ 人が確認する（コールバック）</text>
+  <rect x="820" y="410" width="340" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="990.0" y="438" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">AUTO_APPROVE</text>
+  <text x="990.0" y="462" font-size="13" fill="#4B5563" text-anchor="middle">INFO だけ・何もない</text>
+  <text x="990.0" y="482" font-size="13" fill="#4B5563" text-anchor="middle">→ 自動で承認</text>
+  <line x1="742" y1="150" x2="818" y2="180" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="742" y1="330" x2="818" y2="320" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="742" y1="498" x2="818" y2="470" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="990" y="545" font-size="13" fill="#4B5563" text-anchor="middle">decide()：重い順に RETURN &gt; REVIEW &gt; INFO</text>
+  <text x="40" y="615" font-size="14" fill="#4B5563">ルールは lambda/common/python/expense_rules.py（レイヤー）。手元では tools/try_rules.py で、AWS を使わずに試せる</text>
+</svg>

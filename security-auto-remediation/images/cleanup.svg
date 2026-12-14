@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">順番が大切：練習の残り → スタック → スタックの外 → 費用の確認</text>
+  <rect x="40" y="140" width="250" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="165.0" y="198.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">練習の残りを消す</text>
+  <text x="165.0" y="226.5" font-size="14" text-anchor="middle" fill="#374151">cleanup.py --yes</text>
+  <text x="165.0" y="246.5" font-size="14" text-anchor="middle" fill="#374151">鍵・SG・隔離を戻す</text>
+  <circle cx="40" cy="140" r="15" fill="#1F2937"/>
+  <text x="40" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="290" y1="215" x2="328" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="330" y="140" width="250" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="455.0" y="198.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">スタックを削除</text>
+  <text x="455.0" y="226.5" font-size="14" text-anchor="middle" fill="#374151">npx cdk destroy --all</text>
+  <text x="455.0" y="246.5" font-size="14" text-anchor="middle" fill="#374151">10〜15 分</text>
+  <circle cx="330" cy="140" r="15" fill="#1F2937"/>
+  <text x="330" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="580" y1="215" x2="618" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="620" y="140" width="250" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="745.0" y="198.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">外で有効にしたもの</text>
+  <text x="745.0" y="226.5" font-size="14" text-anchor="middle" fill="#374151">CDK で有効にしなかった</text>
+  <text x="745.0" y="246.5" font-size="14" text-anchor="middle" fill="#374151">サービスの扱いを決める</text>
+  <circle cx="620" cy="140" r="15" fill="#1F2937"/>
+  <text x="620" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="870" y1="215" x2="908" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="910" y="140" width="250" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1035.0" y="198.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">翌日に費用を確認</text>
+  <text x="1035.0" y="226.5" font-size="14" text-anchor="middle" fill="#374151">Cost Explorer</text>
+  <text x="1035.0" y="246.5" font-size="14" text-anchor="middle" fill="#374151">Free Tier・トライアル</text>
+  <circle cx="910" cy="140" r="15" fill="#1F2937"/>
+  <text x="910" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="40" y="330" width="1120" height="100" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="60" y="368" font-size="15" font-weight="bold" fill="#B91C1C">★ 鍵やポリシーが残っていると IAM ユーザーが消せず、削除が DELETE_FAILED になります（先に 1 を実施）</text>
+  <text x="60" y="400" font-size="15" font-weight="bold" fill="#B91C1C">★ 自分で前から有効にしていた GuardDuty・Config・Security Hub は、教材の後片付けで止めないこと</text>
+</svg>

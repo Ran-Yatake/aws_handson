@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">コンタクトセンターのしくみ</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">問い合わせは「入口 → 自動応答（IVR・ボット）→ キュー → オペレーター」の順に流れ、最後に記録が残る</text>
+  <rect x="40" y="140" width="170" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="125.0" y="184.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">お客様</text>
+  <text x="125.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">電話・ウェブ通話</text>
+  <text x="125.0" y="228.0" font-size="13" fill="#4B5563" text-anchor="middle">チャット</text>
+  <rect x="250" y="140" width="190" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="345.0" y="184.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">入口（フロー）</text>
+  <text x="345.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">あいさつ・営業時間</text>
+  <text x="345.0" y="228.0" font-size="13" fill="#4B5563" text-anchor="middle">録音の設定</text>
+  <rect x="480" y="140" width="210" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="585.0" y="184.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">自動応答</text>
+  <text x="585.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">IVR：番号を押す</text>
+  <text x="585.0" y="228.0" font-size="13" fill="#4B5563" text-anchor="middle">ボット：話して伝える</text>
+  <rect x="730" y="140" width="180" height="120" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="820.0" y="184.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">キュー</text>
+  <text x="820.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">順番待ち</text>
+  <text x="820.0" y="228.0" font-size="13" fill="#4B5563" text-anchor="middle">受付時間・上限</text>
+  <rect x="950" y="140" width="210" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1055.0" y="184.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">オペレーター</text>
+  <text x="1055.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">ルーティング</text>
+  <text x="1055.0" y="228.0" font-size="13" fill="#4B5563" text-anchor="middle">プロファイルで割り当て</text>
+  <line x1="210" y1="200" x2="246" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="440" y1="200" x2="476" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="690" y1="200" x2="726" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="910" y1="200" x2="946" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M585 262 L585 300 L585 300" fill="none" stroke="#374151" stroke-width="2.5"/>
+  <text x="585" y="290" font-size="13" fill="#4B5563" text-anchor="middle">自動で解決 → 終了</text>
+  <rect x="250" y="330" width="910" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="705.0" y="369.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">記録と分析</text>
+  <text x="705.0" y="393.0" font-size="13" fill="#4B5563" text-anchor="middle">問い合わせレコード（CTR）・録音・チャットの記録・文字起こし・感情・カテゴリ</text>
+  <line x1="1055" y1="262" x2="1055" y2="326" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <line x1="345" y1="262" x2="345" y2="326" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <rect x="40" y="450" width="545" height="125" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="482" font-size="16" fill="#1F2937" font-weight="bold">IVR（プッシュボタン式）</text>
+  <text x="60" y="510" font-size="14" fill="#1F2937">「予約の確認は 1 を、変更は 2 を…」</text>
+  <text x="60" y="536" font-size="14" fill="#4B5563">選択肢が増えると階層が深くなり、お客様が迷う</text>
+  <text x="60" y="560" font-size="14" fill="#4B5563">チャットでは使いにくい</text>
+  <rect x="615" y="450" width="545" height="125" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="635" y="482" font-size="16" fill="#1F2937" font-weight="bold">会話型のボット（この教材：Lex V2）</text>
+  <text x="635" y="510" font-size="14" fill="#1F2937">「来週の金曜に変えたいんですけど」をそのまま理解</text>
+  <text x="635" y="536" font-size="14" fill="#4B5563">用件（インテント）と情報（スロット）を取り出す</text>
+  <text x="635" y="560" font-size="14" fill="#4B5563">同じボットを電話とチャットの両方で使える</text>
+</svg>

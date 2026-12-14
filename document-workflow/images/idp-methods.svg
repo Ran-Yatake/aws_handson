@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">書類を「データ」にする 3 つの方法（2026 年 12 月・東京リージョン）</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">日本語の領収書・請求書を東京で読むことを前提に比べた。○ 使える ／ △ 条件付き ／ × 使えない</text>
+  <rect x="210" y="120" width="310" height="44" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="365.0" y="149" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">(a) Amazon Textract</text>
+  <rect x="530" y="120" width="310" height="44" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="685.0" y="149" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">(b) Bedrock Data Automation</text>
+  <rect x="850" y="120" width="310" height="44" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="1005.0" y="149" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">(c) Bedrock の Claude</text>
+  <line x1="40" y1="170" x2="1160" y2="170" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="196" font-size="14" fill="#1F2937" font-weight="bold">何をする</text>
+  <text x="224" y="196" font-size="13" fill="#1F2937">文字・表・レイアウトを読む（OCR）</text>
+  <text x="544" y="196" font-size="13" fill="#1F2937">書類から決めた項目を取り出す</text>
+  <text x="864" y="196" font-size="13" fill="#1F2937">画像を見て、項目を JSON で答える</text>
+  <line x1="40" y1="214" x2="1160" y2="214" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="240" font-size="14" fill="#1F2937" font-weight="bold">日本語の書類</text>
+  <text x="224" y="240" font-size="13" fill="#047857">○ 文字・表・レイアウト</text>
+  <text x="544" y="240" font-size="13" fill="#B91C1C">× 書類の入力は英語など 6 言語</text>
+  <text x="864" y="240" font-size="13" fill="#047857">○ 読める</text>
+  <text x="224" y="274" font-size="13" fill="#B91C1C">× フォーム・クエリ・経費分析</text>
+  <text x="544" y="274" font-size="13" fill="#1F2937">（日本語は対象外）</text>
+  <text x="864" y="274" font-size="13" fill="#1F2937"></text>
+  <line x1="40" y1="288" x2="1160" y2="288" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="314" font-size="14" fill="#1F2937" font-weight="bold">東京リージョン</text>
+  <text x="224" y="314" font-size="13" fill="#047857">○ 2026 年 11 月から（一部の API）</text>
+  <text x="544" y="314" font-size="13" fill="#B91C1C">× 東京は対象外</text>
+  <text x="864" y="314" font-size="13" fill="#047857">○ jp. の推論プロファイル</text>
+  <line x1="40" y1="332" x2="1160" y2="332" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="358" font-size="14" fill="#1F2937" font-weight="bold">手書き</text>
+  <text x="224" y="358" font-size="13" fill="#B45309">△ 英語だけ</text>
+  <text x="544" y="358" font-size="13" fill="#1F2937">―</text>
+  <text x="864" y="358" font-size="13" fill="#B45309">△ ある程度読める（誤りもある）</text>
+  <line x1="40" y1="376" x2="1160" y2="376" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="402" font-size="14" fill="#1F2937" font-weight="bold">信頼度</text>
+  <text x="224" y="402" font-size="13" fill="#047857">○ 行・単語ごとに 0〜100</text>
+  <text x="544" y="402" font-size="13" fill="#047857">○ 項目ごと</text>
+  <text x="864" y="402" font-size="13" fill="#B91C1C">× ない（自分で確かめる）</text>
+  <line x1="40" y1="420" x2="1160" y2="420" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="446" font-size="14" fill="#1F2937" font-weight="bold">苦手なこと</text>
+  <text x="224" y="446" font-size="13" fill="#1F2937">項目の意味は分からない</text>
+  <text x="544" y="446" font-size="13" fill="#1F2937">日本語の書類に使えない</text>
+  <text x="864" y="446" font-size="13" fill="#1F2937">ない文字を作る（ハルシネーション）</text>
+  <line x1="40" y1="464" x2="1160" y2="464" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="46" y="490" font-size="14" fill="#1F2937" font-weight="bold">この教材では</text>
+  <text x="224" y="490" font-size="13" fill="#1F2937" font-weight="bold">方式 A（裏付け・信頼度）</text>
+  <text x="544" y="490" font-size="13" fill="#1F2937" font-weight="bold">使わない（NOTE で紹介）</text>
+  <text x="864" y="490" font-size="13" fill="#1F2937" font-weight="bold">方式 B（項目の取り出し）</text>
+  <rect x="40" y="520" width="1120" height="44" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="60" y="548" font-size="15" fill="#1F2937" font-weight="bold">→ (a) と (c) を組み合わせる：Claude が項目を取り出し、Textract の文字と信頼度で「本当に書いてあるか」を裏付ける</text>
+</svg>

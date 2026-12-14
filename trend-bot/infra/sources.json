@@ -1,0 +1,8 @@
+[
+  {
+    "type": "hackernews",
+    "name": "hackernews",
+    "lang": "en",
+    "limit": 30
+  }
+]

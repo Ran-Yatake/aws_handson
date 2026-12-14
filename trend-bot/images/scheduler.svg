@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">EventBridge Scheduler — 決まった時刻に Lambda を起動</text>
+
+  <!-- ===== Scheduler ===== -->
+  <rect x="40" y="80" width="290" height="135" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <g transform="translate(90,147)">
+    <circle cx="0" cy="0" r="32" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3.5"/>
+    <g stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="-27" x2="0" y2="-22"/><line x1="27" y1="0" x2="22" y2="0"/><line x1="0" y1="27" x2="0" y2="22"/><line x1="-27" y1="0" x2="-22" y2="0"/>
+    </g>
+    <path d="M0 -17 V0 L12 8" fill="none" stroke="#7C3AED" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="0" cy="0" r="3.5" fill="#7C3AED"/>
+  </g>
+  <text x="140" y="117" font-size="19" font-weight="bold" fill="#1F2937">EventBridge</text>
+  <text x="140" y="141" font-size="19" font-weight="bold" fill="#1F2937">Scheduler</text>
+  <text x="140" y="172" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">trend-bot-collect</text>
+  <text x="140" y="196" font-size="14" font-weight="bold" fill="#7C3AED" font-family="Consolas,'Courier New',monospace">rate(15 minutes)</text>
+
+  <!-- ===== Arrow to Lambda ===== -->
+  <line x1="330" y1="147" x2="898" y2="147" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="614" y="132" font-size="15" fill="#1F2937" text-anchor="middle">時刻になったら Lambda を呼び出す（非同期）</text>
+  <rect x="524" y="160" width="180" height="36" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="614" y="184" font-size="14" fill="#4B5563" text-anchor="middle">ペイロード <tspan font-family="Consolas,'Courier New',monospace" font-size="16" font-weight="bold" fill="#1F2937">{}</tspan>（空でOK）</text>
+
+  <!-- ===== Lambda collector ===== -->
+  <rect x="900" y="80" width="260" height="135" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <path transform="translate(1019,90)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z" fill="#EA580C"/>
+  <text x="1030" y="148" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">Lambda</text>
+  <text x="1030" y="172" font-size="14" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">trend-bot-collector</text>
+  <text x="1030" y="198" font-size="13" fill="#4B5563" text-anchor="middle">記事を取得して Kinesis へ</text>
+
+  <!-- ===== Timeline ===== -->
+  <text x="40" y="250" font-size="17" font-weight="bold" fill="#1F2937">実行のタイムライン <tspan font-weight="normal" font-size="14" fill="#4B5563">（<tspan font-family="Consolas,'Courier New',monospace">rate(15 minutes)</tspan> の場合）</tspan></text>
+  <line x1="60" y1="305" x2="1150" y2="305" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g fill="#EA580C">
+    <path transform="translate(149,266)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z"/>
+    <path transform="translate(369,266)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z"/>
+    <path transform="translate(589,266)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z"/>
+    <path transform="translate(809,266)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z"/>
+    <path transform="translate(1029,266)" d="M14 0 L2 17 H11 L8 30 L22 11 H13 Z" opacity="0.35"/>
+  </g>
+  <g fill="#7C3AED">
+    <circle cx="160" cy="305" r="7"/><circle cx="380" cy="305" r="7"/><circle cx="600" cy="305" r="7"/><circle cx="820" cy="305" r="7"/>
+    <circle cx="1040" cy="305" r="7" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  </g>
+  <g font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">
+    <text x="160" y="333">10:00</text><text x="380" y="333">10:15</text><text x="600" y="333">10:30</text><text x="820" y="333">10:45</text>
+    <text x="1040" y="333" fill="#9CA3AF">11:00 …</text>
+  </g>
+  <g font-size="13" fill="#7C3AED" text-anchor="middle">
+    <text x="270" y="296">15 分</text><text x="490" y="296">15 分</text><text x="710" y="296">15 分</text><text x="930" y="296">15 分</text>
+  </g>
+
+  <!-- ===== rate vs cron ===== -->
+  <rect x="40" y="365" width="380" height="125" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="60" y="398" font-size="18" font-weight="bold" fill="#7C3AED" font-family="Consolas,'Courier New',monospace">rate(15 minutes)</text>
+  <rect x="306" y="380" width="98" height="26" rx="13" fill="#7C3AED"/>
+  <text x="355" y="398" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">今回はこれ</text>
+  <text x="60" y="430" font-size="15" font-weight="bold" fill="#1F2937">一定の「間隔」でくり返す</text>
+  <text x="60" y="455" font-size="14" fill="#4B5563">作成した時刻から 15 分おきに実行</text>
+  <text x="60" y="477" font-size="14" fill="#4B5563">例: <tspan font-family="Consolas,'Courier New',monospace">rate(1 hour)</tspan>, <tspan font-family="Consolas,'Courier New',monospace">rate(5 minutes)</tspan></text>
+
+  <rect x="440" y="365" width="380" height="125" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="460" y="398" font-size="18" font-weight="bold" fill="#7C3AED" font-family="Consolas,'Courier New',monospace">cron(0 9 * * ? *)</text>
+  <text x="460" y="430" font-size="15" font-weight="bold" fill="#1F2937">決まった「時刻」に実行</text>
+  <text x="460" y="455" font-size="14" fill="#4B5563">毎日 9:00 UTC（日本時間 18:00）</text>
+  <text x="460" y="477" font-size="14" fill="#4B5563">並び順: 分・時・日・月・曜日・年</text>
+
+  <!-- notes -->
+  <rect x="840" y="365" width="320" height="58" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <g transform="translate(856,380)">
+    <circle cx="13" cy="13" r="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2"/>
+    <path d="M1 13 H25 M13 1 A18 18 0 0 1 13 25 M13 1 A18 18 0 0 0 13 25" fill="none" stroke="#7C3AED" stroke-width="1.8"/>
+  </g>
+  <text x="892" y="389" font-size="15" font-weight="bold" fill="#1F2937">タイムゾーンも指定できる</text>
+  <text x="892" y="410" font-size="14" fill="#4B5563">例: <tspan font-family="Consolas,'Courier New',monospace" fill="#1F2937">Asia/Tokyo</tspan></text>
+
+  <rect x="840" y="432" width="320" height="58" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <g transform="translate(856,447)" stroke="#7C3AED" stroke-width="2.5" stroke-linecap="round" fill="none">
+    <path d="M2 6 H24 M2 13 H18 M2 20 H26"/>
+  </g>
+  <text x="892" y="456" font-size="15" font-weight="bold" fill="#1F2937">フレックスタイムウィンドウ</text>
+  <text x="892" y="477" font-size="14" fill="#4B5563">実行時刻を少しずらして負荷を分散</text>
+</svg>

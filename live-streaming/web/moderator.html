@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ほしぞらライブ（モデレーター）</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>🛡️ ほしぞらライブ モデレーター</h1>
+  <p class="sub">チャットのメッセージを削除したり、困った人を切断したりするページです（06 章）。</p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>1. モデレーターのトークンで接続する</h2>
+    <p class="meta">ターミナルで <code>python chat_admin.py token</code> を実行し、表示されたトークンを貼り付けます。トークンは人に見せないでください。</p>
+    <form id="connect-form" class="inline-form">
+      <input id="token" placeholder="トークン（長い文字列）" autocomplete="off" required>
+      <button type="submit">接続</button>
+    </form>
+    <div id="mod-status" class="meta">未接続</div>
+  </section>
+
+  <section class="card">
+    <h2>2. メッセージ <span class="meta">（「削除」は全員の画面から消す・「切断」はその人をチャットから外す）</span></h2>
+    <ul id="mod-list" class="chat-list tall"></ul>
+    <form id="mod-form" class="inline-form">
+      <input id="mod-input" maxlength="200" placeholder="モデレーターとして発言する" autocomplete="off">
+      <button type="submit">送信</button>
+    </form>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/moderator.js"></script>
+</body>
+</html>

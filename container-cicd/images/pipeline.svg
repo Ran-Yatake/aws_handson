@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1400 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">CI/CD パイプライン</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">git push から本番まで、人の手を使わずに進む</text>
+  <rect x="40" y="170" width="160" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="120" y="215" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">学生の PC</text>
+  <text x="120" y="236" font-size="14" text-anchor="middle" fill="#4B5563">git push</text>
+  <rect x="240" y="170" width="170" height="100" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="325" y="216" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">CodeCommit</text>
+  <text x="325" y="236" font-size="13" text-anchor="middle" fill="#4B5563">main ブランチ</text>
+  <line x1="200" y1="220" x2="238" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="450" y="120" width="910" height="220" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="470" y="150" font-size="16" font-weight="bold" fill="#4F46E5">CodePipeline（V2・QUEUED）container-cicd-pipeline</text>
+  <line x1="410" y1="220" x2="468" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="325" y="295" font-size="12" text-anchor="middle" fill="#374151">push を EventBridge が</text>
+  <text x="325" y="313" font-size="12" text-anchor="middle" fill="#374151">受け取って開始</text>
+  <rect x="470" y="165" width="200" height="155" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="486" y="195" font-size="18" font-weight="bold" fill="#4F46E5">Source</text>
+  <text x="486" y="223" font-size="15" fill="#1F2937">コードを取り出す</text>
+  <text x="486" y="247" font-size="15" fill="#1F2937">→ 成果物 Source</text>
+  <rect x="710" y="165" width="330" height="155" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="726" y="195" font-size="18" font-weight="bold" fill="#4F46E5">Build（CodeBuild）</text>
+  <text x="726" y="223" font-size="14" fill="#1F2937">① テスト（test ステージ）</text>
+  <text x="726" y="246" font-size="14" fill="#1F2937">② イメージをビルド</text>
+  <text x="726" y="269" font-size="14" fill="#1F2937">③ ECR に push</text>
+  <text x="726" y="292" font-size="14" fill="#1F2937">④ imagedefinitions.json</text>
+  <rect x="1080" y="165" width="260" height="155" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1096" y="195" font-size="18" font-weight="bold" fill="#059669">Deploy（ECS）</text>
+  <text x="1096" y="223" font-size="14" fill="#1F2937">新しいタスク定義</text>
+  <text x="1096" y="246" font-size="14" fill="#1F2937">（イメージだけ差し替え）</text>
+  <text x="1096" y="269" font-size="14" fill="#1F2937">→ ブルー/グリーン（06 章）</text>
+  <line x1="670" y1="242" x2="708" y2="242" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1040" y1="242" x2="1078" y2="242" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="560" y="400" width="260" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="690" y="441" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">S3（成果物）</text>
+  <text x="690" y="460" font-size="13" text-anchor="middle" fill="#4B5563">ステージの間の受け渡し</text>
+  <rect x="860" y="400" width="220" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="970" y="441" font-size="15" font-weight="bold" text-anchor="middle" fill="#EA580C">ECR</text>
+  <text x="970" y="460" font-size="13" text-anchor="middle" fill="#4B5563">スキャン・ライフサイクル</text>
+  <rect x="1120" y="400" width="220" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1230" y="441" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">ECS サービス</text>
+  <text x="1230" y="460" font-size="12" text-anchor="middle" fill="#4B5563">container-cicd-service</text>
+  <line x1="690" y1="322" x2="690" y2="398" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <line x1="930" y1="322" x2="960" y2="398" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <line x1="1210" y1="322" x2="1220" y2="398" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M1050,200 L1070,220 M1070,200 L1050,220" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <text x="400" y="400" font-size="15" font-weight="bold" text-anchor="end" fill="#DC2626">テストに落ちたら</text>
+  <text x="400" y="425" font-size="15" font-weight="bold" text-anchor="end" fill="#DC2626">Build で止まり、</text>
+  <text x="400" y="450" font-size="15" font-weight="bold" text-anchor="end" fill="#DC2626">Deploy は動かない</text>
+</svg>

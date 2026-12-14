@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">1 件のデータの「変身」を追いかける</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="430" y1="180" x2="458" y2="180" marker-end="url(#arr)"/>
+    <line x1="850" y1="180" x2="878" y2="180" marker-end="url(#arr)"/>
+    <path d="M1065 290 V320 H235 V348" marker-end="url(#arr)"/>
+    <line x1="430" y1="450" x2="458" y2="450" marker-end="url(#arr)"/>
+    <line x1="850" y1="450" x2="878" y2="450" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- (a) -->
+  <rect x="40" y="90" width="390" height="200" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="60" y="120" font-size="16" font-weight="bold" fill="#1F2937">(a) シミュレーターが送る JSON</text>
+  <text x="60" y="144" font-size="13" fill="#4B5563">トピック factory/line-a/press-01/telemetry</text>
+  <rect x="58" y="156" width="354" height="118" rx="8" fill="#FFFFFF" stroke="#FCD34D"/>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="72" y="178">{ "ts": 1765180800123,</text>
+    <text x="72" y="198">  "temperature": 56.1,</text>
+    <text x="72" y="218">  "vibration": 8.92,</text>
+    <text x="72" y="238">  "current": 12.6,</text>
+    <text x="72" y="258">  "injected": "drift" }</text>
+  </g>
+
+  <!-- (b) -->
+  <rect x="460" y="90" width="390" height="200" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="480" y="120" font-size="16" font-weight="bold" fill="#1F2937">(b) IoT ルールが 2 か所に配る</text>
+  <text x="480" y="144" font-size="13" fill="#4B5563">トピックから設備 ID を取り出して付け足す</text>
+  <rect x="478" y="156" width="354" height="118" rx="8" fill="#FFFFFF" stroke="#6EE7B7"/>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="492" y="180">SELECT *,</text>
+    <text x="492" y="200">  topic(3) AS equipmentId</text>
+    <text x="492" y="220">FROM 'factory/+/+/telemetry'</text>
+  </g>
+  <text x="492" y="248" font-size="13" fill="#4B5563">→ SiteWise（測定値 3 つ）</text>
+  <text x="492" y="266" font-size="13" fill="#4B5563">→ Lambda scorer（異常スコア）</text>
+
+  <!-- (c) -->
+  <rect x="880" y="90" width="380" height="200" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="900" y="120" font-size="16" font-weight="bold" fill="#1F2937">(c) SiteWise に「住所」で届く</text>
+  <text x="900" y="144" font-size="13" fill="#4B5563">プロパティエイリアス = データの宛先</text>
+  <rect x="898" y="156" width="344" height="118" rx="8" fill="#FFFFFF" stroke="#93C5FD"/>
+  <g font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="910" y="180">/factory-twin/line-a/press-01/</text>
+    <text x="910" y="198">  temperature = 56.1</text>
+    <text x="910" y="218">  vibration   = 8.92</text>
+    <text x="910" y="238">  current     = 12.6</text>
+  </g>
+  <text x="910" y="264" font-size="13" fill="#4B5563">→ 変換 power_kw も自動で計算</text>
+
+  <!-- (d) -->
+  <rect x="40" y="350" width="390" height="200" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="60" y="380" font-size="16" font-weight="bold" fill="#1F2937">(d) scorer が標準化する</text>
+  <text x="60" y="404" font-size="13" fill="#4B5563">（値 − 平常時の平均）÷ 標準偏差</text>
+  <rect x="58" y="416" width="354" height="118" rx="8" fill="#FFFFFF" stroke="#FDBA74"/>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="72" y="440">温度 (56.1 − 55.0) ÷ 1.2 = 0.92</text>
+    <text x="72" y="462">振動 (8.92 − 6.0) ÷ 0.5 = 5.84</text>
+    <text x="72" y="484">電流 (12.6 − 12.0) ÷ 0.9 = 0.67</text>
+  </g>
+  <text x="72" y="516" font-size="13" fill="#4B5563">→ "0.92,5.84,0.67" を推論に送る</text>
+
+  <!-- (e) -->
+  <rect x="460" y="350" width="390" height="200" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="480" y="380" font-size="16" font-weight="bold" fill="#1F2937">(e) RCF が異常スコアを返す</text>
+  <text x="480" y="404" font-size="13" fill="#4B5563">SageMaker サーバーレス推論</text>
+  <rect x="478" y="416" width="354" height="118" rx="8" fill="#FFFFFF" stroke="#C4B5FD"/>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="492" y="440">{"scores": [{"score": 3.41}]}</text>
+  </g>
+  <text x="492" y="472" font-size="13" fill="#1F2937">平常なら 1 前後、珍しいほど大きくなる</text>
+  <text x="492" y="496" font-size="13" fill="#DC2626" font-weight="bold">しきい値 2.5 を超えた → 異常</text>
+  <text x="492" y="520" font-size="13" fill="#4B5563">（しきい値は 06 章で決める）</text>
+
+  <!-- (f) -->
+  <rect x="880" y="350" width="380" height="200" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="900" y="380" font-size="16" font-weight="bold" fill="#1F2937">(f) 3 か所に書き込む・見せる</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="900" y="416">① SiteWise の anomaly_score</text>
+    <text x="920" y="438" font-size="13" fill="#4B5563">→ 変換 anomaly_flag = 1</text>
+    <text x="920" y="458" font-size="13" fill="#4B5563">→ メトリクス anomaly_count_5m</text>
+    <text x="900" y="488">② CloudWatch → アラーム → メール</text>
+    <text x="900" y="518">③ 3D ビューでプレス機が赤く点滅</text>
+  </g>
+</svg>

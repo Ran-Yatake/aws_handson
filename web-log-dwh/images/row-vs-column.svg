@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">行指向と列指向 — ファイルの中の並び方</text>
+
+  <!-- ===== Left: original table ===== -->
+  <text x="60" y="112" font-size="16" font-weight="bold" fill="#1F2937">元のデータ（4 行 × 4 列）</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="60" y="125" width="70" height="30" fill="#2563EB"/><text x="95" y="145" fill="#FFFFFF" font-weight="bold">ts</text>
+    <rect x="130" y="125" width="70" height="30" fill="#D97706"/><text x="165" y="145" fill="#FFFFFF" font-weight="bold">path</text>
+    <rect x="200" y="125" width="70" height="30" fill="#DB2777"/><text x="235" y="145" fill="#FFFFFF" font-weight="bold">status</text>
+    <rect x="270" y="125" width="70" height="30" fill="#6B7280"/><text x="305" y="145" fill="#FFFFFF" font-weight="bold">ua</text>
+
+    <rect x="60" y="155" width="70" height="30" fill="#DBEAFE" stroke="#FFFFFF"/><text x="95" y="175" fill="#1F2937">t1</text>
+    <rect x="130" y="155" width="70" height="30" fill="#FEF3C7" stroke="#FFFFFF"/><text x="165" y="175" fill="#1F2937">p1</text>
+    <rect x="200" y="155" width="70" height="30" fill="#FCE7F3" stroke="#FFFFFF"/><text x="235" y="175" fill="#1F2937">200</text>
+    <rect x="270" y="155" width="70" height="30" fill="#F3F4F6" stroke="#FFFFFF"/><text x="305" y="175" fill="#1F2937">u1</text>
+
+    <rect x="60" y="185" width="70" height="30" fill="#DBEAFE" stroke="#FFFFFF"/><text x="95" y="205" fill="#1F2937">t2</text>
+    <rect x="130" y="185" width="70" height="30" fill="#FEF3C7" stroke="#FFFFFF"/><text x="165" y="205" fill="#1F2937">p2</text>
+    <rect x="200" y="185" width="70" height="30" fill="#FCE7F3" stroke="#FFFFFF"/><text x="235" y="205" fill="#1F2937">200</text>
+    <rect x="270" y="185" width="70" height="30" fill="#F3F4F6" stroke="#FFFFFF"/><text x="305" y="205" fill="#1F2937">u2</text>
+
+    <rect x="60" y="215" width="70" height="30" fill="#DBEAFE" stroke="#FFFFFF"/><text x="95" y="235" fill="#1F2937">t3</text>
+    <rect x="130" y="215" width="70" height="30" fill="#FEF3C7" stroke="#FFFFFF"/><text x="165" y="235" fill="#1F2937">p3</text>
+    <rect x="200" y="215" width="70" height="30" fill="#FCE7F3" stroke="#FFFFFF"/><text x="235" y="235" fill="#1F2937">404</text>
+    <rect x="270" y="215" width="70" height="30" fill="#F3F4F6" stroke="#FFFFFF"/><text x="305" y="235" fill="#1F2937">u3</text>
+
+    <rect x="60" y="245" width="70" height="30" fill="#DBEAFE" stroke="#FFFFFF"/><text x="95" y="265" fill="#1F2937">t4</text>
+    <rect x="130" y="245" width="70" height="30" fill="#FEF3C7" stroke="#FFFFFF"/><text x="165" y="265" fill="#1F2937">p4</text>
+    <rect x="200" y="245" width="70" height="30" fill="#FCE7F3" stroke="#FFFFFF"/><text x="235" y="265" fill="#1F2937">200</text>
+    <rect x="270" y="245" width="70" height="30" fill="#F3F4F6" stroke="#FFFFFF"/><text x="305" y="265" fill="#1F2937">u4</text>
+  </g>
+  <text x="200" y="305" font-size="13" fill="#4B5563" text-anchor="middle">ファイルにするとき、どの順番で並べる？</text>
+
+  <!-- arrows -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="350" y1="200" x2="398" y2="200" marker-end="url(#arr)"/>
+    <path d="M200 315 V340 H960 V318" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- ===== Middle: row oriented ===== -->
+  <text x="410" y="112" font-size="16" font-weight="bold" fill="#D97706">JSON / CSV（行指向）</text>
+  <text x="410" y="132" font-size="12" fill="#4B5563">1 行ずつ、すべての列をまとめて並べる</text>
+  <g font-size="12" text-anchor="middle" fill="#1F2937">
+    <rect x="420" y="150" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="451" y="169">t1</text>
+    <rect x="484" y="150" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="515" y="169">p1</text>
+    <rect x="548" y="150" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="579" y="169">200</text>
+    <rect x="612" y="150" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="643" y="169">u1</text>
+    <rect x="420" y="186" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="451" y="205">t2</text>
+    <rect x="484" y="186" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="515" y="205">p2</text>
+    <rect x="548" y="186" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="579" y="205">200</text>
+    <rect x="612" y="186" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="643" y="205">u2</text>
+    <rect x="420" y="222" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="451" y="241">t3</text>
+    <rect x="484" y="222" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="515" y="241">p3</text>
+    <rect x="548" y="222" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="579" y="241">404</text>
+    <rect x="612" y="222" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="643" y="241">u3</text>
+    <rect x="420" y="258" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="451" y="277">t4</text>
+    <rect x="484" y="258" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="515" y="277">p4</text>
+    <rect x="548" y="258" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="579" y="277">200</text>
+    <rect x="612" y="258" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="643" y="277">u4</text>
+  </g>
+  <rect x="410" y="142" width="274" height="152" rx="8" fill="none" stroke="#DC2626" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="547" y="318" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">status だけ欲しくても、全部読む</text>
+
+  <!-- ===== Right: column oriented ===== -->
+  <text x="760" y="112" font-size="16" font-weight="bold" fill="#059669">Parquet（列指向）</text>
+  <text x="760" y="132" font-size="12" fill="#4B5563">同じ列の値をまとめて並べる</text>
+  <g font-size="12" text-anchor="middle" fill="#1F2937">
+    <rect x="770" y="150" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="801" y="169">t1</text>
+    <rect x="834" y="150" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="865" y="169">t2</text>
+    <rect x="898" y="150" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="929" y="169">t3</text>
+    <rect x="962" y="150" width="62" height="28" rx="3" fill="#DBEAFE"/><text x="993" y="169">t4</text>
+    <rect x="770" y="186" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="801" y="205">p1</text>
+    <rect x="834" y="186" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="865" y="205">p2</text>
+    <rect x="898" y="186" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="929" y="205">p3</text>
+    <rect x="962" y="186" width="62" height="28" rx="3" fill="#FEF3C7"/><text x="993" y="205">p4</text>
+    <rect x="770" y="222" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="801" y="241">200</text>
+    <rect x="834" y="222" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="865" y="241">200</text>
+    <rect x="898" y="222" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="929" y="241">404</text>
+    <rect x="962" y="222" width="62" height="28" rx="3" fill="#FCE7F3"/><text x="993" y="241">200</text>
+    <rect x="770" y="258" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="801" y="277">u1</text>
+    <rect x="834" y="258" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="865" y="277">u2</text>
+    <rect x="898" y="258" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="929" y="277">u3</text>
+    <rect x="962" y="258" width="62" height="28" rx="3" fill="#F3F4F6"/><text x="993" y="277">u4</text>
+  </g>
+  <rect x="762" y="216" width="270" height="40" rx="8" fill="none" stroke="#059669" stroke-width="3"/>
+  <text x="1045" y="242" font-size="14" font-weight="bold" fill="#059669">← この列だけ読む</text>
+  <text x="1045" y="174" font-size="12" fill="#4B5563">ts の列</text>
+  <text x="1045" y="206" font-size="12" fill="#4B5563">path の列</text>
+  <text x="1045" y="278" font-size="12" fill="#4B5563">ua の列</text>
+
+  <!-- ===== Bottom: query comparison ===== -->
+  <rect x="40" y="360" width="1120" height="180" rx="14" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="62" y="392" font-size="15" font-weight="bold" fill="#1F2937">例：</text>
+  <rect x="100" y="374" width="520" height="28" rx="6" fill="#1F2937"/>
+  <text x="112" y="393" font-size="14" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace">SELECT status, count(*) FROM logs GROUP BY status</text>
+
+  <text x="62" y="440" font-size="15" font-weight="bold" fill="#D97706">JSON</text>
+  <rect x="140" y="424" width="640" height="24" rx="4" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="795" y="442" font-size="14" fill="#1F2937">16 マス（全部）を読む</text>
+
+  <text x="62" y="482" font-size="15" font-weight="bold" fill="#059669">Parquet</text>
+  <rect x="140" y="466" width="160" height="24" rx="4" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+  <text x="315" y="484" font-size="14" fill="#1F2937">4 マスだけ → <tspan font-weight="bold" fill="#059669">速くて安い</tspan></text>
+  <text x="62" y="522" font-size="13" fill="#4B5563">さらに Parquet は、同じ種類の値（200, 200, 404, 200 …）が並ぶので圧縮がよく効き、ファイル自体も小さくなる</text>
+</svg>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SNS トレンド</title>
+  <!-- グラフ描画ライブラリ Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --positive: #16a34a; --negative: #dc2626; --neutral: #6b7280; --mixed: #d97706; --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 1200px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin: 0 0 16px; }
+    h2 { font-size: 1rem; margin: 0 0 12px; }
+    form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    input, select, button {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); min-width: 0;
+    }
+    input[name=apiUrl] { flex: 1 1 360px; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+    #status { color: var(--sub); font-size: .9rem; margin-bottom: 12px; min-height: 1.2em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .chart { position: relative; height: 320px; }
+    .wide { grid-column: 1 / -1; }
+    ul { list-style: none; margin: 0; padding: 0; }
+    li { padding: 10px 0; border-top: 1px solid var(--border); }
+    li:first-child { border-top: none; }
+    .meta { color: var(--sub); font-size: .8rem; margin-top: 4px; }
+    .meta a { color: var(--sub); }
+  </style>
+</head>
+<body>
+<main>
+  <h1>📈 SNS トレンド</h1>
+
+  <form id="settings">
+    <input name="apiUrl" placeholder="cdk deploy の出力 ApiUrl を貼り付け（…/trends）" required>
+    <select name="hours" aria-label="期間">
+      <option value="3">直近 3 時間</option>
+      <option value="24" selected>直近 24 時間</option>
+      <option value="168">直近 7 日間</option>
+    </select>
+    <select name="source" aria-label="データソース">
+      <option value="all">すべてのソース</option>
+      <option value="sample-sns">架空の SNS 投稿</option>
+      <option value="hackernews">Hacker News</option>
+    </select>
+    <button type="submit">表示</button>
+  </form>
+
+  <div id="status"></div>
+
+  <div class="grid">
+    <section class="card"><h2>キーワードランキング</h2><div class="chart"><canvas id="keywords"></canvas></div></section>
+    <section class="card"><h2>感情の割合</h2><div class="chart"><canvas id="sentiment"></canvas></div></section>
+    <section class="card wide"><h2>時間ごとの投稿数（感情別）</h2><div class="chart"><canvas id="timeline"></canvas></div></section>
+    <section class="card wide"><h2>最近のネガティブな投稿</h2><ul id="negative"><li class="meta">まだありません</li></ul></section>
+  </div>
+</main>
+
+<script>
+  const REFRESH_MS = 60000; // 1 分ごとに自動更新
+  const SENTIMENTS = ['POSITIVE', 'NEUTRAL', 'MIXED', 'NEGATIVE'];
+  const LABELS = { POSITIVE: 'ポジティブ', NEUTRAL: 'ニュートラル', MIXED: '混在', NEGATIVE: 'ネガティブ' };
+  const css = getComputedStyle(document.documentElement);
+  const COLORS = Object.fromEntries(SENTIMENTS.map(s => [s, css.getPropertyValue('--' + s.toLowerCase()).trim()]));
+  const form = document.getElementById('settings');
+  const statusEl = document.getElementById('status');
+  let timer = null;
+
+  try {
+    const saved = localStorage.getItem('trendBotApiUrl');
+    if (saved) form.apiUrl.value = saved;
+  } catch (e) { /* 保存できない環境では何もしない */ }
+
+  const keywordChart = new Chart(document.getElementById('keywords'), {
+    type: 'bar',
+    data: { labels: [], datasets: [{ label: '出現数', data: [], backgroundColor: '#2563eb' }] },
+    options: { indexAxis: 'y', maintainAspectRatio: false, plugins: { legend: { display: false } } },
+  });
+  const sentimentChart = new Chart(document.getElementById('sentiment'), {
+    type: 'doughnut',
+    data: { labels: SENTIMENTS.map(s => LABELS[s]), datasets: [{ data: [], backgroundColor: SENTIMENTS.map(s => COLORS[s]) }] },
+    options: { maintainAspectRatio: false },
+  });
+  const timelineChart = new Chart(document.getElementById('timeline'), {
+    type: 'bar',
+    data: { labels: [], datasets: SENTIMENTS.map(s => ({ label: LABELS[s], data: [], backgroundColor: COLORS[s] })) },
+    options: { maintainAspectRatio: false, scales: { x: { stacked: true }, y: { stacked: true, ticks: { precision: 0 } } } },
+  });
+
+  // [{key, count}, ...] から、指定したキーの件数を取り出す
+  const countOf = (buckets, key) => (buckets.find(b => b.key === key) || { count: 0 }).count;
+
+  async function load() {
+    const url = new URL(form.apiUrl.value.trim());
+    url.searchParams.set('hours', form.hours.value);
+    url.searchParams.set('source', form.source.value);
+    statusEl.textContent = '読み込み中…';
+    try {
+      // ① API Gateway → ② Lambda → ③ OpenSearch で集計 → ④ JSON が返ってくる
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      render(await res.json());
+    } catch (err) {
+      statusEl.textContent = `取得に失敗しました: ${err.message}`;
+    }
+  }
+
+  function render(data) {
+    keywordChart.data.labels = data.keywords.map(k => k.key);
+    keywordChart.data.datasets[0].data = data.keywords.map(k => k.count);
+    keywordChart.update();
+
+    sentimentChart.data.datasets[0].data = SENTIMENTS.map(s => countOf(data.sentiment, s));
+    sentimentChart.update();
+
+    timelineChart.data.labels = data.timeline.map(t => {
+      const d = new Date(t.time);
+      return data.hours <= 24 ? `${d.getHours()}時` : `${d.getMonth() + 1}/${d.getDate()} ${d.getHours()}時`;
+    });
+    SENTIMENTS.forEach((s, i) => { timelineChart.data.datasets[i].data = data.timeline.map(t => countOf(t.sentiment, s)); });
+    timelineChart.update();
+
+    const list = document.getElementById('negative');
+    list.innerHTML = '';
+    if (data.negative.length === 0) list.innerHTML = '<li class="meta">ありません</li>';
+    for (const post of data.negative) {
+      const li = document.createElement('li');
+      li.textContent = post.text; // 投稿の本文は textContent で入れる（HTML として解釈させない）
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      const score = post.sentimentScore ? `ネガティブ度 ${(post.sentimentScore.negative * 100).toFixed(0)}%・` : '';
+      meta.textContent = `${score}${post.source}・${new Date(post.collectedAt).toLocaleString()} `;
+      if (post.url) {
+        const a = document.createElement('a');
+        a.href = post.url; a.textContent = 'リンク'; a.target = '_blank'; a.rel = 'noopener';
+        meta.append(a);
+      }
+      li.append(meta);
+      list.append(li);
+    }
+    const sources = data.sources.map(s => `${s.key} ${s.count} 件`).join('、');
+    statusEl.textContent = `合計 ${data.total} 件（${sources || 'データなし'}）・最終更新 ${new Date().toLocaleTimeString()}`;
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    try { localStorage.setItem('trendBotApiUrl', form.apiUrl.value.trim()); } catch (e) { }
+    clearInterval(timer);
+    load();
+    timer = setInterval(load, REFRESH_MS);
+  });
+</script>
+</body>
+</html>

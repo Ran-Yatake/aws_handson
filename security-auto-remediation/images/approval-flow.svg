@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">承認付き修復のフロー（Step Functions）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">タスクトークンを渡して「待つ」。人が承認ページで押すと、続きが動く</text>
+  <rect x="40" y="120" width="240" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="160.0" y="158.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">GuardDuty 高・EC2</text>
+  <text x="160.0" y="186.0" font-size="14" text-anchor="middle" fill="#374151">(d) のルールから</text>
+  <rect x="340" y="120" width="240" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="460.0" y="158.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">CheckTarget</text>
+  <text x="460.0" y="186.0" font-size="14" text-anchor="middle" fill="#374151">教材のダミー EC2 か？</text>
+  <line x1="280" y1="165" x2="338" y2="165" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="640" y="120" width="200" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="740.0" y="158.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">IsOwnedTarget?</text>
+  <text x="740.0" y="186.0" font-size="14" text-anchor="middle" fill="#374151">Choice</text>
+  <line x1="580" y1="165" x2="638" y2="165" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="900" y="120" width="260" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1030.0" y="158.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">NotOwned</text>
+  <text x="1030.0" y="186.0" font-size="14" text-anchor="middle" fill="#374151">対象外：通知だけ</text>
+  <line x1="840" y1="165" x2="898" y2="165" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="870" y="152" font-size="13" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="600" y="270" width="280" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="740.0" y="313.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">RequestApproval</text>
+  <text x="740.0" y="341.0" font-size="14" text-anchor="middle" fill="#374151">承認のメールを送り</text>
+  <text x="740.0" y="361.0" font-size="14" text-anchor="middle" fill="#374151">タスクトークンで待つ</text>
+  <line x1="740" y1="210" x2="740" y2="268" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="760" y="245" font-size="13" fill="#374151">はい</text>
+  <rect x="80" y="270" width="400" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="280.0" y="313.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">人（情シス担当）</text>
+  <text x="280.0" y="341.0" font-size="14" text-anchor="middle" fill="#374151">メールのリンク → 承認ページ</text>
+  <text x="280.0" y="361.0" font-size="14" text-anchor="middle" fill="#374151">「承認」か「却下」を押す</text>
+  <line x1="598" y1="310" x2="482" y2="310" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="482" y1="350" x2="598" y2="350" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="540" y="300" font-size="13" text-anchor="middle" fill="#2563EB">メール</text>
+  <text x="540" y="372" font-size="12" text-anchor="middle" fill="#2563EB">SendTaskSuccess</text>
+  <rect x="940" y="285" width="220" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1050.0" y="323.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">Timeout</text>
+  <text x="1050.0" y="351.0" font-size="14" text-anchor="middle" fill="#374151">期限切れ：隔離しない</text>
+  <line x1="880" y1="330" x2="938" y2="330" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <rect x="640" y="450" width="200" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="740.0" y="488.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">Approved?</text>
+  <text x="740.0" y="516.0" font-size="14" text-anchor="middle" fill="#374151">Choice</text>
+  <line x1="740" y1="390" x2="740" y2="448" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="900" y="450" width="260" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1030.0" y="488.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">Rejected</text>
+  <text x="1030.0" y="516.0" font-size="14" text-anchor="middle" fill="#374151">却下：隔離しない</text>
+  <line x1="840" y1="495" x2="898" y2="495" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="340" y="450" width="240" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="460.0" y="488.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">Isolate</text>
+  <text x="460.0" y="516.0" font-size="14" text-anchor="middle" fill="#374151">隔離用 SG に付け替え</text>
+  <line x1="638" y1="495" x2="582" y2="495" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="340" y="610" width="820" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="750.0" y="648.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">RecordOutcome（すべての結末がここに集まる）</text>
+  <text x="750.0" y="676.0" font-size="14" text-anchor="middle" fill="#374151">監査ログ（DynamoDB）に記録し、結果をメールで知らせる</text>
+  <line x1="460" y1="540" x2="460" y2="608" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1030" y1="540" x2="1030" y2="608" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M 1160 375 C 1185 450, 1185 560, 1150 608" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M 1160 210 C 1195 300, 1195 520, 1162 640" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="180" y1="390" x2="180" y2="608" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <text x="610" y="485" font-size="13" text-anchor="middle" fill="#374151">承認</text>
+  <text x="870" y="485" font-size="13" text-anchor="middle" fill="#374151">却下</text>
+  <rect x="40" y="610" width="260" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="170.0" y="639.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">承認ページ</text>
+  <text x="170.0" y="666.0" font-size="13" text-anchor="middle" fill="#374151">Lambda 関数 URL</text>
+  <text x="170.0" y="685.0" font-size="13" text-anchor="middle" fill="#374151">GET は表示だけ</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">評価して直すサイクル</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">「なんとなく良さそう」ではなく、同じ質問セットで何度も測って比べる</text>
+
+  <!-- cycle boxes -->
+  <rect x="80" y="130" width="250" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="205" y="168" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">質問セット</text>
+  <text x="205" y="194" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">questions.json</text>
+  <text x="205" y="218" font-size="13" fill="#4B5563" text-anchor="middle">27 問・期待する答え付き</text>
+
+  <rect x="470" y="130" width="250" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="595" y="168" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">まとめて実行</text>
+  <text x="595" y="194" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">evaluate.py</text>
+  <text x="595" y="218" font-size="13" fill="#4B5563" text-anchor="middle">API に順番に質問</text>
+
+  <rect x="860" y="130" width="250" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="985" y="168" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">採点ワークシート</text>
+  <text x="985" y="194" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">results-*.csv</text>
+  <text x="985" y="218" font-size="13" fill="#4B5563" text-anchor="middle">Excel で開いて人が採点</text>
+
+  <rect x="860" y="330" width="250" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="985" y="368" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">原因を考える</text>
+  <text x="985" y="394" font-size="13" fill="#4B5563" text-anchor="middle">検索で外した？</text>
+  <text x="985" y="416" font-size="13" fill="#4B5563" text-anchor="middle">生成で間違えた？</text>
+
+  <rect x="470" y="330" width="250" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="595" y="368" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">1 つだけ変える</text>
+  <text x="595" y="394" font-size="13" fill="#4B5563" text-anchor="middle">プロンプト・チャンク・件数</text>
+  <text x="595" y="416" font-size="13" fill="#4B5563" text-anchor="middle">手順書の書き方・しきい値</text>
+
+  <g stroke="#374151" stroke-width="3" fill="none">
+    <line x1="330" y1="190" x2="466" y2="190" marker-end="url(#arr)"/>
+    <line x1="720" y1="190" x2="856" y2="190" marker-end="url(#arr)"/>
+    <line x1="985" y1="250" x2="985" y2="326" marker-end="url(#arr)"/>
+    <line x1="860" y1="390" x2="724" y2="390" marker-end="url(#arr)"/>
+    <path d="M470 390 H205 V254" marker-end="url(#arr)"/>
+  </g>
+  <text x="330" y="414" font-size="13" fill="#4B5563" text-anchor="middle">もう一度測る</text>
+
+  <!-- scoring -->
+  <rect x="40" y="470" width="1120" height="70" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="500" font-size="15" font-weight="bold" fill="#1F2937">採点の観点</text>
+  <text x="60" y="526" font-size="14" fill="#1F2937">正確さ 0〜2 点 ／ 出典が正しい 0〜1 点 ／ 手順書にない質問に「分からない」と言えた 0〜1 点</text>
+</svg>

@@ -1,0 +1,7 @@
+fastapi>=0.115,<1.0
+uvicorn>=0.32
+httpx>=0.27
+boto3>=1.40.0
+# AWS Distro for OpenTelemetry（ADOT）の Python 版。
+# opentelemetry-instrument コマンドで起動すると、FastAPI・httpx・boto3 の呼び出しを自動で計測する
+aws-opentelemetry-distro>=0.24.0

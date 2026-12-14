@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="480" viewBox="0 0 1100 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">ボタンを隠すだけでは守れない</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">画面は利用者の手元で動く。リクエストは、ボタンがなくても作れる</text>
+
+  <!-- browser with hidden buttons -->
+  <rect x="40" y="110" width="300" height="220" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <rect x="40" y="110" width="300" height="30" rx="12" fill="#F3F4F6"/>
+  <rect x="40" y="128" width="300" height="12" fill="#F3F4F6"/>
+  <circle cx="58" cy="125" r="4" fill="#F87171"/><circle cx="72" cy="125" r="4" fill="#FBBF24"/><circle cx="86" cy="125" r="4" fill="#34D399"/>
+  <text x="60" y="172" font-size="15" font-weight="bold" fill="#1F2937">ren さんの投稿「次の撮影会」</text>
+  <text x="60" y="196" font-size="13" fill="#4B5563">（aoi さんの画面）</text>
+  <rect x="60" y="212" width="80" height="28" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="100" y="231" font-size="13" fill="#1F2937" text-anchor="middle">コメント</text>
+  <rect x="150" y="212" width="70" height="28" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="185" y="231" font-size="13" fill="#9CA3AF" text-anchor="middle">編集</text>
+  <line x1="152" y1="238" x2="218" y2="214" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="60" y="270" font-size="13" fill="#4B5563">本人ではないので、編集ボタンは</text>
+  <text x="60" y="292" font-size="13" fill="#4B5563">表示されない（見た目の工夫）</text>
+
+  <!-- devtools / tool -->
+  <rect x="40" y="350" width="300" height="100" rx="12" fill="#1F2937"/>
+  <text x="56" y="378" font-size="13" fill="#FBBF24" font-family="Consolas,'Courier New',monospace">&gt; fetch('/api/boards/…/posts/p-1',</text>
+  <text x="56" y="400" font-size="13" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace">    {method: 'PUT', …})</text>
+  <text x="56" y="430" font-size="12" fill="#9CA3AF">開発者ツールや call_api.py で直接送れる</text>
+
+  <line x1="342" y1="400" x2="420" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="342" y1="400" x2="420" y2="400" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- bad API -->
+  <rect x="430" y="230" width="300" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="450" y="260" font-size="16" font-weight="bold" fill="#B91C1C">やってはいけない API</text>
+  <text x="450" y="286" font-size="13" fill="#1F2937">「画面にボタンがないから大丈夫」</text>
+  <text x="450" y="310" font-size="13" fill="#1F2937">チェックせずに更新してしまう</text>
+  <line x1="730" y1="285" x2="776" y2="285" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="780" y="245" width="280" height="80" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="800" y="277" font-size="18" font-weight="bold" fill="#B91C1C">200 OK（書き換えられた！）</text>
+  <text x="800" y="303" font-size="13" fill="#4B5563">他人の投稿が勝手に変わる</text>
+
+  <!-- good API -->
+  <rect x="430" y="360" width="300" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="450" y="390" font-size="16" font-weight="bold" fill="#047857">この教材の API</text>
+  <text x="450" y="414" font-size="13" fill="#1F2937">sub と投稿の authorId を比べる</text>
+  <text x="450" y="438" font-size="13" fill="#1F2937">（DynamoDB の条件付き書き込み）</text>
+  <line x1="730" y1="410" x2="776" y2="410" stroke="#059669" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="780" y="370" width="280" height="80" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="800" y="402" font-size="18" font-weight="bold" fill="#047857">403 Forbidden</text>
+  <text x="800" y="428" font-size="13" fill="#4B5563">本人以外は、どこから送っても拒否</text>
+
+  <rect x="430" y="110" width="630" height="100" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="450" y="140" font-size="15" font-weight="bold" fill="#1F2937">画面の役割と、サーバーの役割</text>
+  <text x="450" y="166" font-size="14" fill="#1F2937">・画面：使いやすくするために、押せないボタンを隠す（親切）</text>
+  <text x="450" y="192" font-size="14" fill="#1F2937">・サーバー：毎回、トークンとデータで「してよいか」を確かめる（安全）</text>
+</svg>

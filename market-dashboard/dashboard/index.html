@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>疑似マーケット ダッシュボード</title>
+  <!-- グラフ描画ライブラリ Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --up: #dc2626; --down: #2563eb; --accent: #0d9488; --ma: #d97706; --warn: #fef3c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151; --warn: #78350f; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 1200px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin: 0 0 4px; }
+    h2 { font-size: 1rem; margin: 0 0 12px; }
+    .note { color: var(--sub); font-size: .85rem; margin: 0 0 16px; }
+    details { margin-bottom: 12px; }
+    summary { cursor: pointer; color: var(--sub); }
+    form { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    textarea, button {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text);
+    }
+    textarea { flex: 1 1 480px; min-height: 84px; font-family: Consolas, 'Courier New', monospace; font-size: .8rem; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; align-self: flex-start; }
+    #status { font-size: .9rem; margin-bottom: 12px; min-height: 1.2em; }
+    #status .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--sub); margin-right: 6px; }
+    #status.live .dot { background: #16a34a; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; min-width: 0; }
+    .wide { grid-column: 1 / -1; }
+    .chart { position: relative; height: 300px; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 8px 6px; border-top: 1px solid var(--border); text-align: right; white-space: nowrap; }
+    th { color: var(--sub); font-weight: normal; font-size: .85rem; border-top: none; }
+    th:nth-child(-n+2), td:nth-child(-n+2) { text-align: left; }
+    #tickers tr { cursor: pointer; }
+    #tickers tr.selected { outline: 2px solid var(--accent); outline-offset: -2px; }
+    .up { color: var(--up); } .down { color: var(--down); }
+    .flash-up { animation: flashUp .6s; } .flash-down { animation: flashDown .6s; }
+    @keyframes flashUp { from { background: rgba(220, 38, 38, .25); } }
+    @keyframes flashDown { from { background: rgba(37, 99, 235, .25); } }
+    ul { list-style: none; margin: 0; padding: 0; max-height: 300px; overflow-y: auto; }
+    li { padding: 8px 0; border-top: 1px solid var(--border); }
+    li:first-child { border-top: none; }
+    li.new { animation: flashAlert 2s; }
+    @keyframes flashAlert { from { background: var(--warn); } }
+    .meta { color: var(--sub); font-size: .8rem; }
+    .bar { height: 10px; border-radius: 5px; background: var(--accent); min-width: 2px; }
+    #latency td:last-child { width: 40%; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>📈 疑似マーケット ダッシュボード</h1>
+  <p class="note">表示されている銘柄・会社名・価格はすべて架空のものです。実在の企業・銘柄とは関係ありません。</p>
+
+  <details id="settingsBox" open>
+    <summary>接続の設定</summary>
+    <form id="settings">
+      <textarea name="config" placeholder="cdk deploy の出力 DashboardConfig（{&quot;snapshotUrl&quot;: … }）を貼り付け" required></textarea>
+      <button type="submit">接続</button>
+    </form>
+  </details>
+
+  <div id="status"><span class="dot"></span><span id="statusText">未接続</span></div>
+
+  <div class="grid">
+    <section class="card wide">
+      <h2>銘柄一覧 <span class="meta">（行をクリックするとチャートを切り替え）</span></h2>
+      <table>
+        <thead><tr><th>記号</th><th>会社名</th><th>価格</th><th>前回比</th><th>移動平均</th><th>乖離</th><th>更新</th></tr></thead>
+        <tbody id="tickers"><tr><td colspan="7" class="meta">データを待っています…</td></tr></tbody>
+      </table>
+    </section>
+    <section class="card wide">
+      <h2 id="chartTitle">チャート</h2>
+      <div class="chart"><canvas id="chart"></canvas></div>
+    </section>
+    <section class="card">
+      <h2>アラート（急騰・急落）</h2>
+      <ul id="alerts"><li class="meta">まだありません</li></ul>
+    </section>
+    <section class="card">
+      <h2>遅延の内訳 <span class="meta">（直近 <span id="latencyCount">0</span> ティックの平均）</span></h2>
+      <table id="latency"><tbody></tbody></table>
+      <p class="meta">PC と AWS の時計がずれていると、①・④ はマイナスになることがあります（07 章）。</p>
+    </section>
+  </div>
+</main>
+
+<script>
+  const MAX_POINTS = 240;        // チャートに残す点の数（銘柄ごと）
+  const LATENCY_SAMPLES = 200;   // 遅延の平均に使うティックの数
+  const STAGES = [
+    { key: 'gen',     label: '① 生成 → Flink で処理' },
+    { key: 'flink',   label: '② Flink → signals に到着' },
+    { key: 'lambda',  label: '③ 到着 → Lambda が発行' },
+    { key: 'deliver', label: '④ 発行 → ブラウザに到着' },
+    { key: 'total',   label: '合計（生成 → 画面）' },
+  ];
+
+  const form = document.getElementById('settings');
+  const statusBox = document.getElementById('status');
+  const statusText = document.getElementById('statusText');
+  const latest = {};      // 銘柄ごとの最新の状態
+  const series = {};      // 銘柄ごとのチャートのデータ { price: [{x, y}], ma: [{x, y}] }
+  const latencies = [];   // 遅延の記録
+  let alerts = [];
+  let selected = null;
+  let cfg = null;
+  let ws = null;
+  let retry = 0;
+  let kaTimer = null;
+  let renderQueued = false;
+
+  try {
+    const saved = localStorage.getItem('marketDashboardConfig');
+    if (saved) form.config.value = saved;
+  } catch (e) { /* 保存できない環境では何もしない */ }
+
+  // ---------------- チャート ----------------
+  const timeLabel = ms => new Date(ms).toLocaleTimeString('ja-JP', { hour12: false });
+  const chart = new Chart(document.getElementById('chart'), {
+    type: 'line',
+    data: { datasets: [
+      { label: '価格', data: [], borderColor: '#0d9488', borderWidth: 2, pointRadius: 0, tension: 0 },
+      { label: '移動平均', data: [], borderColor: '#d97706', borderWidth: 2, borderDash: [6, 4], pointRadius: 0, tension: 0 },
+    ] },
+    options: {
+      maintainAspectRatio: false, animation: false, parsing: false,
+      scales: { x: { type: 'linear', ticks: { callback: v => timeLabel(v), maxTicksLimit: 8 } } },
+      plugins: { tooltip: { callbacks: { title: items => timeLabel(items[0].parsed.x) } } },
+    },
+  });
+
+  // ---------------- 設定と接続 ----------------
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    try {
+      cfg = JSON.parse(form.config.value.trim());
+      for (const k of ['snapshotUrl', 'httpDns', 'realtimeDns', 'apiKey']) if (!cfg[k]) throw new Error(`${k} がありません`);
+    } catch (err) {
+      setStatus(`設定の形式が正しくありません: ${err.message}`);
+      return;
+    }
+    try { localStorage.setItem('marketDashboardConfig', form.config.value.trim()); } catch (e) { /* 無視 */ }
+    document.getElementById('settingsBox').open = false;
+    await loadSnapshot();
+    connect();
+  });
+
+  function setStatus(text, live = false) {
+    statusText.textContent = text;
+    statusBox.classList.toggle('live', live);
+  }
+
+  // 1. 開いたときの最新の状態を、DynamoDB から（Lambda の関数 URL 経由で）読む
+  async function loadSnapshot() {
+    setStatus('初期データを読み込み中…');
+    try {
+      const res = await fetch(cfg.snapshotUrl);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+      for (const item of data.latest) {
+        latest[item.symbol] = {
+          symbol: item.symbol, name: item.name, price: item.price, change_pct: item.changePct,
+          ma: item.ma, event_ms: item.eventMs,
+        };
+      }
+      alerts = data.alerts.map(a => ({
+        symbol: a.symbol, name: a.name, alert: a.alert, price: a.price, change_pct: a.changePct, event_ms: a.eventMs,
+      }));
+      renderAlerts(false);
+      queueRender();
+    } catch (err) {
+      setStatus(`初期データの読み込みに失敗しました: ${err.message}`);
+    }
+  }
+
+  // 文字列を base64url（+ → -、/ → _、末尾の = を削る）にする
+  const base64url = s => btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+
+  // 2. AppSync Events の WebSocket に接続して、チャネルを購読する
+  function connect() {
+    if (ws) { ws.onclose = null; ws.close(); }
+    setStatus('接続中…');
+    const auth = { host: cfg.httpDns, 'x-api-key': cfg.apiKey };
+    // 認証情報は「サブプロトコル」に入れて送る決まり
+    ws = new WebSocket(`wss://${cfg.realtimeDns}/event/realtime`,
+      ['aws-appsync-event-ws', `header-${base64url(JSON.stringify(auth))}`]);
+    const channels = {}; // 購読 ID → チャネル名
+
+    ws.onopen = () => ws.send(JSON.stringify({ type: 'connection_init' }));
+
+    ws.onmessage = e => {
+      const msg = JSON.parse(e.data);
+      switch (msg.type) {
+        case 'connection_ack':
+          retry = 0;
+          keepAlive(msg.connectionTimeoutMs);
+          for (const channel of ['/market/prices', '/market/alerts']) {
+            const id = crypto.randomUUID();
+            channels[id] = channel;
+            ws.send(JSON.stringify({ type: 'subscribe', id, channel, authorization: auth }));
+          }
+          break;
+        case 'subscribe_success':
+          setStatus('リアルタイム受信中', true);
+          break;
+        case 'ka': // キープアライブ（接続が生きている合図）
+          keepAlive();
+          break;
+        case 'data':
+          onEvents(channels[msg.id], msg.event);
+          break;
+        default:
+          if (msg.errors) setStatus(`エラー（${msg.type}）: ${msg.errors.map(x => x.message || x.errorType).join(', ')}`);
+      }
+    };
+
+    ws.onclose = () => {
+      // 切れたら、少しずつ間隔を広げて（+ ばらつきを入れて）つなぎ直す
+      const wait = Math.min(30000, 1000 * 2 ** retry) * (0.5 + Math.random() / 2);
+      retry++;
+      setStatus(`切断されました。${Math.round(wait / 1000)} 秒後に再接続します…`);
+      setTimeout(connect, wait);
+    };
+  }
+
+  let kaTimeoutMs = 300000;
+  function keepAlive(timeoutMs) {
+    if (timeoutMs) kaTimeoutMs = timeoutMs;
+    clearTimeout(kaTimer);
+    // 決められた時間 ka が来なければ、接続が切れたとみなして閉じる（→ 再接続）
+    kaTimer = setTimeout(() => ws && ws.close(), kaTimeoutMs);
+  }
+
+  // 3. 届いたイベントを処理する（event は JSON の文字列。配列で届くこともある）
+  function onEvents(channel, event) {
+    const receivedMs = Date.now();
+    const list = Array.isArray(event) ? event : [event];
+    for (const raw of list) {
+      const data = typeof raw === 'string' ? JSON.parse(raw) : raw;
+      if (channel === '/market/prices') {
+        for (const t of data.ticks || []) onTick(t, receivedMs);
+        for (const m of data.mas || []) onMovingAverage(m);
+      } else if (channel === '/market/alerts') {
+        alerts.unshift(data);
+        alerts = alerts.slice(0, 20);
+        renderAlerts(true);
+      }
+    }
+    queueRender();
+  }
+
+  function seriesOf(symbol) {
+    return series[symbol] || (series[symbol] = { price: [], ma: [] });
+  }
+
+  function onTick(t, receivedMs) {
+    const prev = latest[t.symbol];
+    latest[t.symbol] = { ...prev, ...t, dir: prev && t.price !== prev.price ? (t.price > prev.price ? 'up' : 'down') : null };
+    const s = seriesOf(t.symbol).price;
+    s.push({ x: t.event_ms, y: t.price });
+    if (s.length > MAX_POINTS) s.shift();
+
+    // 各段の遅延（ミリ秒）を記録する
+    latencies.push({
+      gen: t.flink_ms - t.event_ms,
+      flink: t.arrival_ms - t.flink_ms,
+      lambda: t.publish_ms - t.arrival_ms,
+      deliver: receivedMs - t.publish_ms,
+      total: receivedMs - t.event_ms,
+    });
+    if (latencies.length > LATENCY_SAMPLES) latencies.shift();
+  }
+
+  function onMovingAverage(m) {
+    latest[m.symbol] = { ...latest[m.symbol], symbol: m.symbol, ma: m.ma };
+    const s = seriesOf(m.symbol).ma;
+    s.push({ x: m.last_event_ms, y: m.ma });
+    if (s.length > MAX_POINTS) s.shift();
+  }
+
+  // ---------------- 描画（1 フレームに 1 回だけまとめて描く） ----------------
+  function queueRender() {
+    if (renderQueued) return;
+    renderQueued = true;
+    requestAnimationFrame(() => { renderQueued = false; renderTickers(); renderChart(); renderLatency(); });
+  }
+
+  const fmt = (v, digits = 1) => (typeof v === 'number' ? v.toLocaleString('ja-JP', { minimumFractionDigits: digits, maximumFractionDigits: digits }) : '―');
+  const signed = v => (typeof v === 'number' ? `${v > 0 ? '+' : ''}${v.toFixed(2)}%` : '―');
+  const cls = v => (v > 0 ? 'up' : v < 0 ? 'down' : '');
+
+  function cell(text, className) {
+    const td = document.createElement('td');
+    td.textContent = text;
+    if (className) td.className = className;
+    return td;
+  }
+
+  function renderTickers() {
+    const symbols = Object.keys(latest).sort();
+    if (symbols.length === 0) return;
+    if (!selected) selected = symbols[0];
+    const body = document.getElementById('tickers');
+    body.innerHTML = '';
+    for (const sym of symbols) {
+      const t = latest[sym];
+      const gap = typeof t.ma === 'number' && typeof t.price === 'number' ? (t.price - t.ma) / t.ma * 100 : null;
+      const tr = document.createElement('tr');
+      if (sym === selected) tr.className = 'selected';
+      tr.append(
+        cell(sym), cell(t.name || ''),
+        cell(fmt(t.price), t.dir ? `flash-${t.dir}` : ''),
+        cell(signed(t.change_pct), cls(t.change_pct)),
+        cell(fmt(t.ma, 2)),
+        cell(signed(gap), cls(gap)),
+        cell(t.event_ms ? timeLabel(t.event_ms) : '―'),
+      );
+      tr.addEventListener('click', () => { selected = sym; queueRender(); });
+      body.append(tr);
+      t.dir = null; // 点滅は 1 回だけ
+    }
+  }
+
+  function renderChart() {
+    if (!selected) return;
+    const t = latest[selected] || {};
+    document.getElementById('chartTitle').textContent = `チャート：${selected} ${t.name || ''}`;
+    const s = seriesOf(selected);
+    chart.data.datasets[0].data = s.price;
+    chart.data.datasets[1].data = s.ma;
+    chart.update('none');
+  }
+
+  function renderAlerts(highlightFirst) {
+    const list = document.getElementById('alerts');
+    list.innerHTML = '';
+    if (alerts.length === 0) { list.innerHTML = '<li class="meta">まだありません</li>'; return; }
+    alerts.forEach((a, i) => {
+      const li = document.createElement('li');
+      if (highlightFirst && i === 0) li.className = 'new';
+      const up = a.alert === 'SPIKE_UP';
+      const head = document.createElement('div');
+      const label = document.createElement('strong');
+      label.className = up ? 'up' : 'down';
+      label.textContent = `${up ? '▲ 急騰' : '▼ 急落'} ${signed(a.change_pct)}`;
+      head.append(label, document.createTextNode(`　${a.symbol} ${a.name || ''}`)); // 文字列は textContent で入れる
+      const meta = document.createElement('div');
+      meta.className = 'meta';
+      meta.textContent = `${timeLabel(a.event_ms)}・価格 ${fmt(a.price)}`;
+      li.append(head, meta);
+      list.append(li);
+    });
+  }
+
+  function renderLatency() {
+    if (latencies.length === 0) return;
+    document.getElementById('latencyCount').textContent = latencies.length;
+    const avg = key => latencies.reduce((sum, l) => sum + l[key], 0) / latencies.length;
+    const avgs = Object.fromEntries(STAGES.map(s => [s.key, avg(s.key)]));
+    const body = document.querySelector('#latency tbody');
+    body.innerHTML = '';
+    for (const s of STAGES) {
+      const v = avgs[s.key];
+      const bar = document.createElement('div');
+      bar.className = 'bar';
+      bar.style.width = `${Math.max(0, Math.min(100, v / Math.max(avgs.total, 1) * 100))}%`;
+      const tdBar = document.createElement('td');
+      tdBar.append(bar);
+      const tr = document.createElement('tr');
+      tr.append(cell(s.label), cell(`${Math.round(v).toLocaleString()} ms`), tdBar);
+      body.append(tr);
+    }
+  }
+</script>
+</body>
+</html>

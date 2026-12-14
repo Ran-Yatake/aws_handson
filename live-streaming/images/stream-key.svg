@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">ストリームキーは「配信の合言葉」</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">キーを知っている人は、だれでもこのチャンネルに配信できる。パスワードと同じように扱う</text>
+
+  <!-- left: correct handling -->
+  <rect x="40" y="110" width="520" height="300" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="60" y="142" font-size="17" font-weight="bold" fill="#047857">この教材での扱い方</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="178">・CDK の出力（Outputs）には、キーの値を出さない</text>
+    <text x="60" y="206">　出すのは「キーの ARN」だけ</text>
+    <text x="60" y="238">・値は stream_key.py show --reveal で</text>
+    <text x="60" y="262">　必要なときだけ表示して、OBS に貼る</text>
+    <text x="60" y="294">・画面共有・スクリーンショット・</text>
+    <text x="60" y="318">　Git・チャットに貼らない</text>
+    <text x="60" y="350">・OBS の配信画面に、設定画面を映さない</text>
+  </g>
+  <text x="60" y="390" font-size="12" fill="#4B5563">キーを読む権限（ivs:GetStreamKey）がある人だけが見られる</text>
+
+  <!-- right: leaked flow -->
+  <rect x="600" y="110" width="560" height="300" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="620" y="142" font-size="17" font-weight="bold" fill="#B91C1C">漏れてしまったら（04 章）</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="620" y="162" width="160" height="96" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+    <circle cx="644" cy="184" r="12" fill="#1F2937"/><text x="644" y="189" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="664" y="190" font-weight="bold">止める</text>
+    <text x="634" y="218" font-size="12" font-family="Consolas,'Courier New',monospace">stream_key.py</text>
+    <text x="634" y="238" font-size="12" font-family="Consolas,'Courier New',monospace">stop</text>
+    <rect x="800" y="162" width="160" height="96" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+    <circle cx="824" cy="184" r="12" fill="#1F2937"/><text x="824" y="189" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="844" y="190" font-weight="bold">作り直す</text>
+    <text x="814" y="218" font-size="12" font-family="Consolas,'Courier New',monospace">stream_key.py</text>
+    <text x="814" y="238" font-size="12" font-family="Consolas,'Courier New',monospace">rotate</text>
+    <rect x="980" y="162" width="160" height="96" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+    <circle cx="1004" cy="184" r="12" fill="#1F2937"/><text x="1004" y="189" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="1024" y="190" font-weight="bold">貼り直す</text>
+    <text x="994" y="218" font-size="12">新しいキーを</text>
+    <text x="994" y="238" font-size="12">OBS に設定</text>
+  </g>
+  <g stroke="#374151" stroke-width="2.5">
+    <line x1="780" y1="210" x2="796" y2="210" marker-end="url(#arr)"/>
+    <line x1="960" y1="210" x2="976" y2="210" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="13" fill="#1F2937">
+    <text x="620" y="296">・「止める」だけでは、古いキーでまた配信を始められる</text>
+    <text x="620" y="322">・古いキーを消して新しいキーを作ると、古いキーは二度と使えない</text>
+    <text x="620" y="348">・1 つのチャンネルに持てるキーは 1 つだけ</text>
+  </g>
+  <text x="620" y="390" font-size="12" fill="#4B5563">rotate で作ったキーは CDK の外で作られる。cdk destroy でチャンネルごと消える</text>
+</svg>

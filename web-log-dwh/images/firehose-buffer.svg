@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Firehose の中で起きていること</text>
+
+  <!-- incoming records -->
+  <text x="110" y="110" font-size="15" font-weight="bold" fill="#4B5563" text-anchor="middle">届くレコード</text>
+  <g font-size="11" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <rect x="40" y="130" width="140" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="50" y="150">ts: 12-04 23:58</text>
+    <rect x="40" y="170" width="140" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="50" y="190">ts: 12-05 20:14</text>
+    <rect x="40" y="210" width="140" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="50" y="230">ts: 12-05 20:15</text>
+    <rect x="40" y="250" width="140" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="50" y="270">ts: 12-04 21:02</text>
+    <rect x="40" y="290" width="140" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="50" y="310">ts: 12-05 08:40</text>
+  </g>
+  <text x="110" y="346" font-size="13" fill="#4B5563" text-anchor="middle">JSON・1 件ずつ</text>
+  <text x="110" y="366" font-size="13" fill="#4B5563" text-anchor="middle">（最大 500 件 / 回）</text>
+  <line x1="190" y1="225" x2="232" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- firehose container -->
+  <rect x="240" y="90" width="620" height="300" rx="14" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <path transform="translate(258,104)" d="M0 4 H22 L30 15 L22 26 H0 L8 15 Z" fill="#6D28D9"/>
+  <text x="298" y="126" font-size="18" font-weight="bold" fill="#1F2937">Amazon Data Firehose</text>
+  <text x="842" y="126" font-size="13" fill="#4B5563" text-anchor="end" font-family="Consolas,'Courier New',monospace">weblog-dwh-parquet</text>
+
+  <!-- step a: jq -->
+  <rect x="262" y="150" width="180" height="200" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+  <circle cx="284" cy="172" r="13" fill="#111827"/><text x="284" y="177" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="304" y="178" font-size="15" font-weight="bold" fill="#1F2937">日付を取り出す</text>
+  <rect x="280" y="198" width="144" height="28" rx="5" fill="#1F2937"/>
+  <text x="352" y="217" font-size="13" fill="#E5E7EB" text-anchor="middle" font-family="Consolas,'Courier New',monospace">.ts[0:10]</text>
+  <text x="352" y="250" font-size="13" fill="#4B5563" text-anchor="middle">jq の式で</text>
+  <text x="352" y="270" font-size="13" fill="#4B5563" text-anchor="middle">ts の先頭 10 文字</text>
+  <text x="352" y="300" font-size="14" font-weight="bold" fill="#6D28D9" text-anchor="middle">dt = 2026-12-05</text>
+  <text x="352" y="330" font-size="12" fill="#4B5563" text-anchor="middle">（動的パーティショニング）</text>
+
+  <!-- step b: buffer -->
+  <rect x="460" y="150" width="180" height="200" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+  <circle cx="482" cy="172" r="13" fill="#111827"/><text x="482" y="177" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="502" y="178" font-size="15" font-weight="bold" fill="#1F2937">日付ごとにためる</text>
+  <!-- two buffers -->
+  <g>
+    <rect x="482" y="200" width="60" height="90" rx="5" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+    <rect x="484" y="250" width="56" height="38" rx="3" fill="#C4B5FD"/>
+    <text x="512" y="306" font-size="11" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">12-04</text>
+    <rect x="558" y="200" width="60" height="90" rx="5" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+    <rect x="560" y="222" width="56" height="66" rx="3" fill="#8B5CF6"/>
+    <text x="588" y="306" font-size="11" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">12-05</text>
+  </g>
+  <text x="550" y="328" font-size="12" fill="#4B5563" text-anchor="middle">64 MiB たまるか</text>
+  <text x="550" y="344" font-size="12" fill="#4B5563" text-anchor="middle">60 秒たったら次へ</text>
+
+  <!-- step c: parquet -->
+  <rect x="658" y="150" width="180" height="200" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2"/>
+  <circle cx="680" cy="172" r="13" fill="#111827"/><text x="680" y="177" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="700" y="178" font-size="15" font-weight="bold" fill="#1F2937">Parquet に変換</text>
+  <g transform="translate(700,198)">
+    <rect x="0" y="0" width="96" height="66" rx="5" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <rect x="10" y="10" width="14" height="46" fill="#059669"/>
+    <rect x="30" y="10" width="14" height="46" fill="#34D399"/>
+    <rect x="50" y="10" width="14" height="46" fill="#059669"/>
+    <rect x="70" y="10" width="14" height="46" fill="#34D399"/>
+  </g>
+  <text x="748" y="290" font-size="13" fill="#4B5563" text-anchor="middle">Glue の設計図</text>
+  <text x="748" y="308" font-size="13" fill="#4B5563" text-anchor="middle">（firehose_schema）</text>
+  <text x="748" y="330" font-size="12" fill="#4B5563" text-anchor="middle">に従って列ごとに</text>
+
+  <!-- step arrows -->
+  <g stroke="#6D28D9" stroke-width="2.5" fill="none">
+    <line x1="442" y1="250" x2="458" y2="250" marker-end="url(#arr)"/>
+    <line x1="640" y1="250" x2="656" y2="250" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- output -->
+  <line x1="860" y1="240" x2="902" y2="240" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="910" y="90" width="250" height="300" rx="14" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1035" y="122" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">S3</text>
+  <g font-size="12" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <text x="930" y="152">parquet/</text>
+    <rect x="944" y="164" width="196" height="88" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+    <text x="954" y="184">dt=2026-12-04/</text>
+    <rect x="964" y="194" width="62" height="20" rx="3" fill="#D1FAE5"/><text x="970" y="208">xx.parquet</text>
+    <rect x="964" y="222" width="62" height="20" rx="3" fill="#D1FAE5"/><text x="970" y="236">xx.parquet</text>
+    <rect x="944" y="262" width="196" height="108" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+    <text x="954" y="282">dt=2026-12-05/</text>
+    <rect x="964" y="292" width="62" height="20" rx="3" fill="#D1FAE5"/><text x="970" y="306">xx.parquet</text>
+    <rect x="964" y="318" width="62" height="20" rx="3" fill="#D1FAE5"/><text x="970" y="332">xx.parquet</text>
+    <rect x="964" y="344" width="62" height="20" rx="3" fill="#D1FAE5"/><text x="970" y="358">xx.parquet</text>
+  </g>
+
+  <!-- bottom notes -->
+  <rect x="40" y="415" width="555" height="120" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="62" y="446" font-size="16" font-weight="bold" fill="#1F2937">バッファを大きく・長くすると…</text>
+  <text x="62" y="476" font-size="14" fill="#059669">○ ファイルが大きく・少なくなり、分析が速い</text>
+  <text x="62" y="504" font-size="14" fill="#DC2626">× ログが分析できるようになるまで時間がかかる</text>
+
+  <rect x="615" y="415" width="545" height="120" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="637" y="446" font-size="16" font-weight="bold" fill="#1F2937">フォルダは「ログの時刻」で決まる</text>
+  <text x="637" y="476" font-size="14" fill="#1F2937">過去 7 日分を今日まとめて送っても、</text>
+  <text x="637" y="504" font-size="14" fill="#1F2937">正しい日付の <tspan font-family="Consolas,'Courier New',monospace">dt=</tspan> フォルダに入る</text>
+</svg>

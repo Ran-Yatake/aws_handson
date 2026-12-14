@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1090" cy="70" r="90" fill="#FEE2E2" opacity="0.6"/>
+  <circle cx="900" cy="40" r="50" fill="#EDE9FE"/>
+  <circle cx="290" cy="320" r="150" fill="#FEF3C7" opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="60" y="92" font-size="40" font-weight="bold" fill="#1F2937">認証付きのチームボードを作ろう</text>
+  <text x="62" y="130" font-size="18" fill="#4B5563">Cognito × API Gateway（JWT）× DynamoDB シングルテーブル × CloudFront + WAF</text>
+
+  <!-- ===== Person + login card ===== -->
+  <g transform="translate(70,190)">
+    <circle cx="50" cy="40" r="30" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/>
+    <path d="M10 150 Q10 85 50 85 Q90 85 90 150 Z" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/>
+  </g>
+  <!-- login window -->
+  <rect x="190" y="180" width="220" height="190" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="3"/>
+  <rect x="190" y="180" width="220" height="36" rx="14" fill="#FEE2E2"/>
+  <rect x="190" y="200" width="220" height="16" fill="#FEE2E2"/>
+  <text x="300" y="205" font-size="15" font-weight="bold" fill="#B91C1C" text-anchor="middle">ログイン</text>
+  <rect x="210" y="232" width="180" height="26" rx="6" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="220" y="250" font-size="12" fill="#9CA3AF">メールアドレス</text>
+  <rect x="210" y="268" width="180" height="26" rx="6" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="220" y="287" font-size="14" fill="#6B7280">● ● ● ● ● ●</text>
+  <rect x="210" y="304" width="120" height="26" rx="6" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="220" y="322" font-size="12" fill="#9CA3AF">MFA コード</text>
+  <rect x="210" y="338" width="180" height="22" rx="6" fill="#DC2626"/>
+  <text x="300" y="354" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">サインイン</text>
+
+  <!-- arrow to token -->
+  <line x1="418" y1="275" x2="470" y2="275" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- ===== Token (ID card) ===== -->
+  <rect x="480" y="215" width="190" height="120" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+  <rect x="480" y="215" width="190" height="30" rx="12" fill="#DBEAFE"/>
+  <rect x="480" y="232" width="190" height="13" fill="#DBEAFE"/>
+  <text x="575" y="236" font-size="14" font-weight="bold" fill="#1D4ED8" text-anchor="middle">アクセストークン</text>
+  <g font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="496" y="268">sub: 3f9c…</text>
+    <text x="496" y="288">groups: [moderators]</text>
+    <text x="496" y="308">exp: 30 分後</text>
+  </g>
+  <circle cx="648" cy="310" r="12" fill="#2563EB"/>
+  <path d="M642 310 L647 315 L655 305" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+
+  <!-- arrow to shield -->
+  <line x1="678" y1="275" x2="728" y2="275" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- ===== Shield (WAF + authorizer) ===== -->
+  <path d="M790 195 L850 215 V265 Q850 320 790 345 Q730 320 730 265 V215 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="3.5"/>
+  <rect x="772" y="255" width="36" height="30" rx="5" fill="#F59E0B"/>
+  <path d="M778 255 V244 A12 12 0 0 1 802 244 V255" fill="none" stroke="#F59E0B" stroke-width="4"/>
+  <circle cx="790" cy="268" r="4" fill="#FFFFFF"/>
+  <text x="790" y="380" font-size="14" fill="#4B5563" text-anchor="middle">WAF と JWT 認可で守る</text>
+
+  <line x1="858" y1="275" x2="900" y2="275" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- ===== Board with sticky notes ===== -->
+  <rect x="910" y="170" width="250" height="220" rx="14" fill="#FFFFFF" stroke="#6B7280" stroke-width="3"/>
+  <text x="930" y="200" font-size="15" font-weight="bold" fill="#1F2937">写真部ボード</text>
+  <rect x="928" y="214" width="100" height="70" rx="6" fill="#FEF9C3" stroke="#EAB308" stroke-width="2"/>
+  <text x="938" y="238" font-size="12" fill="#1F2937">撮影会の日程</text>
+  <text x="938" y="258" font-size="11" fill="#6B7280">aoi・コメント 3</text>
+  <rect x="1040" y="214" width="100" height="70" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="1050" y="238" font-size="12" fill="#1F2937">機材の予約</text>
+  <text x="1050" y="258" font-size="11" fill="#16A34A">✓ done</text>
+  <rect x="928" y="296" width="100" height="70" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="938" y="320" font-size="12" fill="#1F2937">展示の準備</text>
+  <text x="938" y="340" font-size="11" fill="#2563EB">doing・12/20</text>
+  <rect x="1040" y="296" width="100" height="70" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <text x="1050" y="320" font-size="12" fill="#1F2937">部費の集金</text>
+  <text x="1050" y="340" font-size="11" fill="#DB2777">todo</text>
+
+  <text x="300" y="420" font-size="14" fill="#4B5563" text-anchor="middle">マネージドログインで サインアップ・ログイン・MFA</text>
+  <text x="1035" y="420" font-size="14" fill="#4B5563" text-anchor="middle">メンバーだけが見られる</text>
+</svg>

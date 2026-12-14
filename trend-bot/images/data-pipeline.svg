@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="50" font-size="28" font-weight="bold" fill="#1F2937">1 件のデータの変身 — 取得から保存まで</text>
+
+  <!-- ===== arrows ===== -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="440" y1="190" x2="498" y2="190" marker-end="url(#arr)"/>
+    <line x1="900" y1="190" x2="958" y2="190" marker-end="url(#arr)"/>
+    <path d="M1160 300 V323 H300 V343" marker-end="url(#arr)"/>
+    <line x1="580" y1="470" x2="638" y2="470" marker-end="url(#arr)"/>
+  </g>
+  <rect x="628" y="310" width="210" height="26" rx="6" fill="#FFFFFF"/>
+  <text x="733" y="328" font-size="14" fill="#4B5563" text-anchor="middle">analyzer がバッチで取得</text>
+  <text x="469" y="178" font-size="13" fill="#4B5563" text-anchor="middle">変換</text>
+  <text x="929" y="178" font-size="13" fill="#4B5563" text-anchor="middle">put</text>
+  <text x="609" y="458" font-size="13" fill="#4B5563" text-anchor="middle">_bulk</text>
+
+  <!-- ===== (a) Hacker News item ===== -->
+  <rect x="40" y="72" width="400" height="228" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <path d="M52 72 H428 A12 12 0 0 1 440 84 V128 H40 V84 A12 12 0 0 1 52 72 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="66" cy="100" r="14" fill="#111827"/>
+  <text x="66" y="105" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">a</text>
+  <text x="90" y="98" font-size="17" font-weight="bold" fill="#1F2937">Hacker News の記事</text>
+  <text x="90" y="119" font-size="13" fill="#4B5563">API から取得した、そのままの JSON</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="58" y="152">{</text>
+    <text x="74" y="171">"id": <tspan fill="#B45309">4242</tspan>,</text>
+    <text x="74" y="190">"title": <tspan fill="#2563EB">"Show HN: ..."</tspan>,</text>
+    <text x="74" y="209">"time": <tspan fill="#B45309">1765190000</tspan>,</text>
+    <text x="74" y="228">"url": <tspan fill="#2563EB">"..."</tspan></text>
+    <text x="58" y="247">}</text>
+  </g>
+  <text x="58" y="282" font-size="13" fill="#4B5563"><tspan font-family="Consolas,'Courier New',monospace">time</tspan> は UNIX 時刻（秒）</text>
+
+  <!-- ===== (b) common format ===== -->
+  <rect x="500" y="72" width="400" height="228" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <path d="M512 72 H888 A12 12 0 0 1 900 84 V128 H500 V84 A12 12 0 0 1 512 72 Z" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="526" cy="100" r="14" fill="#111827"/>
+  <text x="526" y="105" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">b</text>
+  <text x="550" y="98" font-size="17" font-weight="bold" fill="#1F2937">collector が共通形式に変換</text>
+  <text x="550" y="119" font-size="13" fill="#4B5563">ソースが違っても同じ形にそろえる</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="518" y="152">{</text>
+    <text x="534" y="171">"id": <tspan fill="#2563EB">"hn-4242"</tspan>,</text>
+    <text x="534" y="190">"source": <tspan fill="#2563EB">"hackernews"</tspan>,</text>
+    <text x="534" y="209">"lang": <tspan fill="#2563EB">"en"</tspan>,</text>
+    <text x="534" y="228">"text": <tspan fill="#2563EB">"Show HN: ..."</tspan>,</text>
+    <text x="534" y="247">"url": <tspan fill="#2563EB">"..."</tspan>,</text>
+    <text x="534" y="266">"publishedAt":</text>
+    <text x="550" y="285"><tspan fill="#2563EB">"2025-12-08T10:33:20Z"</tspan></text>
+  </g>
+  <g font-size="13" fill="#EA580C" font-weight="bold">
+    <text x="752" y="171">← 接頭辞 hn- を付ける</text>
+    <text x="752" y="200">← 出どころと言語</text>
+    <text x="752" y="228">← title から</text>
+    <text x="752" y="276">← time を ISO 8601 に</text>
+  </g>
+
+  <!-- ===== (c) Kinesis record ===== -->
+  <rect x="960" y="72" width="400" height="228" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5"/>
+  <path d="M972 72 H1348 A12 12 0 0 1 1360 84 V128 H960 V84 A12 12 0 0 1 972 72 Z" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <circle cx="986" cy="100" r="14" fill="#111827"/>
+  <text x="986" y="105" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">c</text>
+  <text x="1010" y="98" font-size="17" font-weight="bold" fill="#1F2937">Kinesis のレコード</text>
+  <text x="1010" y="119" font-size="13" fill="#4B5563">JSON 文字列が base64 で運ばれる</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="978" y="152" fill="#6D28D9" font-weight="bold">PartitionKey:</text>
+    <text x="994" y="171"><tspan fill="#2563EB">"hackernews"</tspan></text>
+    <text x="978" y="197" fill="#6D28D9" font-weight="bold">Data:</text>
+    <text x="994" y="216">eyJpZCI6ICJobi00MjQy</text>
+    <text x="994" y="235">IiwgInNvdXJjZSI6…</text>
+    <text x="978" y="261" fill="#6D28D9" font-weight="bold">SequenceNumber:</text>
+    <text x="994" y="280">4963…0001</text>
+  </g>
+  <g font-size="13" fill="#4B5563">
+    <text x="1130" y="171">← ソース名がキー</text>
+    <text x="1196" y="226">← デコードすると</text>
+    <text x="1196" y="244">　(b) の JSON</text>
+    <text x="1130" y="280">← 届いた順の番号</text>
+  </g>
+
+  <!-- ===== (d) analyzer adds Comprehend results ===== -->
+  <rect x="40" y="345" width="540" height="245" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <path d="M52 345 H568 A12 12 0 0 1 580 357 V401 H40 V357 A12 12 0 0 1 52 345 Z" fill="#CFFAFE" stroke="#0891B2" stroke-width="2.5"/>
+  <circle cx="66" cy="373" r="14" fill="#111827"/>
+  <text x="66" y="378" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">d</text>
+  <text x="90" y="371" font-size="17" font-weight="bold" fill="#1F2937">analyzer が Comprehend の結果を追加</text>
+  <text x="90" y="392" font-size="13" fill="#4B5563">感情（sentiment）とキーフレーズが付く</text>
+  <rect x="52" y="433" width="516" height="138" rx="4" fill="#ECFEFF"/>
+  <rect x="52" y="433" width="4" height="138" fill="#0891B2"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="64" y="424">{ <tspan fill="#6B7280" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">…(b) の項目（id, source, lang, text, …）</tspan></text>
+    <text x="80" y="451">"sentiment": <tspan fill="#6B7280" font-weight="bold">"NEUTRAL"</tspan>,</text>
+    <text x="80" y="470">"sentimentScore": {</text>
+    <text x="96" y="489">"positive": <tspan fill="#B45309">0.08</tspan>, "negative": <tspan fill="#B45309">0.01</tspan>,</text>
+    <text x="96" y="508">"neutral": <tspan fill="#B45309">0.90</tspan>, "mixed": <tspan fill="#B45309">0.01</tspan></text>
+    <text x="80" y="527">},</text>
+    <text x="80" y="546">"keyPhrases": [<tspan fill="#2563EB">"Show HN"</tspan>]</text>
+    <text x="64" y="580">}</text>
+  </g>
+  <text x="560" y="451" font-size="13" fill="#0891B2" font-weight="bold" text-anchor="end">← 追加</text>
+  <text x="560" y="489" font-size="13" fill="#4B5563" text-anchor="end">合計 1.0</text>
+  <text x="560" y="546" font-size="13" fill="#0891B2" font-weight="bold" text-anchor="end">← 追加</text>
+
+  <!-- ===== (e) OpenSearch document ===== -->
+  <rect x="640" y="345" width="720" height="245" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <path d="M652 345 H1348 A12 12 0 0 1 1360 357 V401 H640 V357 A12 12 0 0 1 652 345 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="666" cy="373" r="14" fill="#111827"/>
+  <text x="666" y="378" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">e</text>
+  <text x="690" y="371" font-size="17" font-weight="bold" fill="#1F2937">OpenSearch のドキュメント</text>
+  <text x="690" y="392" font-size="13" fill="#4B5563">検索・集計できる形で保存される</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="660" y="430"><tspan fill="#2563EB" font-weight="bold">_index</tspan>:</text><text x="760" y="430">posts</text>
+    <text x="660" y="452"><tspan fill="#2563EB" font-weight="bold">_id</tspan>:</text><text x="760" y="452">hn-4242</text>
+    <text x="660" y="474"><tspan fill="#2563EB" font-weight="bold">_source</tspan>:</text><text x="760" y="474" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" fill="#4B5563">(d) の JSON がそのまま入る</text>
+  </g>
+  <!-- notes inside (e) -->
+  <rect x="660" y="494" width="330" height="80" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="676" y="520" font-size="15" font-weight="bold" fill="#1F2937">id をそのまま <tspan font-family="Consolas,'Courier New',monospace">_id</tspan> に使う</text>
+  <text x="676" y="543" font-size="13" fill="#4B5563">同じ記事をもう一度保存しても上書き</text>
+  <text x="676" y="562" font-size="13" fill="#4B5563">→ 二重に登録されない</text>
+  <rect x="1010" y="494" width="330" height="80" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="1026" y="520" font-size="15" font-weight="bold" fill="#1F2937">日本語の text は <tspan font-family="Consolas,'Courier New',monospace">kuromoji</tspan></text>
+  <text x="1026" y="543" font-size="13" fill="#4B5563">単語に分けて索引を作るので</text>
+  <text x="1026" y="562" font-size="13" fill="#4B5563">「グラフィック」で検索できる</text>
+  <!-- magnifier -->
+  <g transform="translate(1290,418)">
+    <circle cx="14" cy="14" r="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.5"/>
+    <line x1="23" y1="23" x2="34" y2="34" stroke="#2563EB" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+</svg>

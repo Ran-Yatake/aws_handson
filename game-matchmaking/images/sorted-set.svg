@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Sorted Set でランキングを作る</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">「メンバー（プレイヤー）」と「スコア」の組を、いつもスコア順に並べて持っている入れ物</text>
+
+  <!-- sorted set box -->
+  <rect x="40" y="115" width="420" height="330" rx="14" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="60" y="146" font-size="14" fill="#1F2937">キー</text>
+  <text x="100" y="146" font-size="14" font-weight="bold" fill="#0D9488" font-family="Consolas,'Courier New',monospace">starpick:lb:rating</text>
+  <g font-size="15" fill="#1F2937">
+    <rect x="60" y="162" width="380" height="44" rx="8" fill="#FFFFFF"/>
+    <text x="80" y="190" fill="#4B5563">0</text><text x="120" y="190" font-weight="bold">bot05</text><text x="420" y="190" text-anchor="end" font-family="Consolas,'Courier New',monospace">1184</text>
+    <rect x="60" y="214" width="380" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="80" y="242" fill="#4B5563">1</text><text x="120" y="242" font-weight="bold">alice</text><text x="420" y="242" text-anchor="end" font-family="Consolas,'Courier New',monospace">1036</text>
+    <rect x="60" y="266" width="380" height="44" rx="8" fill="#FFFFFF"/>
+    <text x="80" y="294" fill="#4B5563">2</text><text x="120" y="294" font-weight="bold">bot02</text><text x="420" y="294" text-anchor="end" font-family="Consolas,'Courier New',monospace">1012</text>
+    <rect x="60" y="318" width="380" height="44" rx="8" fill="#FFFFFF"/>
+    <text x="80" y="346" fill="#4B5563">3</text><text x="120" y="346" font-weight="bold">bot01</text><text x="420" y="346" text-anchor="end" font-family="Consolas,'Courier New',monospace">978</text>
+    <rect x="60" y="370" width="380" height="44" rx="8" fill="#FFFFFF"/>
+    <text x="80" y="398" fill="#4B5563">4</text><text x="120" y="398" font-weight="bold">bot04</text><text x="420" y="398" text-anchor="end" font-family="Consolas,'Courier New',monospace">902</text>
+  </g>
+  <text x="60" y="436" font-size="12" fill="#4B5563">左の数字 = 大きい順の順位（0 はじまり）　右 = スコア</text>
+
+  <!-- commands -->
+  <g font-size="14" fill="#1F2937">
+    <rect x="510" y="115" width="650" height="68" rx="10" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="530" y="142" font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#0D9488">ZADD starpick:lb:rating 1036 alice</text>
+    <text x="530" y="168">スコアを書き込む（あれば上書き）。通算レーティングに使う</text>
+
+    <rect x="510" y="193" width="650" height="68" rx="10" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="530" y="220" font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#0D9488">ZINCRBY starpick:lb:daily:2026-12-09 3 alice</text>
+    <text x="530" y="246">スコアに足す（勝ち +3・引き分け +1）。日次・週次に使う</text>
+
+    <rect x="510" y="271" width="650" height="68" rx="10" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="530" y="298" font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#0D9488">ZREVRANGE starpick:lb:rating 0 9 WITHSCORES</text>
+    <text x="530" y="324">大きい順に 0〜9 番目（上位 10 人）を取り出す</text>
+
+    <rect x="510" y="349" width="650" height="68" rx="10" fill="#F9FAFB" stroke="#D1D5DB"/>
+    <text x="530" y="376" font-family="Consolas,'Courier New',monospace" font-weight="bold" fill="#0D9488">ZREVRANK starpick:lb:rating alice</text>
+    <text x="530" y="402">alice は大きい順で何番目か → 1（= 2 位）</text>
+  </g>
+  <path d="M440 236 H476" stroke="#2563EB" stroke-width="2.5" fill="none"/>
+  <path d="M476 236 V383 H506" stroke="#2563EB" stroke-width="2.5" fill="none" marker-end="url(#arr)"/>
+
+  <!-- keys and TTL -->
+  <rect x="40" y="470" width="1120" height="150" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+  <text x="60" y="502" font-size="16" font-weight="bold" fill="#1F2937">期間ごとにキーを分けて、TTL（有効期限）で自動的に消す</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="536" font-family="Consolas,'Courier New',monospace">starpick:lb:rating</text>
+    <text x="440" y="536">通算（レーティング）</text>
+    <text x="720" y="536">期限なし</text>
+    <text x="60" y="562" font-family="Consolas,'Courier New',monospace">starpick:lb:daily:2026-12-09</text>
+    <text x="440" y="562">日次（日本時間で区切る）</text>
+    <text x="720" y="562">EXPIRE 3 日 → 古い日のキーは自動で消える</text>
+    <text x="60" y="588" font-family="Consolas,'Courier New',monospace">starpick:lb:weekly:2026-W50</text>
+    <text x="440" y="588">週次（ISO 週番号）</text>
+    <text x="720" y="588">EXPIRE 15 日</text>
+  </g>
+  <text x="60" y="610" font-size="12" fill="#4B5563">日付が変わると新しいキーに書き始めるので、「リセット」の処理はいらない</text>
+</svg>

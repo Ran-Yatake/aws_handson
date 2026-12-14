@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1090" cy="70" r="90" fill="#CFFAFE" opacity="0.6"/>
+  <circle cx="900" cy="40" r="50" fill="#F3E8FF"/>
+  <circle cx="300" cy="300" r="150" fill="#FEF3C7" opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="60" y="92" font-size="42" font-weight="bold" fill="#1F2937">SNS トレンド分析ボットを作ろう</text>
+  <text x="62" y="130" font-size="18" fill="#4B5563">EventBridge Scheduler × Kinesis × Comprehend × OpenSearch</text>
+
+  <!-- ===== Floating posts (incoming) ===== -->
+  <g font-size="15" fill="#1F2937">
+    <g>
+      <path d="M80 185 H250 A10 10 0 0 1 260 195 V221 A10 10 0 0 1 250 231 H110 L98 243 V231 H80 A10 10 0 0 1 70 221 V195 A10 10 0 0 1 80 185 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+      <circle cx="90" cy="208" r="9" fill="#F59E0B"/>
+      <text x="106" y="213">#スターフォージ</text>
+    </g>
+    <g>
+      <path d="M300 228 H440 A10 10 0 0 1 450 238 V264 A10 10 0 0 1 440 274 H330 L318 286 V274 H300 A10 10 0 0 1 290 264 V238 A10 10 0 0 1 300 228 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+      <circle cx="310" cy="251" r="9" fill="#FDBA74"/>
+      <text x="326" y="256">Show HN: …</text>
+    </g>
+  </g>
+  <!-- motion marks -->
+  <g stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+    <line x1="270" y1="200" x2="300" y2="200"/>
+    <line x1="275" y1="214" x2="295" y2="214"/>
+    <line x1="460" y1="245" x2="490" y2="245"/>
+    <line x1="465" y1="259" x2="485" y2="259"/>
+  </g>
+
+  <!-- ===== Posts on the conveyor ===== -->
+  <g font-size="15" fill="#1F2937">
+    <path d="M80 318 H200 A10 10 0 0 1 210 328 V356 A10 10 0 0 1 200 366 H110 L98 378 V366 H80 A10 10 0 0 1 70 356 V328 A10 10 0 0 1 80 318 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="90" cy="342" r="9" fill="#FB923C"/>
+    <text x="105" y="347">サーバー重い…</text>
+
+    <path d="M235 318 H355 A10 10 0 0 1 365 328 V356 A10 10 0 0 1 355 366 H265 L253 378 V366 H235 A10 10 0 0 1 225 356 V328 A10 10 0 0 1 235 318 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="245" cy="342" r="9" fill="#FCD34D"/>
+    <text x="260" y="347">発売日まだ？</text>
+
+    <path d="M390 318 H505 A10 10 0 0 1 515 328 V356 A10 10 0 0 1 505 366 H420 L408 378 V366 H390 A10 10 0 0 1 380 356 V328 A10 10 0 0 1 390 318 Z" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="400" cy="342" r="9" fill="#F59E0B"/>
+    <text x="415" y="347">最高すぎる！</text>
+  </g>
+
+  <!-- conveyor belt (Kinesis) -->
+  <rect x="60" y="386" width="470" height="26" rx="13" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <g fill="#6D28D9">
+    <circle cx="80" cy="399" r="5"/><circle cx="140" cy="399" r="5"/><circle cx="200" cy="399" r="5"/><circle cx="260" cy="399" r="5"/>
+    <circle cx="320" cy="399" r="5"/><circle cx="380" cy="399" r="5"/><circle cx="440" cy="399" r="5"/><circle cx="510" cy="399" r="5"/>
+  </g>
+  <g fill="none" stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6">
+    <path d="M100 425 l6 6 l-6 6 M112 425 l6 6 l-6 6"/>
+    <path d="M460 425 l6 6 l-6 6 M472 425 l6 6 l-6 6"/>
+  </g>
+  <text x="290" y="438" font-size="14" fill="#4B5563" text-anchor="middle">投稿・記事が次々と流れてくる</text>
+
+  <!-- ===== Magnifier with AI bubble ===== -->
+  <line x1="660" y1="350" x2="700" y2="395" stroke="#0891B2" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="610" cy="295" r="80" fill="#CFFAFE" stroke="#0891B2" stroke-width="8"/>
+  <circle cx="610" cy="295" r="66" fill="#FFFFFF" opacity="0.6"/>
+  <!-- speech bubble / brain -->
+  <path d="M572 262 H648 A12 12 0 0 1 660 274 V312 A12 12 0 0 1 648 324 H602 L586 340 V324 H572 A12 12 0 0 1 560 312 V274 A12 12 0 0 1 572 262 Z" fill="#0891B2"/>
+  <text x="610" y="303" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">AI</text>
+  <path d="M672 238 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 Z" fill="#F59E0B"/>
+  <path d="M550 238 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 Z" fill="#7C3AED"/>
+  <text x="640" y="438" font-size="14" fill="#4B5563" text-anchor="middle">AI で感情・キーワードを分析</text>
+
+  <!-- into / out of magnifier -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="520" y1="342" x2="540" y2="330" marker-end="url(#arr)"/>
+    <line x1="698" y1="295" x2="738" y2="295" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- ===== Outputs ===== -->
+  <!-- bar chart -->
+  <rect x="750" y="165" width="190" height="140" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="766" y="190" font-size="14" font-weight="bold" fill="#1F2937">話題の量</text>
+  <line x1="770" y1="288" x2="922" y2="288" stroke="#9CA3AF" stroke-width="2"/>
+  <g fill="#2563EB">
+    <rect x="778" y="262" width="16" height="26" rx="2" opacity="0.5"/>
+    <rect x="802" y="250" width="16" height="38" rx="2" opacity="0.6"/>
+    <rect x="826" y="240" width="16" height="48" rx="2" opacity="0.7"/>
+    <rect x="850" y="222" width="16" height="66" rx="2" opacity="0.8"/>
+    <rect x="874" y="230" width="16" height="58" rx="2" opacity="0.9"/>
+    <rect x="898" y="204" width="16" height="84" rx="2"/>
+  </g>
+
+  <!-- word cloud -->
+  <rect x="955" y="165" width="210" height="140" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="975" y="204" font-size="20" font-weight="bold" fill="#D97706">発売日</text>
+  <text x="1095" y="200" font-size="16" font-weight="bold" fill="#DC2626">バグ</text>
+  <text x="1060" y="244" font-size="24" font-weight="bold" fill="#2563EB" text-anchor="middle">スターフォージ</text>
+  <text x="972" y="284" font-size="18" font-weight="bold" fill="#16A34A">グラフィック</text>
+  <text x="1090" y="282" font-size="15" font-weight="bold" fill="#6B7280">サーバー</text>
+
+  <!-- sentiment faces -->
+  <rect x="750" y="322" width="415" height="130" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <!-- positive -->
+  <circle cx="830" cy="370" r="28" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <circle cx="820" cy="362" r="3.5" fill="#16A34A"/><circle cx="840" cy="362" r="3.5" fill="#16A34A"/>
+  <path d="M816 376 Q830 390 844 376" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round"/>
+  <text x="830" y="428" font-size="14" font-weight="bold" fill="#16A34A" text-anchor="middle">POSITIVE</text>
+  <!-- neutral -->
+  <circle cx="958" cy="370" r="28" fill="#F3F4F6" stroke="#6B7280" stroke-width="3"/>
+  <circle cx="948" cy="362" r="3.5" fill="#6B7280"/><circle cx="968" cy="362" r="3.5" fill="#6B7280"/>
+  <line x1="946" y1="381" x2="970" y2="381" stroke="#6B7280" stroke-width="3" stroke-linecap="round"/>
+  <text x="958" y="428" font-size="14" font-weight="bold" fill="#6B7280" text-anchor="middle">NEUTRAL</text>
+  <!-- negative -->
+  <circle cx="1086" cy="370" r="28" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <path d="M1072 355 L1082 359 M1100 355 L1090 359" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="1076" cy="365" r="3.5" fill="#DC2626"/><circle cx="1096" cy="365" r="3.5" fill="#DC2626"/>
+  <path d="M1073 385 Q1086 374 1099 385" fill="none" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <text x="1086" y="428" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">NEGATIVE</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">Timed Metadata：映像と同じ「時刻」にデータを届ける</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">配信者が 21:00:05 に「投票開始」を押したとき、映像が 3 秒遅れている視聴者には、いつ表示されるべき？</text>
+
+  <!-- timeline axis -->
+  <line x1="200" y1="130" x2="1150" y2="130" stroke="#9CA3AF" stroke-width="2"/>
+  <g font-size="13" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">
+    <line x1="300" y1="124" x2="300" y2="136" stroke="#9CA3AF" stroke-width="2"/><text x="300" y="118">21:00:05</text>
+    <line x1="500" y1="124" x2="500" y2="136" stroke="#9CA3AF" stroke-width="2"/><text x="500" y="118">:06</text>
+    <line x1="700" y1="124" x2="700" y2="136" stroke="#9CA3AF" stroke-width="2"/><text x="700" y="118">:07</text>
+    <line x1="900" y1="124" x2="900" y2="136" stroke="#9CA3AF" stroke-width="2"/><text x="900" y="118">:08</text>
+    <line x1="1100" y1="124" x2="1100" y2="136" stroke="#9CA3AF" stroke-width="2"/><text x="1100" y="118">:09</text>
+  </g>
+  <text x="40" y="136" font-size="13" fill="#4B5563">実際の時刻</text>
+
+  <!-- streamer -->
+  <text x="40" y="186" font-size="14" font-weight="bold" fill="#1F2937">配信者</text>
+  <rect x="240" y="164" width="120" height="36" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="300" y="188" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">「投票開始！」</text>
+
+  <!-- A: API direct -->
+  <rect x="30" y="222" width="1140" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="50" y="252" font-size="15" font-weight="bold" fill="#B91C1C">A. API で直接送る</text>
+  <text x="50" y="276" font-size="12" fill="#4B5563">（WebSocket・ポーリングなど）</text>
+  <rect x="330" y="244" width="140" height="34" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <text x="400" y="266" font-size="13" fill="#1F2937" text-anchor="middle">投票ボタン表示</text>
+  <rect x="330" y="284" width="140" height="28" rx="6" fill="#312E81"/>
+  <text x="400" y="303" font-size="12" fill="#FFFFFF" text-anchor="middle">映像はまだ :02 の場面</text>
+  <text x="500" y="276" font-size="13" fill="#B91C1C">→ 映像では、まだ配信者が何も言っていないのに、ボタンが先に出る（ネタバレ）</text>
+
+  <!-- B: Timed Metadata -->
+  <rect x="30" y="338" width="1140" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="50" y="368" font-size="15" font-weight="bold" fill="#047857">B. Timed Metadata</text>
+  <text x="50" y="392" font-size="12" fill="#4B5563">（PutMetadata で映像に埋め込む）</text>
+  <g>
+    <rect x="240" y="360" width="120" height="30" rx="6" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="300" y="380" font-size="12" fill="#1F2937" text-anchor="middle">映像 + データ</text>
+    <line x1="364" y1="375" x2="886" y2="375" stroke="#374151" stroke-width="2.5" stroke-dasharray="8 6" marker-end="url(#arr)"/>
+    <text x="620" y="366" font-size="12" fill="#4B5563" text-anchor="middle">いっしょに運ばれる（約 3 秒）</text>
+    <rect x="890" y="356" width="150" height="38" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <text x="965" y="380" font-size="13" fill="#1F2937" text-anchor="middle">投票ボタン表示</text>
+    <rect x="890" y="400" width="150" height="28" rx="6" fill="#312E81"/>
+    <text x="965" y="419" font-size="12" fill="#FFFFFF" text-anchor="middle">映像も「投票開始！」</text>
+  </g>
+  <text x="240" y="432" font-size="13" fill="#047857">→ 映像と同じ瞬間に出る。プレイヤーの TEXT_METADATA_CUE で受け取る</text>
+</svg>

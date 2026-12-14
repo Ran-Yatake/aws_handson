@@ -1,0 +1,40 @@
+# ============================================================
+# CodeBuild の手順書（05 章で読む）
+#   テスト → イメージのビルド → ECR へ push → imagedefinitions.json を作る
+# 環境変数 REPOSITORY_URI・CONTAINER_NAME は CDK が CodeBuild に設定している
+# ============================================================
+version: 0.2
+
+env:
+  shell: bash
+  # 終わったあと、ほかのしくみ（初回ビルドの CDK のカスタムリソース）が読めるようにする
+  exported-variables:
+    - IMAGE_TAG
+    - IMAGE_URI
+
+phases:
+  pre_build:
+    commands:
+      - echo "ECR にログインします"
+      - aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS --password-stdin "${REPOSITORY_URI%%/*}"
+      # イメージのタグ = コミット ID の先頭 7 文字 + ビルド番号（例: 1a2b3c4-b12）。同じタグは二度と使わない
+      - COMMIT="${CODEBUILD_RESOLVED_SOURCE_VERSION:-manual}"
+      - export IMAGE_TAG="${COMMIT:0:7}-b${CODEBUILD_BUILD_NUMBER}"
+      - export IMAGE_URI="${REPOSITORY_URI}:${IMAGE_TAG}"
+      - echo "IMAGE_URI=${IMAGE_URI}"
+
+  build:
+    commands:
+      - echo "① テストを動かします（失敗したら、ここでビルドが止まり、デプロイされません）"
+      - docker build --target test -t app-test .
+      - echo "② 本番用のイメージを作ります"
+      - docker build --target runtime --build-arg APP_VERSION="$IMAGE_TAG" -t "$IMAGE_URI" .
+      - echo "③ ECR に push します"
+      - docker push "$IMAGE_URI"
+      - echo "④ デプロイ用の成果物（imagedefinitions.json）を作ります"
+      - printf '[{"name":"%s","imageUri":"%s"}]' "$CONTAINER_NAME" "$IMAGE_URI" > imagedefinitions.json
+      - cat imagedefinitions.json
+
+artifacts:
+  files:
+    - imagedefinitions.json

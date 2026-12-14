@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="780" viewBox="0 0 1300 780" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">マッチングの流れとチケットの状態</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">クライアントは DynamoDB のチケットを読むだけ。状態は FlexMatch の通知（SNS）で書き換わる</text>
+
+  <!-- lane heads -->
+  <g font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">
+    <rect x="30" y="110" width="160" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="110" y="141">クライアント</text>
+    <rect x="250" y="110" width="160" height="50" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+    <text x="330" y="132">API Gateway +</text>
+    <text x="330" y="151">Lambda (matchmaking)</text>
+    <rect x="470" y="110" width="160" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="550" y="132">DynamoDB</text>
+    <text x="550" y="151">（tickets）</text>
+    <rect x="690" y="110" width="160" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+    <text x="770" y="141">FlexMatch</text>
+    <rect x="910" y="110" width="160" height="50" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+    <text x="990" y="132">SNS → Lambda</text>
+    <text x="990" y="151">(match-events)</text>
+    <rect x="1110" y="110" width="160" height="50" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="1190" y="132">キュー →</text>
+    <text x="1190" y="151">ゲームサーバー</text>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5">
+    <line x1="110" y1="162" x2="110" y2="712"/>
+    <line x1="330" y1="162" x2="330" y2="712"/>
+    <line x1="550" y1="162" x2="550" y2="712"/>
+    <line x1="770" y1="162" x2="770" y2="712"/>
+    <line x1="990" y1="162" x2="990" y2="712"/>
+    <line x1="1190" y1="162" x2="1190" y2="712"/>
+  </g>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="112" y1="200" x2="326" y2="200" marker-end="url(#arr)"/>
+    <line x1="332" y1="238" x2="546" y2="238" marker-end="url(#arr)"/>
+    <path d="M332 270 H766" marker-end="url(#arr)"/>
+    <line x1="112" y1="318" x2="326" y2="318" marker-end="url(#arr)" stroke-dasharray="5 4"/>
+    <line x1="772" y1="364" x2="986" y2="364" marker-end="url(#arr)"/>
+    <path d="M988 384 H554" marker-end="url(#arr)"/>
+    <line x1="772" y1="444" x2="986" y2="444" marker-end="url(#arr)"/>
+    <path d="M988 464 H554" marker-end="url(#arr)"/>
+    <path d="M772 512 H1186" marker-end="url(#arr)"/>
+    <line x1="772" y1="568" x2="986" y2="568" marker-end="url(#arr)"/>
+    <path d="M988 588 H554" marker-end="url(#arr)"/>
+    <line x1="112" y1="640" x2="326" y2="640" marker-end="url(#arr)"/>
+    <path d="M112 700 H1186" marker-end="url(#arr)"/>
+  </g>
+
+  <g font-size="13" fill="#1F2937" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" style="paint-order: stroke">
+    <text x="122" y="192">① POST /match</text>
+    <text x="342" y="230">② チケットを記録</text>
+    <text x="622" y="262">③ StartMatchmaking</text>
+    <text x="122" y="310">④ GET /match/{id}（2 秒ごと）</text>
+    <text x="782" y="356">⑤ MatchmakingSearching</text>
+    <text x="782" y="436">⑥ PotentialMatchCreated</text>
+    <text x="782" y="504">⑦ ゲームセッションを配置</text>
+    <text x="782" y="560">⑧ MatchmakingSucceeded</text>
+    <text x="782" y="606" font-size="12" fill="#4B5563">IP・ポート・プレイヤーセッション ID</text>
+    <text x="122" y="632">⑨ GET → 接続先を受け取る</text>
+    <text x="122" y="692">⑩ ゲームサーバーに TCP で接続して対戦（04 章のしくみ）</text>
+  </g>
+
+  <!-- status badges on DynamoDB lane -->
+  <g font-size="12" font-weight="bold" text-anchor="middle" fill="#FFFFFF">
+    <rect x="490" y="246" width="120" height="22" rx="11" fill="#6B7280"/><text x="550" y="261">QUEUED</text>
+    <rect x="490" y="392" width="120" height="22" rx="11" fill="#2563EB"/><text x="550" y="407">SEARCHING</text>
+    <rect x="490" y="472" width="120" height="22" rx="11" fill="#7C3AED"/><text x="550" y="487">PLACING</text>
+    <rect x="490" y="596" width="120" height="22" rx="11" fill="#059669"/><text x="550" y="611">COMPLETED</text>
+  </g>
+
+  <!-- failure note -->
+  <rect x="30" y="720" width="1240" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="50" y="749" font-size="14" fill="#1F2937">時間内に相手が見つからない → <tspan font-weight="bold">TIMED_OUT</tspan>（MatchmakingTimedOut）　取り消し → <tspan font-weight="bold">CANCELLED</tspan>　サーバーが見つからない など → <tspan font-weight="bold">FAILED</tspan></text>
+</svg>

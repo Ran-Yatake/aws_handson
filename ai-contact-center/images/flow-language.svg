@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">Flow language（フローの JSON）の読み方</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">1 つのブロック ＝ 1 つの Action。Transitions で次のブロックをつなぐ</text>
+  <rect x="40" y="120" width="560" height="440" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="150.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">{</text>
+  <text x="60" y="173.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  "Identifier": "check-hours",</text>
+  <text x="60" y="197.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  "Type": "CheckHoursOfOperation",</text>
+  <text x="60" y="220.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  "Parameters": {</text>
+  <text x="60" y="244.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">    "HoursOfOperationId": "arn:aws:connect:..."</text>
+  <text x="60" y="267.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  },</text>
+  <text x="60" y="291.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  "Transitions": {</text>
+  <text x="60" y="314.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">    "NextAction": "closed",</text>
+  <text x="60" y="338.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">    "Conditions": [</text>
+  <text x="60" y="361.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">      { "NextAction": "set-queue",</text>
+  <text x="60" y="385.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">        "Condition": { "Operator": "Equals",</text>
+  <text x="60" y="408.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">                       "Operands": ["True"] } }</text>
+  <text x="60" y="432.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">    ],</text>
+  <text x="60" y="455.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">    "Errors": [ { "NextAction": "closed",</text>
+  <text x="60" y="479.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">                  "ErrorType": "NoMatchingError" } ]</text>
+  <text x="60" y="502.5" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">  }</text>
+  <text x="60" y="526.0" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">}</text>
+  <rect x="640" y="130" width="520" height="58" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="660" y="166" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Identifier</text>
+  <text x="800" y="166" font-size="14" fill="#1F2937">ブロックの名前（フローの中で 1 つだけ）</text>
+  <rect x="640" y="202" width="520" height="58" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="660" y="238" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Type</text>
+  <text x="800" y="238" font-size="14" fill="#1F2937">ブロックの種類（画面のブロック名と対応）</text>
+  <rect x="640" y="274" width="520" height="58" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="660" y="310" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Parameters</text>
+  <text x="800" y="310" font-size="14" fill="#1F2937">ブロックの設定。$.〇〇 で値を動的に</text>
+  <rect x="640" y="346" width="520" height="58" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="660" y="382" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Conditions</text>
+  <text x="800" y="382" font-size="14" fill="#1F2937">結果によって分かれる（Equals など）</text>
+  <rect x="640" y="418" width="520" height="58" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="660" y="454" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Errors</text>
+  <text x="800" y="454" font-size="14" fill="#1F2937">エラーの種類ごとの行き先</text>
+  <rect x="640" y="490" width="520" height="58" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="660" y="526" font-size="15" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">NextAction</text>
+  <text x="800" y="526" font-size="14" fill="#1F2937">どの条件にも当てはまらないときの次</text>
+</svg>

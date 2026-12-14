@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="680" viewBox="0 0 1300 680" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Device Shadow のしくみ</text>
+  <text x="40" y="92" font-size="17" fill="#4B5563">Shadow = デバイスの「あるべき状態」と「今の状態」を記録するメモ帳</text>
+
+  <!-- ===== Left: student PC ===== -->
+  <rect x="40" y="150" width="210" height="140" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="115" y="168" width="70" height="44" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <path d="M103,218 L197,218 L190,226 L110,226 Z" fill="#0D9488"/>
+  <text x="125" y="186" font-size="13" fill="#0D9488" font-family="Consolas,'Courier New',monospace">$ aws</text>
+  <text x="145" y="254" font-size="20" font-weight="bold" fill="#1F2937" text-anchor="middle">学生の PC</text>
+  <text x="145" y="278" font-size="15" fill="#4B5563" text-anchor="middle">（AWS CLI）</text>
+
+  <circle cx="56" cy="320" r="14" fill="#111827"/>
+  <text x="56" y="325" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="78" y="325" font-size="14" font-weight="bold" fill="#0D9488" font-family="Consolas,'Courier New',monospace">desired.intervalSec = 5</text>
+  <text x="78" y="348" font-size="15" fill="#1F2937">を書き込む</text>
+  <rect x="40" y="365" width="210" height="85" rx="8" fill="#F9FAFB" stroke="#6B7280" stroke-width="1.5"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="52" y="390">aws iot-data</text>
+    <text x="52" y="412"> update-thing-shadow</text>
+    <text x="52" y="434"> --thing-name desk-01</text>
+  </g>
+
+  <!-- arrow PC -> Shadow -->
+  <line x1="250" y1="220" x2="397" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="325" y="208" font-size="14" fill="#4B5563" text-anchor="middle">desired を更新</text>
+
+  <!-- ===== Center: Shadow document ===== -->
+  <rect x="400" y="130" width="400" height="400" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="600" y="162" font-size="19" font-weight="bold" fill="#1F2937" text-anchor="middle">Shadow ドキュメント（desk-01）</text>
+  <text x="600" y="184" font-size="14" fill="#4B5563" text-anchor="middle">AWS IoT Core が保管</text>
+
+  <rect x="420" y="197" width="360" height="155" rx="8" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="435" y="220">{</text>
+    <text x="435" y="240">  "state": {</text>
+    <text x="435" y="260" fill="#0D9488" font-weight="bold">    "desired":  { "intervalSec": 5 },</text>
+    <text x="435" y="280" fill="#B45309" font-weight="bold">    "reported": { "intervalSec": 10 }</text>
+    <text x="435" y="300">  },</text>
+    <text x="435" y="320">  "version": 12, ...</text>
+    <text x="435" y="340">}</text>
+  </g>
+
+  <line x1="600" y1="352" x2="600" y2="380" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="615" y="372" font-size="14" fill="#4B5563">差分を計算</text>
+
+  <rect x="490" y="383" width="220" height="82" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="600" y="405" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">delta（差分）</text>
+  <text x="600" y="432" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle" font-family="Consolas,'Courier New',monospace">{"intervalSec": 5}</text>
+  <text x="600" y="455" font-size="13" fill="#4B5563" text-anchor="middle">desired ≠ reported の項目</text>
+
+  <text x="600" y="495" font-size="14" fill="#1F2937" text-anchor="middle">4 で reported も 5 になると</text>
+  <text x="600" y="516" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">→ 一致したので delta が消える</text>
+
+  <!-- ===== Right: device ===== -->
+  <rect x="900" y="130" width="360" height="400" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <!-- chip icon -->
+  <rect x="922" y="147" width="36" height="36" rx="4" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="932" y="157" width="16" height="16" fill="#F59E0B"/>
+  <g stroke="#F59E0B" stroke-width="2">
+    <line x1="930" y1="141" x2="930" y2="147"/><line x1="940" y1="141" x2="940" y2="147"/><line x1="950" y1="141" x2="950" y2="147"/>
+    <line x1="930" y1="183" x2="930" y2="189"/><line x1="940" y1="183" x2="940" y2="189"/><line x1="950" y1="183" x2="950" y2="189"/>
+  </g>
+  <text x="975" y="164" font-size="19" font-weight="bold" fill="#1F2937">デバイス desk-01</text>
+  <text x="975" y="188" font-size="14" fill="#4B5563">Raspberry Pi / シミュレーター</text>
+
+  <!-- step 2 -->
+  <rect x="915" y="210" width="330" height="90" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="937" cy="235" r="14" fill="#111827"/>
+  <text x="937" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="960" y="241" font-size="16" font-weight="bold" fill="#1F2937">delta を受信</text>
+  <text x="928" y="282" font-size="14" fill="#4B5563" font-family="Consolas,'Courier New',monospace">$aws/things/desk-01/shadow/update/delta</text>
+
+  <line x1="1080" y1="300" x2="1080" y2="317" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- step 3 -->
+  <rect x="915" y="320" width="330" height="75" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="937" cy="345" r="14" fill="#111827"/>
+  <text x="937" y="350" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="960" y="351" font-size="16" font-weight="bold" fill="#1F2937">送信間隔を 10 秒 → 5 秒に変更</text>
+  <text x="960" y="380" font-size="14" fill="#4B5563">次の送信から 5 秒ごとになる</text>
+
+  <line x1="1080" y1="395" x2="1080" y2="412" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- step 4 -->
+  <rect x="915" y="415" width="330" height="100" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="937" cy="440" r="14" fill="#111827"/>
+  <text x="937" y="445" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="960" y="446" font-size="16" font-weight="bold" fill="#1F2937">reported を報告</text>
+  <text x="928" y="476" font-size="14" fill="#4B5563" font-family="Consolas,'Courier New',monospace">$aws/things/desk-01/shadow/update</text>
+  <text x="928" y="500" font-size="14" fill="#B45309" font-weight="bold" font-family="Consolas,'Courier New',monospace">reported.intervalSec = 5</text>
+
+  <!-- arrow delta -> step 2 -->
+  <path d="M710,424 L850,424 L850,255 L911,255" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <!-- arrow step 4 -> shadow -->
+  <path d="M915,465 L870,465 L870,505 L803,505" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- bottom note -->
+  <rect x="40" y="565" width="1220" height="80" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="597" font-size="17" font-weight="bold" fill="#1F2937">デバイスがオフラインでも desired は保存され、起動時に shadow/get で受け取れる</text>
+  <text x="60" y="626" font-size="14" fill="#4B5563">起動時に <tspan font-family="Consolas,'Courier New',monospace">$aws/things/desk-01/shadow/get</tspan> へ publish → <tspan font-family="Consolas,'Courier New',monospace">.../get/accepted</tspan> で最新のドキュメントを受信（オフライン中の変更にも追いつける）</text>
+</svg>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">集計（aggregation）＝ SQL の GROUP BY</text>
+  <text x="40" y="96" font-size="15" font-weight="bold" fill="#4B5563">index posts のドキュメント</text>
+  <rect x="40" y="108" width="300" height="34" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="52" y="131" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">_id</text>
+  <text x="162" y="131" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">sentiment</text>
+  <rect x="40" y="142" width="300" height="28" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="161" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1001</text>
+  <circle cx="170" cy="156" r="6" fill="#16A34A"/>
+  <text x="182" y="161" font-size="14" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <rect x="40" y="170" width="300" height="28" fill="#F9FAFB" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="189" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1002</text>
+  <circle cx="170" cy="184" r="6" fill="#DC2626"/>
+  <text x="182" y="189" font-size="14" font-weight="bold" fill="#DC2626" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <rect x="40" y="198" width="300" height="28" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="217" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1003</text>
+  <circle cx="170" cy="212" r="6" fill="#16A34A"/>
+  <text x="182" y="217" font-size="14" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <rect x="40" y="226" width="300" height="28" fill="#F9FAFB" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="245" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1004</text>
+  <circle cx="170" cy="240" r="6" fill="#6B7280"/>
+  <text x="182" y="245" font-size="14" font-weight="bold" fill="#6B7280" font-family="Consolas,'Courier New',monospace">NEUTRAL</text>
+  <rect x="40" y="254" width="300" height="28" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="273" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1005</text>
+  <circle cx="170" cy="268" r="6" fill="#D97706"/>
+  <text x="182" y="273" font-size="14" font-weight="bold" fill="#D97706" font-family="Consolas,'Courier New',monospace">MIXED</text>
+  <rect x="40" y="282" width="300" height="28" fill="#F9FAFB" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="52" y="301" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">p-1006</text>
+  <circle cx="170" cy="296" r="6" fill="#16A34A"/>
+  <text x="182" y="301" font-size="14" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <text x="52" y="330" font-size="14" fill="#4B5563">… 全部で 100 件</text>
+  <line x1="150" y1="108" x2="150" y2="310" stroke="#BFDBFE" stroke-width="1"/>
+  <rect x="40" y="108" width="300" height="202" fill="none" stroke="#2563EB" stroke-width="2"/>
+  <line x1="345" y1="200" x2="386" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="390" y="90" width="400" height="220" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="408" y="118" font-size="16" font-weight="bold" fill="#1F2937">クエリ（_search）</text>
+  <text x="410" y="140" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">{</text>
+  <text x="428" y="159" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;size&quot;: 0,</text>
+  <text x="428" y="178" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;aggs&quot;: {</text>
+  <text x="446" y="197" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;by_sentiment&quot;: {</text>
+  <text x="464" y="216" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;terms&quot;: { &quot;field&quot;: &quot;sentiment&quot; }</text>
+  <text x="446" y="235" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">}</text>
+  <text x="428" y="254" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">}</text>
+  <text x="410" y="273" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">}</text>
+  <text x="408" y="300" font-size="13" fill="#4B5563">size: 0 → 投稿そのものは返さず、集計だけ返す</text>
+  <line x1="790" y1="200" x2="831" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="835" y="90" width="425" height="220" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="855" y="118" font-size="16" font-weight="bold" fill="#1F2937">結果（buckets ＝ グループ）</text>
+  <text x="855" y="152" font-size="14" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <rect x="945" y="136" width="235" height="22" rx="4" fill="#16A34A"/>
+  <text x="1188.2" y="153" font-size="15" font-weight="bold" fill="#1F2937">42 件</text>
+  <text x="855" y="190" font-size="14" font-weight="bold" fill="#6B7280" font-family="Consolas,'Courier New',monospace">NEUTRAL</text>
+  <rect x="945" y="174" width="174" height="22" rx="4" fill="#6B7280"/>
+  <text x="1126.6" y="191" font-size="15" font-weight="bold" fill="#1F2937">31 件</text>
+  <text x="855" y="228" font-size="14" font-weight="bold" fill="#DC2626" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <rect x="945" y="212" width="101" height="22" rx="4" fill="#DC2626"/>
+  <text x="1053.8" y="229" font-size="15" font-weight="bold" fill="#1F2937">18 件</text>
+  <text x="855" y="266" font-size="14" font-weight="bold" fill="#D97706" font-family="Consolas,'Courier New',monospace">MIXED</text>
+  <rect x="945" y="250" width="50" height="22" rx="4" fill="#D97706"/>
+  <text x="1003.4" y="267" font-size="15" font-weight="bold" fill="#1F2937">9 件</text>
+  <text x="855" y="298" font-size="13" fill="#4B5563">合計 100 件をグループごとに数えた</text>
+  <rect x="390" y="322" width="870" height="44" rx="10" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="408" y="350" font-size="15" font-weight="bold" fill="#475569">SQL で書くと</text>
+  <text x="520" y="350" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">SELECT sentiment, COUNT(*) FROM posts GROUP BY sentiment</text>
+  <line x1="40" y1="388" x2="1260" y2="388" stroke="#D1D5DB" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="40" y="420" font-size="18" font-weight="bold" fill="#1F2937">時間ごとにも集計できる：date_histogram（1 時間ごと）</text>
+  <rect x="40" y="438" width="540" height="130" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="56" y="464" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;by_hour&quot;: {</text>
+  <text x="74" y="486" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;date_histogram&quot;: {</text>
+  <text x="92" y="508" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;field&quot;: &quot;collectedAt&quot;, &quot;fixed_interval&quot;: &quot;1h&quot; },</text>
+  <text x="74" y="530" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">&quot;aggs&quot;: { &quot;by_sentiment&quot;: { &quot;terms&quot;: …sentiment… } }</text>
+  <text x="56" y="552" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">}</text>
+  <line x1="580" y1="503" x2="626" y2="503" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="630" y="438" width="630" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="652" y="525" width="30" height="15" fill="#16A34A"/>
+  <rect x="652" y="520" width="30" height="5" fill="#DC2626"/>
+  <rect x="652" y="510" width="30" height="10" fill="#6B7280"/>
+  <text x="667" y="558" font-size="13" fill="#4B5563" text-anchor="middle">9時</text>
+  <rect x="704" y="520" width="30" height="20" fill="#16A34A"/>
+  <rect x="704" y="515" width="30" height="5" fill="#DC2626"/>
+  <rect x="704" y="500" width="30" height="15" fill="#6B7280"/>
+  <rect x="704" y="495" width="30" height="5" fill="#D97706"/>
+  <text x="719" y="558" font-size="13" fill="#4B5563" text-anchor="middle">10時</text>
+  <rect x="756" y="510" width="30" height="30" fill="#16A34A"/>
+  <rect x="756" y="500" width="30" height="10" fill="#DC2626"/>
+  <rect x="756" y="485" width="30" height="15" fill="#6B7280"/>
+  <text x="771" y="558" font-size="13" fill="#4B5563" text-anchor="middle">11時</text>
+  <rect x="808" y="515" width="30" height="25" fill="#16A34A"/>
+  <rect x="808" y="480" width="30" height="35" fill="#DC2626"/>
+  <rect x="808" y="465" width="30" height="15" fill="#6B7280"/>
+  <rect x="808" y="460" width="30" height="5" fill="#D97706"/>
+  <text x="823" y="558" font-size="13" fill="#4B5563" text-anchor="middle">12時</text>
+  <rect x="860" y="520" width="30" height="20" fill="#16A34A"/>
+  <rect x="860" y="475" width="30" height="45" fill="#DC2626"/>
+  <rect x="860" y="465" width="30" height="10" fill="#6B7280"/>
+  <rect x="860" y="460" width="30" height="5" fill="#D97706"/>
+  <text x="875" y="558" font-size="13" fill="#4B5563" text-anchor="middle">13時</text>
+  <rect x="912" y="515" width="30" height="25" fill="#16A34A"/>
+  <rect x="912" y="495" width="30" height="20" fill="#DC2626"/>
+  <rect x="912" y="480" width="30" height="15" fill="#6B7280"/>
+  <rect x="912" y="475" width="30" height="5" fill="#D97706"/>
+  <text x="927" y="558" font-size="13" fill="#4B5563" text-anchor="middle">14時</text>
+  <rect x="964" y="505" width="30" height="35" fill="#16A34A"/>
+  <rect x="964" y="495" width="30" height="10" fill="#DC2626"/>
+  <rect x="964" y="475" width="30" height="20" fill="#6B7280"/>
+  <rect x="964" y="470" width="30" height="5" fill="#D97706"/>
+  <text x="979" y="558" font-size="13" fill="#4B5563" text-anchor="middle">15時</text>
+  <rect x="1016" y="500" width="30" height="40" fill="#16A34A"/>
+  <rect x="1016" y="495" width="30" height="5" fill="#DC2626"/>
+  <rect x="1016" y="480" width="30" height="15" fill="#6B7280"/>
+  <text x="1031" y="558" font-size="13" fill="#4B5563" text-anchor="middle">16時</text>
+  <line x1="646" y1="540" x2="1066" y2="540" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="1090" y="449" width="13" height="13" rx="2" fill="#16A34A"/>
+  <text x="1110" y="460" font-size="13" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <rect x="1090" y="469" width="13" height="13" rx="2" fill="#DC2626"/>
+  <text x="1110" y="480" font-size="13" font-weight="bold" fill="#DC2626" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <rect x="1090" y="489" width="13" height="13" rx="2" fill="#6B7280"/>
+  <text x="1110" y="500" font-size="13" font-weight="bold" fill="#6B7280" font-family="Consolas,'Courier New',monospace">NEUTRAL</text>
+  <rect x="1090" y="509" width="13" height="13" rx="2" fill="#D97706"/>
+  <text x="1110" y="520" font-size="13" font-weight="bold" fill="#D97706" font-family="Consolas,'Courier New',monospace">MIXED</text>
+  <text x="1090" y="540" font-size="13" font-weight="bold" fill="#DC2626">12〜13時に</text>
+  <text x="1090" y="558" font-size="13" font-weight="bold" fill="#DC2626">NEGATIVE が急増</text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="200" y="55" font-size="15" fill="#4B5563">01 から順番に進めよう</text>
+  <line x1="280" y1="150" x2="308" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="550" y1="150" x2="578" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="820" y1="150" x2="848" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1090" y1="150" x2="1118" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1240" y1="210" x2="1240" y2="268" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1120" y1="330" x2="1092" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="850" y1="330" x2="822" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="330" x2="552" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="310" y1="330" x2="282" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="90" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="60" y="130" font-size="24" font-weight="bold" fill="#0D9488">01</text>
+  <text x="60" y="168" font-size="18" font-weight="bold" fill="#1F2937">全体像</text>
+  <text x="60" y="193" font-size="14" fill="#4B5563">コンテナと ECS</text>
+  <rect x="310" y="90" width="240" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="330" y="130" font-size="24" font-weight="bold" fill="#6B7280">02</text>
+  <text x="330" y="168" font-size="18" font-weight="bold" fill="#1F2937">事前準備</text>
+  <text x="330" y="193" font-size="14" fill="#4B5563">CLI・venv・bootstrap</text>
+  <rect x="580" y="90" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600" y="130" font-size="24" font-weight="bold" fill="#2563EB">03</text>
+  <text x="600" y="168" font-size="18" font-weight="bold" fill="#1F2937">インフラ構築</text>
+  <text x="600" y="193" font-size="14" fill="#4B5563">CDK で ①〜⑬</text>
+  <rect x="850" y="90" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="870" y="130" font-size="24" font-weight="bold" fill="#EA580C">04</text>
+  <text x="870" y="168" font-size="18" font-weight="bold" fill="#1F2937">コンテナ化</text>
+  <text x="870" y="193" font-size="14" fill="#4B5563">Dockerfile と設定</text>
+  <rect x="1120" y="90" width="240" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1140" y="130" font-size="24" font-weight="bold" fill="#4F46E5">05</text>
+  <text x="1140" y="168" font-size="18" font-weight="bold" fill="#1F2937">CI/CD</text>
+  <text x="1140" y="193" font-size="14" fill="#4B5563">push で本番へ</text>
+  <rect x="1120" y="270" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1140" y="310" font-size="24" font-weight="bold" fill="#059669">06</text>
+  <text x="1140" y="348" font-size="18" font-weight="bold" fill="#1F2937">ブルー/グリーン</text>
+  <text x="1140" y="373" font-size="14" fill="#4B5563">自動ロールバック</text>
+  <rect x="850" y="270" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="870" y="310" font-size="24" font-weight="bold" fill="#B45309">07</text>
+  <text x="870" y="348" font-size="18" font-weight="bold" fill="#1F2937">運用</text>
+  <text x="870" y="373" font-size="14" fill="#4B5563">ログ・メトリクス・スケール</text>
+  <rect x="580" y="270" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="600" y="310" font-size="24" font-weight="bold" fill="#DC2626">08</text>
+  <text x="600" y="348" font-size="18" font-weight="bold" fill="#1F2937">後片付け</text>
+  <text x="600" y="373" font-size="14" fill="#4B5563">スタックを削除</text>
+  <rect x="310" y="270" width="240" height="120" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="330" y="310" font-size="24" font-weight="bold" fill="#DB2777">09</text>
+  <text x="330" y="348" font-size="18" font-weight="bold" fill="#1F2937">発展課題</text>
+  <text x="330" y="373" font-size="14" fill="#4B5563">トラブル対処</text>
+  <rect x="700" y="288" width="105" height="28" rx="14.0" fill="#DC2626"/>
+  <text x="752.5" y="306.68" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">必ず実施</text>
+  <rect x="40" y="270" width="240" height="120" rx="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <path d="M70 360 V292 M70 294 L112 306 L70 318" fill="#F59E0B" stroke="#1F2937" stroke-width="3" stroke-linejoin="round"/>
+  <text x="128" y="318" font-size="22" font-weight="bold" fill="#1F2937">ゴール</text>
+  <text x="128" y="346" font-size="14" fill="#4B5563">push → 安全に</text>
+  <text x="128" y="366" font-size="14" fill="#4B5563">本番へ</text>
+</svg>

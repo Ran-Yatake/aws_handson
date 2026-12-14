@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ライン 3D ビュー（デジタルツイン）</title>
+  <!-- グラフ描画ライブラリ Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <!-- 3D 描画ライブラリ Three.js（ES モジュールとして読み込む） -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --ok: #16a34a; --warn: #d97706; --ng: #dc2626; --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 1280px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin: 0 0 4px; }
+    h2 { font-size: 1rem; margin: 0 0 12px; }
+    .lead { color: var(--sub); margin: 0 0 16px; font-size: .9rem; }
+    form { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    input, button {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); min-width: 0;
+    }
+    input[name=apiUrl] { flex: 1 1 360px; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+    button.secondary { background: #6b7280; }
+    #status { color: var(--sub); font-size: .9rem; margin-bottom: 12px; min-height: 1.2em; }
+    .layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr); gap: 12px; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    #scene { position: relative; height: 460px; border-radius: 8px; overflow: hidden; background: #e5e7eb; }
+    #scene canvas { display: block; }
+    .label3d {
+      position: absolute; transform: translate(-50%, -100%); pointer-events: none; white-space: nowrap;
+      background: rgba(17, 24, 39, .85); color: #fff; padding: 4px 8px; border-radius: 6px; font-size: .8rem;
+    }
+    .label3d b { font-size: .85rem; }
+    .eq { border: 2px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; cursor: pointer; }
+    .eq.selected { border-color: var(--accent); }
+    .eq .head { display: flex; justify-content: space-between; align-items: center; font-weight: bold; }
+    .badge { color: #fff; border-radius: 999px; padding: 2px 10px; font-size: .8rem; }
+    .vals { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px 12px; font-size: .85rem; margin-top: 6px; }
+    .vals span { color: var(--sub); }
+    .bar { height: 8px; background: var(--border); border-radius: 4px; margin-top: 8px; overflow: hidden; }
+    .bar div { height: 100%; width: 0; transition: width .5s; }
+    .line-metrics { font-size: .9rem; line-height: 1.8; }
+    .line-metrics b { font-size: 1.1rem; }
+    .chart { position: relative; height: 260px; }
+    .hint { color: var(--sub); font-size: .8rem; margin-top: 8px; }
+    .demo-controls { display: none; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .demo-controls button { font-size: .8rem; padding: 4px 8px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>🏭 ライン 3D ビュー（デジタルツイン）</h1>
+  <p class="lead" id="lineTitle">ミライ精工 さくら工場（架空） ／ 第 1 組立ライン</p>
+
+  <form id="settings">
+    <input name="apiUrl" placeholder="cdk deploy の出力 ApiUrl を貼り付け（https://….execute-api.….amazonaws.com）">
+    <button type="submit">表示</button>
+    <button type="button" class="secondary" id="demoBtn">デモモード（AWS なし）</button>
+  </form>
+  <div id="status">ApiUrl を入力して「表示」を押すか、「デモモード」で動きを試せます。</div>
+
+  <div class="layout">
+    <section class="card">
+      <h2>3D ビュー <span class="hint">（ドラッグで回転・ホイールで拡大・設備をクリックで選択）</span></h2>
+      <div id="scene"></div>
+      <div class="demo-controls" id="demoControls"></div>
+    </section>
+    <section class="card">
+      <h2>設備の状態</h2>
+      <div id="equipmentList"></div>
+      <h2 style="margin-top:16px">ライン全体（直近 5 分の集計）</h2>
+      <div class="line-metrics" id="lineMetrics">―</div>
+    </section>
+    <section class="card" style="grid-column: 1 / -1">
+      <h2 id="historyTitle">履歴（直近 30 分）</h2>
+      <div class="chart"><canvas id="history"></canvas></div>
+      <p class="hint">異常スコアが赤い破線（しきい値）を超えると「異常」と判定されます。SiteWise のメトリクスは 5 分ごとに計算されます。</p>
+    </section>
+  </div>
+</main>
+
+<script type="module">
+  import * as THREE from 'three';
+  import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+  const REFRESH_MS = 5000;       // 最新値は 5 秒ごと
+  const HISTORY_EVERY = 6;       // 履歴は 6 回に 1 回（30 秒ごと）
+  const COLORS = { ok: 0x16a34a, warn: 0xd97706, ng: 0xdc2626, idle: 0x9ca3af };
+  const form = document.getElementById('settings');
+  const statusEl = document.getElementById('status');
+  let timer = null, tick = 0, demo = null, selected = 'press-01', threshold = 2.5;
+
+  try {
+    const saved = localStorage.getItem('factoryTwinApiUrl');
+    if (saved) form.apiUrl.value = saved;
+  } catch (e) { /* 保存できない環境では何もしない */ }
+
+  // ============================================================
+  // 1. 3D シーン: 床・コンベア・プレス機・モーターを箱と円柱で作る
+  // ============================================================
+  const container = document.getElementById('scene');
+  const renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(window.devicePixelRatio);
+  container.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(0xe5e7eb);
+  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 200);
+  camera.position.set(4, 10, 16);
+  const controls = new OrbitControls(camera, renderer.domElement);
+  controls.target.set(0, 1, 0);
+  controls.enableDamping = true;
+
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x888888, 2.0));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.5);
+  sun.position.set(5, 12, 8);
+  scene.add(sun);
+  const floor = new THREE.Mesh(new THREE.PlaneGeometry(30, 14), new THREE.MeshStandardMaterial({ color: 0xcbd5e1 }));
+  floor.rotation.x = -Math.PI / 2;
+  scene.add(floor);
+  const grid = new THREE.GridHelper(30, 30, 0x94a3b8, 0x94a3b8);
+  grid.position.y = 0.01;
+  scene.add(grid);
+
+  const gray = (c = 0x64748b) => new THREE.MeshStandardMaterial({ color: c, metalness: 0.3, roughness: 0.6 });
+  const box = (w, h, d, mat, x, y, z) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+    m.position.set(x, y, z);
+    return m;
+  };
+
+  // 設備ごとに 3D モデルを作る。status で色を変える部分（body）と、動かす部分（moving）を返す
+  const builders = {
+    conveyor(group) {
+      const body = new THREE.MeshStandardMaterial({ color: COLORS.idle });
+      group.add(box(4.5, 0.3, 1.6, body, 0, 1.0, 0));                 // ベルト
+      for (const x of [-2, 2]) for (const z of [-0.7, 0.7]) group.add(box(0.15, 1.0, 0.15, gray(), x, 0.5, z)); // 脚
+      const parcel = box(0.6, 0.5, 0.6, new THREE.MeshStandardMaterial({ color: 0xb45309 }), -2, 1.4, 0); // 荷物
+      group.add(parcel);
+      return { body, animate: (t, speed) => { parcel.position.x = ((t * speed) % 4) - 2; } };
+    },
+    press(group) {
+      const body = new THREE.MeshStandardMaterial({ color: COLORS.idle });
+      group.add(box(2.6, 0.6, 2.0, gray(), 0, 0.3, 0));                // 台
+      for (const x of [-1.1, 1.1]) group.add(box(0.35, 3.4, 0.6, body, x, 2.0, 0)); // 柱
+      group.add(box(2.6, 0.6, 1.2, body, 0, 3.9, 0));                  // 頭
+      const ram = box(1.4, 0.5, 1.0, gray(0x334155), 0, 2.6, 0);        // 上下に動く金型
+      group.add(ram);
+      return { body, animate: (t, speed) => { ram.position.y = 2.1 + 0.8 * Math.abs(Math.sin(t * speed * 0.8)); } };
+    },
+    motor(group) {
+      const body = new THREE.MeshStandardMaterial({ color: COLORS.idle });
+      const can = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 0.9, 2.2, 32), body);
+      can.rotation.z = Math.PI / 2;
+      can.position.set(0, 1.3, 0);
+      group.add(can);
+      group.add(box(2.4, 0.4, 1.6, gray(), 0, 0.2, 0));                // 台座
+      const shaft = new THREE.Group();
+      shaft.position.set(1.5, 1.3, 0);
+      const s = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.15, 0.8, 16), gray(0x334155));
+      s.rotation.z = Math.PI / 2;
+      shaft.add(s);
+      shaft.add(box(0.1, 1.2, 0.2, gray(0x334155), 0.3, 0, 0));       // 回転が見える羽
+      group.add(shaft);
+      return { body, animate: (t, speed) => { shaft.rotation.x = t * speed * 3; } };
+    },
+  };
+
+  const twins = {};   // { 設備ID: { group, body, animate, label, data } }
+  const pickables = [];
+
+  function buildTwins(equipment) {
+    for (const eq of equipment) {
+      if (twins[eq.id]) continue;
+      const group = new THREE.Group();
+      group.position.x = eq.position;
+      const parts = (builders[eq.type] || builders.motor)(group);
+      group.traverse((o) => { if (o.isMesh) { o.userData.equipmentId = eq.id; pickables.push(o); } });
+      scene.add(group);
+      const label = document.createElement('div');
+      label.className = 'label3d';
+      container.appendChild(label);
+      twins[eq.id] = { group, ...parts, label, data: eq };
+    }
+  }
+
+  // スコアから状態を決める: しきい値の 7 割までは正常、しきい値までは注意、超えたら異常
+  function stateOf(score) {
+    if (score === null || score === undefined) return 'idle';
+    if (score > threshold) return 'ng';
+    if (score > threshold * 0.7) return 'warn';
+    return 'ok';
+  }
+  const STATE_TEXT = { ok: '正常', warn: '注意', ng: '異常', idle: 'スコアなし' };
+  const fmt = (v, d = 1) => (v === null || v === undefined ? '―' : Number(v).toFixed(d));
+
+  const clock = new THREE.Clock();
+  const tmp = new THREE.Vector3();
+  function animate() {
+    const t = clock.getElapsedTime();
+    for (const tw of Object.values(twins)) {
+      const st = stateOf(tw.data.anomaly_score);
+      tw.animate(t, st === 'ng' ? 0.5 : 1.5);  // 異常のときは動きをゆっくりに
+      const color = new THREE.Color(COLORS[st]);
+      if (st === 'ng' && Math.floor(t * 2) % 2 === 0) color.offsetHSL(0, 0, 0.2); // 点滅
+      tw.body.color.copy(color);
+      tw.group.position.z = st === 'ng' ? Math.sin(t * 40) * 0.03 : 0;          // 異常のときは小刻みに揺らす
+      // 3D の座標を画面の座標に変換して、ラベルを重ねる
+      tmp.set(tw.group.position.x, 4.8, 0).project(camera);
+      tw.label.style.left = `${(tmp.x * 0.5 + 0.5) * container.clientWidth}px`;
+      tw.label.style.top = `${(-tmp.y * 0.5 + 0.5) * container.clientHeight}px`;
+      tw.label.innerHTML = `<b>${tw.data.name}</b> ${STATE_TEXT[st]}<br>スコア ${fmt(tw.data.anomaly_score, 2)}`;
+    }
+    controls.update();
+    renderer.render(scene, camera);
+    requestAnimationFrame(animate);
+  }
+
+  function resize() {
+    const w = container.clientWidth, h = container.clientHeight;
+    renderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener('resize', resize);
+  resize();
+  animate();
+
+  // 設備をクリックしたら、その設備の履歴を表示する
+  const raycaster = new THREE.Raycaster();
+  renderer.domElement.addEventListener('click', (ev) => {
+    const rect = renderer.domElement.getBoundingClientRect();
+    const p = new THREE.Vector2(((ev.clientX - rect.left) / rect.width) * 2 - 1, -((ev.clientY - rect.top) / rect.height) * 2 + 1);
+    raycaster.setFromCamera(p, camera);
+    const hit = raycaster.intersectObjects(pickables)[0];
+    if (hit) select(hit.object.userData.equipmentId);
+  });
+
+  // ============================================================
+  // 2. 右側のパネルと履歴グラフ
+  // ============================================================
+  const listEl = document.getElementById('equipmentList');
+  function renderStatus(data) {
+    threshold = data.threshold;
+    document.getElementById('lineTitle').textContent = `${data.factoryName} ／ ${data.lineName}（しきい値 ${threshold}）`;
+    buildTwins(data.equipment);
+    listEl.innerHTML = '';
+    for (const eq of data.equipment) {
+      twins[eq.id].data = eq;
+      const st = stateOf(eq.anomaly_score);
+      const color = '#' + COLORS[st].toString(16).padStart(6, '0');
+      const ratio = eq.anomaly_score == null ? 0 : Math.min(eq.anomaly_score / (threshold * 1.5), 1) * 100;
+      const div = document.createElement('div');
+      div.className = 'eq' + (eq.id === selected ? ' selected' : '');
+      div.innerHTML = `
+        <div class="head"><span>${eq.name}（${eq.id}）</span><span class="badge" style="background:${color}">${STATE_TEXT[st]}</span></div>
+        <div class="vals">
+          <div><span>温度</span> ${fmt(eq.temperature)} ℃</div><div><span>振動</span> ${fmt(eq.vibration, 2)} mm/s</div>
+          <div><span>電流</span> ${fmt(eq.current)} A</div><div><span>電力</span> ${fmt(eq.power_kw, 2)} kW</div>
+          <div><span>異常スコア</span> ${fmt(eq.anomaly_score, 2)}</div><div><span>5 分の異常回数</span> ${fmt(eq.anomaly_count_5m, 0)}</div>
+        </div>
+        <div class="bar"><div style="width:${ratio}%;background:${color}"></div></div>`;
+      div.addEventListener('click', () => select(eq.id));
+      listEl.appendChild(div);
+    }
+    document.getElementById('lineMetrics').innerHTML =
+      `最大振動：<b>${fmt(data.line.line_vibration_max_5m, 2)}</b> mm/s ／ 異常回数：<b>${fmt(data.line.line_anomaly_count_5m, 0)}</b> 回`;
+  }
+
+  const historyChart = new Chart(document.getElementById('history'), {
+    type: 'line',
+    data: { labels: [], datasets: [
+      { label: '振動 (mm/s)', data: [], borderColor: '#2563eb', pointRadius: 0, yAxisID: 'y' },
+      { label: '異常スコア', data: [], borderColor: '#dc2626', pointRadius: 0, yAxisID: 'y1' },
+      { label: 'しきい値', data: [], borderColor: '#dc2626', borderDash: [6, 4], pointRadius: 0, yAxisID: 'y1' },
+    ] },
+    options: {
+      maintainAspectRatio: false, animation: false,
+      scales: { y: { position: 'left', title: { display: true, text: '振動' } },
+                y1: { position: 'right', title: { display: true, text: 'スコア' }, grid: { drawOnChartArea: false } } },
+    },
+  });
+
+  function renderHistory(h) {
+    // 2 つの系列の時刻をそろえる（振動の時刻を基準に、直前のスコアを並べる）
+    const scores = h.series.anomaly_score;
+    let j = 0, last = null;
+    const labels = [], vib = [], sc = [];
+    for (const [ts, v] of h.series.vibration) {
+      while (j < scores.length && scores[j][0] <= ts) last = scores[j++][1];
+      labels.push(new Date(ts * 1000).toLocaleTimeString('ja-JP', { hour: '2-digit', minute: '2-digit', second: '2-digit' }));
+      vib.push(v);
+      sc.push(last);
+    }
+    historyChart.data.labels = labels;
+    historyChart.data.datasets[0].data = vib;
+    historyChart.data.datasets[1].data = sc;
+    historyChart.data.datasets[2].data = labels.map(() => h.threshold);
+    historyChart.update();
+    const name = twins[h.equipment] ? twins[h.equipment].data.name : h.equipment;
+    document.getElementById('historyTitle').textContent = `履歴：${name}（${h.equipment}、直近 ${h.minutes} 分）`;
+  }
+
+  function select(id) {
+    selected = id;
+    for (const el of listEl.children) el.classList.toggle('selected', el.textContent.includes(`（${id}）`));
+    tick = 0;
+    refresh();
+  }
+
+  // ============================================================
+  // 3. データの取得（API またはデモ）
+  // ============================================================
+  async function fetchJson(path) {
+    const base = form.apiUrl.value.trim().replace(/\/+$/, '');
+    const res = await fetch(base + path);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+
+  async function refresh() {
+    try {
+      // ① API Gateway → ② Lambda (api) → ③ SiteWise の最新値 → ④ JSON
+      const status = demo ? demo.status() : await fetchJson('/status');
+      renderStatus(status);
+      if (tick % HISTORY_EVERY === 0) {
+        renderHistory(demo ? demo.history(selected) : await fetchJson(`/history?equipment=${selected}&minutes=30`));
+      }
+      tick++;
+      statusEl.textContent = `${demo ? '【デモモード】' : ''}最終更新：${new Date().toLocaleTimeString('ja-JP')}`;
+    } catch (err) {
+      statusEl.textContent = `取得に失敗しました: ${err.message}`;
+    }
+  }
+
+  function start() {
+    clearInterval(timer);
+    tick = 0;
+    refresh();
+    timer = setInterval(refresh, REFRESH_MS);
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!form.apiUrl.value.trim()) { statusEl.textContent = 'ApiUrl を入力してください'; return; }
+    demo = null;
+    document.getElementById('demoControls').style.display = 'none';
+    try { localStorage.setItem('factoryTwinApiUrl', form.apiUrl.value.trim()); } catch (e) { }
+    start();
+  });
+
+  // ------------------------------------------------------------
+  // デモモード: AWS につながずに、ブラウザの中で値を作って動きを確かめる
+  // ------------------------------------------------------------
+  function makeDemo() {
+    const eqs = [
+      { id: 'conveyor-01', name: '搬送コンベア', type: 'conveyor', position: -6, base: [35, 2.0, 4.0] },
+      { id: 'press-01', name: 'プレス機', type: 'press', position: 0, base: [55, 6.0, 12.0] },
+      { id: 'motor-01', name: '駆動モーター', type: 'motor', position: 6, base: [45, 3.0, 8.0] },
+    ];
+    const injected = {};
+    const hist = Object.fromEntries(eqs.map((e) => [e.id, []]));
+    const rnd = () => (Math.random() + Math.random() + Math.random() - 1.5) * 0.8;
+    function step() {
+      const now = Math.floor(Date.now() / 1000);
+      return eqs.map((e) => {
+        const inj = injected[e.id];
+        let level = 0;
+        if (inj && inj.kind === 'drift') level = Math.min((now - inj.at) / 60, 1);
+        if (inj && inj.kind === 'spike') { level = 1.5; delete injected[e.id]; }
+        const score = Math.max(0.3, 1.0 + rnd() * 0.3 + level * 3);
+        const v = {
+          ...e, temperature: e.base[0] + rnd() + level * 4, vibration: e.base[1] * (1 + rnd() * 0.05 + level * 0.8),
+          current: e.base[2] + rnd() * 0.3 + level, anomaly_score: score,
+        };
+        v.power_kw = Math.sqrt(3) * 200 * v.current * 0.9 / 1000;
+        hist[e.id].push([now, v.vibration, score]);
+        if (hist[e.id].length > 360) hist[e.id].shift();
+        v.anomaly_count_5m = hist[e.id].slice(-60).filter((p) => p[2] > 2.5).length;
+        return v;
+      });
+    }
+    const controlsEl = document.getElementById('demoControls');
+    controlsEl.innerHTML = '';
+    for (const e of eqs) {
+      for (const kind of ['drift', 'spike']) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.textContent = `${kind} ${e.id}`;
+        b.onclick = () => { injected[e.id] = { kind, at: Math.floor(Date.now() / 1000) }; };
+        controlsEl.appendChild(b);
+      }
+    }
+    const reset = document.createElement('button');
+    reset.type = 'button'; reset.className = 'secondary'; reset.textContent = 'normal（平常に戻す）';
+    reset.onclick = () => { for (const k of Object.keys(injected)) delete injected[k]; };
+    controlsEl.appendChild(reset);
+    controlsEl.style.display = 'flex';
+    return {
+      status() {
+        const equipment = step();
+        return {
+          factoryName: 'ミライ精工 さくら工場（架空）', lineName: '第 1 組立ライン', threshold: 2.5,
+          line: { line_vibration_max_5m: Math.max(...equipment.map((e) => e.vibration)),
+                  line_anomaly_count_5m: equipment.reduce((a, e) => a + e.anomaly_count_5m, 0) },
+          equipment,
+        };
+      },
+      history(id) {
+        return { equipment: id, minutes: 30, threshold: 2.5, series: {
+          vibration: hist[id].map((p) => [p[0], p[1]]), anomaly_score: hist[id].map((p) => [p[0], p[2]]) } };
+      },
+    };
+  }
+
+  document.getElementById('demoBtn').addEventListener('click', () => {
+    demo = makeDemo();
+    start();
+  });
+
+  if (new URLSearchParams(location.search).has('demo')) document.getElementById('demoBtn').click();
+</script>
+</body>
+</html>

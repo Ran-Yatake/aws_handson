@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Amazon Comprehend：文章から「感情」と「キーワード」を取り出す</text>
+  <rect x="40" y="100" width="300" height="210" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="60" y="118" width="30" height="22" rx="5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <polygon points="68,140 68,148 76,140" fill="#F59E0B"/>
+  <text x="102" y="136" font-size="16" font-weight="bold" fill="#1F2937">入力テキスト（SNS の投稿）</text>
+  <rect x="58" y="156" width="264" height="110" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="74" y="188" font-size="18" font-weight="bold" fill="#1F2937">スターフォージ、発売日に</text>
+  <text x="74" y="216" font-size="18" font-weight="bold" fill="#1F2937">サーバーが落ちて</text>
+  <text x="74" y="244" font-size="18" font-weight="bold" fill="#1F2937">全然遊べない…</text>
+  <text x="60" y="292" font-size="14" fill="#4B5563" font-family="Consolas,'Courier New',monospace">LanguageCode = "ja"</text>
+  <line x1="340" y1="205" x2="386" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="390" y="140" width="210" height="130" rx="12" fill="#CFFAFE" stroke="#0891B2" stroke-width="2.5"/>
+  <circle cx="495" cy="170" r="16" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <g fill="#0891B2"><circle cx="487" cy="165" r="3"/><circle cx="503" cy="165" r="3"/><circle cx="495" cy="177" r="3"/></g>
+  <g stroke="#0891B2" stroke-width="1.5"><line x1="487" y1="165" x2="503" y2="165"/><line x1="487" y1="165" x2="495" y2="177"/><line x1="503" y1="165" x2="495" y2="177"/></g>
+  <text x="495" y="214" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">Amazon</text>
+  <text x="495" y="238" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">Comprehend</text>
+  <text x="495" y="260" font-size="14" fill="#4B5563" text-anchor="middle">自然言語処理 AI</text>
+  <line x1="600" y1="180" x2="646" y2="160" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="600" y1="240" x2="646" y2="360" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="650" y="85" width="610" height="220" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="670" y="116" font-size="18" font-weight="bold" fill="#1F2937">感情分析</text>
+  <text x="760" y="116" font-size="14" fill="#0891B2" font-family="Consolas,'Courier New',monospace">BatchDetectSentiment</text>
+  <rect x="1110" y="97" width="132" height="30" rx="15" fill="#DC2626" stroke="#DC2626" stroke-width="2"/>
+  <text x="1176" y="118" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <text x="670" y="157" font-size="15" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <rect x="780" y="142" width="380" height="20" rx="4" fill="#F3F4F6"/>
+  <rect x="780" y="142" width="4" height="20" rx="4" fill="#16A34A"/>
+  <text x="1175" y="158" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">0.01</text>
+  <text x="670" y="191" font-size="15" font-weight="bold" fill="#DC2626" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <rect x="780" y="176" width="380" height="20" rx="4" fill="#F3F4F6"/>
+  <rect x="780" y="176" width="353" height="20" rx="4" fill="#DC2626"/>
+  <text x="1175" y="192" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">0.93</text>
+  <text x="670" y="225" font-size="15" font-weight="bold" fill="#6B7280" font-family="Consolas,'Courier New',monospace">NEUTRAL</text>
+  <rect x="780" y="210" width="380" height="20" rx="4" fill="#F3F4F6"/>
+  <rect x="780" y="210" width="19" height="20" rx="4" fill="#6B7280"/>
+  <text x="1175" y="226" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">0.05</text>
+  <text x="670" y="259" font-size="15" font-weight="bold" fill="#D97706" font-family="Consolas,'Courier New',monospace">MIXED</text>
+  <rect x="780" y="244" width="380" height="20" rx="4" fill="#F3F4F6"/>
+  <rect x="780" y="244" width="4" height="20" rx="4" fill="#D97706"/>
+  <text x="1175" y="260" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">0.01</text>
+  <text x="670" y="291" font-size="14" fill="#4B5563">4 種類のスコアの合計は 1。いちばん高いものが判定結果になる</text>
+  <rect x="650" y="320" width="610" height="110" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="670" y="351" font-size="18" font-weight="bold" fill="#1F2937">キーフレーズ</text>
+  <text x="796" y="351" font-size="14" fill="#0891B2" font-family="Consolas,'Courier New',monospace">BatchDetectKeyPhrases</text>
+  <rect x="670" y="368" width="149" height="36" rx="18" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+  <text x="744" y="392" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">スターフォージ</text>
+  <rect x="833" y="368" width="81" height="36" rx="18" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+  <text x="873" y="392" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">発売日</text>
+  <rect x="928" y="368" width="98" height="36" rx="18" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+  <text x="977" y="392" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">サーバー</text>
+  <text x="1046" y="392" font-size="14" fill="#4B5563">← 重要な語句（スコア付き）</text>
+  <rect x="650" y="445" width="610" height="110" rx="12" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="670" y="476" font-size="16" font-weight="bold" fill="#6B7280">その他の機能（今回は使わない）</text>
+  <rect x="670" y="496" width="150" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="745" y="520" font-size="15" fill="#6B7280" text-anchor="middle">エンティティ抽出</text>
+  <rect x="834" y="496" width="100" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="884" y="520" font-size="15" fill="#6B7280" text-anchor="middle">言語検出</text>
+  <rect x="948" y="496" width="100" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="998" y="520" font-size="15" fill="#6B7280" text-anchor="middle">PII 検出</text>
+  <rect x="1062" y="496" width="124" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="1124" y="520" font-size="15" fill="#6B7280" text-anchor="middle">カスタム分類</text>
+  <rect x="40" y="330" width="560" height="100" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="60" y="358" font-size="15" font-weight="bold" fill="#4B5563">別の例</text>
+  <text x="60" y="392" font-size="17" font-weight="bold" fill="#1F2937">スターフォージのグラフィックが最高すぎる！</text>
+  <text x="60" y="418" font-size="15" fill="#4B5563">→</text>
+  <rect x="84" y="402" width="100" height="24" rx="12" fill="#16A34A" stroke="#16A34A" stroke-width="2"/>
+  <text x="134" y="419" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <text x="194" y="419" font-size="15" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">0.98</text>
+  <rect x="40" y="445" width="560" height="110" rx="12" fill="#ECFEFF" stroke="#0891B2" stroke-width="2"/>
+  <text x="62" y="485" font-size="19" font-weight="bold" fill="#0E7490">学習済みの AI を API で呼ぶだけ。</text>
+  <text x="62" y="515" font-size="19" font-weight="bold" fill="#0E7490">モデルの学習は不要</text>
+  <text x="62" y="541" font-size="14" fill="#4B5563">日本語にも対応（言語コードを指定して呼ぶ）</text>
+</svg>

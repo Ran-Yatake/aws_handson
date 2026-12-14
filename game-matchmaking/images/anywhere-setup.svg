@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">自分の PC を Anywhere フリートにつなぐ</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">マネージドのフリートなら AWS が自動でやることを、Anywhere では自分（スクリプト）でやる</text>
+
+  <!-- CDK prerequisite -->
+  <rect x="40" y="115" width="1120" height="60" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+  <text x="60" y="152" font-size="15" fill="#1F2937"><tspan font-weight="bold">03 章の CDK で作成済み：</tspan> カスタムロケーション <tspan font-family="Consolas,'Courier New',monospace" font-size="14">custom-game-matchmaking-pc</tspan> ＋ Anywhere フリート ＋ キュー</text>
+
+  <!-- 4 steps -->
+  <g font-size="14" fill="#1F2937">
+    <rect x="40" y="205" width="255" height="215" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <circle cx="70" cy="235" r="14" fill="#111827"/><text x="70" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="94" y="241" font-size="16" font-weight="bold">コンピュートを登録</text>
+    <text x="56" y="274" font-family="Consolas,'Courier New',monospace" font-size="12">register_compute.py</text>
+    <text x="56" y="302">RegisterCompute に</text>
+    <text x="56" y="324">名前・IP・ロケーションを渡す</text>
+    <text x="56" y="358" font-weight="bold" fill="#B45309">→ SDK の接続先（wss://…）</text>
+    <text x="56" y="382" font-size="12" fill="#4B5563">.compute.json に保存</text>
+    <text x="56" y="404" font-size="12" fill="#4B5563">（1 台につき 1 回だけ）</text>
+
+    <rect x="328" y="205" width="255" height="215" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <circle cx="358" cy="235" r="14" fill="#111827"/><text x="358" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="382" y="241" font-size="16" font-weight="bold">トークンを取る</text>
+    <text x="344" y="274" font-family="Consolas,'Courier New',monospace" font-size="12">run_servers.py</text>
+    <text x="344" y="302">GetComputeAuthToken を呼ぶ</text>
+    <text x="344" y="336" font-weight="bold" fill="#DC2626">→ 認証トークン</text>
+    <text x="344" y="364" font-size="12" fill="#4B5563">短い時間で失効するので、</text>
+    <text x="344" y="386" font-size="12" fill="#4B5563">期限が近づいたら取り直す</text>
+
+    <rect x="616" y="205" width="255" height="215" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+    <circle cx="646" cy="235" r="14" fill="#111827"/><text x="646" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="670" y="241" font-size="16" font-weight="bold">サーバーを起動</text>
+    <text x="632" y="274" font-family="Consolas,'Courier New',monospace" font-size="12">starpick-server -port 7001</text>
+    <text x="632" y="302">5 つの値を環境変数で渡す</text>
+    <text x="632" y="324">（下の表）</text>
+    <text x="632" y="358" font-size="12" fill="#4B5563">ポートを変えて、同じ PC で</text>
+    <text x="632" y="380" font-size="12" fill="#4B5563">いくつも動かせる</text>
+
+    <rect x="904" y="205" width="256" height="215" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <circle cx="934" cy="235" r="14" fill="#111827"/><text x="934" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="958" y="241" font-size="16" font-weight="bold">GameLift に接続</text>
+    <text x="920" y="274" font-family="Consolas,'Courier New',monospace" font-size="12">InitSDK()</text>
+    <text x="920" y="296" font-family="Consolas,'Courier New',monospace" font-size="12">ProcessReady(port)</text>
+    <text x="920" y="330">「このポートで試合を</text>
+    <text x="920" y="352">受け付けられます」</text>
+    <text x="920" y="386" font-size="12" fill="#4B5563">あとはゲームセッションの</text>
+    <text x="920" y="408" font-size="12" fill="#4B5563">割り当てを待つ</text>
+  </g>
+  <g stroke="#374151" stroke-width="3">
+    <line x1="295" y1="312" x2="324" y2="312" marker-end="url(#arr)"/>
+    <line x1="583" y1="312" x2="612" y2="312" marker-end="url(#arr)"/>
+    <line x1="871" y1="312" x2="900" y2="312" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- env table -->
+  <rect x="40" y="445" width="1120" height="150" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <g font-size="13" fill="#1F2937">
+    <text x="60" y="472" font-weight="bold" fill="#4B5563">環境変数（ServerParameters）</text>
+    <text x="560" y="472" font-weight="bold" fill="#4B5563">どこから来るか</text>
+    <g font-family="Consolas,'Courier New',monospace">
+      <text x="60" y="498">GAMELIFT_SDK_ENDPOINT  → WebSocketURL</text>
+      <text x="60" y="520">GAMELIFT_FLEET_ID      → FleetID</text>
+      <text x="60" y="542">GAMELIFT_COMPUTE_NAME  → HostID</text>
+      <text x="60" y="564">GAMELIFT_AUTH_TOKEN    → AuthToken</text>
+      <text x="60" y="586">GAMELIFT_PROCESS_ID    → ProcessID</text>
+    </g>
+    <text x="560" y="498">① の返り値（GameLiftServiceSdkEndpoint）</text>
+    <text x="560" y="520">CDK の出力（FleetId）</text>
+    <text x="560" y="542">① で付けたコンピュート名</text>
+    <text x="560" y="564">② の返り値（短時間で失効）</text>
+    <text x="560" y="586">プロセスごとに別の値（run_servers.py が作る）</text>
+  </g>
+</svg>

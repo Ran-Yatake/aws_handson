@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ガードレールの 2 つの関所</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">質問（入力）と回答（出力）の両方をチェックし、ルールに当たれば止める・伏せる</text>
+
+  <!-- flow -->
+  <rect x="40" y="130" width="170" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="125" y="170" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">質問</text>
+  <text x="125" y="196" font-size="13" fill="#4B5563" text-anchor="middle">ユーザーの入力</text>
+
+  <rect x="260" y="120" width="260" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="390" y="156" font-size="17" font-weight="bold" fill="#DC2626" text-anchor="middle">関所 1：入力チェック</text>
+  <text x="390" y="184" font-size="13" fill="#1F2937" text-anchor="middle">禁止トピック・有害表現</text>
+  <text x="390" y="206" font-size="13" fill="#1F2937" text-anchor="middle">プロンプト攻撃・個人情報</text>
+
+  <rect x="570" y="130" width="200" height="90" rx="12" fill="#CFFAFE" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="670" y="170" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Claude</text>
+  <text x="670" y="196" font-size="13" fill="#4B5563" text-anchor="middle">回答を生成</text>
+
+  <rect x="820" y="120" width="260" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="950" y="156" font-size="17" font-weight="bold" fill="#DC2626" text-anchor="middle">関所 2：出力チェック</text>
+  <text x="950" y="184" font-size="13" fill="#1F2937" text-anchor="middle">グラウンディング・関連性</text>
+  <text x="950" y="206" font-size="13" fill="#1F2937" text-anchor="middle">個人情報のマスキング</text>
+
+  <g stroke="#374151" stroke-width="2.5">
+    <line x1="210" y1="175" x2="256" y2="175" marker-end="url(#arr)"/>
+    <line x1="520" y1="175" x2="566" y2="175" marker-end="url(#arr)"/>
+    <line x1="770" y1="175" x2="816" y2="175" marker-end="url(#arr)"/>
+    <line x1="1080" y1="175" x2="1150" y2="175" marker-end="url(#arr)"/>
+  </g>
+  <text x="1160" y="180" font-size="15" font-weight="bold" fill="#059669" text-anchor="end"> </text>
+  <text x="1115" y="160" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">回答</text>
+  <path d="M390 230 V262" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="390" y="282" font-size="13" fill="#DC2626" text-anchor="middle" font-weight="bold">止めたら Claude を呼ばない（費用も節約）</text>
+  <path d="M950 230 V262" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="950" y="282" font-size="13" fill="#DC2626" text-anchor="middle" font-weight="bold">止めたら決めておいた定型文に置き換え</text>
+
+  <!-- policy table -->
+  <rect x="40" y="310" width="1120" height="270" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="344" font-size="17" font-weight="bold" fill="#1F2937">この教材のガードレールの設定（infra/lib/manual-qa-stack.ts ⑥）</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="60" y="360" width="250" height="40" rx="8" fill="#FEE2E2"/><text x="76" y="386" font-weight="bold">禁止トピック</text>
+    <text x="330" y="386">個人の給与・評価などの処遇 / 法律相談 → ブロック（日本語は Standard 階層）</text>
+    <rect x="60" y="408" width="250" height="40" rx="8" fill="#FEE2E2"/><text x="76" y="434" font-weight="bold">コンテンツフィルタ</text>
+    <text x="330" y="434">ヘイト・侮辱・性的・暴力・不正行為 / プロンプト攻撃 → ブロック</text>
+    <rect x="60" y="456" width="250" height="40" rx="8" fill="#FEF3C7"/><text x="76" y="482" font-weight="bold">個人情報（PII）</text>
+    <text x="330" y="482">メール・電話・社員番号 HM-xxxxxx → マスキング / カード番号 → ブロック</text>
+    <rect x="60" y="504" width="250" height="40" rx="8" fill="#CCFBF1"/><text x="76" y="530" font-weight="bold">グラウンディング</text>
+    <text x="330" y="530">根拠 0.6 未満・関連性 0.5 未満の回答 → ブロック（07 章で Standard 階層に切り替え）</text>
+  </g>
+  <text x="1140" y="566" font-size="12" fill="#6B7280" text-anchor="end">東京から使うと、ガードレールの処理はアジア太平洋の複数リージョンで行われる（apac.guardrail.v1:0）</text>
+</svg>

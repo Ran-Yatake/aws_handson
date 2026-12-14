@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">ボットのインテントとスロット（ja_JP）</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">インテント ＝ お客様の用件、スロット ＝ 用件をかなえるのに必要な情報</text>
+  <rect x="40" y="120" width="350" height="220" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="60" y="158" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">CheckReservation</text>
+  <text x="60" y="186" font-size="15" fill="#4B5563">予約の確認</text>
+  <text x="60" y="230" font-size="14" fill="#1F2937">スロット：ReservationNumber</text>
+  <text x="60" y="260" font-size="14" fill="#1F2937">（AMAZON.Number）</text>
+  <text x="60" y="290" font-size="14" fill="#1F2937">Lambda：照会して読み上げる</text>
+  <rect x="420" y="120" width="350" height="220" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="440" y="158" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">ChangeReservation</text>
+  <text x="440" y="186" font-size="15" fill="#4B5563">予約の変更</text>
+  <text x="440" y="230" font-size="14" fill="#1F2937">スロット：ReservationNumber・</text>
+  <text x="440" y="260" font-size="14" fill="#1F2937">NewDate（AMAZON.Date）・PartySize</text>
+  <text x="440" y="290" font-size="14" fill="#1F2937">確認：「よろしいですか？」</text>
+  <rect x="800" y="120" width="350" height="220" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="820" y="158" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">BusinessHours</text>
+  <text x="820" y="186" font-size="15" fill="#4B5563">営業時間</text>
+  <text x="820" y="230" font-size="14" fill="#1F2937">スロットなし</text>
+  <text x="820" y="260" font-size="14" fill="#1F2937">Lambda：営業時間と</text>
+  <text x="820" y="290" font-size="14" fill="#1F2937">今日の営業を答える</text>
+  <rect x="40" y="370" width="350" height="220" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="60" y="408" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">TalkToAgent</text>
+  <text x="60" y="436" font-size="15" fill="#4B5563">オペレーター</text>
+  <text x="60" y="480" font-size="14" fill="#1F2937">「人と話したい」「キャンセル</text>
+  <text x="60" y="510" font-size="14" fill="#1F2937">したい」「新しく予約したい」</text>
+  <text x="60" y="540" font-size="14" fill="#1F2937">→ フローがキューへ</text>
+  <rect x="420" y="370" width="350" height="220" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="440" y="408" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">Goodbye</text>
+  <text x="440" y="436" font-size="15" fill="#4B5563">用件なし</text>
+  <text x="440" y="480" font-size="14" fill="#1F2937">「以上です」「大丈夫です」</text>
+  <text x="440" y="510" font-size="14" fill="#1F2937">→ フローがお礼を言って</text>
+  <text x="440" y="540" font-size="14" fill="#1F2937">終える</text>
+  <rect x="800" y="370" width="350" height="220" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="820" y="408" font-size="17" fill="#1F2937" font-weight="bold" font-family="Consolas,'Courier New',monospace">FallbackIntent</text>
+  <text x="820" y="436" font-size="15" fill="#4B5563">当てはまらない</text>
+  <text x="820" y="480" font-size="14" fill="#1F2937">自信が 0.4 未満のとき</text>
+  <text x="820" y="510" font-size="14" fill="#1F2937">（必須のインテント）</text>
+  <text x="820" y="540" font-size="14" fill="#1F2937">→ オペレーターへ</text>
+  <text x="40" y="640" font-size="14" fill="#4B5563">発話の例（サンプル発話）を各インテントに 7〜9 個ずつ登録。Lex は例と同じでなくても、意味が近ければ当てはめる。</text>
+</svg>

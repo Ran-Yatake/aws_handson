@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">スターピック（Star Pick）のルール</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">この教材のために作った、架空の 2 人対戦ゲーム。1 試合は 8 手（1 人 4 手）で終わる</text>
+
+  <!-- card row -->
+  <rect x="40" y="115" width="1120" height="210" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <g font-size="26" font-weight="bold" text-anchor="middle">
+    <rect x="250" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.5"/><text x="285" y="208" fill="#1F2937">3</text>
+    <rect x="340" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/><text x="375" y="208" fill="#1F2937">7</text>
+    <rect x="430" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/><text x="465" y="208" fill="#1F2937">2</text>
+    <rect x="520" y="150" width="70" height="96" rx="8" fill="#FDE68A" stroke="#D97706" stroke-width="3"/><text x="555" y="208" fill="#B45309">★5</text>
+    <rect x="610" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/><text x="645" y="208" fill="#1F2937">9</text>
+    <rect x="700" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/><text x="735" y="208" fill="#1F2937">1</text>
+    <rect x="790" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/><text x="825" y="208" fill="#1F2937">6</text>
+    <rect x="880" y="150" width="70" height="96" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="3.5"/><text x="915" y="208" fill="#1F2937">4</text>
+  </g>
+  <text x="200" y="206" font-size="24" font-weight="bold" fill="#2563EB" text-anchor="middle">L</text>
+  <text x="1000" y="206" font-size="24" font-weight="bold" fill="#DC2626" text-anchor="middle">R</text>
+  <line x1="222" y1="198" x2="246" y2="198" stroke="#2563EB" stroke-width="3" marker-end="url(#arr)"/>
+  <line x1="978" y1="198" x2="954" y2="198" stroke="#DC2626" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="600" y="280" font-size="15" fill="#1F2937" text-anchor="middle">取れるのは「左はし (L)」か「右はし (R)」の 1 枚だけ。真ん中のカードは取れない</text>
+  <text x="555" y="306" font-size="13" fill="#B45309" text-anchor="middle">★流れ星カード：点数が 2 倍（★5 = 10 点）</text>
+
+  <!-- rules -->
+  <g font-size="15" fill="#1F2937">
+    <rect x="40" y="350" width="360" height="220" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+    <circle cx="70" cy="380" r="14" fill="#111827"/><text x="70" y="385" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="94" y="386" font-weight="bold">準備（サーバーが行う）</text>
+    <text x="60" y="420">・1〜9 のカードを 8 枚並べる</text>
+    <text x="60" y="446">・1 枚だけ流れ星★にする</text>
+    <text x="60" y="472">・先手をランダムに決める</text>
+    <text x="60" y="510" font-size="13" fill="#4B5563">カードを配るのはサーバー。</text>
+    <text x="60" y="532" font-size="13" fill="#4B5563">クライアントには決めさせない</text>
+
+    <rect x="420" y="350" width="360" height="220" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="450" cy="380" r="14" fill="#111827"/><text x="450" y="385" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="474" y="386" font-weight="bold">手番（交互に）</text>
+    <text x="440" y="420">・L か R を選んで 1 枚取る</text>
+    <text x="440" y="446">・取ったカードの点数が入る</text>
+    <text x="440" y="472">・持ち時間は 20 秒</text>
+    <text x="440" y="510" font-size="13" fill="#4B5563">時間切れのときは、サーバーが</text>
+    <text x="440" y="532" font-size="13" fill="#4B5563">点数の大きい方を代わりに取る</text>
+
+    <rect x="800" y="350" width="360" height="220" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <circle cx="830" cy="380" r="14" fill="#111827"/><text x="830" y="385" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="854" y="386" font-weight="bold">決着</text>
+    <text x="820" y="420">・カードがなくなったら終わり</text>
+    <text x="820" y="446">・合計点が多い方の勝ち</text>
+    <text x="820" y="472">・同点は引き分け</text>
+    <text x="820" y="510" font-size="13" fill="#4B5563">途中で切断した人は負け。</text>
+    <text x="820" y="532" font-size="13" fill="#4B5563">結果はサーバーが報告する</text>
+  </g>
+</svg>

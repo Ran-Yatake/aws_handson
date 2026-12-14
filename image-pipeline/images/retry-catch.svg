@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">Retry（やり直す）と Catch（あきらめて後始末）</text>
+
+  <!-- ===== Retry ===== -->
+  <rect x="40" y="80" width="1120" height="220" rx="12" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <text x="60" y="112" font-size="18" font-weight="bold" fill="#15803D">Retry：一時的なエラー（TransientError・スロットリングなど）</text>
+  <text x="60" y="138" font-size="13" fill="#4B5563">interval 2 秒・backoffRate 2・maxAttempts 3・jitter FULL（待ち時間を 0〜上限でランダムに）</text>
+
+  <line x1="80" y1="215" x2="1120" y2="215" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="1120" y="240" font-size="12" fill="#4B5563" text-anchor="end">時間 →</text>
+  <g font-size="13" text-anchor="middle">
+    <rect x="80" y="190" width="90" height="50" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="125" y="212" fill="#B91C1C" font-weight="bold">1 回目</text><text x="125" y="230" fill="#B91C1C">失敗</text>
+    <rect x="170" y="203" width="120" height="24" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-dasharray="4 3"/>
+    <text x="230" y="220" fill="#4B5563">待つ 〜2 秒</text>
+    <rect x="290" y="190" width="90" height="50" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="335" y="212" fill="#B91C1C" font-weight="bold">2 回目</text><text x="335" y="230" fill="#B91C1C">失敗</text>
+    <rect x="380" y="203" width="240" height="24" rx="4" fill="#FFFFFF" stroke="#9CA3AF" stroke-dasharray="4 3"/>
+    <text x="500" y="220" fill="#4B5563">待つ 〜4 秒</text>
+    <rect x="620" y="190" width="90" height="50" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+    <text x="665" y="212" fill="#15803D" font-weight="bold">3 回目</text><text x="665" y="230" fill="#15803D">成功</text>
+    <rect x="710" y="203" width="400" height="24" rx="4" fill="#F9FAFB" stroke="#D1D5DB" stroke-dasharray="4 3"/>
+    <text x="910" y="220" fill="#9CA3AF">（4 回目なら 〜8 秒。上限は maxDelay 30 秒）</text>
+  </g>
+  <text x="60" y="275" font-size="14" fill="#1F2937">相手が混んでいるときに、すぐ何回もやり直さない（指数バックオフ）。みんなが同じ時刻にやり直さない（ジッター）。</text>
+
+  <!-- ===== Catch ===== -->
+  <rect x="40" y="320" width="1120" height="250" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="60" y="352" font-size="18" font-weight="bold" fill="#B91C1C">Catch：やり直しても直らないエラー（InvalidImage・ImageTooLarge・SimulatedCrash など）</text>
+
+  <rect x="60" y="380" width="200" height="70" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="160" y="410" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Analyze など</text>
+  <text x="160" y="432" font-size="12" fill="#4B5563" text-anchor="middle">States.ALL を Catch</text>
+  <line x1="260" y1="415" x2="306" y2="415" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="283" y="402" font-size="11" fill="#B91C1C" text-anchor="middle">error</text>
+
+  <g font-size="13" fill="#1F2937" text-anchor="middle">
+    <rect x="310" y="380" width="190" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+    <text x="405" y="408" font-weight="bold">DeleteThumbnail</text><text x="405" y="430" fill="#4B5563">作りかけを消す</text>
+    <rect x="540" y="380" width="190" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+    <text x="635" y="408" font-weight="bold">MarkFailed</text><text x="635" y="430" fill="#4B5563">status = FAILED</text>
+    <rect x="770" y="380" width="170" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+    <text x="855" y="408" font-weight="bold">NotifyFailed</text><text x="855" y="430" fill="#4B5563">管理者にメール</text>
+    <rect x="980" y="390" width="160" height="50" rx="25" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="1060" y="420" font-weight="bold" fill="#B91C1C">Failed</text>
+  </g>
+  <g stroke="#374151" stroke-width="2.5">
+    <line x1="500" y1="415" x2="536" y2="415" marker-end="url(#arr)"/>
+    <line x1="730" y1="415" x2="766" y2="415" marker-end="url(#arr)"/>
+    <line x1="940" y1="415" x2="976" y2="415" marker-end="url(#arr)"/>
+  </g>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="490">補償処理 = 途中まで進んだことを「なかったこと」に近づける手順。</text>
+    <text x="60" y="516">分散システムでは「全部まとめて取り消す」ができないので、自分で書く。</text>
+    <text x="60" y="542">ないものを消しても成功する（何回実行しても同じ）ので、補償処理に向いている。</text>
+  </g>
+</svg>

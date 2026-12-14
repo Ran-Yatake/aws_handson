@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">疑似ティッカーのしくみ（ticker.py）</text>
+
+  <!-- ===== left: random walk ===== -->
+  <rect x="40" y="85" width="620" height="400" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="68" cy="115" r="14" fill="#111827"/>
+  <text x="68" y="120" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="92" y="122" font-size="18" font-weight="bold" fill="#1F2937">ランダムウォーク ＋ ときどき急変</text>
+
+  <rect x="60" y="145" width="580" height="230" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <g stroke="#E5E7EB" stroke-width="1">
+    <line x1="80" y1="190" x2="620" y2="190"/><line x1="80" y1="250" x2="620" y2="250"/><line x1="80" y1="310" x2="620" y2="310"/>
+  </g>
+  <polyline points="80,300 100,296 120,302 140,294 160,298 180,290 200,293 220,286 240,290 260,284 280,288 300,292 320,286"
+            fill="none" stroke="#0D9488" stroke-width="3"/>
+  <polyline points="320,286 340,206 360,210 380,204 400,212 420,208 440,214 460,206 480,212 500,218 520,214 540,224 560,220 580,228 600,224 620,230"
+            fill="none" stroke="#0D9488" stroke-width="3"/>
+  <circle cx="340" cy="206" r="7" fill="#DC2626"/>
+  <rect x="352" y="160" width="190" height="30" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="447" y="180" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">急変イベント（+4〜8%）</text>
+  <text x="80" y="340" font-size="13" fill="#4B5563">ふだんは小さく上下（1 回 0.1〜0.2% 程度）</text>
+  <text x="80" y="365" font-size="12" fill="#6B7280">0.5 秒ごとに 1 点</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="405">次の価格 ＝ 今の価格 × e<tspan baseline-shift="super" font-size="11">（平均 0 の小さな乱数）</tspan></text>
+    <text x="60" y="433">0.2% の確率で急騰・急落、キーボードから記号を入力しても起こせる</text>
+    <text x="60" y="461" font-family="Consolas,'Courier New',monospace" fill="#B45309">MOCHI ⏎ → 急騰　　MOCHI- ⏎ → 急落</text>
+  </g>
+
+  <!-- ===== right: put_records ===== -->
+  <rect x="690" y="85" width="470" height="400" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <circle cx="718" cy="115" r="14" fill="#111827"/>
+  <text x="718" y="120" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="742" y="122" font-size="18" font-weight="bold" fill="#1F2937">6 銘柄をまとめて送る（PutRecords）</text>
+
+  <g font-size="13" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <rect x="710" y="145" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="165">key=MOCHI  1290.0</text>
+    <rect x="710" y="183" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="203">key=NEKO    858.1</text>
+    <rect x="710" y="221" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="241">key=SORA   2411.0</text>
+    <rect x="710" y="259" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="279">key=TANU    539.2</text>
+    <rect x="710" y="297" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="317">key=HOSHI  3150.4</text>
+    <rect x="710" y="335" width="200" height="30" rx="6" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.5"/><text x="722" y="355">key=KAME   1781.2</text>
+  </g>
+  <path d="M916 160 C 950 160, 950 255, 980 255 M916 350 C 950 350, 950 255, 980 255" fill="none" stroke="#374151" stroke-width="2.5"/>
+  <line x1="980" y1="255" x2="1000" y2="255" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1005" y="200" width="135" height="110" rx="10" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5"/>
+  <text x="1072" y="232" font-size="15" font-weight="bold" fill="#6D28D9" text-anchor="middle">シャード 1</text>
+  <text x="1072" y="256" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">…-ticks</text>
+  <text x="1072" y="282" font-size="12" fill="#4B5563" text-anchor="middle">1 秒に 1,000 件</text>
+  <text x="1072" y="299" font-size="12" fill="#4B5563" text-anchor="middle">または 1 MB まで</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="710" y="405">・パーティションキー ＝ 銘柄の記号</text>
+    <text x="710" y="433">・同じキーは同じシャード → 銘柄ごとの順番が守られる</text>
+    <text x="710" y="461">・今回は 1 秒に 12 件程度なので、1 シャードで十分</text>
+  </g>
+</svg>

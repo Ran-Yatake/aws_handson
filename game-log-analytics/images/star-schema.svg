@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">スタースキーマ</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">真ん中に「出来事（ファクト）」、周りに「切り口（ディメンション）」。形が星に見えるのでこう呼ぶ</text>
+
+  <!-- connectors -->
+  <g stroke="#4F46E5" stroke-width="3">
+    <line x1="600" y1="270" x2="600" y2="230"/>
+    <line x1="470" y1="380" x2="360" y2="380"/>
+    <line x1="730" y1="380" x2="840" y2="380"/>
+  </g>
+  <g font-size="12.5" fill="#4F46E5" font-family="Consolas,'Courier New',monospace">
+    <text x="610" y="256">player_id</text>
+    <text x="372" y="372">area_id</text>
+    <text x="748" y="372">date_key</text>
+  </g>
+
+  <!-- fact -->
+  <rect x="470" y="270" width="260" height="290" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="3"/>
+  <rect x="470" y="270" width="260" height="44" rx="12" fill="#4F46E5"/>
+  <rect x="470" y="300" width="260" height="14" fill="#4F46E5"/>
+  <text x="600" y="299" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">fact_events（ファクト）</text>
+  <g font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="490" y="342">event_id</text>
+    <text x="490" y="366">event_ts</text>
+    <text x="490" y="390" fill="#4F46E5">date_key   → dim_date</text>
+    <text x="490" y="414" fill="#4F46E5">player_id  → dim_player</text>
+    <text x="490" y="438" fill="#4F46E5">area_id    → dim_area</text>
+    <text x="490" y="462">event_type</text>
+    <text x="490" y="486">level, amount …</text>
+  </g>
+  <text x="490" y="520" font-size="13" fill="#4B5563">1 行 = 1 イベント。行数がとても多い</text>
+  <text x="490" y="542" font-size="13" fill="#4B5563">数えたり合計したりする対象</text>
+
+  <!-- dim_player -->
+  <rect x="470" y="100" width="260" height="130" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="490" y="128" font-size="16" font-weight="bold" fill="#1F2937">dim_player（プレイヤー）</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="490" y="154">player_id, platform</text>
+    <text x="490" y="176">first_login_date</text>
+    <text x="490" y="198">max_level, is_payer</text>
+  </g>
+  <text x="490" y="220" font-size="12.5" fill="#4B5563">コホート（始めた日）で分ける</text>
+
+  <!-- dim_area -->
+  <rect x="100" y="300" width="260" height="170" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="120" y="328" font-size="16" font-weight="bold" fill="#1F2937">dim_area（エリア）</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="120" y="356">area_id, area_name</text>
+    <text x="120" y="378">area_type</text>
+    <text x="120" y="400">recommended_level</text>
+    <text x="120" y="422">grid_row, grid_col</text>
+  </g>
+  <text x="120" y="452" font-size="12.5" fill="#4B5563">16 行。手で登録するマスター</text>
+
+  <!-- dim_date -->
+  <rect x="840" y="300" width="260" height="170" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="860" y="328" font-size="16" font-weight="bold" fill="#1F2937">dim_date（日付）</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="860" y="356">date_key (20261208)</text>
+    <text x="860" y="378">full_date</text>
+    <text x="860" y="400">day_of_week</text>
+    <text x="860" y="422">is_weekend</text>
+  </g>
+  <text x="860" y="452" font-size="12.5" fill="#4B5563">曜日・週末で分ける</text>
+
+  <!-- query example -->
+  <rect x="100" y="500" width="340" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="120" y="528" font-size="14" font-weight="bold" fill="#1F2937">質問の例</text>
+  <g font-size="13.5" fill="#1F2937">
+    <text x="120" y="554">「週末に、ダンジョンで、</text>
+    <text x="120" y="576">  課金した人が倒された回数は？」</text>
+    <text x="120" y="602" fill="#4B5563">→ ファクトに 3 つの表を JOIN するだけ</text>
+  </g>
+  <rect x="760" y="500" width="340" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="780" y="528" font-size="14" font-weight="bold" fill="#1F2937">ステージング stg_events との関係</text>
+  <g font-size="13.5" fill="#1F2937">
+    <text x="780" y="554">COPY で読み込んだ「生の形」から、</text>
+    <text x="780" y="576">時刻を日本時間に直し、重複を除いて</text>
+    <text x="780" y="598">ファクトとディメンションを作る</text>
+  </g>
+</svg>

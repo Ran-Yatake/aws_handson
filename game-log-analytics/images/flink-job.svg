@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Flink アプリ（flink/main.py）の中身</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">SQL で「テーブル」を定義し、INSERT INTO … SELECT を流し続ける（ストリーミング SQL）</text>
+
+  <!-- app frame -->
+  <rect x="200" y="110" width="760" height="300" rx="16" fill="#FEF2F2" stroke="#DC2626" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="220" y="138" font-size="15" font-weight="bold" fill="#DC2626">Managed Service for Apache Flink：game-log-flink（Flink 1.20・1 KPU）</text>
+
+  <!-- input stream -->
+  <rect x="30" y="200" width="140" height="110" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <text x="100" y="240" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Kinesis</text>
+  <text x="100" y="264" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">game-log-</text>
+  <text x="100" y="282" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">events</text>
+
+  <!-- 1 source table -->
+  <rect x="225" y="160" width="160" height="190" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5"/>
+  <circle cx="249" cy="184" r="13" fill="#111827"/><text x="249" y="189" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="270" y="190" font-size="15" font-weight="bold" fill="#1F2937">入力テーブル</text>
+  <text x="243" y="218" font-size="12.5" fill="#1F2937" font-family="Consolas,'Courier New',monospace">game_events</text>
+  <g font-size="13" fill="#4B5563">
+    <text x="243" y="246">event_type</text><text x="243" y="266">player_id, area_id</text><text x="243" y="286">ts → event_time</text>
+    <text x="243" y="314" fill="#B45309">ウォーターマーク</text><text x="243" y="334" fill="#B45309">（5 秒待つ）</text>
+  </g>
+
+  <!-- 2 view -->
+  <rect x="415" y="160" width="160" height="190" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="439" cy="184" r="13" fill="#111827"/><text x="439" y="189" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="460" y="190" font-size="15" font-weight="bold" fill="#1F2937">ビュー</text>
+  <text x="433" y="218" font-size="12.5" fill="#1F2937" font-family="Consolas,'Courier New',monospace">deaths</text>
+  <g font-size="13" fill="#4B5563">
+    <text x="433" y="250">WHERE</text><text x="433" y="270">event_type =</text><text x="433" y="290">'death'</text>
+    <text x="433" y="324">死亡だけを残す</text>
+  </g>
+
+  <!-- 3 windows -->
+  <rect x="605" y="160" width="170" height="88" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="629" cy="184" r="13" fill="#111827"/><text x="629" y="189" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="650" y="190" font-size="15" font-weight="bold" fill="#1F2937">TUMBLE</text>
+  <text x="623" y="218" font-size="13" fill="#4B5563">1 分ごと</text>
+  <text x="623" y="238" font-size="13" fill="#4B5563">GROUP BY エリア</text>
+  <rect x="605" y="262" width="170" height="88" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="629" cy="286" r="13" fill="#111827"/><text x="629" y="291" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="650" y="292" font-size="15" font-weight="bold" fill="#1F2937">HOP</text>
+  <text x="623" y="320" font-size="13" fill="#4B5563">1 分幅・10 秒ずらし</text>
+  <text x="623" y="340" font-size="13" fill="#4B5563">GROUP BY エリア</text>
+
+  <!-- 4 sink -->
+  <rect x="805" y="160" width="140" height="190" rx="12" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5"/>
+  <circle cx="829" cy="184" r="13" fill="#111827"/><text x="829" y="189" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="850" y="190" font-size="15" font-weight="bold" fill="#1F2937">出力</text>
+  <text x="823" y="218" font-size="12.5" fill="#1F2937" font-family="Consolas,'Courier New',monospace">hot_areas</text>
+  <g font-size="13" fill="#4B5563">
+    <text x="823" y="250">window_type</text><text x="823" y="270">window_end</text><text x="823" y="290">area_id</text><text x="823" y="310">deaths</text><text x="823" y="330">players</text>
+  </g>
+
+  <!-- output -->
+  <rect x="990" y="160" width="180" height="80" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <text x="1080" y="194" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Kinesis</text>
+  <text x="1080" y="218" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">game-log-hot-areas</text>
+  <rect x="990" y="270" width="180" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1080" y="300" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Lambda → DynamoDB</text>
+  <text x="1080" y="326" font-size="12.5" fill="#4B5563" text-anchor="middle">writer.py</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="170" y1="255" x2="223" y2="255" marker-end="url(#arr)"/>
+    <line x1="385" y1="255" x2="413" y2="255" marker-end="url(#arr)"/>
+    <path d="M575 230 H590 V204 H603" marker-end="url(#arr)"/>
+    <path d="M575 280 H590 V306 H603" marker-end="url(#arr)"/>
+    <line x1="775" y1="204" x2="803" y2="204" marker-end="url(#arr)"/>
+    <line x1="775" y1="306" x2="803" y2="306" marker-end="url(#arr)"/>
+    <line x1="945" y1="200" x2="988" y2="200" marker-end="url(#arr)"/>
+    <line x1="1080" y1="240" x2="1080" y2="268" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- notes -->
+  <rect x="30" y="430" width="1140" height="70" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="50" y="460" font-size="14.5" fill="#1F2937">③ の 2 つの INSERT は「ステートメントセット」でまとめて 1 つのジョブとして動く。入力は 1 回読むだけで済む</text>
+  <text x="50" y="485" font-size="14.5" fill="#1F2937">Kinesis コネクタ（JAR）は flink/lib/ に置き、ストリームの ARN などは「ランタイムプロパティ」から受け取る（コードに書かない）</text>
+</svg>

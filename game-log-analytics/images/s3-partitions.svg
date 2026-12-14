@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Firehose が S3 に「日付ごとのフォルダ」で保存する</text>
+
+  <!-- records stream -->
+  <text x="40" y="112" font-size="15" font-weight="bold" fill="#4B5563">Kinesis から 1 件ずつ届く</text>
+  <g fill="#F3E8FF" stroke="#6D28D9" stroke-width="2">
+    <rect x="40" y="128" width="34" height="26" rx="5"/><rect x="82" y="128" width="34" height="26" rx="5"/><rect x="124" y="128" width="34" height="26" rx="5"/>
+    <rect x="166" y="128" width="34" height="26" rx="5"/><rect x="208" y="128" width="34" height="26" rx="5"/><rect x="250" y="128" width="34" height="26" rx="5"/>
+  </g>
+
+  <!-- buffer -->
+  <rect x="330" y="100" width="300" height="170" rx="12" fill="#FFEDD5" stroke="#C2410C" stroke-width="2.5"/>
+  <text x="350" y="130" font-size="17" font-weight="bold" fill="#1F2937">Firehose のバッファ</text>
+  <rect x="350" y="146" width="260" height="40" rx="8" fill="#FFFFFF" stroke="#C2410C" stroke-width="1.5"/>
+  <g fill="#C4B5FD"><rect x="356" y="152" width="22" height="28" rx="3"/><rect x="382" y="152" width="22" height="28" rx="3"/><rect x="408" y="152" width="22" height="28" rx="3"/><rect x="434" y="152" width="22" height="28" rx="3"/><rect x="460" y="152" width="22" height="28" rx="3"/></g>
+  <text x="350" y="214" font-size="14" fill="#1F2937">60 秒 または 5 MiB たまったら</text>
+  <text x="350" y="238" font-size="14" fill="#1F2937">1 つのファイルにして書き出す</text>
+  <text x="350" y="260" font-size="12.5" fill="#4B5563">（小さすぎるファイルを大量に作らない工夫）</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="290" y1="141" x2="328" y2="160" marker-end="url(#arr)"/>
+    <line x1="630" y1="185" x2="678" y2="185" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- S3 tree -->
+  <rect x="680" y="90" width="490" height="330" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="700" y="122" font-size="17" font-weight="bold" fill="#1F2937">S3 バケット game-log-lake-…</text>
+  <g font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="700" y="156">raw/</text>
+    <text x="720" y="182">dt=2026-11-24/</text>
+    <text x="740" y="204" fill="#4B5563">backfill-2026-11-24.json</text>
+    <text x="720" y="230">…</text>
+    <text x="720" y="256">dt=2026-12-07/</text>
+    <text x="740" y="278" fill="#4B5563">backfill-2026-12-07.json</text>
+    <text x="720" y="304" font-weight="bold">dt=2026-12-08/</text>
+    <text x="740" y="326" fill="#C2410C">game-log-to-s3-…-16-36-02-….json</text>
+    <text x="740" y="348" fill="#C2410C">game-log-to-s3-…-16-37-03-….json</text>
+    <text x="700" y="378">errors/</text>
+    <text x="720" y="402" fill="#4B5563">（変換に失敗したデータ）</text>
+  </g>
+
+  <!-- explanations -->
+  <rect x="40" y="300" width="590" height="220" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="60" y="332" font-size="16" font-weight="bold" fill="#1F2937">ポイント</text>
+  <g font-size="14.5" fill="#1F2937">
+    <text x="60" y="364">・プレフィックス raw/dt=!{timestamp:yyyy-MM-dd}/ で</text>
+    <text x="76" y="388">日付ごとのフォルダに分かれる（日本時間）</text>
+    <text x="60" y="418">・「dt=値」の形（Hive 形式）にしておくと、Spectrum や</text>
+    <text x="76" y="442">Athena が「パーティション」として使える</text>
+    <text x="60" y="472">・1 行 = 1 イベント（JSON Lines）。シミュレーターが</text>
+    <text x="76" y="496">各イベントの末尾に改行を付けて送っている</text>
+  </g>
+  <text x="680" y="452" font-size="14" fill="#1F2937">オレンジ色：Firehose が書いたファイル（今日）</text>
+  <text x="680" y="478" font-size="14" fill="#1F2937">灰色：backfill_history.py が置いたファイル（過去）</text>
+  <text x="680" y="504" font-size="13" fill="#4B5563">どちらも同じ形式なので、区別なく分析できる</text>
+</svg>

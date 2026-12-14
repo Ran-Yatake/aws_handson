@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 02 章で作る Pillow のレイヤー（tools/build_layer.py が作る。約 20 MB）
+layers/pillow/python/
+
+# make_samples.py が作るサンプル画像
+tools/samples/
+
+# stack_outputs.py --web が作る画面の設定（API の URL）
+web/config.json
+
+.env

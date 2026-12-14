@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">配信を止め、変換が終わるのを待ってから cdk destroy。最後に東京リージョンで確認する</text>
+
+  <!-- step 1 -->
+  <rect x="40" y="120" width="340" height="200" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="72" cy="150" r="14" fill="#111827"/><text x="72" y="155" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="156" font-size="17" font-weight="bold" fill="#1F2937">配信を止める・待つ</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="192">・OBS の「配信終了」／ ffmpeg を Ctrl+C</text>
+    <text x="60" y="218">・status.py で OFFLINE を確認</text>
+    <text x="60" y="244">・MediaConvert のジョブの完了を待つ</text>
+    <text x="60" y="270">・http.server を止める（Ctrl+C）</text>
+    <text x="60" y="296" font-size="13" fill="#4B5563">配信中のチャンネルは削除できない</text>
+  </g>
+
+  <!-- step 2 -->
+  <rect x="430" y="120" width="340" height="200" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="462" cy="150" r="14" fill="#111827"/><text x="462" y="155" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="486" y="156" font-size="17" font-weight="bold" fill="#1F2937">cdk destroy</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="450" y="192">・IVS のチャンネル・キー・録画の設定</text>
+    <text x="450" y="218">・チャットルーム・ログの設定</text>
+    <text x="450" y="244">・S3（録画・MP4 ごと）・DynamoDB</text>
+    <text x="450" y="270">・Lambda・API・EventBridge・SNS</text>
+    <text x="450" y="296" font-size="13" fill="#4B5563">MediaConvert のテンプレートとロールも</text>
+  </g>
+
+  <!-- step 3 -->
+  <rect x="820" y="120" width="340" height="200" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="852" cy="150" r="14" fill="#111827"/><text x="852" y="155" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="876" y="156" font-size="17" font-weight="bold" fill="#1F2937">東京リージョンで確認</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="840" y="192">・CloudFormation：</text>
+    <text x="856" y="216">LiveStreamingStack がない</text>
+    <text x="840" y="242">・IVS：チャンネル・部屋がない</text>
+    <text x="840" y="268">・残ったロググループを消す</text>
+    <text x="856" y="292" font-size="13" fill="#4B5563">サービスにリンクされたロールは残る</text>
+  </g>
+
+  <g stroke="#374151" stroke-width="3">
+    <line x1="380" y1="220" x2="426" y2="220" marker-end="url(#arr)"/>
+    <line x1="770" y1="220" x2="816" y2="220" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- cost nature -->
+  <rect x="40" y="350" width="1120" height="200" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="384" font-size="17" font-weight="bold" fill="#1F2937">この教材の費用の性質</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="60" y="400" width="520" height="130" rx="10" fill="#FEE2E2"/>
+    <text x="76" y="428" font-weight="bold" fill="#DC2626">配信している間だけかかる（時間・分・回数）</text>
+    <text x="76" y="454">・IVS：映像の入力の時間 + 視聴された時間</text>
+    <text x="76" y="478">・IVS Chat：送った・届いたメッセージの数</text>
+    <text x="76" y="502">・MediaConvert：変換した MP4 の分数</text>
+    <text x="76" y="522" font-size="12" fill="#4B5563">→ 配信しっぱなしにしない（OBS を閉じ忘れない）</text>
+    <rect x="600" y="400" width="540" height="130" rx="10" fill="#FEF3C7"/>
+    <text x="616" y="428" font-weight="bold" fill="#B45309">置いておくだけでかかる（保存の費用）</text>
+    <text x="616" y="454">・S3 の録画・MP4、CloudWatch Logs のログ</text>
+    <text x="616" y="478">・DynamoDB のデータ（ごくわずか）</text>
+    <text x="616" y="502">・チャンネル・部屋は、使わなければ 0 円</text>
+    <text x="616" y="522" font-size="12" fill="#4B5563">→ キーが漏れると勝手に配信される。その日のうちに消す</text>
+  </g>
+</svg>

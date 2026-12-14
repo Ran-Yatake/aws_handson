@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="460" viewBox="0 0 1100 460" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">MFA（TOTP）を必須にすると</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">cdk.json の mfa を REQUIRED にして再デプロイ。次のログインで、マネージドログインが登録を案内する</text>
+
+  <!-- step 1 -->
+  <rect x="40" y="110" width="320" height="230" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="70" cy="140" r="14" fill="#111827"/><text x="70" y="145" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="94" y="146" font-size="16" font-weight="bold" fill="#1F2937">パスワードでログイン</text>
+  <rect x="70" y="170" width="260" height="34" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="82" y="192" font-size="13" fill="#9CA3AF">&lt;自分のメールアドレス&gt;</text>
+  <rect x="70" y="214" width="260" height="34" rx="6" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="82" y="236" font-size="13" fill="#9CA3AF">&lt;自分で決めたパスワード&gt;</text>
+  <text x="70" y="286" font-size="13" fill="#1F2937">知っているもの（パスワード）</text>
+  <text x="70" y="310" font-size="12" fill="#4B5563">盗まれたら、これだけでは守れない</text>
+
+  <line x1="362" y1="225" x2="398" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- step 2 -->
+  <rect x="400" y="110" width="320" height="230" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="430" cy="140" r="14" fill="#111827"/><text x="430" y="145" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="454" y="146" font-size="16" font-weight="bold" fill="#1F2937">QR コードを読む（初回だけ）</text>
+  <!-- QR -->
+  <g transform="translate(430,170)">
+    <rect x="0" y="0" width="100" height="100" fill="#FFFFFF" stroke="#1F2937" stroke-width="2"/>
+    <rect x="8" y="8" width="26" height="26" fill="#1F2937"/><rect x="14" y="14" width="14" height="14" fill="#FFFFFF"/><rect x="18" y="18" width="6" height="6" fill="#1F2937"/>
+    <rect x="66" y="8" width="26" height="26" fill="#1F2937"/><rect x="72" y="14" width="14" height="14" fill="#FFFFFF"/><rect x="76" y="18" width="6" height="6" fill="#1F2937"/>
+    <rect x="8" y="66" width="26" height="26" fill="#1F2937"/><rect x="14" y="72" width="14" height="14" fill="#FFFFFF"/><rect x="18" y="76" width="6" height="6" fill="#1F2937"/>
+    <rect x="44" y="44" width="8" height="8" fill="#1F2937"/><rect x="58" y="50" width="8" height="8" fill="#1F2937"/><rect x="44" y="64" width="8" height="8" fill="#1F2937"/>
+    <rect x="70" y="70" width="8" height="8" fill="#1F2937"/><rect x="82" y="58" width="8" height="8" fill="#1F2937"/><rect x="56" y="80" width="8" height="8" fill="#1F2937"/>
+  </g>
+  <text x="550" y="200" font-size="13" fill="#1F2937">認証アプリに</text>
+  <text x="550" y="222" font-size="13" fill="#1F2937">秘密の鍵を登録</text>
+  <text x="550" y="244" font-size="12" fill="#4B5563">（Cognito と</text>
+  <text x="550" y="264" font-size="12" fill="#4B5563">スマホで共有）</text>
+  <text x="430" y="310" font-size="12" fill="#4B5563">表示された 6 桁のコードを入力して完了</text>
+
+  <line x1="722" y1="225" x2="758" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- step 3 -->
+  <rect x="760" y="110" width="300" height="230" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="790" cy="140" r="14" fill="#111827"/><text x="790" y="145" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="814" y="146" font-size="16" font-weight="bold" fill="#1F2937">次からは 6 桁も入力</text>
+  <!-- phone -->
+  <rect x="790" y="166" width="80" height="140" rx="12" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+  <text x="830" y="232" font-size="20" font-weight="bold" fill="#059669" text-anchor="middle" font-family="Consolas,'Courier New',monospace">482</text>
+  <text x="830" y="256" font-size="20" font-weight="bold" fill="#059669" text-anchor="middle" font-family="Consolas,'Courier New',monospace">913</text>
+  <circle cx="830" cy="286" r="8" fill="none" stroke="#059669" stroke-width="2.5"/>
+  <text x="890" y="200" font-size="13" fill="#1F2937">30 秒ごとに</text>
+  <text x="890" y="222" font-size="13" fill="#1F2937">変わるコード</text>
+  <text x="890" y="260" font-size="13" fill="#1F2937">持っているもの</text>
+  <text x="890" y="282" font-size="13" fill="#1F2937">（スマホ）</text>
+
+  <rect x="40" y="360" width="1020" height="80" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="390" font-size="14" fill="#1F2937">・OPTIONAL（任意）のときは、マネージドログインは登録を案内しない（アプリ側で登録画面を作る必要がある）</text>
+  <text x="60" y="416" font-size="14" fill="#1F2937">・SMS は費用がかかり、メールの MFA は SES の設定が必要なので、この教材は認証アプリ（TOTP）だけにしている</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="480" viewBox="0 0 1240 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">シミュレーターで注入できる 2 種類の異常</text>
+
+  <!-- drift panel -->
+  <rect x="40" y="90" width="570" height="360" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="64" y="126" font-size="19" font-weight="bold" fill="#1F2937">drift：じわじわ上がる</text>
+  <text x="64" y="152" font-size="14" fill="#4B5563">たとえ：軸受け（ベアリング）の摩耗</text>
+  <text x="64" y="174" font-size="14" fill="#4B5563">約 4 分かけて振動・温度が少しずつ上昇</text>
+  <line x1="80" y1="390" x2="580" y2="390" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="80" y1="200" x2="80" y2="390" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="74" y="214" font-size="12" fill="#4B5563" text-anchor="end">振動</text>
+  <text x="575" y="410" font-size="12" fill="#4B5563" text-anchor="end">時間 →</text>
+  <rect x="300" y="200" width="280" height="188" fill="#FEF3C7" opacity="0.6"/>
+  <text x="310" y="218" font-size="13" fill="#B45309" font-weight="bold">drift 注入</text>
+  <polyline points="80,350 100,346 120,352 140,344 160,349 180,345 200,351 220,346 240,350 260,344 280,349 300,347 320,340 340,336 360,327 380,320 400,309 420,302 440,290 460,282 480,270 500,262 520,250 540,246 560,242 580,240" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+  <text x="96" y="436" font-size="14" fill="#1F2937">見どころ：<tspan font-weight="bold">1 件ずつ見ると「少し高いだけ」</tspan>。だんだんスコアが上がる</text>
+
+  <!-- spike panel -->
+  <rect x="630" y="90" width="570" height="360" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="654" y="126" font-size="19" font-weight="bold" fill="#1F2937">spike：一瞬だけ跳ね上がる</text>
+  <text x="654" y="152" font-size="14" fill="#4B5563">たとえ：異物の噛み込み・衝撃</text>
+  <text x="654" y="174" font-size="14" fill="#4B5563">2 回分（約 10 秒）だけ電流と振動が急上昇</text>
+  <line x1="670" y1="390" x2="1170" y2="390" stroke="#9CA3AF" stroke-width="2"/>
+  <line x1="670" y1="200" x2="670" y2="390" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="664" y="214" font-size="12" fill="#4B5563" text-anchor="end">電流</text>
+  <text x="1165" y="410" font-size="12" fill="#4B5563" text-anchor="end">時間 →</text>
+  <rect x="900" y="200" width="44" height="188" fill="#FEE2E2" opacity="0.8"/>
+  <text x="954" y="218" font-size="13" fill="#DC2626" font-weight="bold">spike 注入</text>
+  <polyline points="670,350 690,346 710,352 730,344 750,349 770,345 790,351 810,346 830,350 850,344 870,349 890,347 910,232 930,240 950,348 970,344 990,350 1010,346 1030,351 1050,345 1070,349 1090,346 1110,350 1130,345 1150,349 1170,346" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+  <text x="686" y="436" font-size="14" fill="#1F2937">見どころ：<tspan font-weight="bold">すぐ元に戻る</tspan>ので、見逃しやすい</text>
+</svg>

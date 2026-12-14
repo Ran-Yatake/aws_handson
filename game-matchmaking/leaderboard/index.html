@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>スターピック ランキング</title>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --accent: #7c3aed; --accent-soft: #ede9fe; --gold: #f59e0b; --silver: #9ca3af; --bronze: #b45309;
+      --warn: #b45309; --warn-soft: #fef3c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151;
+        --accent-soft: #4c1d95; --warn-soft: #78350f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 20px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 1.4rem; margin: 0 0 4px; }
+    .lead { color: var(--sub); margin: 0 0 12px; font-size: .9rem; }
+    .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); padding: 8px 12px; border-radius: 6px; font-size: .85rem; margin-bottom: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input, button, select {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); min-width: 0;
+    }
+    input[name=apiUrl] { flex: 1 1 380px; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+    .tabs button { background: var(--accent-soft); color: var(--text); }
+    .tabs button.on { background: var(--accent); color: #fff; }
+    #status { color: var(--sub); font-size: .85rem; min-height: 1.2em; margin: 6px 0 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: 8px 6px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { font-size: .8rem; color: var(--sub); font-weight: normal; }
+    td.rank { width: 64px; font-weight: bold; }
+    td.score { text-align: right; font-variant-numeric: tabular-nums; font-weight: bold; }
+    th.score { text-align: right; }
+    .medal { display: inline-block; width: 26px; height: 26px; border-radius: 50%; color: #fff; text-align: center; line-height: 26px; font-size: .85rem; }
+    .m1 { background: var(--gold); } .m2 { background: var(--silver); } .m3 { background: var(--bronze); }
+    .bar { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; margin-top: 4px; }
+    .bar span { display: block; height: 100%; background: var(--accent); }
+    .meta { color: var(--sub); font-size: .8rem; margin-top: 8px; }
+    code { font-family: Consolas, 'Courier New', monospace; font-size: .85em; }
+    .empty { color: var(--sub); text-align: center; padding: 24px 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>★ スターピック ランキング</h1>
+  <p class="lead">ElastiCache for Valkey の Sorted Set から、上位のプレイヤーを表示します（5 秒ごとに自動更新）。</p>
+  <div class="notice">⚠ 学習用のため、ランキングの API（GET /leaderboard）はサインインなしで読めます。</div>
+
+  <section class="card">
+    <form id="settings" class="row">
+      <input name="apiUrl" placeholder="cdk deploy の出力 ApiUrl を貼り付け（https://…amazonaws.com）" required aria-label="API の URL">
+      <button type="submit">表示</button>
+    </form>
+    <p id="status"></p>
+  </section>
+
+  <section class="card">
+    <div class="row tabs" id="tabs">
+      <button type="button" data-board="rating" class="on">通算レーティング</button>
+      <button type="button" data-board="daily">今日（日次）</button>
+      <button type="button" data-board="weekly">今週（週次）</button>
+    </div>
+    <table>
+      <thead><tr><th>順位</th><th>プレイヤー</th><th class="score" id="scoreHead">レーティング</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="3" class="empty">API の URL を入れて「表示」を押してください</td></tr></tbody>
+    </table>
+    <p class="meta" id="meta"></p>
+  </section>
+</main>
+
+<script>
+  const form = document.getElementById('settings');
+  const rowsEl = document.getElementById('rows');
+  const metaEl = document.getElementById('meta');
+  const statusEl = document.getElementById('status');
+  const scoreHead = document.getElementById('scoreHead');
+  const LABELS = { rating: 'レーティング', daily: '今日のポイント', weekly: '今週のポイント' };
+  let board = 'rating';
+  let timer = null;
+
+  // 前回の URL を覚えておく（このブラウザの中だけ）
+  form.apiUrl.value = localStorage.getItem('starpickApiUrl') || '';
+
+  // 文字列をそのまま表示する（innerHTML を使わない = プレイヤー名に HTML を入れられても動かない）
+  function cell(text, className) {
+    const td = document.createElement('td');
+    if (className) td.className = className;
+    td.textContent = text;
+    return td;
+  }
+
+  function render(data) {
+    rowsEl.replaceChildren();
+    if (!data.entries.length) {
+      const tr = document.createElement('tr');
+      const td = cell('まだだれもいません。対戦してみましょう', 'empty');
+      td.colSpan = 3;
+      tr.appendChild(td);
+      rowsEl.appendChild(tr);
+    }
+    const max = Math.max(1, ...data.entries.map((e) => e.score));
+    for (const e of data.entries) {
+      const tr = document.createElement('tr');
+      const rank = cell('', 'rank');
+      if (e.rank <= 3) {
+        const medal = document.createElement('span');
+        medal.className = `medal m${e.rank}`;
+        medal.textContent = e.rank;
+        rank.appendChild(medal);
+      } else {
+        rank.textContent = `${e.rank} 位`;
+      }
+      const name = cell(e.playerId);
+      const bar = document.createElement('div');
+      bar.className = 'bar';
+      const fill = document.createElement('span');
+      fill.style.width = `${Math.round((e.score / max) * 100)}%`;
+      bar.appendChild(fill);
+      name.appendChild(bar);
+      tr.append(rank, name, cell(e.score.toLocaleString(), 'score'));
+      rowsEl.appendChild(tr);
+    }
+    const ttl = data.ttlSeconds === -1 ? '期限なし' : data.ttlSeconds === -2 ? 'キーなし' : `あと ${Math.round(data.ttlSeconds / 3600)} 時間で消える`;
+    metaEl.textContent = `キー: ${data.key} ／ 登録人数: ${data.totalPlayers} 人 ／ TTL: ${ttl}`;
+  }
+
+  async function load() {
+    const base = form.apiUrl.value.trim().replace(/\/+$/, '');
+    if (!base) return;
+    scoreHead.textContent = LABELS[board];
+    try {
+      const res = await fetch(`${base}/leaderboard?board=${board}&limit=20`);
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.message || `HTTP ${res.status}`);
+      render(data);
+      statusEl.textContent = `更新: ${new Date().toLocaleTimeString()}`;
+    } catch (err) {
+      statusEl.textContent = `読み込めませんでした: ${err.message}`;
+    }
+  }
+
+  form.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    localStorage.setItem('starpickApiUrl', form.apiUrl.value.trim());
+    load();
+    clearInterval(timer);
+    timer = setInterval(load, 5000);
+  });
+
+  document.getElementById('tabs').addEventListener('click', (ev) => {
+    const btn = ev.target.closest('button[data-board]');
+    if (!btn) return;
+    board = btn.dataset.board;
+    for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('on', b === btn);
+    load();
+  });
+</script>
+</body>
+</html>

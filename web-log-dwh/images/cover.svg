@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1100" cy="60" r="90" fill="#DBEAFE" opacity="0.7"/>
+  <circle cx="930" cy="30" r="45" fill="#E0E7FF"/>
+  <circle cx="250" cy="330" r="150" fill="#FEF3C7" opacity="0.5"/>
+  <circle cx="610" cy="360" r="120" fill="#D1FAE5" opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="60" y="88" font-size="40" font-weight="bold" fill="#1F2937">Web アクセスログの分析基盤を作ろう</text>
+  <text x="62" y="126" font-size="18" fill="#4B5563">Data Firehose × S3 (Parquet) × Glue × Athena × Redshift Serverless</text>
+
+  <!-- ===== Browser (EC site) ===== -->
+  <rect x="60" y="170" width="300" height="200" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <path d="M60 182 A12 12 0 0 1 72 170 H348 A12 12 0 0 1 360 182 V200 H60 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="80" cy="185" r="5" fill="#DC2626"/><circle cx="96" cy="185" r="5" fill="#F59E0B"/><circle cx="112" cy="185" r="5" fill="#16A34A"/>
+  <rect x="130" y="177" width="210" height="16" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="140" y="190" font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace">https://shop.example/</text>
+  <text x="80" y="230" font-size="18" font-weight="bold" fill="#4F46E5">★ ほしぞら雑貨店</text>
+  <g>
+    <rect x="80" y="248" width="76" height="62" rx="6" fill="#E0E7FF"/>
+    <path d="M100 290 h36 v-8 a10 10 0 0 0 -10 -10 h-16 a10 10 0 0 0 -10 10 z" fill="#4F46E5"/>
+    <rect x="136" y="277" width="7" height="10" rx="3" fill="none" stroke="#4F46E5" stroke-width="2.5"/>
+    <rect x="172" y="248" width="76" height="62" rx="6" fill="#FEF3C7"/>
+    <path d="M200 262 h20 l6 18 h-32 z" fill="#F59E0B"/>
+    <rect x="207" y="280" width="6" height="18" fill="#F59E0B"/>
+    <rect x="264" y="248" width="76" height="62" rx="6" fill="#D1FAE5"/>
+    <rect x="288" y="260" width="28" height="36" rx="3" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+    <path d="M294 270 H310 M294 278 H310 M294 286 H305" stroke="#059669" stroke-width="2"/>
+  </g>
+  <rect x="80" y="324" width="120" height="30" rx="15" fill="#4F46E5"/>
+  <text x="140" y="344" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">カートに入れる</text>
+  <!-- cursor -->
+  <path d="M190 338 L190 362 L196 356 L201 367 L205 365 L200 354 L208 354 Z" fill="#1F2937" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- log lines flowing -->
+  <g font-size="12" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <rect x="395" y="178" width="200" height="26" rx="6" fill="#F3E8FF" stroke="#6D28D9" stroke-width="1.5"/>
+    <text x="405" y="196">GET /products/P0038 200</text>
+    <rect x="410" y="214" width="200" height="26" rx="6" fill="#F3E8FF" stroke="#6D28D9" stroke-width="1.5"/>
+    <text x="420" y="232">POST /api/cart/items</text>
+    <rect x="395" y="250" width="200" height="26" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+    <text x="405" y="268">GET /checkout 503</text>
+  </g>
+  <g stroke="#6D28D9" stroke-width="2.5" stroke-linecap="round" opacity="0.7">
+    <line x1="368" y1="191" x2="388" y2="191"/>
+    <line x1="372" y1="227" x2="402" y2="227"/>
+    <line x1="368" y1="263" x2="388" y2="263"/>
+  </g>
+  <text x="625" y="232" font-size="14" fill="#4B5563">← アクセスログが</text>
+  <text x="645" y="252" font-size="14" fill="#4B5563">次々と届く</text>
+
+  <!-- ===== Data lake (S3) ===== -->
+  <g transform="translate(450,320)">
+    <path d="M0 18 Q55 -6 110 18 V92 Q55 116 0 92 Z" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <ellipse cx="55" cy="18" rx="55" ry="14" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+    <path d="M12 50 q10 -8 20 0 t20 0 t20 0 t20 0 t12 0" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M12 70 q10 -8 20 0 t20 0 t20 0 t20 0 t12 0" fill="none" stroke="#059669" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <text x="505" y="458" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">データレイク (S3)</text>
+
+  <!-- ===== DWH ===== -->
+  <g transform="translate(640,320)">
+    <path d="M0 40 L55 10 L110 40 V110 H0 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="16" y="54" width="22" height="18" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="44" y="54" width="22" height="18" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="72" y="54" width="22" height="18" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="40" y="80" width="30" height="30" rx="2" fill="#2563EB"/>
+  </g>
+  <text x="695" y="458" font-size="15" font-weight="bold" fill="#2563EB" text-anchor="middle">DWH (Redshift)</text>
+
+  <!-- VS badge -->
+  <circle cx="600" cy="385" r="20" fill="#1F2937"/>
+  <text x="600" y="391" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">VS</text>
+
+  <!-- arrows from logs -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="560" y1="285" x2="530" y2="318" marker-end="url(#arr)"/>
+    <line x1="640" y1="285" x2="680" y2="326" marker-end="url(#arr)"/>
+    <line x1="770" y1="300" x2="830" y2="300" marker-end="url(#arr)"/>
+  </g>
+  <text x="800" y="288" font-size="15" font-weight="bold" fill="#0891B2" text-anchor="middle">SQL</text>
+
+  <!-- ===== Outputs ===== -->
+  <!-- PV chart -->
+  <rect x="850" y="165" width="300" height="140" rx="12" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="868" y="190" font-size="14" font-weight="bold" fill="#1F2937">時間帯別 PV</text>
+  <line x1="870" y1="288" x2="1132" y2="288" stroke="#9CA3AF" stroke-width="2"/>
+  <polyline points="874,270 894,276 914,280 934,278 954,262 974,250 994,236 1014,246 1034,240 1054,228 1074,210 1094,204 1114,214 1130,236" fill="none" stroke="#0891B2" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="1094" cy="204" r="5" fill="#0891B2"/>
+  <text x="1094" y="196" font-size="12" fill="#0891B2" text-anchor="middle">21 時</text>
+
+  <!-- funnel -->
+  <rect x="850" y="320" width="300" height="140" rx="12" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="868" y="345" font-size="14" font-weight="bold" fill="#1F2937">購入までのファネル</text>
+  <g fill="#DB2777">
+    <rect x="880" y="356" width="240" height="18" rx="4" opacity="0.35"/>
+    <rect x="910" y="380" width="180" height="18" rx="4" opacity="0.55"/>
+    <rect x="950" y="404" width="100" height="18" rx="4" opacity="0.75"/>
+    <rect x="980" y="428" width="40" height="18" rx="4"/>
+  </g>
+  <text x="1030" y="442" font-size="12" font-weight="bold" fill="#DB2777">購入 約 5%</text>
+</svg>

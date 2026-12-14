@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ほしぞら雑貨店</title>
+<style>
+  body { font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif; margin: 0; background: #F8FAFC; color: #1F2937; }
+  header { background: #1E3A8A; color: #fff; padding: 16px 24px; }
+  header h1 { margin: 0; font-size: 22px; }
+  #band { background: #E0E7FF; padding: 8px 24px; font-size: 13px; }
+  #band.degraded { background: #FEF3C7; }
+  #band.error { background: #FEE2E2; }
+  main { max-width: 960px; margin: 0 auto; padding: 16px 24px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
+  .card { background: #fff; border: 1px solid #CBD5E1; border-radius: 10px; padding: 12px; }
+  .card h3 { margin: 0 0 6px; font-size: 16px; }
+  .price { color: #2563EB; font-weight: bold; }
+  .stock { font-size: 13px; color: #475569; margin: 4px 0 8px; }
+  button { background: #2563EB; color: #fff; border: 0; border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  select { padding: 4px; }
+  #msg { margin: 12px 0; min-height: 1.5em; font-weight: bold; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  td, th { border: 1px solid #CBD5E1; padding: 4px 8px; font-size: 13px; text-align: left; }
+  .note { font-size: 12px; color: #64748B; }
+</style>
+</head>
+<body>
+<header><h1>ほしぞら雑貨店</h1><div class="note" style="color:#C7D2FE">架空のネットショップ（障害訓練用）</div></header>
+<div id="band">読み込み中…</div>
+<main>
+  <div class="grid" id="products"></div>
+  <div id="msg"></div>
+  <h2 style="font-size:18px">最近の注文（注文サービスの 1 つのタスクが覚えている分）</h2>
+  <table><thead><tr><th>注文 ID</th><th>商品</th><th>数量</th><th>合計</th></tr></thead><tbody id="recent"></tbody></table>
+  <p class="note">5 秒ごとに商品と在庫を読み直します。上の帯に、応答にかかった時間と、答えたタスクが出ます。</p>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+let names = {};
+
+async function timed(url, options) {
+  const t0 = performance.now();
+  const res = await fetch(url, options);
+  const ms = Math.round(performance.now() - t0);
+  let body = {};
+  try { body = await res.json(); } catch (e) { body = {}; }
+  return { res, body, ms };
+}
+
+async function loadProducts() {
+  const band = $("band");
+  try {
+    const [{ res, body, ms }, info] = await Promise.all([timed("/api/products"), timed("/api/info")]);
+    const who = `storefront タスク ${info.body.taskId || "?"}（${info.body.az || "?"}）・改善モード: ${info.body.resilience || "?"}`;
+    if (!res.ok) {
+      band.className = "error";
+      band.textContent = `商品の読み込みに失敗しました（HTTP ${res.status}・${ms} ms）: ${body.detail || ""} ／ ${who}`;
+      return;
+    }
+    band.className = body.degraded ? "degraded" : "";
+    band.textContent = `${body.degraded ? "⚠ " + body.message + " ／ " : ""}商品の読み込み: ${ms} ms ／ ${who}`;
+    const box = $("products");
+    box.innerHTML = "";
+    for (const p of body.items) {
+      names[p.sku] = p.name;
+      const card = document.createElement("div");
+      card.className = "card";
+      const stock = p.stock === null ? "在庫: 確認中" : `在庫: ${p.stock.toLocaleString()} 個`;
+      card.innerHTML = `<h3></h3><div class="price">${p.price.toLocaleString()} 円</div><div class="stock">${stock}</div>
+        <select>${[1, 2, 3, 4].map((n) => `<option>${n}</option>`).join("")}</select> <button>注文する</button>`;
+      card.querySelector("h3").textContent = p.name;
+      card.querySelector("button").onclick = () => order(p.sku, Number(card.querySelector("select").value));
+      box.appendChild(card);
+    }
+  } catch (e) {
+    band.className = "error";
+    band.textContent = "お店につながりません: " + e;
+  }
+}
+
+async function order(sku, quantity) {
+  $("msg").textContent = "注文しています…";
+  const { res, body, ms } = await timed("/api/orders", {
+    method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ sku, quantity }),
+  });
+  $("msg").textContent = res.ok
+    ? `注文しました（注文 ID ${body.orderId}・合計 ${body.total.toLocaleString()} 円・${ms} ms）`
+    : `注文に失敗しました（HTTP ${res.status}・${ms} ms）: ${body.detail || ""}${body.traceId ? "（トレース ID " + body.traceId + "）" : ""}`;
+  loadRecent();
+}
+
+async function loadRecent() {
+  try {
+    const { res, body } = await timed("/api/orders/recent");
+    if (!res.ok) return;
+    $("recent").innerHTML = "";
+    for (const o of body.items || []) {
+      const tr = document.createElement("tr");
+      for (const v of [o.orderId, names[o.sku] || o.sku, o.quantity, `${o.total.toLocaleString()} 円`]) {
+        const td = document.createElement("td");
+        td.textContent = v;
+        tr.appendChild(td);
+      }
+      $("recent").appendChild(tr);
+    }
+  } catch (e) { /* 表示しない */ }
+}
+
+loadProducts();
+loadRecent();
+setInterval(loadProducts, 5000);
+</script>
+</body>
+</html>

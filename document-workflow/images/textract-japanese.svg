@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">Textract の機能と日本語・東京リージョン</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">日本語で使えるのは「文字・表・レイアウト・署名」。項目の意味づけ（フォーム・クエリ・経費分析）は使えない</text>
+  <rect x="40" y="110" width="1120" height="40" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="54" y="136" font-size="14" fill="#1F2937" font-weight="bold">機能（API / FeatureTypes）</text>
+  <text x="374" y="136" font-size="14" fill="#1F2937" font-weight="bold">何が分かる</text>
+  <text x="694" y="136" font-size="14" fill="#1F2937" font-weight="bold">日本語</text>
+  <text x="834" y="136" font-size="14" fill="#1F2937" font-weight="bold">東京</text>
+  <text x="974" y="136" font-size="14" fill="#1F2937" font-weight="bold">この教材</text>
+  <line x1="40" y1="194" x2="1160" y2="194" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="183" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DetectDocumentText</text>
+  <text x="374" y="183" font-size="13" fill="#1F2937">文字の行・単語と信頼度</text>
+  <rect x="700" y="166" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="720.0" y="182.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <rect x="840" y="166" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="860.0" y="182.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <text x="974" y="183" font-size="13" fill="#4B5563">02 章の動作確認</text>
+  <line x1="40" y1="232" x2="1160" y2="232" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="221" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeDocument: TABLES</text>
+  <text x="374" y="221" font-size="13" fill="#1F2937">表のセル（行・列）</text>
+  <rect x="700" y="204" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="720.0" y="220.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <rect x="840" y="204" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="860.0" y="220.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <text x="974" y="221" font-size="13" fill="#0F766E" font-weight="bold">使う（明細）</text>
+  <line x1="40" y1="270" x2="1160" y2="270" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="259" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeDocument: LAYOUT</text>
+  <text x="374" y="259" font-size="13" fill="#1F2937">見出し・段落などの配置</text>
+  <rect x="700" y="242" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="720.0" y="258.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <rect x="840" y="242" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="860.0" y="258.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <text x="974" y="259" font-size="13" fill="#0F766E" font-weight="bold">使う</text>
+  <line x1="40" y1="308" x2="1160" y2="308" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="297" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeDocument: SIGNATURES</text>
+  <text x="374" y="297" font-size="13" fill="#1F2937">署名の位置</text>
+  <rect x="700" y="280" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="720.0" y="296.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <rect x="840" y="280" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="860.0" y="296.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <text x="974" y="297" font-size="13" fill="#4B5563">使わない</text>
+  <line x1="40" y1="346" x2="1160" y2="346" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="335" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeDocument: FORMS</text>
+  <text x="374" y="335" font-size="13" fill="#1F2937">キーと値（例: 合計 → 1,980）</text>
+  <rect x="700" y="318" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="720.0" y="334.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <rect x="840" y="318" width="40" height="22" rx="11.0" fill="#059669"/>
+  <text x="860.0" y="334.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">○</text>
+  <text x="974" y="335" font-size="13" fill="#4B5563">使えない</text>
+  <line x1="40" y1="384" x2="1160" y2="384" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="373" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeDocument: QUERIES</text>
+  <text x="374" y="373" font-size="13" fill="#1F2937">質問で項目を取り出す</text>
+  <rect x="700" y="356" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="720.0" y="372.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <rect x="840" y="356" width="40" height="22" rx="11.0" fill="#D97706"/>
+  <text x="860.0" y="372.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">△</text>
+  <text x="974" y="373" font-size="13" fill="#4B5563">使えない</text>
+  <line x1="40" y1="422" x2="1160" y2="422" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="411" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeExpense</text>
+  <text x="374" y="411" font-size="13" fill="#1F2937">領収書・請求書の項目</text>
+  <rect x="700" y="394" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="720.0" y="410.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <rect x="840" y="394" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="860.0" y="410.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <text x="974" y="411" font-size="13" fill="#4B5563">使えない</text>
+  <line x1="40" y1="460" x2="1160" y2="460" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="449" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">AnalyzeID</text>
+  <text x="374" y="449" font-size="13" fill="#1F2937">身分証の項目</text>
+  <rect x="700" y="432" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="720.0" y="448.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <rect x="840" y="432" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="860.0" y="448.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <text x="974" y="449" font-size="13" fill="#4B5563">使わない</text>
+  <line x1="40" y1="498" x2="1160" y2="498" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="54" y="487" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">手書きの文字</text>
+  <text x="374" y="487" font-size="13" fill="#1F2937">（どの API でも）</text>
+  <rect x="700" y="470" width="40" height="22" rx="11.0" fill="#DC2626"/>
+  <text x="720.0" y="486.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">×</text>
+  <rect x="840" y="470" width="40" height="22" rx="11.0" fill="#6B7280"/>
+  <text x="860.0" y="486.5" font-size="13" fill="#FFFFFF" font-weight="bold" text-anchor="middle">―</text>
+  <text x="974" y="487" font-size="13" fill="#4B5563">Claude で補う</text>
+  <text x="40" y="530" font-size="13" fill="#4B5563">・日本語（言語カテゴリ 3）で使えるのは、文字の検出と、表・レイアウト・署名。フォームは英・仏・独・伊・葡・西、クエリ・経費分析・ID は英語だけ</text>
+  <text x="40" y="554" font-size="13" fill="#4B5563">・東京リージョンでは DetectDocumentText・AnalyzeDocument（と非同期版）が使える。AnalyzeExpense・AnalyzeID・クエリのカスタムアダプターはない</text>
+  <text x="40" y="578" font-size="13" fill="#4B5563">・東京の同期 API の上限は既定で 1 秒に 1 回（TPS）と小さい → ワークフローで Retry（指数バックオフ）する</text>
+</svg>

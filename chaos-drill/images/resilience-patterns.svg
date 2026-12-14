@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">壊れにくくする 4 つの工夫（アプリのコード）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">app/app/resilience.py ／ 改善モード after で有効になる</text>
+  <rect x="40" y="120" width="540" height="220" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="56" y="148" font-size="19" font-weight="bold" fill="#2563EB">① タイムアウト</text>
+  <text x="60" y="185" font-size="15" fill="#1F2937">相手が返事をしなくても、1 秒であきらめる</text>
+  <text x="60" y="215" font-size="15" fill="#B91C1C">before: 30 秒待つ → スレッドが埋まり、自分も止まる</text>
+  <text x="60" y="245" font-size="15" fill="#059669">after: 1 秒で失敗として扱い、次の手を打つ</text>
+  <text x="60" y="285" font-size="14" fill="#4B5563">※ 待つ時間は「お客さんが待てる時間」から逆算する</text>
+  <rect x="620" y="120" width="540" height="220" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="636" y="148" font-size="19" font-weight="bold" fill="#C2410C">② リトライ（指数バックオフ + ジッター）</text>
+  <rect x="640" y="180" width="90" height="40" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="685.0" y="204.9" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">1 回目</text>
+  <text x="787" y="205" font-size="13" text-anchor="middle" fill="#4B5563">待つ 0.1 秒 ±</text>
+  <rect x="844" y="180" width="90" height="40" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="889.0" y="204.9" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">2 回目</text>
+  <text x="991" y="205" font-size="13" text-anchor="middle" fill="#4B5563">待つ 0.2 秒 ±</text>
+  <rect x="1048" y="180" width="90" height="40" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="1093.0" y="204.9" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">3 回目</text>
+  <text x="640" y="260" font-size="15" fill="#1F2937">一時的な失敗なら、もう一度で成功することが多い</text>
+  <text x="640" y="290" font-size="14" fill="#B91C1C">注意: リトライは相手の負担を増やす。冪等（同じ注文 ID）にする</text>
+  <rect x="40" y="370" width="540" height="240" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="56" y="398" font-size="19" font-weight="bold" fill="#B91C1C">③ サーキットブレーカー</text>
+  <rect x="60" y="430" width="130" height="60" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="125.0" y="456.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">CLOSED</text>
+  <text x="125.0" y="478.2" font-size="12" text-anchor="middle" fill="#374151">ふつうに呼ぶ</text>
+  <rect x="250" y="430" width="130" height="60" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="315.0" y="456.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">OPEN</text>
+  <text x="315.0" y="478.2" font-size="12" text-anchor="middle" fill="#374151">呼ばずに失敗</text>
+  <rect x="430" y="430" width="130" height="60" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="495.0" y="455.9" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">HALF_OPEN</text>
+  <text x="495.0" y="477.5" font-size="12" text-anchor="middle" fill="#374151">1 回だけ試す</text>
+  <line x1="190" y1="450" x2="248" y2="450" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="219.0" y="442.0" font-size="12" text-anchor="middle" fill="#374151">失敗 5 回</text>
+  <line x1="380" y1="450" x2="428" y2="450" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="404.0" y="442.0" font-size="12" text-anchor="middle" fill="#374151">15 秒</text>
+  <path d="M 495 492 C 495 540, 125 540, 125 494" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="310" y="556" font-size="13" text-anchor="middle" fill="#059669">成功したら CLOSED に戻る</text>
+  <text x="60" y="590" font-size="14" fill="#1F2937">弱っている相手を休ませ、自分もすぐに答えを返せる</text>
+  <rect x="620" y="370" width="540" height="240" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="636" y="398" font-size="19" font-weight="bold" fill="#059669">④ フォールバック（縮退運転）</text>
+  <text x="640" y="435" font-size="15" fill="#1F2937">在庫サービスが使えないときも、商品の一覧は出す</text>
+  <text x="640" y="465" font-size="15" fill="#1F2937">（在庫は「確認中」と表示）</text>
+  <text x="640" y="505" font-size="15" fill="#1F2937">全部止めるより、一部の機能だけあきらめるほうが</text>
+  <text x="640" y="535" font-size="15" fill="#1F2937">お客さんへの影響が小さい</text>
+  <text x="640" y="575" font-size="14" fill="#4B5563">注文のように「ごまかせない」ものは、すぐに失敗を返す</text>
+</svg>

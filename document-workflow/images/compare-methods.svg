@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">方式 A と方式 B を比べる（tools/compare.py）</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">同じ書類を 2 つの方式で読み、サンプルの「正解」（answers.json）と項目ごとに比べる</text>
+  <rect x="40" y="110" width="540" height="270" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="60" y="142" font-size="17" fill="#1F2937" font-weight="bold">A: Textract ＋ ルール（正規表現）</text>
+  <text x="60" y="172" font-size="13" fill="#1F2937">画像 → AnalyzeDocument → 行・表 → 「合計」「登録番号」などの</text>
+  <text x="60" y="192" font-size="13" fill="#1F2937">言葉と数字の形で項目を探す（doc_fields.parse_ocr）</text>
+  <text x="60" y="226" font-size="13" fill="#047857">＋ 行ごとの信頼度がある（裏付けに使える）</text>
+  <text x="60" y="251" font-size="13" fill="#047857">＋ 同じ入力なら同じ結果（決定的）</text>
+  <text x="60" y="276" font-size="13" fill="#047857">＋ ページ単位の料金で読みやすい</text>
+  <text x="60" y="301" font-size="13" fill="#B91C1C">－ 項目の意味は分からない（小計と合計など）</text>
+  <text x="60" y="326" font-size="13" fill="#B91C1C">－ 書き方が変わるとルールを直す必要がある</text>
+  <text x="60" y="351" font-size="13" fill="#B91C1C">－ 日本語の手書きは苦手</text>
+  <rect x="620" y="110" width="540" height="270" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="640" y="142" font-size="17" fill="#1F2937" font-weight="bold">B: Bedrock の Claude（ツールで JSON）</text>
+  <text x="640" y="172" font-size="13" fill="#1F2937">画像・PDF をそのまま渡し、決めた形（record_expense_document）</text>
+  <text x="640" y="192" font-size="13" fill="#1F2937">で項目と明細を答えてもらう（extract の Lambda）</text>
+  <text x="640" y="226" font-size="13" fill="#047857">＋ 項目の意味が分かる（店名・合計・明細）</text>
+  <text x="640" y="251" font-size="13" fill="#047857">＋ 書き方が違う書類にも強い</text>
+  <text x="640" y="276" font-size="13" fill="#047857">＋ 手書きもある程度読める</text>
+  <text x="640" y="301" font-size="13" fill="#B91C1C">－ 信頼度がない・ない値を作ることがある</text>
+  <text x="640" y="326" font-size="13" fill="#B91C1C">－ 結果が毎回少し変わることがある</text>
+  <text x="640" y="351" font-size="13" fill="#B91C1C">－ トークン単位の料金・時間がかかる</text>
+  <rect x="40" y="400" width="1120" height="110" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="60" y="430" font-size="15" fill="#1F2937" font-weight="bold">この教材の組み合わせ（validate の Lambda）</text>
+  <text x="60" y="458" font-size="13" fill="#1F2937">値は B を使い、信頼度は A の行で裏付ける。B が失敗したら A の値で続け、LLM_UNAVAILABLE で人の確認に回す</text>
+  <text x="60" y="484" font-size="13" fill="#1F2937">A も B も失敗したら、Validate がエラー（ExtractionFailed）にして、申請は FAILED になる（MarkFailed）</text>
+  <rect x="40" y="530" width="1120" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="558" font-size="13" fill="#1F2937">compare.py の出力：ファイル × 項目の ○ / ×、方式ごとの正解の数、平均の時間（ms）、使ったページ数とトークン数</text>
+  <text x="60" y="582" font-size="13" fill="#4B5563">料金の単価は書いていない（変わるため）。公式の料金ページの値を --textract-per-page などで渡すと見積もる</text>
+</svg>

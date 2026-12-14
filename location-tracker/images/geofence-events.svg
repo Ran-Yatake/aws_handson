@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="640" viewBox="0 0 1300 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <clipPath id="mapClip">
+      <rect x="40" y="80" width="790" height="530" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ジオフェンスイベントが出るタイミング</text>
+
+  <!-- ===== Stylized map ===== -->
+  <rect x="40" y="80" width="790" height="530" rx="12" fill="#F1F5F9"/>
+  <g clip-path="url(#mapClip)">
+    <g stroke="#CBD5E1" stroke-width="12" stroke-linecap="round">
+      <line x1="40" y1="290" x2="830" y2="290"/>
+      <line x1="40" y1="560" x2="830" y2="560"/>
+      <line x1="380" y1="80" x2="380" y2="610"/>
+      <line x1="770" y1="80" x2="770" y2="610"/>
+      <line x1="40" y1="150" x2="830" y2="110"/>
+    </g>
+    <!-- park -->
+    <rect x="135" y="262" width="170" height="136" rx="18" fill="#DCFCE7" stroke="#BBF7D0" stroke-width="2"/>
+    <!-- station block -->
+    <rect x="672" y="186" width="56" height="28" rx="4" fill="#E2E8F0" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+  <rect x="40" y="80" width="790" height="530" rx="12" fill="none" stroke="#CBD5E1" stroke-width="2"/>
+
+  <!-- geofence circles (radius 150 m) -->
+  <g fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="8 5">
+    <circle cx="700" cy="200" r="75"/>
+    <circle cx="220" cy="330" r="75"/>
+    <circle cx="470" cy="520" r="75"/>
+  </g>
+  <g fill="#4F46E5">
+    <circle cx="700" cy="200" r="4"/><circle cx="220" cy="330" r="4"/><circle cx="470" cy="520" r="4"/>
+  </g>
+
+  <!-- fence names -->
+  <text x="615" y="140" font-size="15" font-weight="bold" fill="#4F46E5" text-anchor="end" font-family="Consolas,'Courier New',monospace">depot</text>
+  <text x="615" y="162" font-size="15" fill="#1F2937" text-anchor="end">配送センター（東京駅）</text>
+  <text x="220" y="432" font-size="15" font-weight="bold" fill="#4F46E5" text-anchor="middle" font-family="Consolas,'Courier New',monospace">customer-a</text>
+  <text x="220" y="453" font-size="15" fill="#1F2937" text-anchor="middle">お客様A（日比谷公園）</text>
+  <text x="560" y="560" font-size="15" font-weight="bold" fill="#4F46E5" font-family="Consolas,'Courier New',monospace">customer-b</text>
+  <text x="560" y="582" font-size="15" fill="#1F2937">お客様B（有楽町）</text>
+  <text x="56" y="104" font-size="13" fill="#4B5563">円 = 半径 150 m の柵</text>
+
+  <!-- route loop (dotted) -->
+  <path d="M700,200 L220,330 L470,520 Z" fill="none" stroke="#374151" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- direction arrows -->
+  <line x1="568" y1="235.7" x2="548" y2="241.1" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="337" y1="418.8" x2="353" y2="431" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="580" y1="367" x2="592" y2="350.3" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- scooter -->
+  <g transform="translate(436,229)">
+    <circle cx="8" cy="26" r="7" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+    <circle cx="40" cy="26" r="7" fill="#FFFFFF" stroke="#1F2937" stroke-width="2.5"/>
+    <path d="M8,26 L16,14 L34,14 L40,26" fill="none" stroke="#F59E0B" stroke-width="3"/>
+    <rect x="14" y="2" width="18" height="12" rx="2" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M34,14 L36,2 L42,2" fill="none" stroke="#1F2937" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="458" y="218" font-size="13" font-weight="bold" fill="#F59E0B" text-anchor="middle" font-family="Consolas,'Courier New',monospace">delivery-01</text>
+
+  <!-- event markers -->
+  <g font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <circle cx="627.6" cy="219.6" r="14" fill="#111827"/><text x="627.6" y="224.6">1</text>
+    <circle cx="292.4" cy="310.4" r="14" fill="#111827"/><text x="292.4" y="315.4">2</text>
+    <circle cx="279.7" cy="375.4" r="14" fill="#111827"/><text x="279.7" y="380.4">3</text>
+    <circle cx="410.3" cy="474.6" r="14" fill="#111827"/><text x="410.3" y="479.6">4</text>
+    <circle cx="513.8" cy="459.1" r="14" fill="#111827"/><text x="513.8" y="464.1">5</text>
+    <circle cx="656.2" cy="260.9" r="14" fill="#111827"/><text x="656.2" y="265.9">6</text>
+  </g>
+  <g font-size="14" font-weight="bold" font-family="Consolas,'Courier New',monospace" stroke="#F1F5F9" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
+    <text x="608" y="196" text-anchor="end" fill="#EA580C">EXIT depot</text>
+    <text x="150" y="238" fill="#059669">ENTER customer-a</text>
+    <text x="302" y="370" fill="#EA580C">EXIT customer-a</text>
+    <text x="392" y="500" text-anchor="end" fill="#059669">ENTER customer-b</text>
+    <text x="532" y="462" fill="#EA580C">EXIT customer-b</text>
+    <text x="640" y="302" fill="#059669">ENTER depot</text>
+  </g>
+
+  <!-- ===== Side panel ===== -->
+  <rect x="860" y="80" width="400" height="220" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="880" y="110" font-size="18" font-weight="bold" fill="#1F2937">イベントの順番</text>
+  <g font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <circle cx="890" cy="136" r="14" fill="#111827"/><text x="890" y="141">1</text>
+    <circle cx="890" cy="163" r="14" fill="#111827"/><text x="890" y="168">2</text>
+    <circle cx="890" cy="190" r="14" fill="#111827"/><text x="890" y="195">3</text>
+    <circle cx="890" cy="217" r="14" fill="#111827"/><text x="890" y="222">4</text>
+    <circle cx="890" cy="244" r="14" fill="#111827"/><text x="890" y="249">5</text>
+    <circle cx="890" cy="271" r="14" fill="#111827"/><text x="890" y="276">6</text>
+  </g>
+  <g font-size="14" font-weight="bold" font-family="Consolas,'Courier New',monospace">
+    <text x="912" y="141" fill="#EA580C">EXIT depot</text>
+    <text x="912" y="168" fill="#059669">ENTER customer-a</text>
+    <text x="912" y="195" fill="#EA580C">EXIT customer-a</text>
+    <text x="912" y="222" fill="#059669">ENTER customer-b</text>
+    <text x="912" y="249" fill="#EA580C">EXIT customer-b</text>
+    <text x="912" y="276" fill="#059669">ENTER depot</text>
+  </g>
+  <g font-size="14" fill="#4B5563">
+    <text x="1060" y="141">配送センターを出発</text>
+    <text x="1060" y="168">お客様A に到着</text>
+    <text x="1060" y="195">お客様A を出発</text>
+    <text x="1060" y="222">お客様B に到着</text>
+    <text x="1060" y="249">お客様B を出発</text>
+    <text x="1060" y="276">配送センターに到着</text>
+  </g>
+
+  <rect x="860" y="312" width="400" height="66" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="880" y="339" font-size="16" font-weight="bold" fill="#1F2937">柵の中にいる間はイベントは出ない。</text>
+  <text x="880" y="364" font-size="16" font-weight="bold" fill="#4F46E5">境界をまたいだ瞬間だけ</text>
+
+  <text x="860" y="400" font-size="15" font-weight="bold" fill="#1F2937">EventBridge に届くイベント（detail）</text>
+  <rect x="860" y="408" width="400" height="200" rx="8" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+  <g font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="874" y="428">{</text>
+    <text x="890" y="447">"EventType": "ENTER",</text>
+    <text x="890" y="466">"GeofenceId": "customer-a",</text>
+    <text x="890" y="485">"DeviceId": "delivery-01",</text>
+    <text x="890" y="504">"SampleTime": "2026-12-08T05:02:31.000Z",</text>
+    <text x="890" y="523">"Position": [139.756, 35.6735],</text>
+    <text x="890" y="542">"GeofenceProperties": {</text>
+    <text x="906" y="561">"name": "お客様A（日比谷公園）"</text>
+    <text x="890" y="580">}</text>
+    <text x="874" y="599">}</text>
+  </g>
+</svg>

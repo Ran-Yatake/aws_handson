@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>メニュー</h2>
+<div class="menu">
+  {% for item in menu %}
+  <form class="card" method="post" action="/orders">
+    <div class="item-name">{{ item.name }}</div>
+    <div class="price">{{ item.price_yen }} 円</div>
+    <input type="hidden" name="item_id" value="{{ item.item_id }}">
+    <label>数量
+      <select name="quantity">
+        {% for n in range(1, max_quantity + 1) %}<option value="{{ n }}">{{ n }}</option>{% endfor %}
+      </select>
+    </label>
+    <button type="submit">注文する</button>
+  </form>
+  {% endfor %}
+</div>
+<p class="hint">注文すると <strong>呼び出し番号</strong> が出ます。番号が <a href="/board">呼び出しボード</a> の「できあがり」に出たら、受け取りに来てください。</p>
+{% endblock %}

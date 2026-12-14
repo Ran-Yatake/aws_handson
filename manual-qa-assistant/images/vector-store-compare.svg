@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ベクトルの保存先（ベクトルストア）の比べ方</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">この教材では、放置したときの費用が小さい Amazon S3 Vectors を使います</text>
+
+  <!-- S3 Vectors -->
+  <rect x="40" y="115" width="360" height="410" rx="16" fill="#CCFBF1" stroke="#0D9488" stroke-width="3"/>
+  <rect x="250" y="128" width="136" height="30" rx="15" fill="#0D9488"/>
+  <text x="318" y="149" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">この教材で使う</text>
+  <text x="60" y="152" font-size="20" font-weight="bold" fill="#1F2937">Amazon S3 Vectors</text>
+  <text x="60" y="180" font-size="14" fill="#4B5563">S3 の「ベクトル専用バケット」</text>
+  <g font-size="15" fill="#1F2937">
+    <text x="60" y="222">💰 保存した量と検索の回数に応じた</text>
+    <text x="84" y="244">従量課金（待機中の費用が小さい）</text>
+    <text x="60" y="282">⚙ サーバーの管理は不要</text>
+    <text x="60" y="320">🔎 意味の近さで探す検索</text>
+    <text x="84" y="342">（セマンティック検索）のみ</text>
+    <text x="60" y="380">⏱ 検索の速さは 1 秒未満〜</text>
+    <text x="84" y="402">（大量・高頻度には不向き）</text>
+  </g>
+  <text x="60" y="450" font-size="14" font-weight="bold" fill="#0D9488">向いている：学習、社内向けの小〜中規模</text>
+  <text x="60" y="474" font-size="14" font-weight="bold" fill="#0D9488">の RAG、コスト重視</text>
+
+  <!-- OpenSearch Serverless -->
+  <rect x="420" y="115" width="360" height="410" rx="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="440" y="152" font-size="20" font-weight="bold" fill="#1F2937">OpenSearch Serverless</text>
+  <text x="440" y="180" font-size="14" fill="#4B5563">検索エンジンのサーバーレス版</text>
+  <g font-size="15" fill="#1F2937">
+    <text x="440" y="222">💰 使っていなくても、最小の</text>
+    <text x="464" y="244">処理能力（OCU）の分が時間課金</text>
+    <text x="440" y="282">⚙ サーバーの管理は不要</text>
+    <text x="440" y="320">🔎 キーワード + 意味の検索を</text>
+    <text x="464" y="342">組み合わせられる（ハイブリッド）</text>
+    <text x="440" y="380">⏱ 速い。大規模・高頻度に強い</text>
+  </g>
+  <rect x="440" y="420" width="320" height="64" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="600" y="446" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">⚠ 消し忘れると費用が</text>
+  <text x="600" y="468" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">かかり続ける（学習には不向き）</text>
+
+  <!-- Managed KB -->
+  <rect x="800" y="115" width="360" height="410" rx="16" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="820" y="152" font-size="20" font-weight="bold" fill="#1F2937">マネージド型ナレッジベース</text>
+  <text x="820" y="180" font-size="14" fill="#4B5563">Managed Knowledge Base（2026 年〜）</text>
+  <g font-size="15" fill="#1F2937">
+    <text x="820" y="222">🧩 ベクトルストア・チャンク分割・</text>
+    <text x="844" y="244">埋め込みを AWS がまとめて管理</text>
+    <text x="820" y="282">⚙ 自分で選ぶ設定が少ない</text>
+    <text x="820" y="320">🔎 ハイブリッド検索・再ランク・</text>
+    <text x="844" y="342">エージェント型の検索</text>
+    <text x="820" y="380">📚 中のしくみは見えにくい</text>
+  </g>
+  <text x="820" y="450" font-size="14" font-weight="bold" fill="#7C3AED">向いている：まず動かしたい本番の RAG</text>
+  <text x="820" y="474" font-size="14" font-weight="bold" fill="#7C3AED">（09 章の発展課題で紹介）</text>
+
+  <text x="600" y="550" font-size="13" fill="#6B7280" text-anchor="middle">料金の体系は変わることがあります。正確な料金は各サービスの公式ページで確認してください。</text>
+</svg>

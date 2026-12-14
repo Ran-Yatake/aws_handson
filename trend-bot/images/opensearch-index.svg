@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="620" viewBox="0 0 1300 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">OpenSearch の転置インデックス：単語 → ドキュメント</text>
+  <text x="40" y="92" font-size="15" font-weight="bold" fill="#4B5563">ドキュメント（投稿）</text>
+  <text x="470" y="92" font-size="15" font-weight="bold" fill="#4B5563">kuromoji で単語に分割（助詞は除外）</text>
+  <rect x="40" y="108" width="380" height="72" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="54" y="130" width="56" height="28" rx="6" fill="#1F2937" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="82" y="149" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc1</text>
+  <text x="122" y="150" font-size="16" font-weight="bold" fill="#1F2937">スターフォージのグラフィックが最高</text>
+  <line x1="420" y1="144" x2="466" y2="144" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="470" y="127" width="123" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="531.5" y="149" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">スターフォージ</text>
+  <rect x="599" y="127" width="108" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="653.0" y="149" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">グラフィック</text>
+  <rect x="713" y="127" width="48" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="737.0" y="149" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">最高</text>
+  <rect x="40" y="200" width="380" height="72" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="54" y="222" width="56" height="28" rx="6" fill="#1F2937" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="82" y="241" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc2</text>
+  <text x="122" y="242" font-size="16" font-weight="bold" fill="#1F2937">スターフォージのサーバーが重い</text>
+  <line x1="420" y1="236" x2="466" y2="236" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="470" y="219" width="123" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="531.5" y="241" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">スターフォージ</text>
+  <rect x="599" y="219" width="78" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="638.0" y="241" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">サーバー</text>
+  <rect x="683" y="219" width="48" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="707.0" y="241" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">重い</text>
+  <rect x="40" y="292" width="380" height="72" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="54" y="314" width="56" height="28" rx="6" fill="#1F2937" stroke="#1F2937" stroke-width="1.5"/>
+  <text x="82" y="333" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc3</text>
+  <text x="122" y="334" font-size="16" font-weight="bold" fill="#1F2937">新作ゲームのサーバーが落ちた</text>
+  <line x1="420" y1="328" x2="466" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="470" y="311" width="48" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="494.0" y="333" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">新作</text>
+  <rect x="524" y="311" width="63" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="555.5" y="333" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">ゲーム</text>
+  <rect x="593" y="311" width="78" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="632.0" y="333" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">サーバー</text>
+  <rect x="677" y="311" width="63" height="34" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="708.5" y="333" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">落ちる</text>
+  <line x1="790" y1="230" x2="836" y2="230" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="840" y="100" width="420" height="40" fill="#2563EB" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="854" y="126" font-size="16" font-weight="bold" fill="#FFFFFF">単語</text>
+  <text x="1034" y="126" font-size="16" font-weight="bold" fill="#FFFFFF">その単語を含むドキュメント</text>
+  <rect x="840" y="140" width="420" height="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="162" font-size="15" font-weight="bold" fill="#1F2937">スターフォージ</text>
+  <text x="1002" y="162" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="146" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="161" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc1</text>
+  <rect x="1094" y="146" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1120" y="161" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc2</text>
+  <rect x="840" y="172" width="420" height="32" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="194" font-size="15" font-weight="bold" fill="#1F2937">グラフィック</text>
+  <text x="1002" y="194" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="178" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="193" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc1</text>
+  <rect x="840" y="204" width="420" height="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="226" font-size="15" font-weight="bold" fill="#1F2937">最高</text>
+  <text x="1002" y="226" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="210" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="225" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc1</text>
+  <rect x="840" y="236" width="420" height="32" fill="#FEF9C3" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="258" font-size="15" font-weight="bold" fill="#1F2937">サーバー</text>
+  <text x="1002" y="258" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="242" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="257" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc2</text>
+  <rect x="1094" y="242" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1120" y="257" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc3</text>
+  <rect x="840" y="268" width="420" height="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="290" font-size="15" font-weight="bold" fill="#1F2937">重い</text>
+  <text x="1002" y="290" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="274" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="289" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc2</text>
+  <rect x="840" y="300" width="420" height="32" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="322" font-size="15" font-weight="bold" fill="#1F2937">新作</text>
+  <text x="1002" y="322" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="306" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="321" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc3</text>
+  <rect x="840" y="332" width="420" height="32" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="354" font-size="15" font-weight="bold" fill="#1F2937">ゲーム</text>
+  <text x="1002" y="354" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="338" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="353" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc3</text>
+  <rect x="840" y="364" width="420" height="32" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+  <text x="854" y="386" font-size="15" font-weight="bold" fill="#1F2937">落ちる</text>
+  <text x="1002" y="386" font-size="15" fill="#4B5563">→</text>
+  <rect x="1034" y="370" width="52" height="20" rx="5" fill="#1F2937" stroke="#1F2937" stroke-width="1"/>
+  <text x="1060" y="385" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">doc3</text>
+  <line x1="1020" y1="100" x2="1020" y2="396" stroke="#93C5FD" stroke-width="1"/>
+  <rect x="840" y="100" width="420" height="296" rx="0" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="40" y="400" width="750" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <path d="M62,422 L62,458 Q76,452 90,458 L90,422 Q76,416 62,422 Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <path d="M90,422 L90,458 Q104,452 118,458 L118,422 Q104,416 90,422 Z" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="136" y="434" font-size="19" font-weight="bold" fill="#1F2937">本の巻末の「索引」と同じ。</text>
+  <text x="136" y="464" font-size="19" font-weight="bold" fill="#1F2937">単語からドキュメントを一瞬で探せる</text>
+  <rect x="40" y="496" width="750" height="80" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <circle cx="74" cy="530" r="13" fill="none" stroke="#374151" stroke-width="3"/>
+  <line x1="84" y1="540" x2="96" y2="552" stroke="#374151" stroke-width="4" stroke-linecap="round"/>
+  <text x="116" y="528" font-size="16" font-weight="bold" fill="#1F2937">「サーバー」で検索すると…</text>
+  <text x="116" y="556" font-size="14" fill="#4B5563">全部の投稿を読まなくても、索引の 1 行を見るだけで doc2, doc3 が見つかる</text>
+  <rect x="840" y="418" width="420" height="158" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="860" y="448" font-size="16" font-weight="bold" fill="#1F2937">フィールドの型で扱いが変わる</text>
+  <rect x="858" y="462" width="92" height="28" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="904" y="482" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">text 型</text>
+  <text x="962" y="482" font-size="15" font-weight="bold" fill="#1F2937">分割して全文検索</text>
+  <text x="962" y="503" font-size="14" fill="#4B5563">例：text（投稿の本文）</text>
+  <rect x="858" y="518" width="92" height="28" rx="6" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="904" y="538" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">keyword 型</text>
+  <text x="962" y="538" font-size="15" font-weight="bold" fill="#1F2937">そのまま集計・完全一致</text>
+  <text x="962" y="559" font-size="14" fill="#4B5563">例：keyPhrases, sentiment</text>
+</svg>

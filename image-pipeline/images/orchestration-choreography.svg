@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">オーケストレーションとコレオグラフィー</text>
+
+  <!-- ===== orchestration ===== -->
+  <rect x="40" y="80" width="550" height="410" rx="14" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="60" y="114" font-size="20" font-weight="bold" fill="#3730A3">オーケストレーション（指揮者）</text>
+  <text x="60" y="140" font-size="14" fill="#4B5563">1 つの指揮役が、順番・分かれ道・失敗の対応を決める</text>
+
+  <rect x="225" y="165" width="180" height="70" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="315" y="196" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Step Functions</text>
+  <text x="315" y="218" font-size="12" fill="#4B5563" text-anchor="middle">「次はあなた」と指示</text>
+
+  <g stroke="#4F46E5" stroke-width="2.5" fill="none">
+    <path d="M260 235 L120 300" marker-end="url(#arr)"/>
+    <path d="M315 235 L315 300" marker-end="url(#arr)"/>
+    <path d="M370 235 L500 300" marker-end="url(#arr)"/>
+  </g>
+  <rect x="60" y="304" width="140" height="56" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="130" y="337" font-size="14" fill="#1F2937" text-anchor="middle">サムネイル</text>
+  <rect x="245" y="304" width="140" height="56" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="315" y="337" font-size="14" fill="#1F2937" text-anchor="middle">判定・タグ</text>
+  <rect x="430" y="304" width="140" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="500" y="337" font-size="14" fill="#1F2937" text-anchor="middle">状態を保存</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="398">✓ 流れが 1 か所で見える（実行履歴）</text>
+    <text x="60" y="424">✓ やり直し・待ち合わせ・後始末を書きやすい</text>
+    <text x="60" y="450" fill="#B45309">△ 指揮役に何でも入れると大きくなりすぎる</text>
+    <text x="60" y="476" fill="#3730A3" font-weight="bold">この教材：画像 1 枚の処理の手順</text>
+  </g>
+
+  <!-- ===== choreography ===== -->
+  <rect x="610" y="80" width="550" height="410" rx="14" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <text x="630" y="114" font-size="20" font-weight="bold" fill="#B45309">コレオグラフィー（ダンス）</text>
+  <text x="630" y="140" font-size="14" fill="#4B5563">「〇〇が起きた」を流し、聞きたい人がそれぞれ動く</text>
+
+  <rect x="630" y="185" width="150" height="60" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="705" y="211" font-size="14" fill="#1F2937" text-anchor="middle">S3 / ワーク</text>
+  <text x="705" y="231" font-size="14" fill="#1F2937" text-anchor="middle">フロー</text>
+  <path d="M780 215 H830" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="805" y="205" font-size="11" fill="#4B5563" text-anchor="middle">イベント</text>
+
+  <rect x="835" y="170" width="140" height="90" rx="45" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="905" y="208" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">EventBridge</text>
+  <text x="905" y="230" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">/ SNS</text>
+
+  <g stroke="#F59E0B" stroke-width="2.5" fill="none">
+    <path d="M975 190 L1035 170" marker-end="url(#arr)"/>
+    <path d="M975 215 L1035 230" marker-end="url(#arr)"/>
+    <path d="M960 258 L1035 300" marker-end="url(#arr)"/>
+  </g>
+  <rect x="1040" y="148" width="105" height="40" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="1092" y="173" font-size="12" fill="#1F2937" text-anchor="middle">ワークフロー</text>
+  <rect x="1040" y="210" width="105" height="40" rx="8" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="1092" y="235" font-size="12" fill="#1F2937" text-anchor="middle">新着フィード</text>
+  <rect x="1040" y="282" width="105" height="40" rx="8" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+  <text x="1092" y="307" font-size="12" fill="#1F2937" text-anchor="middle">メール</text>
+  <rect x="1040" y="336" width="105" height="34" rx="8" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="1092" y="358" font-size="12" fill="#6B7280" text-anchor="middle">あとから足せる</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="630" y="398">✓ 送る側は、受け取る側を知らなくてよい</text>
+    <text x="630" y="424">✓ 受け取る側を、あとから足せる</text>
+    <text x="630" y="450" fill="#B45309">△ 全体の流れ・止まった場所が見えにくい</text>
+    <text x="630" y="476" fill="#B45309" font-weight="bold">この教材：「置かれた」「公開した」の知らせ</text>
+  </g>
+</svg>

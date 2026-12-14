@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ほしぞらライブ（ライブ配信の視聴ページ）</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- IVS Player SDK（Web）。CDN から読み込むので、ビルドは不要（版は 05 章の NOTE を参照） -->
+  <script src="https://player.live-video.net/1.59.0/amazon-ivs-player.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>🌌 ほしぞらライブ</h1>
+  <p class="sub">架空の「ほしぞら放送部」のライブ配信です（教材用）。応援のポイントは架空のもので、実際のお金は使いません。</p>
+</header>
+
+<main>
+  <!-- 設定（tools/stack_outputs.py --web で web/config.json に書き出すか、ここに貼り付ける） -->
+  <details class="card" id="settings-card">
+    <summary>設定 <span id="settings-status" class="meta"></span></summary>
+    <form id="settings">
+      <label>API の URL <input id="apiUrl" name="apiUrl" required placeholder="https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com"></label>
+      <label>再生 URL（PlaybackUrl） <input id="playbackUrl" name="playbackUrl" required placeholder="https://xxxx.ap-northeast-1.playback.live-video.net/api/video/v1/....m3u8"></label>
+      <label>チャットの接続先（ChatEndpoint） <input id="chatEndpoint" name="chatEndpoint" required value="wss://edge.ivschat.ap-northeast-1.amazonaws.com"></label>
+      <button type="submit">保存</button>
+    </form>
+  </details>
+
+  <div class="columns">
+    <section>
+      <div class="card">
+        <div class="player-wrap">
+          <video id="video" playsinline muted controls></video>
+          <!-- Timed Metadata で届いた応援・投票・お知らせを、映像の上に重ねる -->
+          <div id="overlay" class="overlay"></div>
+          <div id="poll" class="poll" hidden></div>
+          <div id="ticker" class="ticker" hidden></div>
+        </div>
+        <div class="player-info">
+          <span id="live-status" class="status offline">○ 読み込み中</span>
+          <span>遅延：<b id="latency">―</b></span>
+          <span>画質：<b id="quality">―</b></span>
+          <span>この PC の時計：<b id="clock" class="mono">―</b></span>
+          <span>応援の合計：<b id="total">―</b></span>
+        </div>
+        <p class="meta">音が出ないときは、プレイヤーの音量ボタンを押してください（ブラウザは、音ありの自動再生を止めます）。</p>
+      </div>
+
+      <div class="card">
+        <h2>応援する（投げ銭風・架空のポイント）</h2>
+        <form id="cheer-form" class="inline-form">
+          <select name="points">
+            <option value="100">100 pt</option>
+            <option value="500">500 pt</option>
+            <option value="1000">1000 pt</option>
+          </select>
+          <select name="stamp">
+            <option value="clap">👏 拍手</option>
+            <option value="star">⭐ すごい</option>
+            <option value="heart">💖 だいすき</option>
+            <option value="fire">🔥 もりあがる</option>
+          </select>
+          <button type="submit">応援する</button>
+          <span>残り：<b id="balance">―</b></span>
+        </form>
+        <div id="action-status" class="meta"></div>
+        <details>
+          <summary>届いた Timed Metadata（新しい順）</summary>
+          <ul id="metadata-log" class="metadata-log"></ul>
+        </details>
+      </div>
+    </section>
+
+    <section class="card chat-card">
+      <h2>チャット</h2>
+      <div class="inline-form">
+        <input id="nickname" maxlength="20" placeholder="ニックネーム（例：aoi）">
+        <button type="button" id="chat-join">参加</button>
+      </div>
+      <div id="chat-status" class="meta">ニックネームを入れて「参加」を押してください</div>
+      <ul id="chat-list" class="chat-list"></ul>
+      <form id="chat-form" class="inline-form">
+        <input id="chat-input" maxlength="200" placeholder="メッセージ（200 文字まで）" autocomplete="off">
+        <button type="submit">送信</button>
+      </form>
+      <p class="meta">あなたの視聴者 ID：<span id="viewer-id" class="mono"></span></p>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>見逃し配信 <button type="button" id="archives-reload" class="secondary">更新</button></h2>
+    <ul id="archives" class="archives"><li class="meta">読み込み中…</li></ul>
+  </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/chat.js"></script>
+<script src="js/viewer.js"></script>
+</body>
+</html>

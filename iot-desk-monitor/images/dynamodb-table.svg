@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">DynamoDB テーブル「DeskMonitorReadings」</text>
+  <!-- cylinder icon -->
+  <g stroke="#2563EB" stroke-width="2.5" fill="#DBEAFE">
+    <path d="M1205,32 L1205,68 A25,8 0 0 0 1255,68 L1255,32"/>
+    <ellipse cx="1230" cy="32" rx="25" ry="8"/>
+    <path d="M1205,50 A25,8 0 0 0 1255,50" fill="none"/>
+  </g>
+
+  <!-- Header row -->
+  <rect x="60" y="90" width="920" height="56" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <g font-size="16" font-weight="bold" fill="#1F2937">
+    <text x="72" y="114">deviceId</text>
+    <text x="262" y="114">ts</text>
+    <text x="452" y="114">temperature</text>
+    <text x="592" y="114">humidity</text>
+    <text x="712" y="114">co2</text>
+    <text x="812" y="114">expiresAt</text>
+  </g>
+  <g font-size="14" fill="#2563EB" font-weight="bold">
+    <text x="72" y="136">（パーティションキー）</text>
+    <text x="262" y="136">（ソートキー）</text>
+  </g>
+  <g font-size="14" fill="#4B5563">
+    <text x="452" y="136">温度 ℃</text>
+    <text x="592" y="136">湿度 %</text>
+    <text x="712" y="136">CO2 ppm</text>
+    <text x="812" y="136">TTL（エポック秒）</text>
+  </g>
+
+  <!-- Row 1 (older than 60 min) -->
+  <rect x="60" y="146" width="920" height="38" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <!-- Rows 2-4 (match) -->
+  <rect x="60" y="184" width="920" height="38" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="60" y="222" width="920" height="38" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="60" y="260" width="920" height="38" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+  <!-- column lines -->
+  <g stroke="#2563EB" stroke-width="1.5">
+    <line x1="250" y1="90" x2="250" y2="298"/>
+    <line x1="440" y1="90" x2="440" y2="298"/>
+    <line x1="580" y1="90" x2="580" y2="298"/>
+    <line x1="700" y1="90" x2="700" y2="298"/>
+    <line x1="800" y1="90" x2="800" y2="298"/>
+  </g>
+  <rect x="60" y="90" width="920" height="208" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="72" y="170">desk-01</text><text x="262" y="170">1764992800000</text><text x="452" y="170">24.1</text><text x="592" y="170">45.6</text><text x="712" y="170">780</text><text x="812" y="170">1765597600</text>
+    <text x="72" y="208">desk-01</text><text x="262" y="208">1765000000000</text><text x="452" y="208">24.3</text><text x="592" y="208">45.1</text><text x="712" y="208">820</text><text x="812" y="208">1765604800</text>
+    <text x="72" y="246">desk-01</text><text x="262" y="246">1765000010000</text><text x="452" y="246">24.4</text><text x="592" y="246">45.0</text><text x="712" y="246">845</text><text x="812" y="246">1765604810</text>
+    <text x="72" y="284">desk-01</text><text x="262" y="284">1765000020000</text><text x="452" y="284">24.6</text><text x="592" y="284">44.8</text><text x="712" y="284">870</text><text x="812" y="284">1765604820</text>
+  </g>
+
+  <!-- right side annotations for rows -->
+  <text x="1010" y="170" font-size="14" fill="#6B7280">60 分以上前 → 対象外</text>
+  <path d="M992,188 L1000,188 L1000,294 L992,294" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1012" y="238" font-size="16" font-weight="bold" fill="#2563EB">Query で取れる 3 件</text>
+  <text x="1012" y="260" font-size="14" fill="#4B5563">（ts の小さい順に返る）</text>
+
+  <!-- Alert state row -->
+  <rect x="60" y="312" width="920" height="40" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <line x1="250" y1="312" x2="250" y2="352" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="440" y1="312" x2="440" y2="352" stroke="#DC2626" stroke-width="1.5"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="72" y="337">desk-01#alert</text>
+    <text x="262" y="337">0</text>
+    <text x="452" y="337" font-weight="bold">alerting: true</text>
+  </g>
+  <text x="590" y="337" font-size="15" fill="#DC2626" font-weight="bold">（アラート状態の記録）</text>
+  <text x="1010" y="330" font-size="14" fill="#4B5563">別のパーティションなので</text>
+  <text x="1010" y="350" font-size="14" fill="#4B5563">上の Query には含まれない</text>
+
+  <!-- Query box -->
+  <rect x="60" y="400" width="460" height="160" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="80" y="432" font-size="18" font-weight="bold" fill="#1F2937">Query の例（直近 60 分）</text>
+  <rect x="80" y="447" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" fill="#1F2937">
+    <text x="95" y="472">deviceId = desk-01</text>
+    <text x="95" y="497">AND ts &gt;= (今 - 60分)</text>
+  </g>
+  <text x="80" y="538" font-size="15" fill="#4B5563">→ 表の青い 3 行だけが返る</text>
+
+  <!-- TTL box -->
+  <rect x="550" y="400" width="350" height="160" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5"/>
+  <circle cx="860" cy="432" r="18" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <path d="M860,421 L860,432 L868,438" fill="none" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="570" y="432" font-size="18" font-weight="bold" fill="#1F2937">TTL（自動削除）</text>
+  <text x="570" y="470" font-size="15" fill="#1F2937">expiresAt を過ぎた項目は</text>
+  <text x="570" y="494" font-size="15" fill="#1F2937">自動削除（7日）</text>
+  <text x="570" y="528" font-size="14" fill="#4B5563">expiresAt = 受信時刻 + 7 日</text>
+  <text x="570" y="548" font-size="14" fill="#4B5563">（エポック秒で保存）</text>
+
+  <!-- Callout -->
+  <rect x="930" y="400" width="330" height="160" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="950" y="432" font-size="18" font-weight="bold" fill="#1F2937">ポイント</text>
+  <text x="950" y="468" font-size="16" fill="#1F2937">同じパーティションキー内は</text>
+  <text x="950" y="494" font-size="16" fill="#1F2937">ソートキー順に並ぶ</text>
+  <text x="950" y="530" font-size="16" font-weight="bold" fill="#B45309">→ 時系列データと相性が良い</text>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1100" cy="70" r="90" fill="#EDE9FE" opacity="0.7"/>
+  <circle cx="930" cy="40" r="46" fill="#CFFAFE"/>
+  <circle cx="260" cy="330" r="150" fill="#FEF3C7" opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="60" y="92" font-size="40" font-weight="bold" fill="#1F2937">社内手順書 Q&amp;A アシスタントを作ろう</text>
+  <text x="62" y="132" font-size="18" fill="#4B5563">Amazon Bedrock Knowledge Bases × S3 Vectors × Guardrails ではじめる RAG 入門</text>
+
+  <!-- ===== Documents (left) ===== -->
+  <g>
+    <rect x="96" y="196" width="150" height="190" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" transform="rotate(-6 171 291)"/>
+    <rect x="116" y="186" width="150" height="190" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" transform="rotate(3 191 281)"/>
+    <rect x="130" y="190" width="150" height="190" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="205" y="224" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">業務手順書</text>
+    <g stroke="#059669" stroke-width="3" stroke-linecap="round">
+      <line x1="150" y1="246" x2="260" y2="246"/>
+      <line x1="150" y1="266" x2="240" y2="266"/>
+      <line x1="150" y1="286" x2="255" y2="286"/>
+      <line x1="150" y1="306" x2="230" y2="306"/>
+      <line x1="150" y1="326" x2="250" y2="326"/>
+    </g>
+    <text x="205" y="360" font-size="13" fill="#4B5563" text-anchor="middle">経費・出張・休暇…</text>
+  </g>
+
+  <!-- arrow -->
+  <line x1="300" y1="285" x2="378" y2="285" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- ===== Vector space (search) ===== -->
+  <rect x="390" y="190" width="230" height="190" rx="14" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="505" y="218" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">意味の近さで検索</text>
+  <g fill="#0D9488">
+    <circle cx="430" cy="260" r="6"/><circle cx="452" cy="278" r="6"/><circle cx="440" cy="300" r="6"/>
+    <circle cx="560" cy="250" r="6"/><circle cx="582" cy="270" r="6"/>
+    <circle cx="520" cy="335" r="6"/><circle cx="545" cy="350" r="6"/>
+  </g>
+  <circle cx="455" cy="282" r="36" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="470" cy="290" r="8" fill="#F59E0B"/>
+  <text x="505" y="368" font-size="13" fill="#4B5563" text-anchor="middle">★ = 質問</text>
+
+  <!-- arrow -->
+  <line x1="632" y1="285" x2="708" y2="285" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <!-- ===== Chat bubble with citations ===== -->
+  <path d="M740 180 H1100 A14 14 0 0 1 1114 194 V360 A14 14 0 0 1 1100 374 H800 L774 400 V374 H740 A14 14 0 0 1 726 360 V194 A14 14 0 0 1 740 180 Z" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="752" y="214" font-size="15" fill="#6B7280">Q. 課長が大阪市内に出張。宿泊費の上限は？</text>
+  <text x="752" y="252" font-size="17" fill="#1F2937">A. 1 泊 17,000 円までです</text>
+  <rect x="980" y="236" width="22" height="20" rx="4" fill="#2563EB"/>
+  <text x="991" y="251" font-size="13" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="752" y="284" font-size="15" fill="#1F2937">（15,000 円 + 地域加算 2,000 円）</text>
+  <rect x="1012" y="268" width="22" height="20" rx="4" fill="#2563EB"/>
+  <text x="1023" y="283" font-size="13" fill="#FFFFFF" text-anchor="middle">2</text>
+  <line x1="752" y1="304" x2="1100" y2="304" stroke="#E5E7EB" stroke-width="2"/>
+  <text x="752" y="328" font-size="13" fill="#4B5563">出典 [1][2]  出張申請と旅費規程 4.2 宿泊費</text>
+  <text x="752" y="352" font-size="13" fill="#4B5563">根拠がなければ「分かりません」と答えます</text>
+
+  <!-- shield -->
+  <g transform="translate(1080,380)">
+    <path d="M30 0 L58 10 V34 C58 52 44 64 30 70 C16 64 2 52 2 34 V10 Z" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <path d="M18 34 L27 44 L44 24" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="1068" y="440" font-size="13" fill="#DC2626" text-anchor="end" font-weight="bold">ガードレール</text>
+
+  <!-- footer -->
+  <text x="60" y="450" font-size="14" fill="#6B7280">架空の会社「株式会社ほしまめ工房」の業務手順書を題材にしたハンズオン</text>
+</svg>

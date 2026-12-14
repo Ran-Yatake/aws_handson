@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#FFF7ED"/>
+  <rect x="0" y="550" width="1200" height="80" fill="#FFEDD5"/>
+  <text x="600" y="105" font-size="46" font-weight="bold" text-anchor="middle" fill="#1F2937">わざと壊して学ぶ 障害訓練</text>
+  <text x="600" y="155" font-size="22" text-anchor="middle" fill="#C2410C">可観測性とカオスエンジニアリング入門（ECS on Fargate × Application Signals × AWS FIS）</text>
+  <rect x="70" y="220" width="220" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="180.0" y="278.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#B91C1C">壊す</text>
+  <text x="180.0" y="308.5" font-size="16" text-anchor="middle" fill="#374151">AWS FIS</text>
+  <circle cx="90" cy="240" r="15" fill="#1F2937"/>
+  <text x="90" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="290" y1="280" x2="338" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="340" y="220" width="220" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="450.0" y="278.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#B45309">気づく</text>
+  <text x="450.0" y="308.5" font-size="16" text-anchor="middle" fill="#374151">アラーム・SLO</text>
+  <circle cx="360" cy="240" r="15" fill="#1F2937"/>
+  <text x="360" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="560" y1="280" x2="608" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="220" width="220" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="720.0" y="278.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">突き止める</text>
+  <text x="720.0" y="308.5" font-size="16" text-anchor="middle" fill="#374151">トレース・ログ</text>
+  <circle cx="630" cy="240" r="15" fill="#1F2937"/>
+  <text x="630" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="830" y1="280" x2="878" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="880" y="220" width="220" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="990.0" y="278.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">直す</text>
+  <text x="990.0" y="308.5" font-size="16" text-anchor="middle" fill="#374151">自動復旧・改善</text>
+  <circle cx="900" cy="240" r="15" fill="#1F2937"/>
+  <text x="900" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <path d="M 1010 345 C 1010 420, 180 420, 180 352" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="600" y="440" font-size="16" text-anchor="middle" fill="#059669">もう一度、壊して確かめる</text>
+  <text x="600" y="495" font-size="20" text-anchor="middle" fill="#1F2937">架空のネットショップ「ほしぞら雑貨店」を、安全に・計画的に壊して、</text>
+  <text x="600" y="527" font-size="20" font-weight="bold" text-anchor="middle" fill="#1F2937">障害に気づき、原因を突き止め、強くするまでを体験する</text>
+  <text x="600" y="597" font-size="17" text-anchor="middle" fill="#374151">Amazon ECS ・ AWS Fargate ・ CloudWatch Application Signals ・ X-Ray ・ Logs Insights ・ AWS FIS ・ AWS CDK</text>
+</svg>

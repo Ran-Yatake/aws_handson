@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Amazon Location Service の 3 つの部品</text>
+
+  <!-- Service frame -->
+  <rect x="40" y="85" width="1220" height="385" rx="16" fill="#F5F7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <path transform="translate(58,97)" d="M11 0 A11 11 0 0 1 22 11 C22 19 11 30 11 30 C11 30 0 19 0 11 A11 11 0 0 1 11 0 Z" fill="#4F46E5"/>
+  <circle cx="69" cy="108" r="4" fill="#FFFFFF"/>
+  <text x="92" y="120" font-size="19" font-weight="bold" fill="#1F2937">Amazon Location Service</text>
+
+  <!-- ===== Tracker ===== -->
+  <rect x="70" y="140" width="350" height="310" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <g transform="translate(88,156)">
+    <rect x="0" y="0" width="30" height="36" rx="3" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+    <path d="M6 9 H24 M6 17 H24 M6 25 H16" stroke="#4F46E5" stroke-width="2"/>
+  </g>
+  <text x="132" y="176" font-size="20" font-weight="bold" fill="#1F2937">Tracker</text>
+  <text x="132" y="198" font-size="14" fill="#4B5563">トラッカー</text>
+  <text x="88" y="232" font-size="16" fill="#1F2937">デバイスの<tspan font-weight="bold">現在地と履歴</tspan>を</text>
+  <text x="88" y="256" font-size="16" fill="#1F2937">保存する<tspan font-weight="bold">台帳</tspan></text>
+  <text x="88" y="284" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DeliveryTracker</text>
+  <!-- mini ledger -->
+  <rect x="82" y="300" width="326" height="134" rx="8" fill="#FFFFFF" stroke="#A5B4FC" stroke-width="1.5"/>
+  <rect x="82" y="300" width="326" height="28" rx="8" fill="#C7D2FE"/>
+  <rect x="82" y="318" width="326" height="10" fill="#C7D2FE"/>
+  <g font-size="13" font-weight="bold" fill="#1F2937">
+    <text x="92" y="319">デバイス ID</text>
+    <text x="188" y="319">緯度, 経度</text>
+    <text x="322" y="319">時刻</text>
+  </g>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="92" y="352">delivery-01</text><text x="188" y="352">35.6812,139.7671</text><text x="322" y="352">14:02:10</text>
+    <text x="92" y="378">delivery-01</text><text x="188" y="378">35.6798,139.7650</text><text x="322" y="378">14:02:15</text>
+    <text x="92" y="404">delivery-01</text><text x="188" y="404">35.6781,139.7628</text><text x="322" y="404">14:02:20</text>
+  </g>
+  <path d="M90 361 H400 M90 387 H400" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="245" y="426" font-size="13" fill="#4B5563" text-anchor="middle">履歴は 30 日間保存</text>
+
+  <!-- ===== Link ===== -->
+  <text x="505" y="198" font-size="17" font-weight="bold" fill="#4F46E5" text-anchor="middle">関連付け</text>
+  <text x="505" y="220" font-size="13" fill="#4F46E5" text-anchor="middle">（トラッカー</text>
+  <text x="505" y="238" font-size="13" fill="#4F46E5" text-anchor="middle">コンシューマー）</text>
+  <line x1="426" y1="258" x2="584" y2="258" stroke="#4F46E5" stroke-width="3" marker-start="url(#arrI)" marker-end="url(#arrI)"/>
+  <text x="505" y="286" font-size="14" fill="#1F2937" text-anchor="middle">位置が更新されるたびに</text>
+  <text x="505" y="306" font-size="14" fill="#1F2937" text-anchor="middle">自動で柵の内外を判定</text>
+  <rect x="440" y="324" width="130" height="28" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="505" y="343" font-size="14" font-weight="bold" fill="#4F46E5" text-anchor="middle">ENTER / EXIT</text>
+
+  <!-- ===== Geofence collection ===== -->
+  <rect x="590" y="140" width="340" height="310" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <g transform="translate(606,158)">
+    <circle cx="16" cy="16" r="15" fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="5 3"/>
+    <circle cx="16" cy="16" r="4" fill="#4F46E5"/>
+  </g>
+  <text x="650" y="176" font-size="20" font-weight="bold" fill="#1F2937">Geofence collection</text>
+  <text x="650" y="198" font-size="14" fill="#4B5563">ジオフェンスコレクション</text>
+  <text x="608" y="232" font-size="16" fill="#1F2937">地図上の<tspan font-weight="bold">「仮想の柵」</tspan>の集まり</text>
+  <text x="608" y="256" font-size="16" fill="#1F2937">円や多角形で範囲を決める</text>
+  <text x="608" y="284" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DeliveryGeofences</text>
+  <!-- mini map -->
+  <clipPath id="gclip"><rect x="602" y="300" width="316" height="134" rx="8"/></clipPath>
+  <rect x="602" y="300" width="316" height="134" rx="8" fill="#F1F5F9"/>
+  <g clip-path="url(#gclip)">
+    <rect x="820" y="300" width="98" height="50" fill="#DCFCE7"/>
+    <g stroke="#CBD5E1" stroke-width="10">
+      <line x1="602" y1="372" x2="918" y2="372"/>
+      <line x1="700" y1="300" x2="700" y2="434"/>
+      <line x1="800" y1="300" x2="800" y2="434"/>
+    </g>
+  </g>
+  <rect x="602" y="300" width="316" height="134" rx="8" fill="none" stroke="#A5B4FC" stroke-width="1.5"/>
+  <circle cx="680" cy="365" r="40" fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="680" cy="365" r="4" fill="#4F46E5"/>
+  <polygon points="790,322 880,318 900,372 850,410 785,392" fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <rect x="660" y="411" width="40" height="20" rx="4" fill="#FFFFFF"/>
+  <text x="680" y="426" font-size="13" font-weight="bold" fill="#4F46E5" text-anchor="middle">円</text>
+  <rect x="810" y="356" width="60" height="20" rx="4" fill="#FFFFFF"/>
+  <text x="840" y="371" font-size="13" font-weight="bold" fill="#4F46E5" text-anchor="middle">多角形</text>
+
+  <!-- ===== Maps ===== -->
+  <rect x="960" y="140" width="270" height="310" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <g transform="translate(976,160)">
+    <path d="M0 4 L10 0 L20 4 L30 0 V26 L20 30 L10 26 L0 30 Z" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M10 0 V26 M20 4 V30" stroke="#4F46E5" stroke-width="1.5"/>
+  </g>
+  <text x="1020" y="176" font-size="20" font-weight="bold" fill="#1F2937">Maps</text>
+  <text x="1020" y="198" font-size="14" fill="#4B5563">マップ</text>
+  <text x="978" y="232" font-size="16" fill="#1F2937"><tspan font-weight="bold">地図タイル</tspan>を配信</text>
+  <text x="978" y="256" font-size="16" fill="#1F2937"><tspan font-weight="bold">API キー</tspan>で利用</text>
+  <text x="978" y="284" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">DeliveryMapKey</text>
+  <!-- tiles -->
+  <g stroke="#FFFFFF" stroke-width="3">
+    <rect x="985" y="300" width="72" height="56" fill="#F1F5F9"/>
+    <rect x="1059" y="300" width="72" height="56" fill="#DCFCE7"/>
+    <rect x="1133" y="300" width="72" height="56" fill="#F1F5F9"/>
+    <rect x="985" y="358" width="72" height="56" fill="#F1F5F9"/>
+    <rect x="1059" y="358" width="72" height="56" fill="#F1F5F9"/>
+    <rect x="1133" y="358" width="72" height="56" fill="#F1F5F9"/>
+  </g>
+  <g stroke="#CBD5E1" stroke-width="7" fill="none">
+    <line x1="987" y1="380" x2="1203" y2="380"/>
+    <line x1="1100" y1="302" x2="1100" y2="412"/>
+    <path d="M987 330 Q1030 335 1055 320"/>
+  </g>
+  <text x="1095" y="432" font-size="13" fill="#4B5563" text-anchor="middle">MapLibre GL JS で表示</text>
+
+  <!-- ===== Other features ===== -->
+  <rect x="40" y="495" width="1220" height="70" rx="12" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="65" y="537" font-size="17" font-weight="bold" fill="#6B7280">その他の機能</text>
+  <rect x="200" y="512" width="230" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="315" y="536" font-size="15" fill="#6B7280" text-anchor="middle">場所の検索（Places）</text>
+  <rect x="450" y="512" width="230" height="36" rx="18" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="565" y="536" font-size="15" fill="#6B7280" text-anchor="middle">ルート計算（Routes）</text>
+  <text x="705" y="537" font-size="16" font-weight="bold" fill="#6B7280">→ 今回は使わない</text>
+</svg>

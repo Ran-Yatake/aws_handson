@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">実習が終わったら、その日のうちに</text>
+  <rect x="40" y="120" width="220" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="150.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#374151">止める</text>
+  <text x="150.0" y="198.0" font-size="14" text-anchor="middle" fill="#374151">load.py・status.py</text>
+  <text x="150.0" y="218.0" font-size="14" text-anchor="middle" fill="#374151">動いている実験</text>
+  <circle cx="60" cy="140" r="15" fill="#1F2937"/>
+  <text x="60" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="260" y1="185" x2="288" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="290" y="120" width="220" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="400.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#7E22CE">SLO を消す</text>
+  <text x="400.0" y="198.0" font-size="14" text-anchor="middle" fill="#374151">python slo.py delete</text>
+  <text x="400.0" y="218.0" font-size="14" text-anchor="middle" fill="#374151">（スタックの外）</text>
+  <circle cx="310" cy="140" r="15" fill="#1F2937"/>
+  <text x="310" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="510" y1="185" x2="538" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="540" y="120" width="220" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="650.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#B91C1C">削除する</text>
+  <text x="650.0" y="198.0" font-size="14" text-anchor="middle" fill="#374151">npx cdk destroy</text>
+  <text x="650.0" y="218.0" font-size="14" text-anchor="middle" fill="#374151">10〜20 分</text>
+  <circle cx="560" cy="140" r="15" fill="#1F2937"/>
+  <text x="560" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="760" y1="185" x2="788" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="790" y="120" width="220" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="900.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#2563EB">確かめる</text>
+  <text x="900.0" y="198.0" font-size="14" text-anchor="middle" fill="#374151">コンソールで</text>
+  <text x="900.0" y="218.0" font-size="14" text-anchor="middle" fill="#374151">消し忘れがないか</text>
+  <circle cx="810" cy="140" r="15" fill="#1F2937"/>
+  <text x="810" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="1010" y1="185" x2="1038" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1040" y="120" width="220" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1150.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#059669">翌日</text>
+  <text x="1150.0" y="198.0" font-size="14" text-anchor="middle" fill="#374151">Cost Explorer で</text>
+  <text x="1150.0" y="218.0" font-size="14" text-anchor="middle" fill="#374151">費用が増えていないか</text>
+  <circle cx="1060" cy="140" r="15" fill="#1F2937"/>
+  <text x="1060" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="40" y="300" width="760" height="220" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="56" y="328" font-size="18" font-weight="bold" fill="#059669">cdk destroy で消えるもの</text>
+  <text x="56" y="354" font-size="15" fill="#1F2937">VPC・サブネット・セキュリティグループ・ALB・Cloud Map</text>
+  <text x="56" y="378" font-size="15" fill="#1F2937">ECS のクラスター・サービス・タスク・タスク定義（登録解除）</text>
+  <text x="56" y="402" font-size="15" fill="#1F2937">DynamoDB のテーブル・Parameter Store・ECR（イメージごと）・CodeBuild</text>
+  <text x="56" y="426" font-size="15" fill="#1F2937">FIS の実験テンプレート・アラーム・ダッシュボード・SNS・ランブック</text>
+  <text x="56" y="450" font-size="15" fill="#1F2937">教材で作ったロググループ（アプリ・サイドカー・FIS・Lambda）</text>
+  <rect x="830" y="300" width="430" height="220" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="846" y="328" font-size="18" font-weight="bold" fill="#B45309">残ることがあるもの</text>
+  <text x="846" y="354" font-size="15" fill="#1F2937">SLO（slo.py で作ったもの）→ 手で消す</text>
+  <text x="846" y="378" font-size="15" fill="#1F2937">SSM のマネージドインスタンスの登録</text>
+  <text x="846" y="402" font-size="15" fill="#1F2937">  （ConnectionLost のまま残ったもの）</text>
+  <text x="846" y="426" font-size="15" fill="#1F2937">CDK が自動で作った Lambda のロググループ</text>
+  <text x="846" y="450" font-size="15" fill="#1F2937">Application Signals の有効化・cdk bootstrap</text>
+</svg>

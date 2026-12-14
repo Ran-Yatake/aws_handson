@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <clipPath id="mapclip">
+      <rect x="60" y="160" width="820" height="285" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1080" cy="100" r="80" fill="#FCE7F3"/>
+  <circle cx="1000" cy="380" r="110" fill="#E0E7FF" opacity="0.7"/>
+
+  <!-- Title -->
+  <text x="60" y="92" font-size="42" font-weight="bold" fill="#1F2937">位置情報トラッキングを作ろう</text>
+  <text x="62" y="130" font-size="18" fill="#4B5563">AWS IoT Core × Amazon Location Service × EventBridge</text>
+
+  <!-- ===== Stylized map ===== -->
+  <rect x="60" y="160" width="820" height="285" rx="16" fill="#F1F5F9"/>
+  <g clip-path="url(#mapclip)">
+    <!-- park -->
+    <rect x="392" y="176" width="160" height="96" rx="18" fill="#DCFCE7"/>
+    <circle cx="420" cy="200" r="9" fill="#BBF7D0"/><circle cx="525" cy="205" r="11" fill="#BBF7D0"/><circle cx="430" cy="252" r="8" fill="#BBF7D0"/>
+    <!-- roads -->
+    <g stroke="#CBD5E1" stroke-width="16" fill="none" stroke-linecap="butt">
+      <line x1="60" y1="355" x2="880" y2="355"/>
+      <line x1="60" y1="290" x2="392" y2="290"/>
+      <line x1="552" y1="290" x2="880" y2="290"/>
+      <line x1="330" y1="160" x2="330" y2="445"/>
+      <line x1="620" y1="160" x2="620" y2="445"/>
+      <line x1="790" y1="160" x2="790" y2="445"/>
+      <line x1="120" y1="160" x2="120" y2="445"/>
+      <line x1="60" y1="420" x2="880" y2="420"/>
+    </g>
+    <g stroke="#E2E8F0" stroke-width="8" fill="none">
+      <line x1="60" y1="215" x2="330" y2="215"/>
+      <line x1="620" y1="215" x2="880" y2="215"/>
+      <line x1="470" y1="290" x2="470" y2="445"/>
+    </g>
+    <!-- buildings -->
+    <g fill="#E2E8F0">
+      <rect x="140" y="178" width="70" height="26" rx="4"/><rect x="225" y="178" width="88" height="26" rx="4"/>
+      <rect x="640" y="178" width="60" height="26" rx="4"/><rect x="805" y="230" width="60" height="44" rx="4"/>
+      <rect x="490" y="372" width="110" height="34" rx="4"/><rect x="350" y="372" width="100" height="34" rx="4"/>
+    </g>
+    <!-- path inside park -->
+    <path d="M392 262 Q470 262 470 290" stroke="#CBD5E1" stroke-width="8" fill="none"/>
+  </g>
+
+  <!-- geofences -->
+  <g fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2.5" stroke-dasharray="8 6">
+    <circle cx="200" cy="355" r="55"/>
+    <circle cx="470" cy="262" r="55"/>
+    <circle cx="790" cy="320" r="55"/>
+  </g>
+  <g fill="#4F46E5">
+    <circle cx="200" cy="355" r="5"/><circle cx="470" cy="262" r="5"/><circle cx="790" cy="320" r="5"/>
+  </g>
+
+  <!-- route (dotted) -->
+  <path d="M200 355 H330 V290 H470 V262 M470 290 H620 V355 H790 V320" fill="none" stroke="#4F46E5" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 9"/>
+
+  <!-- geofence labels -->
+  <g font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">
+    <rect x="140" y="261" width="120" height="28" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="200" y="281">配送センター</text>
+    <rect x="425" y="168" width="90" height="28" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="470" y="188">お客様A</text>
+    <rect x="745" y="226" width="90" height="28" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <text x="790" y="246">お客様B</text>
+  </g>
+
+  <!-- scooter on the route -->
+  <g transform="translate(662,330)">
+    <ellipse cx="27" cy="44" rx="30" ry="4" fill="#94A3B8" opacity="0.5"/>
+    <g fill="none" stroke="#B45309" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="8" cy="34" r="8" fill="#FFFFFF"/>
+      <circle cx="50" cy="34" r="8" fill="#FFFFFF"/>
+      <path d="M8 34 H32 L41 12 H49"/>
+      <path d="M41 12 L50 34"/>
+    </g>
+    <rect x="2" y="10" width="22" height="16" rx="3" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+    <path d="M18 28 H34 L30 20 H20 Z" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  </g>
+  <!-- pin above scooter -->
+  <g transform="translate(675,268)">
+    <path d="M14 0 A14 14 0 0 1 28 14 C28 25 14 40 14 40 C14 40 0 25 0 14 A14 14 0 0 1 14 0 Z" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+    <circle cx="14" cy="14" r="5" fill="#FFFFFF"/>
+  </g>
+  <rect x="560" y="245" width="104" height="24" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="612" y="262" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">delivery-01</text>
+
+  <!-- signal from map to phone -->
+  <path d="M885 250 Q905 230 925 250" fill="none" stroke="#DB2777" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M877 236 Q905 206 933 236" fill="none" stroke="#DB2777" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- ===== Smartphone ===== -->
+  <rect x="940" y="150" width="190" height="300" rx="26" fill="#1F2937"/>
+  <rect x="951" y="168" width="168" height="264" rx="14" fill="#F8FAFC"/>
+  <rect x="1010" y="157" width="50" height="6" rx="3" fill="#4B5563"/>
+  <text x="963" y="192" font-size="13" fill="#4B5563">14:05</text>
+  <!-- notification card -->
+  <rect x="959" y="204" width="152" height="122" rx="12" fill="#FFFFFF" stroke="#DB2777" stroke-width="2"/>
+  <g transform="translate(970,214)">
+    <path d="M4 15 V9 A7 7 0 0 1 18 9 V15 L20 17 H2 Z" fill="#DB2777"/>
+    <circle cx="11" cy="20" r="2.5" fill="#DB2777"/>
+  </g>
+  <text x="998" y="231" font-size="14" font-weight="bold" fill="#1F2937">配送通知</text>
+  <text x="970" y="259" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">delivery-01 が</text>
+  <text x="970" y="283" font-size="14" font-weight="bold" fill="#1F2937">お客様Aに</text>
+  <text x="970" y="307" font-size="14" font-weight="bold" fill="#1F2937">到着しました</text>
+  <!-- mini map on phone -->
+  <rect x="959" y="338" width="152" height="84" rx="10" fill="#F1F5F9"/>
+  <path d="M959 385 H1111 M1010 338 V422 M1070 338 V422" stroke="#CBD5E1" stroke-width="6"/>
+  <circle cx="1040" cy="372" r="22" fill="#4F46E5" fill-opacity="0.15" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4 3"/>
+  <path transform="translate(1032,350)" d="M8 0 A8 8 0 0 1 16 8 C16 14 8 22 8 22 C8 22 0 14 0 8 A8 8 0 0 1 8 0 Z" fill="#F59E0B"/>
+</svg>

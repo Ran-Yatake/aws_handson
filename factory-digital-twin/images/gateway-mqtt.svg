@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ゲートウェイ 1 台が、ライン全体のデータを送る</text>
+
+  <!-- Factory floor (left) -->
+  <rect x="40" y="90" width="300" height="430" rx="14" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="120" font-size="16" font-weight="bold" fill="#1F2937">工場のライン（架空）</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="60" y="140" width="120" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <text x="120" y="162" text-anchor="middle" font-weight="bold">コンベア</text>
+    <text x="120" y="180" text-anchor="middle" font-size="12" font-family="Consolas,'Courier New',monospace">conveyor-01</text>
+    <rect x="60" y="210" width="120" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <text x="120" y="232" text-anchor="middle" font-weight="bold">プレス機</text>
+    <text x="120" y="250" text-anchor="middle" font-size="12" font-family="Consolas,'Courier New',monospace">press-01</text>
+    <rect x="60" y="280" width="120" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+    <text x="120" y="302" text-anchor="middle" font-weight="bold">モーター</text>
+    <text x="120" y="320" text-anchor="middle" font-size="12" font-family="Consolas,'Courier New',monospace">motor-01</text>
+  </g>
+  <g stroke="#059669" stroke-width="2" fill="none">
+    <path d="M180 165 H210 V250 H230"/><path d="M180 235 H230"/><path d="M180 305 H210 V250"/>
+  </g>
+  <text x="196" y="356" font-size="12" fill="#4B5563">温度・振動・電流</text>
+  <rect x="230" y="215" width="96" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="278" y="244" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">ゲート</text>
+  <text x="278" y="264" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">ウェイ</text>
+  <text x="60" y="400" font-size="13" fill="#4B5563">学生の PC の simulator.py が</text>
+  <text x="60" y="420" font-size="13" fill="#4B5563">「ゲートウェイ」の役を演じる</text>
+  <g transform="translate(60,440)">
+    <rect x="0" y="0" width="42" height="30" rx="4" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+    <circle cx="13" cy="12" r="5" fill="#F59E0B"/>
+    <path d="M22 10 H36 M22 16 H34 M6 23 H36" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+  <text x="112" y="452" font-size="13" fill="#1F2937">証明書 + 秘密鍵</text>
+  <text x="112" y="470" font-size="12" fill="#4B5563" font-family="Consolas,'Courier New',monospace">device/certs/</text>
+  <text x="112" y="496" font-size="12" fill="#DC2626" font-weight="bold">Git に入れない！</text>
+
+  <!-- connection -->
+  <line x1="326" y1="250" x2="418" y2="250" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="372" y="238" font-size="13" fill="#4B5563" text-anchor="middle">MQTT</text>
+  <text x="372" y="272" font-size="12" fill="#4B5563" text-anchor="middle">TLS 8883</text>
+
+  <!-- IoT Core -->
+  <rect x="420" y="90" width="380" height="430" rx="14" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="440" y="122" font-size="18" font-weight="bold" fill="#1F2937">AWS IoT Core</text>
+  <rect x="440" y="140" width="340" height="150" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+  <text x="458" y="166" font-size="15" font-weight="bold" fill="#1F2937">ポリシー FactoryTwinGatewayPolicy</text>
+  <g font-size="13" fill="#1F2937">
+    <text x="458" y="194">✔ 接続：クライアント ID = モノの名前</text>
+    <text x="476" y="214" fill="#4B5563" font-family="Consolas,'Courier New',monospace">factory-twin-gateway</text>
+    <text x="458" y="242">✔ 送信：自分のラインのトピックだけ</text>
+    <text x="476" y="262" fill="#4B5563" font-family="Consolas,'Courier New',monospace">factory/line-a/*/telemetry</text>
+    <text x="458" y="282" fill="#DC2626">✖ 他のライン・購読（Subscribe）は不可</text>
+  </g>
+  <rect x="440" y="310" width="340" height="190" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.5"/>
+  <text x="458" y="336" font-size="15" font-weight="bold" fill="#1F2937">トピックの階層</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="458" y="364">factory</text>
+    <text x="474" y="386">└ line-a</text>
+    <text x="498" y="408">├ conveyor-01/telemetry</text>
+    <text x="498" y="430">├ press-01/telemetry</text>
+    <text x="498" y="452">└ motor-01/telemetry</text>
+  </g>
+  <text x="458" y="484" font-size="13" fill="#4B5563"><tspan font-family="Consolas,'Courier New',monospace">+</tspan> は 1 階層分のワイルドカード</text>
+
+  <!-- rule -->
+  <line x1="800" y1="300" x2="858" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="860" y="150" width="340" height="300" rx="14" fill="#FFFFFF" stroke="#374151" stroke-width="2"/>
+  <text x="880" y="182" font-size="16" font-weight="bold" fill="#1F2937">IoT ルール FactoryTwinTelemetry</text>
+  <rect x="878" y="198" width="304" height="70" rx="8" fill="#F3F4F6"/>
+  <g font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="890" y="220">SELECT *, topic(2) AS lineId,</text>
+    <text x="890" y="238">  topic(3) AS equipmentId</text>
+    <text x="890" y="256">FROM 'factory/+/+/telemetry'</text>
+  </g>
+  <rect x="878" y="288" width="304" height="58" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="894" y="312" font-size="14" font-weight="bold" fill="#1F2937">アクション 1：IoT SiteWise</text>
+  <text x="894" y="334" font-size="12" fill="#4B5563">温度・振動・電流をエイリアスで保存</text>
+  <rect x="878" y="358" width="304" height="58" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="894" y="382" font-size="14" font-weight="bold" fill="#1F2937">アクション 2：Lambda (scorer)</text>
+  <text x="894" y="404" font-size="12" fill="#4B5563">異常スコアを計算（06 章のあと動き出す）</text>
+  <text x="880" y="438" font-size="12" fill="#4B5563">失敗したらロググループに記録（エラーアクション）</text>
+</svg>

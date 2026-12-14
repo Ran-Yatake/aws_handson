@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">架空のゲーム「ほしくずアイランド」のマップ</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">4 × 4 = 16 エリア。右下ほど敵が強い（Lv = 推奨レベル）。実在のゲームとは関係ありません</text>
+
+  <!-- column / row labels -->
+  <g font-size="18" font-weight="bold" fill="#6B7280" text-anchor="middle">
+    <text x="135" y="122">1</text><text x="285" y="122">2</text><text x="435" y="122">3</text><text x="585" y="122">4</text>
+    <text x="45" y="190">A</text><text x="45" y="320">B</text><text x="45" y="450">C</text><text x="45" y="590">D</text>
+  </g>
+
+  <!-- cells: x = 65 + col*150, y = 135 + row*130, size 140 x 120 -->
+  <g stroke-width="2.5">
+    <rect x="65"  y="135" width="140" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+    <rect x="215" y="135" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="365" y="135" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="515" y="135" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <rect x="65"  y="265" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="215" y="265" width="140" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+    <rect x="365" y="265" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <rect x="515" y="265" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <rect x="65"  y="395" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="215" y="395" width="140" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B"/>
+    <rect x="365" y="395" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="515" y="395" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <rect x="65"  y="525" width="140" height="120" rx="12" fill="#DCFCE7" stroke="#16A34A"/>
+    <rect x="215" y="525" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+    <rect x="365" y="525" width="140" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+    <rect x="515" y="525" width="140" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED"/>
+  </g>
+
+  <g text-anchor="middle">
+    <!-- row A -->
+    <text x="135" y="168" font-size="15" font-weight="bold" fill="#6B7280">A1</text>
+    <text x="135" y="200" font-size="16" font-weight="bold" fill="#1F2937">はじまりの村</text>
+    <text x="135" y="230" font-size="13" fill="#4B5563">町</text>
+    <text x="285" y="168" font-size="15" font-weight="bold" fill="#6B7280">A2</text>
+    <text x="285" y="200" font-size="16" font-weight="bold" fill="#1F2937">風の草原</text>
+    <text x="285" y="230" font-size="13" fill="#4B5563">Lv 1</text>
+    <text x="435" y="168" font-size="15" font-weight="bold" fill="#6B7280">A3</text>
+    <text x="435" y="200" font-size="16" font-weight="bold" fill="#1F2937">水晶の湖</text>
+    <text x="435" y="230" font-size="13" fill="#4B5563">Lv 3</text>
+    <text x="585" y="168" font-size="15" font-weight="bold" fill="#6B7280">A4</text>
+    <text x="585" y="200" font-size="16" font-weight="bold" fill="#1F2937">北の見張り塔</text>
+    <text x="585" y="230" font-size="13" fill="#4B5563">Lv 6</text>
+    <!-- row B -->
+    <text x="135" y="298" font-size="15" font-weight="bold" fill="#6B7280">B1</text>
+    <text x="135" y="330" font-size="16" font-weight="bold" fill="#1F2937">霧の森</text>
+    <text x="135" y="360" font-size="13" fill="#4B5563">Lv 2</text>
+    <text x="285" y="298" font-size="15" font-weight="bold" fill="#6B7280">B2</text>
+    <text x="285" y="330" font-size="16" font-weight="bold" fill="#1F2937">旅人の宿場</text>
+    <text x="285" y="360" font-size="13" fill="#4B5563">町</text>
+    <text x="435" y="298" font-size="15" font-weight="bold" fill="#6B7280">B3</text>
+    <text x="435" y="330" font-size="16" font-weight="bold" fill="#1F2937">古代遺跡</text>
+    <text x="435" y="360" font-size="13" fill="#4B5563">Lv 5</text>
+    <text x="585" y="298" font-size="15" font-weight="bold" fill="#6B7280">B4</text>
+    <text x="585" y="330" font-size="16" font-weight="bold" fill="#1F2937">氷の洞窟</text>
+    <text x="585" y="360" font-size="13" fill="#4B5563">Lv 8</text>
+    <!-- row C -->
+    <text x="135" y="428" font-size="15" font-weight="bold" fill="#6B7280">C1</text>
+    <text x="135" y="460" font-size="16" font-weight="bold" fill="#1F2937">毒の沼地</text>
+    <text x="135" y="490" font-size="13" fill="#4B5563">Lv 4</text>
+    <text x="285" y="428" font-size="15" font-weight="bold" fill="#6B7280">C2</text>
+    <text x="285" y="460" font-size="16" font-weight="bold" fill="#1F2937">交易都市</text>
+    <text x="285" y="490" font-size="13" fill="#4B5563">町</text>
+    <text x="435" y="428" font-size="15" font-weight="bold" fill="#6B7280">C3</text>
+    <text x="435" y="460" font-size="16" font-weight="bold" fill="#1F2937">灼熱の砂漠</text>
+    <text x="435" y="490" font-size="13" fill="#4B5563">Lv 7</text>
+    <text x="585" y="428" font-size="15" font-weight="bold" fill="#6B7280">C4</text>
+    <text x="585" y="460" font-size="16" font-weight="bold" fill="#1F2937">雷の峡谷</text>
+    <text x="585" y="490" font-size="13" fill="#4B5563">Lv 11</text>
+    <!-- row D -->
+    <text x="135" y="558" font-size="15" font-weight="bold" fill="#6B7280">D1</text>
+    <text x="135" y="590" font-size="16" font-weight="bold" fill="#1F2937">海賊の入り江</text>
+    <text x="135" y="620" font-size="13" fill="#4B5563">Lv 6</text>
+    <text x="285" y="558" font-size="15" font-weight="bold" fill="#6B7280">D2</text>
+    <text x="285" y="590" font-size="16" font-weight="bold" fill="#1F2937">黒曜の鉱山</text>
+    <text x="285" y="620" font-size="13" fill="#4B5563">Lv 9</text>
+    <text x="435" y="558" font-size="15" font-weight="bold" fill="#DC2626">D3</text>
+    <text x="435" y="590" font-size="16" font-weight="bold" fill="#DC2626">竜の谷</text>
+    <text x="435" y="620" font-size="13" fill="#DC2626">Lv 10・ボス</text>
+    <text x="585" y="558" font-size="15" font-weight="bold" fill="#6B7280">D4</text>
+    <text x="585" y="590" font-size="16" font-weight="bold" fill="#1F2937">魔王の城</text>
+    <text x="585" y="620" font-size="13" fill="#4B5563">Lv 15</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="700" y="135" width="360" height="510" rx="12" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="722" y="168" font-size="18" font-weight="bold" fill="#1F2937">エリアの種類</text>
+  <rect x="722" y="186" width="26" height="20" rx="5" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="760" y="202" font-size="15" fill="#1F2937">町（town）… 敵が出ない・課金できる</text>
+  <rect x="722" y="218" width="26" height="20" rx="5" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="760" y="234" font-size="15" fill="#1F2937">フィールド（field）</text>
+  <rect x="722" y="250" width="26" height="20" rx="5" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+  <text x="760" y="266" font-size="15" fill="#1F2937">ダンジョン（dungeon）… 少し危険</text>
+
+  <text x="722" y="314" font-size="18" font-weight="bold" fill="#1F2937">ゲームのしくみ</text>
+  <g font-size="14.5" fill="#1F2937">
+    <text x="722" y="344">・敵を倒すと経験値 → レベルアップ</text>
+    <text x="722" y="372">・推奨レベルより低いと倒されやすい</text>
+    <text x="722" y="400">・倒されると近くの町で復活</text>
+    <text x="722" y="428">・町で課金アイテムを買える</text>
+  </g>
+  <rect x="716" y="452" width="328" height="164" rx="10" fill="#FEE2E2"/>
+  <text x="732" y="482" font-size="16" font-weight="bold" fill="#DC2626">竜の谷（D3）のボス</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="732" y="510">・経験値がおいしく、Lv 8 を超えると</text>
+    <text x="746" y="532">みんなが向かう</text>
+    <text x="732" y="558">・Lv 12 未満だと何度も倒される</text>
+    <text x="732" y="584">・ここで心が折れてやめる人も…</text>
+    <text x="746" y="606" fill="#DC2626" font-weight="bold">→ 07 章で SQL で確かめる</text>
+  </g>
+</svg>

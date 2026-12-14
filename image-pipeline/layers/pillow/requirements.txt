@@ -1,0 +1,3 @@
+# サムネイルの Lambda（Python 3.12・arm64）で使う Pillow
+# tools/build_layer.py が、このフォルダの python/ にインストールする
+pillow>=12.0,<14

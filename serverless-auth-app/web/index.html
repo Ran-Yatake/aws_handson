@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>チームボード（掲示板 + タスク）</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- スクリプトは自分のサイトのファイルだけ（CSP で script-src 'self'）。インラインの <script> は書かない -->
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">TB</span> チームボード</div>
+    <div id="user-area" class="user-area" hidden>
+      <span id="user-email"></span>
+      <span id="user-groups"></span>
+      <button id="btn-tokens" class="ghost" type="button">トークンを見る</button>
+      <button id="btn-logout" type="button">ログアウト</button>
+    </div>
+  </header>
+
+  <div id="message" class="message" hidden></div>
+
+  <!-- ログイン前 -->
+  <main id="signed-out" class="signed-out" hidden>
+    <h1>サークル・部活・小さなチームのための掲示板とタスク管理</h1>
+    <p>自分が参加しているボードの投稿とタスクだけが見られます。はじめての人は、ログイン画面の「サインアップ」から登録してください。</p>
+    <button id="btn-login" class="primary large" type="button">ログイン / サインアップ</button>
+    <p class="hint">ログイン画面は Amazon Cognito のマネージドログインです（このサイトではパスワードを扱いません）。</p>
+  </main>
+
+  <!-- ログイン後 -->
+  <div id="signed-in" class="layout" hidden>
+    <aside class="sidebar">
+      <h2>自分のボード</h2>
+      <ul id="board-list" class="board-list"></ul>
+      <form id="form-board" class="stack">
+        <input id="board-name" maxlength="50" placeholder="新しいボードの名前" required>
+        <input id="board-desc" maxlength="200" placeholder="説明（任意）">
+        <button class="primary" type="submit">ボードを作る</button>
+      </form>
+      <h2>メニュー</h2>
+      <ul class="menu">
+        <li><a href="#/my-tasks">自分のタスク</a></li>
+        <li id="menu-admin" hidden><a href="#/admin">全ボード（運営者）</a></li>
+      </ul>
+      <label class="experiment">
+        <input id="show-all-buttons" type="checkbox">
+        実験: 権限のないボタンも表示する
+      </label>
+    </aside>
+    <main id="content" class="content"></main>
+  </div>
+
+  <!-- トークンの中身 -->
+  <dialog id="token-dialog">
+    <h2>トークンの中身（クレーム）</h2>
+    <p class="hint">JWT の真ん中（ペイロード）を表示しています。この画面では署名を確かめていません。</p>
+    <div class="token-grid">
+      <section>
+        <h3>ID トークン</h3>
+        <table id="id-claims" class="claims"></table>
+      </section>
+      <section>
+        <h3>アクセストークン（API に送る）</h3>
+        <table id="access-claims" class="claims"></table>
+      </section>
+    </div>
+    <p id="token-expiry" class="hint"></p>
+    <div class="row">
+      <button id="btn-copy-token" type="button" class="ghost">アクセストークンをコピー（05 章の実験用）</button>
+      <button id="btn-close-dialog" type="button">閉じる</button>
+    </div>
+  </dialog>
+</body>
+</html>

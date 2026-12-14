@@ -1,0 +1,24 @@
+# ============================================================
+# CodeBuild の手順書（03 章で読む）
+#   イメージのビルド → ECR へ push
+# 環境変数 REPOSITORY_URI は CDK が、IMAGE_TAG はカスタムリソース（lambda/image_build）が渡す
+# ============================================================
+version: 0.2
+
+env:
+  shell: bash
+
+phases:
+  pre_build:
+    commands:
+      - echo "ECR にログインします"
+      - aws ecr get-login-password --region "$AWS_REGION" | docker login --username AWS --password-stdin "${REPOSITORY_URI%%/*}"
+      - export IMAGE_URI="${REPOSITORY_URI}:${IMAGE_TAG}"
+      - echo "IMAGE_URI=${IMAGE_URI}"
+
+  build:
+    commands:
+      - echo "① イメージを作ります"
+      - docker build --build-arg APP_VERSION="$IMAGE_TAG" -t "$IMAGE_URI" .
+      - echo "② ECR に push します"
+      - docker push "$IMAGE_URI"

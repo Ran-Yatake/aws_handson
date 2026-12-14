@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block head %}<meta http-equiv="refresh" content="5">{% endblock %}
+{% block title %}呼び出しボード{% endblock %}
+{% block content %}
+<div class="board">
+  <section>
+    <h2>調理中</h2>
+    <div class="numbers">
+      {% for o in cooking %}<span class="no cooking">{{ o.ticket_no }}</span>{% else %}<span class="empty">なし</span>{% endfor %}
+    </div>
+  </section>
+  <section>
+    <h2>できあがり</h2>
+    <div class="numbers">
+      {% for o in ready %}<span class="no ready">{{ o.ticket_no }}</span>{% else %}<span class="empty">なし</span>{% endfor %}
+    </div>
+  </section>
+</div>
+<p class="small">5 秒ごとに自動で更新します ／ キャッシュ: <strong>{{ cache_status }}</strong>（HIT = キャッシュから、MISS = DB から読んだ）</p>
+{% endblock %}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ランキングの置き場所（Valkey）の選び方</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">どれも Sorted Set が使える。違いは「費用のかかり方」と「データの守り方」</text>
+
+  <g font-size="15" font-weight="bold" fill="#4B5563">
+    <text x="40" y="208">費用のかかり方</text>
+    <text x="40" y="268">放置したとき</text>
+    <text x="40" y="328">データの保ち方</text>
+    <text x="40" y="388">大きさの調整</text>
+    <text x="40" y="448">向いている用途</text>
+  </g>
+  <g stroke="#E5E7EB" stroke-width="1.5">
+    <line x1="40" y1="230" x2="1160" y2="230"/>
+    <line x1="40" y1="290" x2="1160" y2="290"/>
+    <line x1="40" y1="350" x2="1160" y2="350"/>
+    <line x1="40" y1="410" x2="1160" y2="410"/>
+  </g>
+
+  <!-- Serverless -->
+  <rect x="190" y="110" width="310" height="420" rx="14" fill="#CCFBF1" fill-opacity="0.5" stroke="#0D9488" stroke-width="3"/>
+  <rect x="190" y="110" width="310" height="58" rx="14" fill="#0D9488"/>
+  <rect x="190" y="150" width="310" height="18" fill="#0D9488"/>
+  <text x="345" y="138" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ElastiCache Serverless</text>
+  <text x="345" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">for Valkey（この教材）</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="345" y="200">保存量（GB・時間）と</text>
+    <text x="345" y="220">処理量（ECPU）</text>
+    <text x="345" y="260">最低の保存量の分だけ</text>
+    <text x="345" y="280">時間で小さくかかる</text>
+    <text x="345" y="330">メモリ（複数 AZ に複製）</text>
+    <text x="345" y="382">自動。上限を決めておける</text>
+    <text x="345" y="442">小さく始める・</text>
+    <text x="345" y="462">アクセスの波が大きい</text>
+  </g>
+  <text x="345" y="508" font-size="14" font-weight="bold" fill="#0D9488" text-anchor="middle">◎ 放置したときの費用が最も小さい</text>
+
+  <!-- Node based -->
+  <rect x="520" y="110" width="310" height="420" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <rect x="520" y="110" width="310" height="58" rx="14" fill="#EA580C"/>
+  <rect x="520" y="150" width="310" height="18" fill="#EA580C"/>
+  <text x="675" y="138" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ElastiCache ノードベース</text>
+  <text x="675" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">小さいノード（例：t4g.micro）</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="675" y="200">ノードの種類 × 台数 ×</text>
+    <text x="675" y="220">時間</text>
+    <text x="675" y="260" fill="#DC2626" font-weight="bold">ノードがある限り</text>
+    <text x="675" y="280" fill="#DC2626" font-weight="bold">時間課金が続く</text>
+    <text x="675" y="330">メモリ（レプリカは自分で追加）</text>
+    <text x="675" y="382">ノードの種類・台数を自分で決める</text>
+    <text x="675" y="442">負荷が一定・</text>
+    <text x="675" y="462">細かくチューニングしたい</text>
+  </g>
+  <text x="675" y="508" font-size="14" font-weight="bold" fill="#EA580C" text-anchor="middle">○ 慣れたら選択肢に</text>
+
+  <!-- MemoryDB -->
+  <rect x="850" y="110" width="310" height="420" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+  <rect x="850" y="110" width="310" height="58" rx="14" fill="#7C3AED"/>
+  <rect x="850" y="150" width="310" height="18" fill="#7C3AED"/>
+  <text x="1005" y="138" font-size="17" font-weight="bold" fill="#FFFFFF" text-anchor="middle">MemoryDB</text>
+  <text x="1005" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">Valkey 互換のデータベース</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="1005" y="200">ノードの時間課金 ＋</text>
+    <text x="1005" y="220">書き込んだデータ量</text>
+    <text x="1005" y="260" fill="#DC2626" font-weight="bold">ノードがある限り</text>
+    <text x="1005" y="280" fill="#DC2626" font-weight="bold">時間課金が続く</text>
+    <text x="1005" y="322">複数 AZ のログに書いてから返す</text>
+    <text x="1005" y="342">（データが消えにくい）</text>
+    <text x="1005" y="382">ノードの種類・台数を自分で決める</text>
+    <text x="1005" y="442">Valkey を「正本」の</text>
+    <text x="1005" y="462">データベースとして使う</text>
+  </g>
+  <text x="1005" y="508" font-size="14" font-weight="bold" fill="#7C3AED" text-anchor="middle">△ この教材には大きすぎる</text>
+</svg>

@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# Go のビルド結果
+server/starpick-server
+server/starpick-server.exe
+
+# 学生ごとに作られるファイル（パスワードや登録情報。共有しない）
+tools/.players/
+tools/.compute.json

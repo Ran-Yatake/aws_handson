@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Redshift Serverless — COPY と Spectrum</text>
+
+  <!-- S3 -->
+  <rect x="40" y="100" width="220" height="250" rx="14" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="150" y="132" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">S3（データレイク）</text>
+  <g font-size="12" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <text x="60" y="164" font-weight="bold">parquet/</text>
+    <text x="72" y="188">dt=2026-12-01/</text>
+    <text x="72" y="210">dt=2026-12-02/</text>
+    <text x="72" y="232">…</text>
+  </g>
+  <g transform="translate(70,250)">
+    <rect x="0" y="0" width="36" height="44" rx="4" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="6" y="8" width="6" height="28" fill="#059669"/><rect x="15" y="8" width="6" height="28" fill="#34D399"/><rect x="24" y="8" width="6" height="28" fill="#059669"/>
+    <rect x="46" y="0" width="36" height="44" rx="4" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="52" y="8" width="6" height="28" fill="#059669"/><rect x="61" y="8" width="6" height="28" fill="#34D399"/><rect x="70" y="8" width="6" height="28" fill="#059669"/>
+    <rect x="92" y="0" width="36" height="44" rx="4" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="98" y="8" width="6" height="28" fill="#059669"/><rect x="107" y="8" width="6" height="28" fill="#34D399"/><rect x="116" y="8" width="6" height="28" fill="#059669"/>
+  </g>
+  <text x="150" y="330" font-size="12" fill="#4B5563" text-anchor="middle">Parquet ファイル</text>
+
+  <!-- Glue catalog -->
+  <rect x="40" y="380" width="220" height="110" rx="14" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="150" y="414" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Glue Data Catalog</text>
+  <text x="150" y="440" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">weblog_db</text>
+  <text x="150" y="464" font-size="12" fill="#4B5563" text-anchor="middle">テーブルの定義（目録）</text>
+
+  <!-- Redshift group -->
+  <rect x="320" y="90" width="600" height="400" rx="16" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="340" y="120" font-size="17" font-weight="bold" fill="#2563EB">Amazon Redshift Serverless</text>
+
+  <!-- Spectrum -->
+  <rect x="345" y="140" width="170" height="110" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="430" y="172" font-size="16" font-weight="bold" fill="#4F46E5" text-anchor="middle">Spectrum</text>
+  <text x="430" y="196" font-size="12" fill="#1F2937" text-anchor="middle">外部スキーマ</text>
+  <text x="430" y="214" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">weblog_lake</text>
+  <text x="430" y="236" font-size="12" fill="#4B5563" text-anchor="middle">S3 を直接読む</text>
+
+  <!-- Workgroup -->
+  <rect x="560" y="140" width="330" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <g transform="translate(578,156)">
+    <rect x="0" y="22" width="10" height="16" fill="#2563EB"/>
+    <rect x="13" y="14" width="10" height="24" fill="#2563EB"/>
+    <rect x="26" y="4" width="10" height="34" fill="#2563EB"/>
+  </g>
+  <text x="630" y="172" font-size="16" font-weight="bold" fill="#1F2937">ワークグループ（計算）</text>
+  <text x="630" y="196" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">weblog-dwh</text>
+  <text x="630" y="220" font-size="13" fill="#4B5563">ベース 4 RPU。負荷で自動的に増える</text>
+  <text x="630" y="240" font-size="12" fill="#DC2626">クエリ実行中だけ RPU 時間で課金</text>
+
+  <!-- Namespace -->
+  <rect x="560" y="300" width="330" height="170" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="578" y="330" font-size="16" font-weight="bold" fill="#1F2937">名前空間（データ）</text>
+  <text x="740" y="330" font-size="12" fill="#4B5563">マネージドストレージ</text>
+  <rect x="578" y="344" width="294" height="110" rx="6" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <rect x="578" y="344" width="294" height="24" rx="6" fill="#2563EB"/>
+  <text x="590" y="361" font-size="12" font-weight="bold" fill="#FFFFFF" font-family="Consolas,'Courier New',monospace">access_logs（SORTKEY ts）</text>
+  <g font-size="11" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <rect x="590" y="376" width="64" height="30" rx="3" fill="#BFDBFE"/><text x="596" y="389">12-01</text><text x="596" y="401">〜12-02</text>
+    <rect x="660" y="376" width="64" height="30" rx="3" fill="#BFDBFE"/><text x="666" y="389">12-02</text><text x="666" y="401">〜12-03</text>
+    <rect x="730" y="376" width="64" height="30" rx="3" fill="#BFDBFE"/><text x="736" y="389">12-04</text><text x="736" y="401">〜12-05</text>
+    <rect x="800" y="376" width="64" height="30" rx="3" fill="#BFDBFE"/><text x="806" y="389">12-06</text><text x="806" y="401">〜12-07</text>
+  </g>
+  <text x="725" y="440" font-size="12" fill="#4B5563" text-anchor="middle">日時順のブロック（範囲外は読み飛ばす）</text>
+
+  <!-- Query editor -->
+  <rect x="960" y="140" width="200" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <g transform="translate(978,154)">
+    <rect x="0" y="0" width="40" height="28" rx="3" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <path d="M6 9 H30 M6 15 H24 M6 21 H28" stroke="#0D9488" stroke-width="2"/>
+  </g>
+  <text x="1060" y="206" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">クエリエディタ v2</text>
+  <text x="1060" y="230" font-size="12" fill="#4B5563" text-anchor="middle">（ブラウザ・コンソール）</text>
+
+  <!-- arrows -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="958" y1="195" x2="892" y2="195" marker-end="url(#arr)"/>
+    <line x1="725" y1="250" x2="725" y2="298" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <line x1="558" y1="195" x2="517" y2="195" marker-end="url(#arr)"/>
+    <line x1="343" y1="195" x2="262" y2="195" marker-end="url(#arr)"/>
+    <path d="M262 330 H558" marker-end="url(#arr)"/>
+  </g>
+  <g stroke="#4F46E5" stroke-width="2" fill="none" stroke-dasharray="6 5">
+    <path d="M400 250 V435 H262" marker-end="url(#arrs)"/>
+  </g>
+  <text x="925" y="185" font-size="12" fill="#4B5563" text-anchor="middle">SQL</text>
+  <text x="302" y="185" font-size="12" fill="#4B5563" text-anchor="middle">読む</text>
+  <text x="420" y="320" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">COPY（取り込み）</text>
+  <text x="330" y="425" font-size="12" fill="#4F46E5" text-anchor="middle">定義を参照</text>
+
+  <!-- bottom comparison -->
+  <rect x="40" y="515" width="555" height="90" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="60" y="545" font-size="16" font-weight="bold" fill="#2563EB">COPY：Redshift の中に取り込む</text>
+  <text x="60" y="572" font-size="13" fill="#1F2937">○ 速い（並べ方を最適化・キャッシュ）　× 取り込みの手間</text>
+  <text x="60" y="594" font-size="13" fill="#1F2937">× データが 2 か所に（ストレージの料金も 2 重）</text>
+
+  <rect x="605" y="515" width="555" height="90" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="625" y="545" font-size="16" font-weight="bold" fill="#4F46E5">Spectrum：S3 に置いたまま読む</text>
+  <text x="625" y="572" font-size="13" fill="#1F2937">○ 取り込み不要・常に最新のファイル　× 毎回 S3 を読む</text>
+  <text x="625" y="594" font-size="13" fill="#1F2937">○ 中のテーブルと JOIN できる（Serverless は RPU 時間で課金）</text>
+</svg>

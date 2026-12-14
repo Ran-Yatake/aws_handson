@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">メッセージ審査ハンドラー（chat-review）</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">部屋が、配る前のメッセージを Lambda に見せる。200 ミリ秒以内に答えないと「答えなし」として扱われる</text>
+
+  <rect x="40" y="130" width="230" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="155" y="164" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">チャットの部屋</text>
+  <text x="155" y="192" font-size="13" fill="#1F2937" text-anchor="middle">「おまえ ばか だな」</text>
+  <text x="155" y="218" font-size="12" fill="#4B5563" text-anchor="middle">Content・Sender・Attributes</text>
+
+  <rect x="340" y="130" width="250" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="465" y="164" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Lambda（chat-review）</text>
+  <text x="465" y="192" font-size="13" fill="#1F2937" text-anchor="middle">boto3 を使わない軽い処理</text>
+  <text x="465" y="218" font-size="12" fill="#4B5563" text-anchor="middle">NG ワード・URL・電話番号を調べる</text>
+  <line x1="270" y1="185" x2="336" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <path d="M590 165 H640 V135 H676" marker-end="url(#arr)"/>
+    <path d="M590 185 H676" marker-end="url(#arr)"/>
+    <path d="M590 205 H640 V315 H676" marker-end="url(#arr)"/>
+  </g>
+
+  <rect x="680" y="100" width="480" height="64" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="700" y="128" font-size="15" font-weight="bold" fill="#047857">ALLOW（そのまま）</text>
+  <text x="700" y="150" font-size="13" fill="#1F2937">「こんにちは！」→ 全員に配る</text>
+
+  <rect x="680" y="176" width="480" height="64" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="700" y="204" font-size="15" font-weight="bold" fill="#B45309">ALLOW + 書き換え</text>
+  <text x="700" y="226" font-size="13" fill="#1F2937">「おまえ ＊＊ だな」→ 配る（moderated の印つき）</text>
+
+  <rect x="680" y="282" width="480" height="76" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="700" y="310" font-size="15" font-weight="bold" fill="#B91C1C">DENY（拒否）</text>
+  <text x="700" y="334" font-size="13" fill="#1F2937">URL・電話番号・長すぎる → 配らない。</text>
+  <text x="700" y="352" font-size="12" fill="#4B5563">送った本人にだけエラー（406）と理由が返る</text>
+
+  <!-- fallback -->
+  <rect x="40" y="280" width="550" height="160" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="310" font-size="15" font-weight="bold" fill="#1F2937">200 ミリ秒を超えたら・エラーになったら</text>
+  <text x="60" y="340" font-size="13" fill="#1F2937">部屋の設定 fallbackResult の通りになる</text>
+  <text x="60" y="366" font-size="13" fill="#1F2937">・この教材は ALLOW（チャットを止めない）</text>
+  <text x="60" y="390" font-size="13" fill="#1F2937">・DENY にすると、審査が落ちたら誰も話せない</text>
+  <text x="60" y="420" font-size="12" fill="#4B5563">コールドスタートで遅れることもある → 09 章（プロビジョニング済み同時実行）</text>
+
+  <rect x="680" y="380" width="480" height="60" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="700" y="406" font-size="13" fill="#1F2937">配られたあとで消したいとき → モデレーターが</text>
+  <text x="700" y="428" font-size="13" fill="#1F2937">DELETE_MESSAGE（削除）・DISCONNECT_USER（切断）</text>
+</svg>

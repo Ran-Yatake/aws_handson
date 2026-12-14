@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">3 つの呼び方を比べる（API の mode）</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">同じ質問でも「どこまで AWS に任せるか」が違う</text>
+
+  <!-- row labels -->
+  <g font-size="16" font-weight="bold" fill="#1F2937">
+    <text x="40" y="160">retrieve</text>
+    <text x="40" y="310">rag</text>
+    <text x="40" y="460">app（既定）</text>
+  </g>
+  <g font-size="13" fill="#4B5563">
+    <text x="40" y="184">検索だけ</text>
+    <text x="40" y="334">RetrieveAndGenerate</text>
+    <text x="40" y="484">Retrieve + 自前</text>
+    <text x="40" y="504">プロンプト + Converse</text>
+  </g>
+
+  <!-- row 1 -->
+  <rect x="230" y="125" width="200" height="74" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="330" y="168" font-size="15" fill="#1F2937" text-anchor="middle">質問</text>
+  <rect x="490" y="125" width="220" height="74" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="600" y="158" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Retrieve</text>
+  <text x="600" y="180" font-size="12" fill="#4B5563" text-anchor="middle">ナレッジベースを検索</text>
+  <rect x="770" y="125" width="390" height="74" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="790" y="158" font-size="14" fill="#1F2937">チャンク 5 件と関連度（スコア）</text>
+  <text x="790" y="180" font-size="12" fill="#4B5563">回答は作らない。検索の良し悪しを確かめる用</text>
+
+  <!-- row 2 -->
+  <rect x="230" y="275" width="200" height="74" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="330" y="318" font-size="15" fill="#1F2937" text-anchor="middle">質問</text>
+  <rect x="490" y="262" width="220" height="100" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="600" y="292" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">RetrieveAndGenerate</text>
+  <text x="600" y="316" font-size="12" fill="#4B5563" text-anchor="middle">検索 → AWS 既定のプロンプト</text>
+  <text x="600" y="336" font-size="12" fill="#4B5563" text-anchor="middle">→ Claude で回答 → 引用</text>
+  <rect x="770" y="275" width="390" height="74" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="790" y="308" font-size="14" fill="#1F2937">回答 + 出典（citations）</text>
+  <text x="790" y="330" font-size="12" fill="#4B5563">1 回の呼び出しで完結。中身の調整はしにくい</text>
+
+  <!-- row 3 -->
+  <rect x="230" y="425" width="200" height="74" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="330" y="468" font-size="15" fill="#1F2937" text-anchor="middle">質問</text>
+  <rect x="470" y="425" width="130" height="74" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="535" y="468" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Retrieve</text>
+  <rect x="620" y="425" width="130" height="74" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="685" y="458" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">自前の</text>
+  <text x="685" y="478" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">プロンプト</text>
+  <rect x="770" y="425" width="160" height="74" rx="12" fill="#CFFAFE" stroke="#0891B2" stroke-width="2.5"/>
+  <text x="850" y="458" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">Converse</text>
+  <text x="850" y="478" font-size="12" fill="#4B5563" text-anchor="middle">+ Guardrails</text>
+  <rect x="950" y="425" width="210" height="74" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="966" y="458" font-size="14" fill="#1F2937">回答 + [1][2] の出典</text>
+  <text x="966" y="480" font-size="12" fill="#4B5563">形式を自由に決められる</text>
+
+  <g stroke="#374151" stroke-width="2.5">
+    <line x1="430" y1="162" x2="486" y2="162" marker-end="url(#arr)"/>
+    <line x1="710" y1="162" x2="766" y2="162" marker-end="url(#arr)"/>
+    <line x1="430" y1="312" x2="486" y2="312" marker-end="url(#arr)"/>
+    <line x1="710" y1="312" x2="766" y2="312" marker-end="url(#arr)"/>
+    <line x1="430" y1="462" x2="466" y2="462" marker-end="url(#arr)"/>
+    <line x1="600" y1="462" x2="616" y2="462" marker-end="url(#arr)"/>
+    <line x1="750" y1="462" x2="766" y2="462" marker-end="url(#arr)"/>
+    <line x1="930" y1="462" x2="946" y2="462" marker-end="url(#arr)"/>
+  </g>
+
+  <rect x="40" y="530" width="1120" height="50" rx="10" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <text x="600" y="561" font-size="15" fill="#1F2937" text-anchor="middle">この教材のアプリは app モード：プロンプトを自分で書けるので、「分からないときの答え方」や出典の形式を細かく決められる</text>
+</svg>

@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# CDK
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 実習で作るもの（自分の PC の中だけ）
+web/widget-snippet.html
+.env

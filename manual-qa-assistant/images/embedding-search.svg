@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">埋め込み（ベクトル化）と意味の検索</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">文章を数字の並び（ベクトル）に変えると、「意味が近い」を「距離が近い」として計算できる</text>
+
+  <g font-size="14" fill="#1F2937">
+    <rect x="40" y="130" width="300" height="46" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="56" y="159">質問：ホテル代はいくらまで？</text>
+    <rect x="40" y="196" width="300" height="46" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="56" y="225">宿泊費の上限は 12,000 円</text>
+    <rect x="40" y="262" width="300" height="46" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="56" y="291">交通費は普通車指定席</text>
+    <rect x="40" y="328" width="300" height="46" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="56" y="357">パスワードは 14 文字以上</text>
+  </g>
+  <line x1="350" y1="252" x2="400" y2="252" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="410" y="190" width="170" height="124" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="495" y="232" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Titan Text</text>
+  <text x="495" y="254" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Embeddings V2</text>
+  <text x="495" y="284" font-size="13" fill="#4B5563" text-anchor="middle">1,024 次元</text>
+  <line x1="590" y1="252" x2="640" y2="252" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="650" y="120" width="510" height="330" rx="14" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="670" y="150" font-size="15" font-weight="bold" fill="#1F2937">意味の空間（イメージ。本当は 1,024 次元）</text>
+  <g stroke="#0D9488" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6">
+    <line x1="680" y1="420" x2="1130" y2="420"/><line x1="680" y1="420" x2="680" y2="170"/>
+  </g>
+  <circle cx="790" cy="255" r="72" fill="none" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="770" cy="240" r="10" fill="#F59E0B"/>
+  <text x="755" y="218" font-size="13" fill="#1F2937" text-anchor="end">質問</text>
+  <circle cx="815" cy="275" r="9" fill="#059669"/>
+  <text x="830" y="280" font-size="13" fill="#1F2937">宿泊費の上限</text>
+  <circle cx="960" cy="330" r="9" fill="#059669"/>
+  <text x="975" y="335" font-size="13" fill="#1F2937">交通費</text>
+  <circle cx="1080" cy="190" r="9" fill="#059669"/>
+  <text x="1066" y="216" font-size="13" fill="#1F2937" text-anchor="end">パスワード</text>
+  <text x="790" y="362" font-size="13" fill="#B45309" text-anchor="middle" font-weight="bold">近い順に上位 5 件を返す</text>
+  <text x="790" y="382" font-size="12" fill="#4B5563" text-anchor="middle">（コサイン類似度）</text>
+
+  <rect x="40" y="410" width="580" height="110" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="442" font-size="15" font-weight="bold" fill="#1F2937">ポイント</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="470">・「ホテル代」と「宿泊費」は文字が違っても近くなる</text>
+    <text x="60" y="496">・逆に、型番や社員番号のような記号の完全一致は苦手</text>
+  </g>
+  <rect x="650" y="470" width="510" height="50" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+  <text x="905" y="501" font-size="14" fill="#1F2937" text-anchor="middle">質問と手順書は「同じ埋め込みモデル」でベクトル化する</text>
+</svg>

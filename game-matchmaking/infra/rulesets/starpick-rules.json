@@ -1,0 +1,30 @@
+{
+  "name": "starpick-1v1",
+  "ruleLanguageVersion": "1.0",
+  "playerAttributes": [
+    { "name": "rating", "type": "number", "default": 1000 }
+  ],
+  "teams": [
+    { "name": "red", "minPlayers": 1, "maxPlayers": 1 },
+    { "name": "blue", "minPlayers": 1, "maxPlayers": 1 }
+  ],
+  "rules": [
+    {
+      "name": "CloseRating",
+      "description": "2 人のレーティングが、2 人の平均から maxDistance 以内（= 2 人の差が maxDistance の 2 倍以内）",
+      "type": "distance",
+      "measurements": ["avg(teams[*].players.attributes[rating])"],
+      "referenceValue": "avg(flatten(teams[*].players.attributes[rating]))",
+      "maxDistance": 50
+    }
+  ],
+  "expansions": [
+    {
+      "target": "rules[CloseRating].maxDistance",
+      "steps": [
+        { "waitTimeSeconds": 30, "value": 150 },
+        { "waitTimeSeconds": 60, "value": 1000 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="540" viewBox="0 0 1300 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Flink ジョブの中身（flink/main.py）</text>
+  <!-- legend -->
+  <rect x="760" y="34" width="22" height="22" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="790" y="51" font-size="14" fill="#1F2937">Flink SQL（表として扱う）</text>
+  <rect x="990" y="34" width="22" height="22" rx="5" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="1020" y="51" font-size="14" fill="#1F2937">DataStream（Python で 1 件ずつ）</text>
+
+  <!-- Kinesis ticks -->
+  <rect x="40" y="200" width="130" height="90" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <text x="105" y="238" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Kinesis</text>
+  <text x="105" y="262" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">…-ticks</text>
+
+  <!-- source table -->
+  <rect x="200" y="190" width="170" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="200" cy="190" r="14" fill="#111827"/><text x="200" y="195" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="285" y="226" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">表 ticks</text>
+  <text x="285" y="250" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">CREATE TABLE</text>
+  <text x="285" y="270" font-size="12" fill="#4B5563" text-anchor="middle">JSON → 列に分ける</text>
+  <text x="285" y="288" font-size="12" fill="#4B5563" text-anchor="middle">to_data_stream</text>
+
+  <!-- key_by -->
+  <rect x="400" y="190" width="150" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="475" y="230" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">key_by</text>
+  <text x="475" y="254" font-size="13" fill="#1F2937" text-anchor="middle">銘柄ごとに</text>
+  <text x="475" y="274" font-size="13" fill="#1F2937" text-anchor="middle">振り分ける</text>
+
+  <!-- spike detector -->
+  <rect x="580" y="170" width="200" height="150" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="580" cy="170" r="14" fill="#111827"/><text x="580" y="175" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="680" y="204" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">SpikeDetector</text>
+  <text x="680" y="226" font-size="13" fill="#1F2937" text-anchor="middle">前の価格と比べて</text>
+  <text x="680" y="246" font-size="13" fill="#1F2937" text-anchor="middle">±3% 以上なら アラート</text>
+  <rect x="610" y="260" width="140" height="44" rx="8" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="680" y="279" font-size="12" fill="#0F766E" text-anchor="middle" font-weight="bold">状態：prev_price</text>
+  <text x="680" y="296" font-size="11" fill="#4B5563" text-anchor="middle">（銘柄ごとに 1 つ）</text>
+
+  <!-- tick_signals view -->
+  <rect x="810" y="190" width="170" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="895" y="222" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">表 tick_signals</text>
+  <text x="895" y="246" font-size="12" fill="#4B5563" text-anchor="middle">from_data_stream</text>
+  <text x="895" y="266" font-size="12" fill="#4B5563" text-anchor="middle">event_ms → イベント時刻</text>
+  <text x="895" y="286" font-size="12" fill="#4B5563" text-anchor="middle">＋ ウォーターマーク</text>
+
+  <!-- branch a -->
+  <rect x="1020" y="100" width="230" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="1020" cy="100" r="14" fill="#111827"/><text x="1020" y="105" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1135" y="134" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">そのまま出力</text>
+  <text x="1135" y="158" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">INSERT INTO signals_tick</text>
+  <text x="1135" y="180" font-size="12" fill="#4B5563" text-anchor="middle">1 ティック → 1 レコード</text>
+
+  <!-- branch b -->
+  <rect x="1020" y="290" width="230" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="1020" cy="290" r="14" fill="#111827"/><text x="1020" y="295" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="1135" y="322" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">移動平均</text>
+  <text x="1135" y="346" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">HOP(20 秒幅, 2 秒ごと)</text>
+  <text x="1135" y="366" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">AVG(price)</text>
+  <text x="1135" y="386" font-size="12" fill="#4B5563" text-anchor="middle">INSERT INTO signals_ma</text>
+
+  <!-- signals sink -->
+  <rect x="1020" y="440" width="230" height="70" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <text x="1135" y="470" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">Kinesis</text>
+  <text x="1135" y="492" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">…-signals</text>
+
+  <!-- arrows -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="170" y1="245" x2="198" y2="245" marker-end="url(#arr)"/>
+    <line x1="370" y1="245" x2="398" y2="245" marker-end="url(#arr)"/>
+    <line x1="550" y1="245" x2="578" y2="245" marker-end="url(#arr)"/>
+    <line x1="780" y1="245" x2="808" y2="245" marker-end="url(#arr)"/>
+    <path d="M980 225 H1000 V150 H1018" marker-end="url(#arr)"/>
+    <path d="M980 265 H1000 V345 H1018" marker-end="url(#arr)"/>
+    <path d="M1250 150 H1275 V475 H1252" marker-end="url(#arr)"/>
+    <line x1="1135" y1="400" x2="1135" y2="438" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- note -->
+  <rect x="40" y="360" width="940" height="150" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="392" font-size="16" font-weight="bold" fill="#1F2937">なぜ SQL と DataStream を組み合わせるの？</text>
+  <text x="60" y="422" font-size="14" fill="#1F2937">・Kinesis との接続や、ウィンドウでの集計は <tspan font-weight="bold">SQL</tspan> で書くと短く、読みやすい</text>
+  <text x="60" y="450" font-size="14" fill="#1F2937">・「前の値を覚えておいて比べる」ような処理は、<tspan font-weight="bold">状態</tspan>を直接さわれる DataStream が分かりやすい</text>
+  <text x="60" y="478" font-size="14" fill="#1F2937">・<tspan font-family="Consolas,'Courier New',monospace">attach_as_datastream()</tspan> で、全部を 1 つのジョブにまとめて実行する（ソースは 1 つだけ）</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">認証と認可は、別のもの</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">建物の「受付」と「部屋の鍵」にたとえると分かりやすい</text>
+
+  <!-- Authentication -->
+  <rect x="40" y="110" width="490" height="350" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="64" y="148" font-size="22" font-weight="bold" fill="#B91C1C">認証（Authentication）</text>
+  <text x="64" y="178" font-size="16" fill="#1F2937">「あなたは だれ ですか？」を確かめる</text>
+  <!-- reception illustration -->
+  <g transform="translate(70,200)">
+    <circle cx="40" cy="30" r="22" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/>
+    <path d="M8 120 Q8 62 40 62 Q72 62 72 120 Z" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/>
+    <rect x="70" y="70" width="70" height="44" rx="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+    <circle cx="88" cy="88" r="8" fill="#FECACA"/>
+    <line x1="102" y1="84" x2="130" y2="84" stroke="#DC2626" stroke-width="2"/>
+    <line x1="102" y1="96" x2="124" y2="96" stroke="#DC2626" stroke-width="2"/>
+    <text x="105" y="140" font-size="12" fill="#4B5563" text-anchor="middle">学生証を見せる</text>
+  </g>
+  <line x1="225" y1="290" x2="275" y2="290" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="285" y="240" width="220" height="100" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <text x="395" y="270" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">受付（Cognito）</text>
+  <text x="395" y="294" font-size="13" fill="#4B5563" text-anchor="middle">パスワード + MFA を確認</text>
+  <text x="395" y="316" font-size="13" fill="#4B5563" text-anchor="middle">→ 入館証（トークン）を渡す</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="64" y="380">この教材では：</text>
+    <text x="80" y="406">・Cognito のマネージドログイン（04 章）</text>
+    <text x="80" y="432">・API Gateway の JWT オーソライザー（05 章）</text>
+  </g>
+
+  <!-- Authorization -->
+  <rect x="570" y="110" width="490" height="350" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="594" y="148" font-size="22" font-weight="bold" fill="#1D4ED8">認可（Authorization）</text>
+  <text x="594" y="178" font-size="16" fill="#1F2937">「それを してよい ですか？」を決める</text>
+  <!-- doors -->
+  <g transform="translate(600,205)">
+    <rect x="0" y="0" width="120" height="120" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="60" y="26" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">写真部の部室</text>
+    <circle cx="60" cy="68" r="18" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+    <path d="M51 68 L58 75 L70 61" fill="none" stroke="#16A34A" stroke-width="3"/>
+    <text x="60" y="108" font-size="12" fill="#16A34A" text-anchor="middle">部員なら入れる</text>
+  </g>
+  <g transform="translate(740,205)">
+    <rect x="0" y="0" width="120" height="120" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="60" y="26" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">軽音部の部室</text>
+    <circle cx="60" cy="68" r="18" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <path d="M52 60 L68 76 M68 60 L52 76" stroke="#DC2626" stroke-width="3"/>
+    <text x="60" y="108" font-size="12" fill="#DC2626" text-anchor="middle">部員以外は入れない</text>
+  </g>
+  <g transform="translate(880,205)">
+    <rect x="0" y="0" width="160" height="120" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+    <text x="80" y="26" font-size="13" font-weight="bold" fill="#1F2937" text-anchor="middle">掲示を書き換える</text>
+    <text x="80" y="60" font-size="12" fill="#4B5563" text-anchor="middle">書いた本人だけ</text>
+    <text x="80" y="84" font-size="12" fill="#4B5563" text-anchor="middle">（管理人は削除だけ）</text>
+  </g>
+  <g font-size="14" fill="#1F2937">
+    <text x="594" y="380">この教材では：</text>
+    <text x="610" y="406">・Lambda のコード（policy.py）が判断（06 章）</text>
+    <text x="610" y="432">・材料は DynamoDB のメンバー・投稿の作成者</text>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">原因の突き止め方（上から下へ、しぼりこむ）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">全体 → サービス → 操作 → 1 つのリクエスト → 1 行のログ</text>
+  <rect x="40" y="130" width="200" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="140.0" y="191.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">アラーム</text>
+  <text x="140.0" y="216.5" font-size="14" text-anchor="middle" fill="#374151">何かが変だ</text>
+  <text x="140.0" y="236.5" font-size="14" text-anchor="middle" fill="#374151">エラー率 12%</text>
+  <circle cx="58" cy="148" r="15" fill="#1F2937"/>
+  <text x="58" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="240" y1="205" x2="268" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="270" y="130" width="200" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="370.0" y="191.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">サービスマップ</text>
+  <text x="370.0" y="216.5" font-size="14" text-anchor="middle" fill="#374151">どのサービス？</text>
+  <text x="370.0" y="236.5" font-size="14" text-anchor="middle" fill="#374151">orders が赤い</text>
+  <circle cx="288" cy="148" r="15" fill="#1F2937"/>
+  <text x="288" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="470" y1="205" x2="498" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="130" width="200" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="600.0" y="191.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">操作・依存先</text>
+  <text x="600.0" y="216.5" font-size="14" text-anchor="middle" fill="#374151">どの操作？</text>
+  <text x="600.0" y="236.5" font-size="14" text-anchor="middle" fill="#374151">POST /orders の Fault</text>
+  <circle cx="518" cy="148" r="15" fill="#1F2937"/>
+  <text x="518" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="700" y1="205" x2="728" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="730" y="130" width="200" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="830.0" y="191.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">トレース</text>
+  <text x="830.0" y="216.5" font-size="14" text-anchor="middle" fill="#374151">どのリクエスト？</text>
+  <text x="830.0" y="236.5" font-size="14" text-anchor="middle" fill="#374151">500 を返した 1 件</text>
+  <circle cx="748" cy="148" r="15" fill="#1F2937"/>
+  <text x="748" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="930" y1="205" x2="958" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="960" y="130" width="200" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1060.0" y="191.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">ログ</text>
+  <text x="1060.0" y="216.5" font-size="14" text-anchor="middle" fill="#374151">なぜ？</text>
+  <text x="1060.0" y="236.5" font-size="14" text-anchor="middle" fill="#374151">KeyError: 3</text>
+  <circle cx="978" cy="148" r="15" fill="#1F2937"/>
+  <text x="978" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="40" y="320" width="1120" height="160" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="355" font-size="18" font-weight="bold" fill="#1F2937">コツ</text>
+  <text x="60" y="388" font-size="15" fill="#1F2937">・「いつから？」を最初に決める（グラフが変わった時刻）。その前後で何が変わったか（デプロイ・設定・実験）を確かめる</text>
+  <text x="60" y="418" font-size="15" fill="#1F2937">・エラーを出しているサービスと、原因のサービスは違うことがある（呼び出し先が遅い → 呼び出し元がタイムアウト）</text>
+  <text x="60" y="448" font-size="15" fill="#1F2937">・「すべてのリクエスト」か「一部だけ」か を確かめる（特定の数量・特定のタスク・特定の AZ だけ？）</text>
+</svg>

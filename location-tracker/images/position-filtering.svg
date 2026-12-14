@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">PositionFiltering の比較</text>
+
+  <!-- legend -->
+  <circle cx="742" cy="50" r="9" fill="#4F46E5"/>
+  <text x="758" y="55" font-size="14" fill="#1F2937">判定＋保存</text>
+  <circle cx="872" cy="50" r="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="888" y="55" font-size="14" fill="#1F2937">判定のみ（保存しない）</text>
+  <circle cx="1068" cy="50" r="9" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="3 2"/>
+  <path d="M1063,45 L1073,55 M1073,45 L1063,55" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="1084" y="55" font-size="14" fill="#1F2937">無視（判定も保存もしない）</text>
+
+  <!-- timeline axis -->
+  <text x="40" y="112" font-size="15" font-weight="bold" fill="#1F2937">位置の更新（5 秒ごと）</text>
+  <line x1="320" y1="110" x2="1250" y2="110" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <g font-size="13" fill="#4B5563" text-anchor="middle">
+    <text x="340" y="98">0秒</text><text x="420" y="98">5</text><text x="500" y="98">10</text><text x="580" y="98">15</text>
+    <text x="660" y="98">20</text><text x="740" y="98">25</text><text x="820" y="98">30秒</text><text x="900" y="98">35</text>
+    <text x="980" y="98">40</text><text x="1060" y="98">45</text><text x="1140" y="98">50</text><text x="1220" y="98">55</text>
+  </g>
+  <g stroke="#374151" stroke-width="2">
+    <line x1="340" y1="104" x2="340" y2="116"/><line x1="420" y1="104" x2="420" y2="116"/><line x1="500" y1="104" x2="500" y2="116"/>
+    <line x1="580" y1="104" x2="580" y2="116"/><line x1="660" y1="104" x2="660" y2="116"/><line x1="740" y1="104" x2="740" y2="116"/>
+    <line x1="820" y1="104" x2="820" y2="116"/><line x1="900" y1="104" x2="900" y2="116"/><line x1="980" y1="104" x2="980" y2="116"/>
+    <line x1="1060" y1="104" x2="1060" y2="116"/><line x1="1140" y1="104" x2="1140" y2="116"/><line x1="1220" y1="104" x2="1220" y2="116"/>
+  </g>
+  <g stroke="#E5E7EB" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="340" y1="122" x2="340" y2="470"/><line x1="820" y1="122" x2="820" y2="470"/>
+  </g>
+
+  <!-- ===== Row 1: TimeBased ===== -->
+  <rect x="40" y="132" width="1220" height="104" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="58" y="166" font-size="19" font-weight="bold" fill="#1F2937">TimeBased（今回）</text>
+  <text x="58" y="192" font-size="14" fill="#4B5563">判定は毎回</text>
+  <text x="58" y="214" font-size="14" fill="#4B5563">保存は 30 秒に 1 回</text>
+  <line x1="340" y1="168" x2="1220" y2="168" stroke="#A5B4FC" stroke-width="2"/>
+  <rect x="320" y="146" width="40" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <rect x="800" y="146" width="40" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <g fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5">
+    <circle cx="420" cy="168" r="10"/><circle cx="500" cy="168" r="10"/><circle cx="580" cy="168" r="10"/>
+    <circle cx="660" cy="168" r="10"/><circle cx="740" cy="168" r="10"/><circle cx="900" cy="168" r="10"/>
+    <circle cx="980" cy="168" r="10"/><circle cx="1060" cy="168" r="10"/><circle cx="1140" cy="168" r="10"/>
+    <circle cx="1220" cy="168" r="10"/>
+  </g>
+  <circle cx="340" cy="168" r="11" fill="#4F46E5"/>
+  <circle cx="820" cy="168" r="11" fill="#4F46E5"/>
+  <text x="340" y="207" font-size="13" font-weight="bold" fill="#4F46E5" text-anchor="middle">保存</text>
+  <text x="820" y="207" font-size="13" font-weight="bold" fill="#4F46E5" text-anchor="middle">保存</text>
+  <text x="380" y="228" font-size="14" fill="#1F2937">すべての更新でジオフェンスを判定 → 到着・出発を見逃さない。履歴への保存は 30 秒に 1 件だけ</text>
+
+  <!-- ===== Row 2: DistanceBased ===== -->
+  <rect x="40" y="248" width="1220" height="104" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="58" y="282" font-size="19" font-weight="bold" fill="#1F2937">DistanceBased</text>
+  <text x="58" y="308" font-size="14" fill="#4B5563">前回から 30 m 未満の</text>
+  <text x="58" y="330" font-size="14" fill="#4B5563">移動は無視</text>
+  <line x1="340" y1="284" x2="1220" y2="284" stroke="#D1D5DB" stroke-width="2"/>
+  <rect x="565" y="262" width="190" height="44" rx="8" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="660" y="322" font-size="13" fill="#6B7280" text-anchor="middle">信号待ち（ほぼ動かない）</text>
+  <text x="980" y="322" font-size="13" fill="#6B7280" text-anchor="middle">GPS のブレ</text>
+  <g fill="#4F46E5">
+    <circle cx="340" cy="284" r="11"/><circle cx="420" cy="284" r="11"/><circle cx="500" cy="284" r="11"/>
+    <circle cx="820" cy="284" r="11"/><circle cx="900" cy="284" r="11"/><circle cx="1060" cy="284" r="11"/>
+    <circle cx="1140" cy="284" r="11"/><circle cx="1220" cy="284" r="11"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="3 2">
+    <circle cx="580" cy="284" r="10"/><circle cx="660" cy="284" r="10"/><circle cx="740" cy="284" r="10"/><circle cx="980" cy="284" r="10"/>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2">
+    <path d="M575,279 L585,289 M585,279 L575,289"/><path d="M655,279 L665,289 M665,279 L655,289"/>
+    <path d="M735,279 L745,289 M745,279 L735,289"/><path d="M975,279 L985,289 M985,279 L975,289"/>
+  </g>
+  <text x="340" y="342" font-size="14" fill="#1F2937">無視した更新は判定も保存もしない → GPS のブレで「出た・入った」が繰り返されるのを防ぐ</text>
+
+  <!-- ===== Row 3: AccuracyBased ===== -->
+  <rect x="40" y="364" width="1220" height="104" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="58" y="398" font-size="19" font-weight="bold" fill="#1F2937">AccuracyBased</text>
+  <text x="58" y="424" font-size="14" fill="#4B5563">精度（誤差）を考慮して</text>
+  <text x="58" y="446" font-size="14" fill="#4B5563">動いていない更新を無視</text>
+  <line x1="340" y1="400" x2="1220" y2="400" stroke="#D1D5DB" stroke-width="2"/>
+  <g fill="#4F46E5" fill-opacity="0.12" stroke="#4F46E5" stroke-opacity="0.5" stroke-width="1.5">
+    <circle cx="340" cy="400" r="18"/><circle cx="420" cy="400" r="16"/><circle cx="500" cy="400" r="20"/>
+    <circle cx="580" cy="400" r="17"/><circle cx="660" cy="400" r="30"/><circle cx="740" cy="400" r="28"/>
+    <circle cx="820" cy="400" r="16"/><circle cx="900" cy="400" r="18"/><circle cx="980" cy="400" r="16"/>
+    <circle cx="1060" cy="400" r="27"/><circle cx="1140" cy="400" r="17"/><circle cx="1220" cy="400" r="16"/>
+  </g>
+  <g fill="#4F46E5">
+    <circle cx="340" cy="400" r="8"/><circle cx="420" cy="400" r="8"/><circle cx="500" cy="400" r="8"/>
+    <circle cx="580" cy="400" r="8"/><circle cx="820" cy="400" r="8"/><circle cx="900" cy="400" r="8"/>
+    <circle cx="980" cy="400" r="8"/><circle cx="1140" cy="400" r="8"/><circle cx="1220" cy="400" r="8"/>
+  </g>
+  <g fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="3 2">
+    <circle cx="660" cy="400" r="9"/><circle cx="740" cy="400" r="9"/><circle cx="1060" cy="400" r="9"/>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2">
+    <path d="M655,395 L665,405 M665,395 L655,405"/><path d="M735,395 L745,405 M745,395 L735,405"/>
+    <path d="M1055,395 L1065,405 M1065,395 L1055,405"/>
+  </g>
+  <text x="340" y="458" font-size="14" fill="#1F2937">薄い円 = 誤差の範囲。移動量が誤差より小さい更新は「動いていない」とみなして無視</text>
+
+  <!-- caption -->
+  <rect x="40" y="488" width="1220" height="46" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="650" y="518" font-size="19" font-weight="bold" fill="#1F2937" text-anchor="middle">保存件数を減らしてコストとノイズを抑える仕組み</text>
+</svg>

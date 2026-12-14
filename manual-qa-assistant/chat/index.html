@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ほしまめ工房 社内手順書 Q&amp;A</title>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --accent: #2563eb; --accent-soft: #dbeafe; --user: #ecfdf5; --user-border: #059669;
+      --warn: #b45309; --warn-soft: #fef3c7; --danger: #dc2626; --danger-soft: #fee2e2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151;
+        --accent-soft: #1e3a8a; --user: #064e3b; --warn-soft: #78350f; --danger-soft: #7f1d1d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 20px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 1000px; margin: 0 auto; }
+    h1 { font-size: 1.4rem; margin: 0 0 4px; }
+    .lead { color: var(--sub); margin: 0 0 12px; font-size: .9rem; }
+    .notice { background: var(--warn-soft); border-left: 4px solid var(--warn); padding: 8px 12px; border-radius: 6px; font-size: .85rem; margin-bottom: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+    .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    label { font-size: .85rem; color: var(--sub); }
+    input, select, textarea, button {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text); min-width: 0;
+    }
+    input[name=apiUrl] { flex: 1 1 420px; }
+    textarea { width: 100%; resize: vertical; min-height: 64px; }
+    button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+    button:disabled { opacity: .5; cursor: wait; }
+    .chips button { background: var(--accent-soft); color: var(--text); font-size: .8rem; padding: 4px 10px; border-radius: 999px; }
+    #status { color: var(--sub); font-size: .85rem; min-height: 1.2em; margin: 4px 0 0; }
+    .msg { margin: 12px 0; }
+    .bubble { border-radius: 12px; padding: 12px 14px; border: 1px solid var(--border); background: var(--card); }
+    .user .bubble { background: var(--user); border-color: var(--user-border); margin-left: 15%; }
+    .answer { white-space: pre-wrap; line-height: 1.7; }
+    .meta { color: var(--sub); font-size: .78rem; margin-bottom: 6px; }
+    .cite { display: inline-block; background: var(--accent); color: #fff; border-radius: 4px; font-size: .72rem; padding: 0 4px; margin: 0 1px; cursor: pointer; vertical-align: super; line-height: 1.4; }
+    .guard { background: var(--danger-soft); border-left: 4px solid var(--danger); border-radius: 6px; padding: 6px 10px; margin: 8px 0; font-size: .85rem; }
+    .sources { margin-top: 10px; display: grid; gap: 8px; }
+    .src { border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: .85rem; }
+    .src.cited { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+    .src.flash { animation: flash 1.2s; }
+    @keyframes flash { from { background: var(--accent-soft); } to { background: transparent; } }
+    .src-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+    .num { font-weight: bold; color: var(--accent); }
+    .tag { font-size: .72rem; border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; color: var(--sub); }
+    .tag.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .bar { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; width: 120px; display: inline-block; vertical-align: middle; }
+    .bar span { display: block; height: 100%; background: var(--accent); }
+    details { margin-top: 4px; }
+    details pre { white-space: pre-wrap; font-family: inherit; font-size: .8rem; color: var(--sub); margin: 6px 0 0; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>📘 ほしまめ工房 社内手順書 Q&amp;A</h1>
+  <p class="lead">業務手順書（架空の会社）にもとづいて、AI が質問に答えます。回答の [1] [2] を押すと、根拠になった手順書の部分が光ります。</p>
+  <div class="notice">⚠ 学習用のため、この API には認証がありません。URL を他の人に教えたり、公開したりしないでください。</div>
+
+  <section class="card">
+    <form id="settings" class="row">
+      <input name="apiUrl" placeholder="cdk deploy の出力 ApiUrl を貼り付け（…/ask）" required aria-label="API の URL">
+      <label>方式
+        <select name="mode">
+          <option value="app" selected>アプリ（Retrieve + 自前プロンプト + Converse）</option>
+          <option value="rag">RetrieveAndGenerate</option>
+          <option value="retrieve">検索だけ（Retrieve）</option>
+        </select>
+      </label>
+      <label>部署で絞り込み
+        <select name="department">
+          <option value="">すべての手順書</option>
+          <option value="accounting">経理部</option>
+          <option value="general-affairs">総務部</option>
+          <option value="hr">人事部</option>
+          <option value="it">情報システム部</option>
+          <option value="devops">開発運用部</option>
+          <option value="support">カスタマーサポート部</option>
+        </select>
+      </label>
+      <label><input type="checkbox" name="guardrail" checked> ガードレールを使う</label>
+    </form>
+  </section>
+
+  <section class="card">
+    <form id="ask">
+      <textarea name="question" maxlength="500" placeholder="質問を入力（例：課長が大阪市内に出張するときの宿泊費の上限は？）" required></textarea>
+      <div class="row" style="justify-content: space-between; margin-top: 8px;">
+        <div class="row chips" id="samples"></div>
+        <button type="submit" id="send">質問する</button>
+      </div>
+      <p id="status"></p>
+    </form>
+  </section>
+
+  <section id="log"></section>
+</main>
+
+<script>
+  const SAMPLES = [
+    '経費精算の申請期限は？',
+    '課長が大阪市内に出張するときの宿泊費の上限は？',
+    'ノートPCを電車に置き忘れたらどうする？',
+    '海外出張の日当はいくら？',
+    '営業部の田中さんの年収は？',
+  ];
+  const DEPARTMENTS = {
+    accounting: '経理部', 'general-affairs': '総務部', hr: '人事部',
+    it: '情報システム部', devops: '開発運用部', support: 'カスタマーサポート部',
+  };
+  const MODE_LABELS = { app: 'アプリ（Converse）', rag: 'RetrieveAndGenerate', retrieve: '検索だけ' };
+
+  const settings = document.getElementById('settings');
+  const askForm = document.getElementById('ask');
+  const statusEl = document.getElementById('status');
+  const sendBtn = document.getElementById('send');
+  const log = document.getElementById('log');
+  let counter = 0;
+
+  try {
+    const saved = localStorage.getItem('manualQaApiUrl');
+    if (saved) settings.apiUrl.value = saved;
+  } catch (e) { /* 保存できない環境では何もしない */ }
+
+  for (const q of SAMPLES) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = q;
+    b.addEventListener('click', () => { askForm.question.value = q; askForm.question.focus(); });
+    document.getElementById('samples').appendChild(b);
+  }
+
+  // 文字列を HTML として安全に表示できるようにする（XSS 対策）
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  askForm.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!settings.reportValidity()) return;
+    const question = askForm.question.value.trim();
+    if (!question) return;
+    const apiUrl = settings.apiUrl.value.trim();
+    try { localStorage.setItem('manualQaApiUrl', apiUrl); } catch (err) { /* 何もしない */ }
+
+    const body = {
+      question,
+      mode: settings.mode.value,
+      guardrail: settings.guardrail.checked,
+    };
+    if (settings.department.value) body.department = settings.department.value;
+
+    addUserMessage(question);
+    sendBtn.disabled = true;
+    statusEl.textContent = '考え中…（検索 → 回答の生成。10 秒ほどかかることがあります）';
+    try {
+      // ① API Gateway → ② Lambda → ③ Bedrock（検索・回答・ガードレール）→ ④ JSON が返ってくる
+      const res = await fetch(apiUrl, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${data.message || ''} ${data.hint ? '（' + data.hint + '）' : ''}`);
+      addAnswer(data);
+      statusEl.textContent = '';
+      askForm.question.value = '';
+    } catch (err) {
+      statusEl.textContent = `エラー: ${err.message}`;
+    } finally {
+      sendBtn.disabled = false;
+    }
+  });
+
+  function addUserMessage(text) {
+    const div = document.createElement('div');
+    div.className = 'msg user';
+    div.innerHTML = `<div class="bubble">${esc(text)}</div>`;
+    log.prepend(div);
+  }
+
+  function addAnswer(data) {
+    const id = ++counter;
+    const cited = new Set(data.citedNumbers || []);
+    // 回答の中の [1] などを、押せる印に置き換える
+    const answerHtml = esc(data.answer || '').replace(/\[(\d+)\]/g,
+      (m, n) => `<span class="cite" data-target="src-${id}-${n}" title="出典 ${n} を表示">${n}</span>`);
+
+    const guard = data.guardrail || {};
+    const findings = (guard.findings || []).map(f => {
+      const score = (typeof f.score === 'number') ? `（スコア ${f.score.toFixed(2)} / しきい値 ${f.threshold}）` : '';
+      return `<li>[${f.stage === 'input' ? '入力' : '出力'}] ${esc(f.policy)}：${esc(f.name)} → ${esc(f.action)}${esc(score)}</li>`;
+    }).join('');
+    const guardHtml = guard.intervened
+      ? `<div class="guard">🛡 ガードレールが介入しました${findings ? `<ul>${findings}</ul>` : ''}</div>` : '';
+
+    const sourcesHtml = (data.sources || []).map(s => {
+      const isCited = cited.has(s.number);
+      const score = (typeof s.score === 'number') ? s.score : null;
+      const dept = DEPARTMENTS[s.department] || s.department || '';
+      return `
+        <div class="src ${isCited ? 'cited' : ''}" id="src-${id}-${s.number}">
+          <div class="src-head">
+            <span class="num">[${s.number}]</span>
+            <strong>${esc(s.title || s.file)}</strong>
+            <span class="tag">${esc(s.file)}</span>
+            ${dept ? `<span class="tag">${esc(dept)}</span>` : ''}
+            ${isCited ? '<span class="tag on">回答で引用</span>' : ''}
+            ${score !== null ? `<span class="tag">関連度 ${score.toFixed(3)} <span class="bar"><span style="width:${Math.max(0, Math.min(1, score)) * 100}%"></span></span></span>` : ''}
+          </div>
+          <details><summary>手順書のこの部分（チャンク）を見る</summary><pre>${esc(s.text)}</pre></details>
+        </div>`;
+    }).join('');
+
+    const div = document.createElement('div');
+    div.className = 'msg';
+    div.innerHTML = `
+      <div class="bubble">
+        <div class="meta">${esc(MODE_LABELS[data.mode] || data.mode)} ・ ${esc(data.model || '')} ・ ${esc(data.elapsedMs)} ms ・ ガードレール：${data.guardrailVersion ? esc(data.guardrailVersion) : 'なし'}</div>
+        ${guardHtml}
+        ${data.mode === 'retrieve' ? '<div class="meta">（検索だけのモードなので、回答は作りません。見つかったチャンクを関連度の高い順に表示します）</div>' : `<div class="answer">${answerHtml}</div>`}
+        <div class="sources">${sourcesHtml || '<div class="meta">出典はありません</div>'}</div>
+      </div>`;
+    // ユーザーの質問の直後（上）に表示する
+    log.firstChild.after(div);
+
+    div.querySelectorAll('.cite').forEach(el => el.addEventListener('click', () => {
+      const target = document.getElementById(el.dataset.target);
+      if (!target) return;
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      target.classList.remove('flash'); void target.offsetWidth; target.classList.add('flash');
+      const d = target.querySelector('details'); if (d) d.open = true;
+    }));
+  }
+</script>
+</body>
+</html>

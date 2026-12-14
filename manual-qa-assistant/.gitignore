@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 評価の実行結果（学生ごとに作られる）
+evaluation/results-*.csv

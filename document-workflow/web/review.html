@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>まめ経費（確認者の画面）</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav><a href="index.html">申請する</a><a href="review.html">確認者の画面</a></nav>
+  <h1>まめ経費 ― 確認者の画面（経理部）</h1>
+  <p class="sub">自動で決めきれなかった申請だけが、ここに届きます。元の書類と読み取り結果を見比べ、必要なら直して、承認 / 差し戻しします。</p>
+</header>
+
+<main>
+  <div class="warn">学習用の簡略化：確認者の確認は「合言葉」だけです（cdk.json の reviewerKey）。本番ではログイン（Cognito など）で「だれが確認したか」を確かめます。</div>
+
+  <section class="card">
+    <form id="settings" class="row">
+      <label>API の URL <input id="apiUrl" required></label>
+      <label>合言葉（reviewerKey） <input id="reviewerKey" type="password" autocomplete="off"></label>
+      <label>確認者の名前 <input id="reviewerName" value="経理部 豆田" maxlength="30"></label>
+      <button type="submit" style="flex:0 0 auto">保存して読み込む</button>
+    </form>
+    <div id="settings-status" class="meta"></div>
+  </section>
+
+  <div class="review-layout">
+    <section class="card">
+      <div class="row">
+        <select id="statusFilter">
+          <option value="PENDING_REVIEW">確認待ち</option>
+          <option value="APPROVED">承認</option>
+          <option value="RETURNED">差し戻し</option>
+          <option value="FAILED">失敗</option>
+          <option value="PROCESSING">読み取り・検証中</option>
+        </select>
+        <button class="secondary" id="reload" style="flex:0 0 auto">更新</button>
+      </div>
+      <ul class="list" id="claims"></ul>
+    </section>
+
+    <section class="card" id="detail-card">
+      <p class="meta">左の一覧から申請を選んでください。</p>
+    </section>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/review.js"></script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">東京リージョン（ap-northeast-1）。丸数字は CDK のコードの ①〜⑬ に対応</text>
+  <rect x="40" y="105" width="1320" height="150" rx="14" fill="#F5F3FF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="60" y="132" font-size="16" font-weight="bold" fill="#4F46E5">CI/CD</text>
+  <rect x="60" y="145" width="150" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135" y="185" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">学生の PC</text>
+  <text x="135" y="206" font-size="14" text-anchor="middle" fill="#4B5563">git push</text>
+  <rect x="250" y="145" width="170" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="335" y="187" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">CodeCommit</text>
+  <text x="335" y="206" font-size="12" text-anchor="middle" fill="#4B5563">container-cicd-app</text>
+  <circle cx="250" cy="145" r="15" fill="#1F2937"/>
+  <text x="250" y="150.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑤</text>
+  <rect x="460" y="140" width="520" height="100" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="482" y="162" font-size="14" font-weight="bold" fill="#4F46E5">CodePipeline</text>
+  <circle cx="460" cy="140" r="15" fill="#1F2937"/>
+  <text x="460" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑫</text>
+  <rect x="475" y="172" width="140" height="58" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="545" y="206" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Source</text>
+  <rect x="645" y="172" width="150" height="58" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="720" y="198" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Build</text>
+  <text x="720" y="216" font-size="11" text-anchor="middle" fill="#4B5563">CodeBuild → push</text>
+  <circle cx="795" cy="172" r="13" fill="#1F2937"/>
+  <text x="795" y="176.68" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑥</text>
+  <rect x="825" y="172" width="140" height="58" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="895" y="197" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Deploy</text>
+  <text x="895" y="216" font-size="12" text-anchor="middle" fill="#4B5563">ECS</text>
+  <line x1="615" y1="201" x2="643" y2="201" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="795" y1="201" x2="823" y2="201" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1030" y="145" width="170" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1115" y="186" font-size="16" font-weight="bold" text-anchor="middle" fill="#EA580C">ECR</text>
+  <text x="1115" y="206" font-size="13" text-anchor="middle" fill="#4B5563">イメージ</text>
+  <circle cx="1030" cy="145" r="15" fill="#1F2937"/>
+  <text x="1030" y="150.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑤</text>
+  <rect x="1230" y="145" width="115" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="1288" y="185" font-size="14" font-weight="bold" text-anchor="middle" fill="#0D9488">初回の</text>
+  <text x="1288" y="205" font-size="14" font-weight="bold" text-anchor="middle" fill="#0D9488">イメージ</text>
+  <circle cx="1230" cy="145" r="15" fill="#1F2937"/>
+  <text x="1230" y="150.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑦</text>
+  <line x1="210" y1="190" x2="248" y2="190" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="420" y1="190" x2="458" y2="190" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M720 230 V 250 H 1110 V 237" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <line x1="1228" y1="190" x2="1202" y2="190" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <rect x="230" y="290" width="840" height="550" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="255" y="320" font-size="16" font-weight="bold" fill="#059669">VPC（2 AZ・NAT ゲートウェイなし）</text>
+  <circle cx="230" cy="290" r="15" fill="#1F2937"/>
+  <text x="230" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">①</text>
+  <rect x="250" y="330" width="800" height="300" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="265" y="352" font-size="14" font-weight="bold" fill="#047857">パブリックサブネット × 2</text>
+  <rect x="250" y="650" width="800" height="170" rx="10" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="265" y="672" font-size="14" font-weight="bold" fill="#1D4ED8">分離サブネット × 2（インターネットへの出入り口なし）</text>
+  <rect x="275" y="370" width="200" height="240" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="375" y="453" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">ALB</text>
+  <text x="375" y="475" font-size="14" text-anchor="middle" fill="#1F2937">:80 本番</text>
+  <text x="375" y="495" font-size="14" text-anchor="middle" fill="#1F2937">:8080 テスト用</text>
+  <text x="375" y="509" font-size="8" text-anchor="middle" fill="#1F2937"></text>
+  <text x="375" y="525" font-size="12" text-anchor="middle" fill="#4B5563">ルールの重みで</text>
+  <text x="375" y="542" font-size="12" text-anchor="middle" fill="#4B5563">ブルー / グリーン</text>
+  <circle cx="275" cy="370" r="15" fill="#1F2937"/>
+  <text x="275" y="375.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑧</text>
+  <rect x="530" y="370" width="500" height="240" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="560" y="395" font-size="15" font-weight="bold" fill="#2563EB">ECS サービス（Fargate・arm64）</text>
+  <circle cx="530" cy="370" r="19" fill="#1F2937"/>
+  <text x="530" y="374.32" font-size="12" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑨⑩</text>
+  <rect x="548" y="410" width="220" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="658" y="433" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">ブルー（いまの版）</text>
+  <rect x="563" y="460" width="90" height="60" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="608" y="494" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">タスク</text>
+  <rect x="663" y="460" width="90" height="60" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="708" y="494" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">タスク</text>
+  <rect x="790" y="410" width="220" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="900" y="433" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">グリーン（新しい版）</text>
+  <rect x="805" y="460" width="90" height="60" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="850" y="494" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">タスク</text>
+  <rect x="905" y="460" width="90" height="60" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="950" y="494" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">タスク</text>
+  <text x="780" y="595" font-size="13" text-anchor="middle" fill="#4B5563">タスクの数 2〜4（CPU 50% でオートスケーリング ⑪）</text>
+  <line x1="475" y1="450" x2="561" y2="450" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="518.0" y="442.0" font-size="12" text-anchor="middle" fill="#374151">100%</text>
+  <path d="M475 545 H 780 V 525 H 803" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrG)"/>
+  <text x="640" y="538" font-size="12" text-anchor="middle" fill="#059669">デプロイ中</text>
+  <path d="M1115 237 V 300 H 1000 V 408" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <text x="1125" y="285" font-size="12" fill="#4B5563">pull</text>
+  <rect x="380" y="690" width="300" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="530" y="732" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">Aurora Serverless v2</text>
+  <text x="530" y="752" font-size="13" text-anchor="middle" fill="#1F2937">PostgreSQL・0〜2 ACU</text>
+  <text x="530" y="771" font-size="13" text-anchor="middle" fill="#4B5563">自動の一時停止・Data API</text>
+  <circle cx="380" cy="690" r="15" fill="#1F2937"/>
+  <text x="380" y="695.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">③</text>
+  <rect x="720" y="690" width="300" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="870" y="732" font-size="16" font-weight="bold" text-anchor="middle" fill="#DC2626">ElastiCache Serverless</text>
+  <text x="870" y="752" font-size="13" text-anchor="middle" fill="#1F2937">Valkey（TLS）</text>
+  <text x="870" y="771" font-size="13" text-anchor="middle" fill="#4B5563">呼び出し番号・キャッシュ</text>
+  <circle cx="720" cy="690" r="15" fill="#1F2937"/>
+  <text x="720" y="695.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">④</text>
+  <line x1="658" y1="560" x2="560" y2="688" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="585" y="630" font-size="12" text-anchor="middle" fill="#374151">:5432</text>
+  <line x1="700" y1="560" x2="840" y2="688" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="805" y="630" font-size="12" text-anchor="middle" fill="#374151">:6379</text>
+  <rect x="40" y="430" width="160" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="120" y="472" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">利用者</text>
+  <text x="120" y="492" font-size="13" text-anchor="middle" fill="#4B5563">スマホ・PC の</text>
+  <text x="120" y="511" font-size="13" text-anchor="middle" fill="#4B5563">ブラウザ</text>
+  <line x1="200" y1="485" x2="273" y2="485" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="236.5" y="477.0" font-size="12" text-anchor="middle" fill="#374151">HTTP</text>
+  <rect x="1110" y="330" width="250" height="95" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="1235" y="373" font-size="15" font-weight="bold" text-anchor="middle" fill="#DB2777">Secrets Manager</text>
+  <text x="1235" y="393" font-size="13" text-anchor="middle" fill="#1F2937">DB のパスワード → 注入</text>
+  <circle cx="1110" cy="330" r="15" fill="#1F2937"/>
+  <text x="1110" y="335.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">③</text>
+  <rect x="1110" y="445" width="250" height="95" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1235" y="488" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">CloudWatch</text>
+  <text x="1235" y="508" font-size="13" text-anchor="middle" fill="#1F2937">ログ・5xx のアラーム</text>
+  <circle cx="1110" cy="445" r="15" fill="#1F2937"/>
+  <text x="1110" y="450.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑩</text>
+  <rect x="1110" y="560" width="250" height="95" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1235" y="603" font-size="15" font-weight="bold" text-anchor="middle" fill="#0D9488">Lambda（フック）</text>
+  <text x="1235" y="623" font-size="13" text-anchor="middle" fill="#1F2937">:8080 で新しい版を確認</text>
+  <circle cx="1110" cy="560" r="15" fill="#1F2937"/>
+  <text x="1110" y="565.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑩</text>
+  <rect x="1110" y="675" width="250" height="95" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1235" y="717" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Application</text>
+  <text x="1235" y="739" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Auto Scaling</text>
+  <circle cx="1110" cy="675" r="15" fill="#1F2937"/>
+  <text x="1110" y="680.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑪</text>
+  <line x1="1108" y1="378" x2="1032" y2="420" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <line x1="1032" y1="500" x2="1108" y2="492" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <path d="M1108 607 H 1050 V 640 H 375 V 612" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <line x1="1108" y1="722" x2="1012" y2="612" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <path d="M895 230 V 278 H 800 V 368" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="808" y="345" font-size="12" fill="#374151">デプロイ（新しいタスク定義）</text>
+</svg>

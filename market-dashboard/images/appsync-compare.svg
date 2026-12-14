@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">AppSync の 2 つのリアルタイム配信</text>
+
+  <!-- left: GraphQL -->
+  <rect x="40" y="85" width="545" height="200" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="60" y="118" font-size="19" font-weight="bold" fill="#1F2937">GraphQL API のサブスクリプション</text>
+  <rect x="60" y="140" width="120" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="120" y="170" font-size="14" fill="#1F2937" text-anchor="middle">Lambda</text>
+  <rect x="235" y="132" width="150" height="66" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="310" y="158" font-size="13" fill="#1F2937" text-anchor="middle">スキーマ</text>
+  <text x="310" y="180" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">+ リゾルバー</text>
+  <rect x="445" y="140" width="120" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="505" y="170" font-size="14" fill="#1F2937" text-anchor="middle">ブラウザ</text>
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="180" y1="165" x2="233" y2="165" marker-end="url(#arr)"/>
+    <line x1="385" y1="165" x2="443" y2="165" marker-end="url(#arr)"/>
+  </g>
+  <text x="207" y="222" font-size="12" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">mutation</text>
+  <text x="414" y="222" font-size="12" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">subscription</text>
+  <text x="60" y="262" font-size="14" fill="#1F2937">mutation（データの変更）をきっかけに、購読者へ通知</text>
+
+  <!-- right: Events -->
+  <rect x="615" y="85" width="545" height="200" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="3"/>
+  <text x="635" y="118" font-size="19" font-weight="bold" fill="#1F2937">AppSync Events（Pub/Sub）</text>
+  <rect x="1010" y="98" width="130" height="28" rx="14" fill="#DB2777"/>
+  <text x="1075" y="117" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">この教材で使う</text>
+  <rect x="635" y="140" width="120" height="50" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="695" y="170" font-size="14" fill="#1F2937" text-anchor="middle">Lambda</text>
+  <rect x="810" y="132" width="150" height="66" rx="8" fill="#FFFFFF" stroke="#DB2777" stroke-width="2"/>
+  <text x="885" y="158" font-size="13" fill="#1F2937" text-anchor="middle">チャネル</text>
+  <text x="885" y="180" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">/market/prices</text>
+  <rect x="1020" y="140" width="120" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="1080" y="170" font-size="14" fill="#1F2937" text-anchor="middle">ブラウザ</text>
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="755" y1="165" x2="808" y2="165" marker-end="url(#arr)"/>
+    <line x1="960" y1="165" x2="1018" y2="165" marker-end="url(#arr)"/>
+  </g>
+  <text x="782" y="222" font-size="12" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">publish</text>
+  <text x="989" y="222" font-size="12" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">subscribe</text>
+  <text x="635" y="262" font-size="14" fill="#1F2937">チャネルに発行（publish）するだけで、購読者全員に届く</text>
+
+  <!-- comparison table -->
+  <g font-size="14" fill="#1F2937">
+    <rect x="40" y="310" width="1120" height="40" fill="#E5E7EB"/>
+    <text x="60" y="336" font-weight="bold">観点</text>
+    <text x="260" y="336" font-weight="bold">GraphQL サブスクリプション</text>
+    <text x="720" y="336" font-weight="bold">AppSync Events</text>
+
+    <text x="60" y="380">準備するもの</text>
+    <text x="260" y="380">スキーマ・リゾルバー・データソース</text>
+    <text x="720" y="380">チャネル名前空間（例：market）だけ</text>
+    <line x1="40" y1="395" x2="1160" y2="395" stroke="#E5E7EB" stroke-width="2"/>
+
+    <text x="60" y="425">配信のきっかけ</text>
+    <text x="260" y="425">mutation が実行されたとき</text>
+    <text x="720" y="425">HTTP か WebSocket で publish したとき</text>
+    <line x1="40" y1="440" x2="1160" y2="440" stroke="#E5E7EB" stroke-width="2"/>
+
+    <text x="60" y="470">ブラウザ側</text>
+    <text x="260" y="470">GraphQL のクライアント（Amplify など）が便利</text>
+    <text x="720" y="470">素の WebSocket で数十行（ビルド不要）</text>
+    <line x1="40" y1="485" x2="1160" y2="485" stroke="#E5E7EB" stroke-width="2"/>
+
+    <text x="60" y="515">初期表示のデータ</text>
+    <text x="260" y="515">query で同じ API から取れる</text>
+    <text x="720" y="515">別に用意する（今回は Lambda の関数 URL）</text>
+    <line x1="40" y1="530" x2="1160" y2="530" stroke="#E5E7EB" stroke-width="2"/>
+
+    <text x="60" y="560">向いている用途</text>
+    <text x="260" y="560">アプリのデータの読み書き ＋ 変更通知</text>
+    <text x="720" y="560">株価・スコア・通知などの一斉配信</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# トークンなどを一時的に保存したファイル（作らないのが基本。万一のため）
+*.token
+.env

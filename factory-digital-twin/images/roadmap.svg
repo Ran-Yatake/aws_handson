@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="200" y="55" font-size="15" fill="#4B5563">01 から順番に進めよう</text>
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="280" y1="150" x2="308" y2="150" marker-end="url(#arr)"/>
+    <line x1="550" y1="150" x2="578" y2="150" marker-end="url(#arr)"/>
+    <line x1="820" y1="150" x2="848" y2="150" marker-end="url(#arr)"/>
+    <line x1="1090" y1="150" x2="1118" y2="150" marker-end="url(#arr)"/>
+    <line x1="1240" y1="210" x2="1240" y2="268" marker-end="url(#arr)"/>
+    <line x1="1120" y1="330" x2="1092" y2="330" marker-end="url(#arr)"/>
+    <line x1="850" y1="330" x2="822" y2="330" marker-end="url(#arr)"/>
+    <line x1="580" y1="330" x2="552" y2="330" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 01 -->
+  <rect x="40" y="90" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <g transform="translate(58,106)">
+    <path d="M0 4 L10 0 L20 4 L30 0 V26 L20 30 L10 26 L0 30 Z" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M10 0 V26 M20 4 V30" stroke="#0D9488" stroke-width="2"/>
+  </g>
+  <text x="102" y="132" font-size="24" font-weight="bold" fill="#0D9488">01</text>
+  <text x="58" y="170" font-size="17" font-weight="bold" fill="#1F2937">全体像</text>
+  <text x="58" y="194" font-size="14" fill="#4B5563">何を作るかを知る</text>
+
+  <!-- 02 -->
+  <rect x="310" y="90" width="240" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <rect x="331" y="106" width="26" height="32" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/><path d="M336 116 l3 3 l5 -6 M336 128 l3 3 l5 -6" fill="none" stroke="#059669" stroke-width="2.5"/><line x1="347" y1="117" x2="353" y2="117" stroke="#6B7280" stroke-width="2"/><line x1="347" y1="129" x2="353" y2="129" stroke="#6B7280" stroke-width="2"/>
+  <text x="372" y="132" font-size="24" font-weight="bold" fill="#6B7280">02</text>
+  <text x="328" y="170" font-size="17" font-weight="bold" fill="#1F2937">事前準備</text>
+  <text x="328" y="194" font-size="14" fill="#4B5563">AWS アカウント・ツール</text>
+
+  <!-- 03 -->
+  <rect x="580" y="90" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <rect x="598" y="124" width="14" height="14" rx="2" fill="#059669"/><rect x="615" y="124" width="14" height="14" rx="2" fill="#059669"/><rect x="606" y="107" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="642" y="132" font-size="24" font-weight="bold" fill="#059669">03</text>
+  <text x="598" y="170" font-size="17" font-weight="bold" fill="#1F2937">インフラ構築 (CDK)</text>
+  <text x="598" y="194" font-size="14" fill="#4B5563">cdk deploy</text>
+
+  <!-- 04 -->
+  <rect x="850" y="90" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <g transform="translate(868,106)">
+    <rect x="4" y="4" width="22" height="22" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M10 0 V4 M20 0 V4 M10 26 V30 M20 26 V30 M0 10 H4 M0 20 H4 M26 10 H30 M26 20 H30" stroke="#F59E0B" stroke-width="2.5"/>
+  </g>
+  <text x="912" y="132" font-size="24" font-weight="bold" fill="#F59E0B">04</text>
+  <text x="868" y="170" font-size="17" font-weight="bold" fill="#1F2937">センサーをつなぐ</text>
+  <text x="868" y="194" font-size="14" fill="#4B5563">IoT Core・MQTT・証明書</text>
+
+  <!-- 05 -->
+  <rect x="1120" y="90" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <g transform="translate(1138,104)">
+    <rect x="9" y="0" width="14" height="10" rx="2" fill="#2563EB"/>
+    <path d="M16 10 V16 M4 16 H28 M4 16 V20 M16 16 V20 M28 16 V20" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <rect x="0" y="20" width="9" height="8" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="12" y="20" width="9" height="8" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="24" y="20" width="9" height="8" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  </g>
+  <text x="1182" y="132" font-size="24" font-weight="bold" fill="#2563EB">05</text>
+  <text x="1138" y="170" font-size="17" font-weight="bold" fill="#1F2937">SiteWise でモデル化</text>
+  <text x="1138" y="194" font-size="14" fill="#4B5563">アセット・変換・メトリクス</text>
+
+  <!-- 06 -->
+  <rect x="1120" y="270" width="240" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <g transform="translate(1136,286)">
+    <path d="M10 2 L18 16 H2 Z M28 2 L36 16 H20 Z" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M10 16 V26 M28 16 V26" stroke="#7C3AED" stroke-width="2.5"/>
+  </g>
+  <text x="1182" y="312" font-size="24" font-weight="bold" fill="#7C3AED">06</text>
+  <text x="1138" y="350" font-size="17" font-weight="bold" fill="#1F2937">異常検知モデル</text>
+  <text x="1138" y="374" font-size="14" fill="#4B5563">SageMaker で RCF を学習</text>
+
+  <!-- 07 -->
+  <rect x="850" y="270" width="240" height="120" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <g transform="translate(866,284)">
+    <path d="M16 2 L30 10 V24 L16 32 L2 24 V10 Z" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M2 10 L16 17 L30 10 M16 17 V32" fill="none" stroke="#DB2777" stroke-width="2.2"/>
+  </g>
+  <text x="912" y="312" font-size="24" font-weight="bold" fill="#DB2777">07</text>
+  <text x="868" y="350" font-size="17" font-weight="bold" fill="#1F2937">異常を見つける</text>
+  <text x="868" y="374" font-size="14" fill="#4B5563">3D ビュー・メール通知</text>
+
+  <!-- 08 -->
+  <rect x="580" y="270" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+  <g transform="translate(598,286)"><rect x="3" y="5" width="26" height="4" rx="1" fill="#DC2626"/><rect x="12" y="1" width="8" height="5" rx="1" fill="#DC2626"/><path d="M6 11 H26 L24 32 H8 Z" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/><path d="M12 15 V28 M16 15 V28 M20 15 V28" stroke="#DC2626" stroke-width="2"/></g>
+  <text x="642" y="312" font-size="24" font-weight="bold" fill="#DC2626">08</text>
+  <text x="598" y="350" font-size="17" font-weight="bold" fill="#1F2937">後片付け</text>
+  <text x="598" y="374" font-size="14" fill="#4B5563">証明書・SageMaker・CDK</text>
+  <rect x="720" y="286" width="86" height="28" rx="14" fill="#DC2626"/>
+  <text x="763" y="305" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">必ず実施</text>
+
+  <!-- 09 -->
+  <rect x="310" y="270" width="240" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <path transform="translate(328,286)" d="M16 1 L20 11 L31 12 L23 19 L25 30 L16 24 L7 30 L9 19 L1 12 L12 11 Z" fill="#4F46E5"/>
+  <text x="372" y="312" font-size="24" font-weight="bold" fill="#4F46E5">09</text>
+  <text x="328" y="350" font-size="17" font-weight="bold" fill="#1F2937">発展課題</text>
+  <text x="328" y="374" font-size="14" fill="#4B5563">自分で拡張しよう</text>
+
+  <line x1="110" y1="290" x2="110" y2="360" stroke="#374151" stroke-width="3"/>
+  <path d="M110 290 L154 302 L110 314 Z" fill="#F59E0B"/>
+  <text x="130" y="352" font-size="18" font-weight="bold" fill="#1F2937">ゴール！</text>
+  <line x1="310" y1="330" x2="220" y2="330" stroke="#374151" stroke-width="2.5" stroke-dasharray="4 6"/>
+</svg>

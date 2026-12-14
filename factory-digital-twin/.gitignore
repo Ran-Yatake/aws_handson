@@ -1,0 +1,18 @@
+# デバイスの証明書・秘密鍵・接続設定（絶対にコミットしない）
+device/certs/
+device/config.*.json
+*.pem
+*.pem.key
+*.pem.crt
+
+# 学習・評価用に生成したデータ（make_training_data.py で何度でも作り直せる）
+tools/data/
+
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json

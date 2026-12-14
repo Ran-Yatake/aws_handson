@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <pattern id="gridA" x="128" y="192" width="36" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="36" height="24" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    </pattern>
+    <pattern id="gridB" x="508" y="192" width="36" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="36" height="24" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    </pattern>
+    <pattern id="gridC" x="888" y="192" width="36" height="24" patternUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="36" height="24" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">読む量を減らす 2 つの「刈り込み」</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">マス 1 つ = ある日（行）のある列のデータ。色の付いたマスだけを読む</text>
+
+  <!-- ===== Panel A: JSON ===== -->
+  <rect x="40" y="105" width="360" height="330" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <text x="60" y="136" font-size="17" font-weight="bold" fill="#D97706">JSON（行指向）</text>
+  <text x="60" y="160" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">SELECT status … GROUP BY status</text>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="middle">
+    <text x="146" y="186">ts</text><text x="182" y="186">path</text><text x="218" y="186" font-weight="bold" fill="#DB2777">sts</text><text x="254" y="186">ms</text><text x="290" y="186">ref</text><text x="326" y="186">ua</text>
+  </g>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="end">
+    <text x="122" y="208">12-01</text><text x="122" y="232">12-02</text><text x="122" y="256">12-03</text><text x="122" y="280">12-04</text><text x="122" y="304">12-05</text><text x="122" y="328">12-06</text><text x="122" y="352">12-07</text>
+  </g>
+  <rect x="128" y="192" width="216" height="168" fill="#FCA5A5"/>
+  <rect x="128" y="192" width="216" height="168" fill="url(#gridA)"/>
+  <text x="220" y="392" font-size="15" font-weight="bold" fill="#DC2626" text-anchor="middle">42 マス全部を読む</text>
+  <text x="220" y="416" font-size="13" fill="#4B5563" text-anchor="middle">1 列だけ欲しくても、行ごと読む</text>
+
+  <!-- ===== Panel B: Parquet column pruning ===== -->
+  <rect x="420" y="105" width="360" height="330" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="440" y="136" font-size="17" font-weight="bold" fill="#059669">Parquet：列の刈り込み</text>
+  <text x="440" y="160" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">SELECT status … GROUP BY status</text>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="middle">
+    <text x="526" y="186">ts</text><text x="562" y="186">path</text><text x="598" y="186" font-weight="bold" fill="#DB2777">sts</text><text x="634" y="186">ms</text><text x="670" y="186">ref</text><text x="706" y="186">ua</text>
+  </g>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="end">
+    <text x="502" y="208">12-01</text><text x="502" y="232">12-02</text><text x="502" y="256">12-03</text><text x="502" y="280">12-04</text><text x="502" y="304">12-05</text><text x="502" y="328">12-06</text><text x="502" y="352">12-07</text>
+  </g>
+  <rect x="508" y="192" width="216" height="168" fill="#E5E7EB"/>
+  <rect x="580" y="192" width="36" height="168" fill="#34D399"/>
+  <rect x="508" y="192" width="216" height="168" fill="url(#gridB)"/>
+  <text x="600" y="392" font-size="15" font-weight="bold" fill="#059669" text-anchor="middle">7 マスだけ読む</text>
+  <text x="600" y="416" font-size="13" fill="#4B5563" text-anchor="middle">必要な列だけを読む</text>
+
+  <!-- ===== Panel C: + partition pruning ===== -->
+  <rect x="800" y="105" width="360" height="330" rx="14" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="820" y="136" font-size="17" font-weight="bold" fill="#4F46E5">＋ パーティションの刈り込み</text>
+  <text x="820" y="160" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">… WHERE dt = '2026-12-05'</text>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="middle">
+    <text x="906" y="186">ts</text><text x="942" y="186">path</text><text x="978" y="186" font-weight="bold" fill="#DB2777">sts</text><text x="1014" y="186">ms</text><text x="1050" y="186">ref</text><text x="1086" y="186">ua</text>
+  </g>
+  <g font-size="11" fill="#4B5563" font-family="Consolas,'Courier New',monospace" text-anchor="end">
+    <text x="882" y="208">12-01</text><text x="882" y="232">12-02</text><text x="882" y="256">12-03</text><text x="882" y="280">12-04</text><text x="882" y="304" font-weight="bold" fill="#4F46E5">12-05</text><text x="882" y="328">12-06</text><text x="882" y="352">12-07</text>
+  </g>
+  <rect x="888" y="192" width="216" height="168" fill="#E5E7EB"/>
+  <rect x="888" y="288" width="216" height="24" fill="#C7D2FE"/>
+  <rect x="960" y="288" width="36" height="24" fill="#34D399"/>
+  <rect x="888" y="192" width="216" height="168" fill="url(#gridC)"/>
+  <rect x="886" y="286" width="220" height="28" fill="none" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="980" y="392" font-size="15" font-weight="bold" fill="#4F46E5" text-anchor="middle">1 マスだけ読む</text>
+  <text x="980" y="416" font-size="13" fill="#4B5563" text-anchor="middle">dt=2026-12-05/ のフォルダだけを開く</text>
+
+  <!-- bottom summary -->
+  <rect x="40" y="455" width="1120" height="85" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="62" y="487" font-size="15" font-weight="bold" fill="#1F2937">パーティションの刈り込みはフォルダの工夫なので JSON にも効く。Parquet なら 2 つの効果が掛け算になる</text>
+  <text x="62" y="518" font-size="14" fill="#4B5563">実際の Parquet は列を 15 個持ち、圧縮もされているので、差はこの図よりさらに大きくなる（06 章のワークシートで確かめよう）</text>
+</svg>

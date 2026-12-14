@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習してから「呼び出し口」を作るまで</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">スクリプト 3 本：make_training_data.py → train_model.py → deploy_endpoint.py</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="220" y1="190" x2="248" y2="190" marker-end="url(#arr)"/>
+    <line x1="430" y1="190" x2="458" y2="190" marker-end="url(#arr)"/>
+    <line x1="640" y1="190" x2="668" y2="190" marker-end="url(#arr)"/>
+    <line x1="850" y1="190" x2="878" y2="190" marker-end="url(#arr)"/>
+    <line x1="1060" y1="190" x2="1088" y2="190" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 1 data -->
+  <rect x="40" y="120" width="180" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="130" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">学習データ</text>
+  <text x="130" y="174" font-size="13" fill="#4B5563" text-anchor="middle">S3 の train.csv</text>
+  <text x="130" y="200" font-size="13" fill="#4B5563" text-anchor="middle">平常データだけ</text>
+  <text x="130" y="222" font-size="13" fill="#4B5563" text-anchor="middle">約 13,000 行</text>
+
+  <!-- 2 training job -->
+  <rect x="250" y="120" width="180" height="140" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="340" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">学習ジョブ</text>
+  <text x="340" y="174" font-size="13" fill="#4B5563" text-anchor="middle">RCF コンテナ</text>
+  <text x="340" y="200" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">ml.m5.large</text>
+  <text x="340" y="222" font-size="13" fill="#4B5563" text-anchor="middle">終われば自動で停止</text>
+
+  <!-- 3 artifact -->
+  <rect x="460" y="120" width="180" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="550" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">学習済みの重み</text>
+  <text x="550" y="176" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">model.tar.gz</text>
+  <text x="550" y="200" font-size="13" fill="#4B5563" text-anchor="middle">S3 に保存される</text>
+
+  <!-- 4 model -->
+  <rect x="670" y="120" width="180" height="140" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="760" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">モデル</text>
+  <text x="760" y="176" font-size="13" fill="#4B5563" text-anchor="middle">重み + コンテナ</text>
+  <text x="760" y="198" font-size="13" fill="#4B5563" text-anchor="middle">+ 実行ロール</text>
+  <text x="760" y="224" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">…-rcf-model-日時</text>
+
+  <!-- 5 endpoint config -->
+  <rect x="880" y="120" width="180" height="140" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="970" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">エンドポイント設定</text>
+  <text x="970" y="176" font-size="13" fill="#7C3AED" font-weight="bold" text-anchor="middle">サーバーレス</text>
+  <text x="970" y="198" font-size="13" fill="#4B5563" text-anchor="middle">メモリ 2048 MB</text>
+  <text x="970" y="220" font-size="13" fill="#4B5563" text-anchor="middle">同時実行 2</text>
+
+  <!-- 6 endpoint -->
+  <rect x="1090" y="120" width="180" height="140" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="1180" y="150" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">エンドポイント</text>
+  <text x="1180" y="176" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">factory-twin-rcf</text>
+  <text x="1180" y="200" font-size="13" fill="#4B5563" text-anchor="middle">名前は固定</text>
+  <text x="1180" y="222" font-size="13" fill="#4B5563" text-anchor="middle">scorer が呼び出す</text>
+
+  <!-- script brackets -->
+  <g font-size="13" font-family="Consolas,'Courier New',monospace" fill="#1F2937" text-anchor="middle">
+    <path d="M40 280 V292 H220 V280" fill="none" stroke="#9CA3AF" stroke-width="2"/><text x="130" y="312">make_training_data.py</text>
+    <path d="M250 280 V292 H640 V280" fill="none" stroke="#9CA3AF" stroke-width="2"/><text x="445" y="312">train_model.py</text>
+    <path d="M670 280 V292 H1270 V280" fill="none" stroke="#9CA3AF" stroke-width="2"/><text x="970" y="312">deploy_endpoint.py</text>
+  </g>
+
+  <!-- billing row -->
+  <rect x="40" y="340" width="1230" height="130" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="370" font-size="16" font-weight="bold" fill="#1F2937">💰 料金がかかるのはいつ？</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="400">・学習ジョブ：<tspan font-weight="bold">学習している秒数だけ</tspan>（数分）。終わると自動で止まる</text>
+    <text x="60" y="426">・サーバーレス推論：<tspan font-weight="bold">呼ばれて処理した時間とデータ量だけ</tspan>。呼ばれていない間のインスタンス料金はなし</text>
+    <text x="60" y="452">・S3：保存しているデータ量だけ（ごくわずか）。モデル・設定そのものは無料だが、<tspan font-weight="bold">CDK の外で作ったので 08 章で必ず削除</tspan></text>
+  </g>
+</svg>

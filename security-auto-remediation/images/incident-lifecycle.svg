@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">インシデント対応の流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">templates/playbook.md（手順書）と templates/post-incident-report.md（事後報告）はこの流れに沿っている</text>
+  <rect x="40" y="140" width="200" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="140.0" y="193.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">準備</text>
+  <text x="140.0" y="221.5" font-size="14" text-anchor="middle" fill="#374151">手順書・連絡先</text>
+  <text x="140.0" y="241.5" font-size="14" text-anchor="middle" fill="#374151">権限・訓練</text>
+  <circle cx="40" cy="140" r="15" fill="#1F2937"/>
+  <text x="40" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="240" y1="210" x2="268" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="270" y="140" width="200" height="140" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="370.0" y="193.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">検知と分析</text>
+  <text x="370.0" y="221.5" font-size="14" text-anchor="middle" fill="#374151">本物か・誤検知か</text>
+  <text x="370.0" y="241.5" font-size="14" text-anchor="middle" fill="#374151">影響の範囲</text>
+  <circle cx="270" cy="140" r="15" fill="#1F2937"/>
+  <text x="270" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="470" y1="210" x2="498" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="140" width="200" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="600.0" y="193.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">封じ込め</text>
+  <text x="600.0" y="221.5" font-size="14" text-anchor="middle" fill="#374151">隔離（07 章）</text>
+  <text x="600.0" y="241.5" font-size="14" text-anchor="middle" fill="#374151">鍵の無効化</text>
+  <circle cx="500" cy="140" r="15" fill="#1F2937"/>
+  <text x="500" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="700" y1="210" x2="728" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="730" y="140" width="200" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="830.0" y="193.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">根絶と復旧</text>
+  <text x="830.0" y="221.5" font-size="14" text-anchor="middle" fill="#374151">原因を取り除く</text>
+  <text x="830.0" y="241.5" font-size="14" text-anchor="middle" fill="#374151">元に戻す</text>
+  <circle cx="730" cy="140" r="15" fill="#1F2937"/>
+  <text x="730" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="930" y1="210" x2="958" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="960" y="140" width="200" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1060.0" y="193.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">事後の活動</text>
+  <text x="1060.0" y="221.5" font-size="14" text-anchor="middle" fill="#374151">振り返り・報告</text>
+  <text x="1060.0" y="241.5" font-size="14" text-anchor="middle" fill="#374151">再発防止</text>
+  <circle cx="960" cy="140" r="15" fill="#1F2937"/>
+  <text x="960" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <path d="M 1040 282 C 1040 380, 140 380, 140 284" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="590" y="400" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">学んだことを「準備」に戻す（ルール・自動化・手順書を直す）</text>
+</svg>

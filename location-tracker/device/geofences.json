@@ -1,0 +1,20 @@
+[
+  {
+    "id": "depot",
+    "name": "配送センター（東京駅）",
+    "center": [139.7671, 35.6812],
+    "radiusMeters": 150
+  },
+  {
+    "id": "customer-a",
+    "name": "お客様A（日比谷公園）",
+    "center": [139.7560, 35.6735],
+    "radiusMeters": 150
+  },
+  {
+    "id": "customer-b",
+    "name": "お客様B（有楽町）",
+    "center": [139.7630, 35.6751],
+    "radiusMeters": 150
+  }
+]

@@ -1,0 +1,15 @@
+# デバイスの証明書・秘密鍵・接続設定（絶対にコミットしない）
+device/certs/
+device/config.*.json
+*.pem
+*.pem.key
+*.pem.crt
+
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json

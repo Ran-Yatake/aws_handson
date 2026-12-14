@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="ticket">
+  <div class="ticket-label">呼び出し番号</div>
+  <div class="ticket-no">{{ order.ticket_no }}</div>
+  <div>{{ item.name }} × {{ order.quantity }}（{{ order.total_yen }} 円）</div>
+  <div class="small">番号の決め方: {{ "キャッシュ（Valkey の INCR）" if ticket_source == "cache" else "DB（キャッシュが使えないときの予備）" }}</div>
+</div>
+<p><a href="/board">呼び出しボードを見る</a> ／ <a href="/">メニューに戻る</a></p>
+{% endblock %}

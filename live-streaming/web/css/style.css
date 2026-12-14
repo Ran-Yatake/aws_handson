@@ -1,0 +1,96 @@
+:root {
+  --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb; --accent: #4f46e5;
+  --live: #dc2626; --ok: #16a34a; --warn: #d97706;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 24px 16px; background: var(--bg); color: var(--text);
+  font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+}
+header, main { max-width: 1280px; margin: 0 auto; }
+h1 { font-size: 1.6rem; margin: 0; }
+h2 { font-size: 1.05rem; margin: 0 0 12px; }
+.sub, .meta { color: var(--sub); font-size: .85rem; }
+.sub { margin: 4px 0 16px; }
+.mono { font-family: Consolas, 'Courier New', monospace; }
+code { font-family: Consolas, 'Courier New', monospace; background: var(--bg); padding: 1px 4px; border-radius: 4px; }
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.columns { display: grid; grid-template-columns: minmax(320px, 1.7fr) minmax(300px, 1fr); gap: 16px; }
+@media (max-width: 900px) { .columns { grid-template-columns: 1fr; } }
+
+form { display: flex; flex-direction: column; gap: 10px; }
+.inline-form { display: flex; flex-direction: row; flex-wrap: wrap; gap: 8px; align-items: center; }
+.inline-form input { flex: 1 1 180px; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; }
+input, select, button {
+  font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--card); color: var(--text); min-width: 0;
+}
+button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+button.secondary { background: transparent; color: var(--sub); border: 1px solid var(--border); padding: 2px 10px; font-size: .8rem; }
+button.small { padding: 2px 8px; font-size: .8rem; }
+button.danger { background: var(--live); }
+details summary { cursor: pointer; }
+#settings { margin-top: 12px; }
+
+/* ---------- プレイヤーと、上に重ねる層 ---------- */
+.player-wrap { position: relative; background: #000; border-radius: 10px; overflow: hidden; aspect-ratio: 16 / 9; }
+.player-wrap video { width: 100%; height: 100%; display: block; }
+.overlay { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.player-info { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 10px; font-size: .9rem; }
+.status.live { color: var(--live); font-weight: bold; }
+.status.offline { color: var(--sub); }
+
+/* 応援（右から左へ流れる） */
+.cheer {
+  position: absolute; right: -40%; display: flex; align-items: center; gap: 8px; white-space: nowrap;
+  padding: 6px 14px; border-radius: 999px; background: rgba(79, 70, 229, .85); color: #fff; font-weight: bold;
+  animation: cheer-move 6s linear forwards;
+}
+.cheer-500 { background: rgba(217, 119, 6, .9); }
+.cheer-1000 { background: rgba(220, 38, 38, .9); font-size: 1.15rem; }
+.cheer-stamp { font-size: 1.6rem; }
+@keyframes cheer-move { from { right: -40%; } to { right: 110%; } }
+
+/* 投票（左上に重ねる） */
+.poll {
+  position: absolute; left: 12px; top: 12px; width: min(360px, 60%); padding: 10px 12px; border-radius: 10px;
+  background: rgba(17, 24, 39, .82); color: #fff; font-size: .85rem;
+}
+.poll-q { font-weight: bold; margin-bottom: 6px; }
+.poll-row { position: relative; display: flex; align-items: center; gap: 6px; margin: 4px 0; padding: 4px 6px; border-radius: 6px; background: rgba(255, 255, 255, .1); }
+.poll-bar { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 6px; background: rgba(79, 70, 229, .7); transition: width .6s; }
+.poll-label { position: relative; flex: 1; }
+.poll-button { position: relative; padding: 2px 10px; font-size: .8rem; pointer-events: auto; }
+.poll { pointer-events: auto; }
+
+/* お知らせ（下に帯で出す） */
+.ticker {
+  position: absolute; left: 0; right: 0; bottom: 48px; padding: 8px 14px; background: rgba(15, 118, 110, .9);
+  color: #fff; font-weight: bold;
+}
+
+/* ---------- チャット ---------- */
+.chat-card { display: flex; flex-direction: column; gap: 8px; }
+.chat-list { list-style: none; margin: 0; padding: 8px; height: 420px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+.chat-list.tall { height: 520px; }
+.chat-line { padding: 4px 0; border-bottom: 1px dashed var(--border); font-size: .9rem; display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.chat-line.moderator .chat-name { color: var(--ok); }
+.chat-line.announcement { color: #0f766e; font-weight: bold; }
+.chat-line.deleted { opacity: .4; text-decoration: line-through; }
+.chat-time { color: var(--sub); font-size: .75rem; }
+.chat-name { font-weight: bold; color: var(--accent); }
+.chat-text { word-break: break-word; }
+.chat-badge { font-size: .7rem; color: var(--warn); border: 1px solid var(--warn); border-radius: 999px; padding: 0 6px; }
+.chat-deleted { color: var(--sub); font-style: italic; }
+.chat-user { font-size: .7rem; }
+
+/* ---------- Timed Metadata のログ・アーカイブ ---------- */
+.metadata-log { list-style: none; margin: 8px 0 0; padding: 0; font-family: Consolas, 'Courier New', monospace; font-size: .75rem; color: var(--sub); }
+.metadata-log li { padding: 2px 0; border-bottom: 1px dashed var(--border); word-break: break-all; }
+.archives { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.archive { display: flex; gap: 10px; align-items: center; border: 1px solid var(--border); border-radius: 10px; padding: 8px; }
+.archive-thumb { width: 120px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 6px; background: var(--bg); }

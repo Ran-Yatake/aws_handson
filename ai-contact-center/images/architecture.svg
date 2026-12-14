@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">全体構成図 — ほしまめ亭の AI コールセンター</text>
+  <rect x="260" y="82" width="920" height="770" rx="16" fill="#F9FAFB" stroke="#6B7280" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="280" y="110" font-size="16" fill="#1F2937" font-weight="bold">東京リージョン（ap-northeast-1）</text>
+  <text x="1165" y="110" font-size="12" fill="#4B5563" text-anchor="end">AiContactCenterStack</text>
+  <text x="135" y="110" font-size="16" fill="#4B5563" font-weight="bold" text-anchor="middle">学生の PC（ブラウザ）</text>
+  <rect x="40" y="130" width="190" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="164.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">お客様役のページ</text>
+  <text x="135.0" y="188.0" font-size="13" fill="#4B5563" text-anchor="middle">ウェブ通話・チャット</text>
+  <text x="135.0" y="208.0" font-size="13" fill="#4B5563" text-anchor="middle">（ウィジェット）</text>
+  <rect x="40" y="260" width="190" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="299.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">チャットをテスト</text>
+  <text x="135.0" y="323.0" font-size="13" fill="#4B5563" text-anchor="middle">管理画面の機能</text>
+  <rect x="40" y="380" width="190" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="414.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">オペレーター</text>
+  <text x="135.0" y="438.0" font-size="13" fill="#4B5563" text-anchor="middle">CCP（ブラウザ）</text>
+  <text x="135.0" y="458.0" font-size="13" fill="#4B5563" text-anchor="middle">ソフトフォン・チャット</text>
+  <rect x="40" y="520" width="190" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="554.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">tools/</text>
+  <text x="135.0" y="578.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">seed_data.py</text>
+  <text x="135.0" y="598.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">try_bot.py</text>
+  <text x="135.0" y="618.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">show_analysis.py</text>
+  <rect x="40" y="680" width="190" height="100" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="135" y="715" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">電話（任意）</text>
+  <text x="135" y="740" font-size="13" fill="#4B5563" text-anchor="middle">日本の番号は審査あり</text>
+  <text x="135" y="760" font-size="13" fill="#4B5563" text-anchor="middle">講師が用意する場合</text>
+  <rect x="290" y="130" width="440" height="430" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="510" y="160" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">Amazon Connect インスタンス</text>
+  <rect x="330" y="172" width="360" height="28" rx="14.0" fill="#7C3AED"/>
+  <text x="510.0" y="190.32" font-size="12" fill="#FFFFFF" font-weight="bold" text-anchor="middle">コミュニケーションウィジェット（ウェブ通話・チャット）</text>
+  <rect x="310" y="212" width="400" height="115" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="510.0" y="243.5" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">問い合わせフロー（着信）</text>
+  <text x="510.0" y="267.5" font-size="13" fill="#4B5563" text-anchor="middle">声と言語 → 録音と分析 → お知らせ</text>
+  <text x="510.0" y="287.5" font-size="13" fill="#4B5563" text-anchor="middle">→ ボット → 受付時間 → キュー</text>
+  <text x="510.0" y="307.5" font-size="13" fill="#4B5563" text-anchor="middle">ささやきのフロー（オペレーター向け）</text>
+  <rect x="310" y="345" width="190" height="90" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="405.0" y="384.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">キュー</text>
+  <text x="405.0" y="408.0" font-size="13" fill="#4B5563" text-anchor="middle">予約窓口・受付時間</text>
+  <rect x="520" y="345" width="190" height="90" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="615.0" y="384.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ルーティング</text>
+  <text x="615.0" y="408.0" font-size="13" fill="#4B5563" text-anchor="middle">プロファイル・ユーザー</text>
+  <rect x="310" y="455" width="400" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="510.0" y="494.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Contact Lens（会話の分析）</text>
+  <text x="510.0" y="518.0" font-size="13" fill="#4B5563" text-anchor="middle">文字起こし・感情・カテゴリ（ルール）</text>
+  <rect x="780" y="140" width="180" height="105" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="870.0" y="176.5" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lex V2 ボット</text>
+  <text x="870.0" y="200.5" font-size="13" fill="#4B5563" text-anchor="middle">日本語（ja_JP）</text>
+  <text x="870.0" y="220.5" font-size="13" fill="#4B5563" text-anchor="middle">エイリアス live</text>
+  <rect x="1000" y="140" width="160" height="105" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1080.0" y="176.5" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lambda</text>
+  <text x="1080.0" y="200.5" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">notice</text>
+  <text x="1080.0" y="220.5" font-size="13" fill="#4B5563" text-anchor="middle">（お知らせ）</text>
+  <rect x="780" y="290" width="180" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="870.0" y="324.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lambda</text>
+  <text x="870.0" y="348.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">bot-hook</text>
+  <text x="870.0" y="368.0" font-size="13" fill="#4B5563" text-anchor="middle">（予約の照会・変更）</text>
+  <rect x="1000" y="290" width="160" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1080.0" y="324.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">DynamoDB</text>
+  <text x="1080.0" y="348.0" font-size="13" fill="#4B5563" text-anchor="middle">架空の予約</text>
+  <text x="1080.0" y="368.0" font-size="13" fill="#4B5563" text-anchor="middle">お知らせ</text>
+  <rect x="780" y="455" width="380" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="970.0" y="489.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">S3（録音・記録・分析結果・CTR）</text>
+  <text x="970.0" y="513.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">CallRecordings / ChatTranscripts</text>
+  <text x="970.0" y="533.0" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">Analysis / ctr</text>
+  <rect x="780" y="610" width="180" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="870.0" y="654.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Firehose</text>
+  <text x="870.0" y="678.0" font-size="13" fill="#4B5563" text-anchor="middle">CTR を 1 分ごとに</text>
+  <rect x="1000" y="610" width="160" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1080.0" y="654.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">CloudWatch Logs</text>
+  <text x="1080.0" y="678.0" font-size="13" fill="#4B5563" text-anchor="middle">フロー・Lex・Lambda</text>
+  <rect x="290" y="610" width="210" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="395.0" y="644.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">CloudFront + S3</text>
+  <text x="395.0" y="668.0" font-size="13" fill="#4B5563" text-anchor="middle">お客様役のページ</text>
+  <text x="395.0" y="688.0" font-size="13" fill="#4B5563" text-anchor="middle">（HTTPS）</text>
+  <rect x="520" y="610" width="210" height="100" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="625.0" y="654.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Amazon Polly</text>
+  <text x="625.0" y="678.0" font-size="13" fill="#4B5563" text-anchor="middle">日本語の声（Kazuha）</text>
+  <line x1="230" y1="180" x2="300" y2="186" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <circle cx="262" cy="160" r="14" fill="#111827"/>
+  <text x="262" y="165" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+  <line x1="230" y1="305" x2="306" y2="260" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <line x1="712" y1="290" x2="776" y2="215" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <circle cx="760" cy="270" r="14" fill="#111827"/>
+  <text x="760" y="275" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+  <path d="M712 228 L748 228 L748 122 L1080 122 L1080 134" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <circle cx="930" cy="122" r="13" fill="#111827"/>
+  <text x="930" y="127" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+  <line x1="870" y1="245" x2="870" y2="286" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="960" y1="340" x2="996" y2="340" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1080" y1="245" x2="1080" y2="286" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="306" y1="410" x2="234" y2="430" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arrT)"/>
+  <circle cx="270" cy="400" r="14" fill="#111827"/>
+  <text x="270" y="405" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
+  <line x1="712" y1="505" x2="776" y2="505" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="745" cy="530" r="14" fill="#111827"/>
+  <text x="745" y="535" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
+  <line x1="870" y1="610" x2="870" y2="559" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="900" cy="590" r="13" fill="#111827"/>
+  <text x="900" y="595" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">6</text>
+  <path d="M290 660 L250 660 L250 215 L234 215" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <line x1="620" y1="610" x2="600" y2="548" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="40" y="812" font-size="12" fill="#4B5563">tools/ は自分の IAM の権限で</text>
+  <text x="40" y="830" font-size="12" fill="#4B5563">AWS を直接呼ぶ（矢印は省略）</text>
+  <text x="1165" y="835" font-size="12" fill="#4B5563" text-anchor="end">点線：設定・読み取り・補助的な流れ</text>
+</svg>

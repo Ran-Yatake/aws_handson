@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けチェックリスト</text>
+  <rect x="362" y="33" width="110" height="30" rx="15" fill="#DC2626"/>
+  <text x="417" y="54" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">必ず実施</text>
+  <text x="490" y="54" font-size="15" fill="#4B5563">この順番で進めよう</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="305" y1="210" x2="333" y2="210" marker-end="url(#arr)"/>
+    <line x1="585" y1="210" x2="613" y2="210" marker-end="url(#arr)"/>
+    <line x1="865" y1="210" x2="893" y2="210" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- Card 1 -->
+  <rect x="55" y="90" width="250" height="250" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="83" cy="120" r="14" fill="#111827"/>
+  <text x="83" y="125" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <g transform="translate(245,104)">
+    <rect x="0" y="0" width="40" height="34" rx="6" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.2"/>
+    <rect x="12" y="10" width="5" height="14" fill="#F59E0B"/><rect x="23" y="10" width="5" height="14" fill="#F59E0B"/>
+  </g>
+  <text x="73" y="178" font-size="18" font-weight="bold" fill="#1F2937">動いているものを止める</text>
+  <text x="73" y="212" font-size="14" fill="#1F2937">・シミュレーター（Ctrl + C）</text>
+  <text x="73" y="236" font-size="14" fill="#1F2937">・watch_hot_areas.py</text>
+  <text x="73" y="260" font-size="14" fill="#1F2937">・Flink アプリを「停止」</text>
+  <text x="73" y="300" font-size="13" fill="#4B5563">Flink は実行中の間ずっと</text>
+  <text x="73" y="320" font-size="13" fill="#4B5563">KPU の料金がかかる</text>
+
+  <!-- Card 2 -->
+  <rect x="335" y="90" width="250" height="250" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="363" cy="120" r="14" fill="#111827"/>
+  <text x="363" y="125" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <g transform="translate(521,104)">
+    <rect x="4" y="0" width="36" height="24" rx="3" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+    <polyline points="9,18 16,12 22,15 30,6 35,9" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <path d="M0 26 H44 L40 31 H4 Z" fill="#0D9488"/>
+  </g>
+  <text x="353" y="178" font-size="18" font-weight="bold" fill="#1F2937">Quick Sight を使った人</text>
+  <text x="353" y="212" font-size="14" fill="#1F2937">・データセット・分析を削除</text>
+  <text x="353" y="236" font-size="14" fill="#1F2937">・VPC 接続を削除</text>
+  <text x="353" y="260" font-size="14" fill="#1F2937">・サブスクリプションを解約</text>
+  <text x="353" y="300" font-size="13" fill="#4B5563">cdk destroy では消えない</text>
+  <text x="353" y="320" font-size="13" fill="#4B5563">使っていない人はスキップ</text>
+
+  <!-- Card 3 -->
+  <rect x="615" y="90" width="250" height="250" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="643" cy="120" r="14" fill="#111827"/>
+  <text x="643" y="125" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="801" y="106" width="44" height="32" rx="4" fill="#1F2937"/>
+  <text x="807" y="127" font-size="13" fill="#D1FAE5" font-family="Consolas,'Courier New',monospace">&gt;_</text>
+  <text x="633" y="178" font-size="18" font-weight="bold" fill="#1F2937">スタックを削除</text>
+  <rect x="633" y="192" width="214" height="36" rx="6" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="645" y="216" font-size="15" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">npx cdk destroy</text>
+  <g transform="translate(633,248)">
+    <circle cx="11" cy="11" r="10" fill="#FFFFFF" stroke="#059669" stroke-width="2.2"/>
+    <path d="M11 5 V11 L15 14" fill="none" stroke="#059669" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="663" y="258" font-size="14" font-weight="bold" fill="#1F2937">Redshift と Flink の削除に</text>
+  <text x="663" y="278" font-size="14" font-weight="bold" fill="#1F2937">10〜20 分ほどかかる</text>
+  <text x="633" y="314" font-size="13" fill="#4B5563">完了までターミナルを閉じない</text>
+
+  <!-- Card 4 -->
+  <rect x="895" y="90" width="250" height="250" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="923" cy="120" r="14" fill="#111827"/>
+  <text x="923" y="125" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <g transform="translate(1085,104)">
+    <circle cx="14" cy="14" r="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+    <path d="M8 14 L12 18 L20 10" fill="none" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="23" y1="23" x2="34" y2="34" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="913" y="178" font-size="18" font-weight="bold" fill="#1F2937">消えたか確認</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="913" y="196" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <path d="M916 204 l3 3 l6 -7" fill="none" stroke="#16A34A" stroke-width="2.2"/>
+    <text x="937" y="210">Redshift ワークグループ</text>
+    <rect x="913" y="224" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <path d="M916 232 l3 3 l6 -7" fill="none" stroke="#16A34A" stroke-width="2.2"/>
+    <text x="937" y="238">Flink アプリケーション</text>
+    <rect x="913" y="252" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <path d="M916 260 l3 3 l6 -7" fill="none" stroke="#16A34A" stroke-width="2.2"/>
+    <text x="937" y="266">Kinesis ストリーム × 2</text>
+    <rect x="913" y="280" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <path d="M916 288 l3 3 l6 -7" fill="none" stroke="#16A34A" stroke-width="2.2"/>
+    <text x="937" y="294">Firehose・S3 バケット</text>
+  </g>
+  <text x="913" y="324" font-size="13" fill="#4B5563">数日後に請求ページも確認</text>
+
+  <!-- Warnings -->
+  <rect x="55" y="365" width="535" height="135" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <g transform="translate(75,385)">
+    <path d="M14 0 L28 26 H0 Z" fill="#DC2626"/>
+    <rect x="12.5" y="8" width="3" height="10" fill="#FFFFFF"/>
+    <rect x="12.5" y="20" width="3" height="3" fill="#FFFFFF"/>
+  </g>
+  <text x="115" y="405" font-size="16" font-weight="bold" fill="#DC2626">Flink（実行中）と Kinesis のシャードは、</text>
+  <text x="115" y="430" font-size="16" font-weight="bold" fill="#DC2626">使っていなくても 1 時間ごとに課金</text>
+  <text x="115" y="462" font-size="14" fill="#1F2937">Redshift Serverless もクエリを流した時間だけ RPU 課金</text>
+  <text x="115" y="484" font-size="14" fill="#1F2937">消し忘れると寝ている間もお金がかかり続ける</text>
+
+  <rect x="610" y="365" width="535" height="135" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <g transform="translate(630,384)">
+    <rect x="0" y="5" width="34" height="24" rx="4" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.2"/>
+    <rect x="10" y="0" width="12" height="6" rx="2" fill="#DC2626"/>
+    <circle cx="17" cy="17" r="7" fill="none" stroke="#DC2626" stroke-width="2.2"/>
+  </g>
+  <text x="676" y="405" font-size="16" font-weight="bold" fill="#DC2626">データも消えるので、</text>
+  <text x="676" y="430" font-size="16" font-weight="bold" fill="#DC2626">残したい結果は先に保存しておく</text>
+  <text x="676" y="462" font-size="14" fill="#1F2937">S3 のログ・Redshift のテーブルも一緒に削除される</text>
+  <text x="676" y="484" font-size="14" fill="#1F2937">グラフはスクリーンショット、SQL はファイルに保存</text>
+
+  <g transform="translate(55,520)">
+    <circle cx="12" cy="12" r="12" fill="#16A34A"/>
+    <path d="M6 12 L10 16 L18 8" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="90" y="538" font-size="16" font-weight="bold" fill="#1F2937">4 つすべて終わったら後片付け完了！</text>
+</svg>

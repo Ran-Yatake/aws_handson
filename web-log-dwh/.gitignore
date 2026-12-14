@@ -1,0 +1,11 @@
+# 生成したサンプルのログ（大きいのでコミットしない）
+*.jsonl
+
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json

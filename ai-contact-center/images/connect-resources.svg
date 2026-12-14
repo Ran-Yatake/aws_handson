@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">Connect の中のリソースの関係</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">フローがキューを選び、キューを担当するオペレーターを、ルーティングプロファイルが決める</text>
+  <rect x="40" y="140" width="230" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="155.0" y="179.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">問い合わせフロー</text>
+  <text x="155.0" y="203.0" font-size="13" fill="#4B5563" text-anchor="middle">⑨ ほしまめ亭 予約受付</text>
+  <text x="155.0" y="223.0" font-size="13" fill="#4B5563" text-anchor="middle">（CONTACT_FLOW）</text>
+  <rect x="40" y="290" width="230" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="155.0" y="329.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ささやきのフロー</text>
+  <text x="155.0" y="353.0" font-size="13" fill="#4B5563" text-anchor="middle">⑨ AGENT_WHISPER</text>
+  <text x="155.0" y="373.0" font-size="13" fill="#4B5563" text-anchor="middle">オペレーターだけに聞こえる</text>
+  <rect x="340" y="140" width="230" height="110" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="455.0" y="179.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">キュー</text>
+  <text x="455.0" y="203.0" font-size="13" fill="#4B5563" text-anchor="middle">⑧ ほしまめ亭 予約窓口</text>
+  <text x="455.0" y="223.0" font-size="13" fill="#4B5563" text-anchor="middle">最大 10 件まで待てる</text>
+  <rect x="340" y="290" width="230" height="110" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="455.0" y="329.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">営業時間（受付時間）</text>
+  <text x="455.0" y="353.0" font-size="13" fill="#4B5563" text-anchor="middle">⑧ 毎日 09:00〜21:00</text>
+  <text x="455.0" y="373.0" font-size="13" fill="#4B5563" text-anchor="middle">Asia/Tokyo</text>
+  <rect x="640" y="140" width="250" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="765.0" y="179.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ルーティングプロファイル</text>
+  <text x="765.0" y="203.0" font-size="13" fill="#4B5563" text-anchor="middle">⑧ 電話 1 件・チャット 2 件</text>
+  <text x="765.0" y="223.0" font-size="13" fill="#4B5563" text-anchor="middle">キュー：予約窓口</text>
+  <rect x="640" y="290" width="250" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="765.0" y="329.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ユーザー（オペレーター）</text>
+  <text x="765.0" y="353.0" font-size="13" fill="#4B5563" text-anchor="middle">create_agent.py で作る</text>
+  <text x="765.0" y="373.0" font-size="13" fill="#4B5563" text-anchor="middle">セキュリティプロファイル Agent</text>
+  <rect x="960" y="140" width="200" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1060.0" y="179.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lex のボット</text>
+  <text x="1060.0" y="203.0" font-size="13" fill="#4B5563" text-anchor="middle">⑥⑦ 関連付けて使う</text>
+  <text x="1060.0" y="223.0" font-size="13" fill="#4B5563" text-anchor="middle">（統合の関連付け）</text>
+  <rect x="960" y="290" width="200" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1060.0" y="329.0" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lambda</text>
+  <text x="1060.0" y="353.0" font-size="13" fill="#4B5563" text-anchor="middle">③ notice</text>
+  <text x="1060.0" y="373.0" font-size="13" fill="#4B5563" text-anchor="middle">（関連付けて使う）</text>
+  <line x1="270" y1="195" x2="336" y2="195" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="303.0" y="185" font-size="12" fill="#4B5563" text-anchor="middle">転送先</text>
+  <line x1="455" y1="250" x2="455" y2="286" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="520" y="272" font-size="12" fill="#4B5563" text-anchor="middle">キューの受付時間</text>
+  <line x1="574" y1="195" x2="636" y2="195" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="605.0" y="185" font-size="12" fill="#4B5563" text-anchor="middle">担当する</text>
+  <line x1="765" y1="250" x2="765" y2="286" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="812" y="272" font-size="12" fill="#4B5563" text-anchor="middle">割り当て</text>
+  <path d="M155 140 L155 116 L1060 116 L1060 136" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <path d="M40 220 L22 220 L22 422 L1060 422 L1060 404" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="610" y="110" font-size="12" fill="#4B5563" text-anchor="middle">フローの中で使う（関連付けが必要）</text>
+  <line x1="155" y1="250" x2="155" y2="286" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="215" y="272" font-size="12" fill="#4B5563" text-anchor="middle">イベントで設定</text>
+  <rect x="40" y="440" width="1120" height="170" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="472" font-size="16" fill="#1F2937" font-weight="bold">ポイント</text>
+  <text x="60" y="502" font-size="14" fill="#1F2937">・インスタンスは「コンタクトセンター 1 つ」。管理画面の URL（https://&lt;エイリアス&gt;.my.connect.aws/）は世界で 1 つだけ</text>
+  <text x="60" y="530" font-size="14" fill="#1F2937">・キューにはオペレーターを直接ひもづけない。ルーティングプロファイルが「どのキューを、どのチャネルで、何件まで」を決める</text>
+  <text x="60" y="558" font-size="14" fill="#1F2937">・フローから Lex のボットや Lambda を使うには、先にインスタンスに関連付ける（CDK の CfnIntegrationAssociation）</text>
+  <text x="60" y="586" font-size="14" fill="#1F2937">・ユーザーは Connect の中で管理（CONNECT_MANAGED）。管理者は AWS コンソールの「緊急アクセス」でログインする</text>
+</svg>

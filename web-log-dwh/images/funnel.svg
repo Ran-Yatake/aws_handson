@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">購入までのファネル（漏斗）</text>
+  <text x="400" y="55" font-size="15" fill="#4B5563">段階が進むほど人が減る。どこで離れているかが改善のヒント</text>
+
+  <!-- funnel bars (centered at x=420) -->
+  <g>
+    <path d="M120 90 H720 L700 150 H140 Z" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+    <path d="M145 160 H695 L640 220 H200 Z" fill="#F9A8D4" stroke="#DB2777" stroke-width="2"/>
+    <path d="M205 230 H635 L510 290 H330 Z" fill="#F472B6" stroke="#DB2777" stroke-width="2"/>
+    <path d="M335 300 H505 L480 360 H360 Z" fill="#EC4899" stroke="#DB2777" stroke-width="2"/>
+    <path d="M365 370 H475 L462 430 H378 Z" fill="#BE185D" stroke="#9D174D" stroke-width="2"/>
+  </g>
+  <g font-size="16" font-weight="bold" text-anchor="middle">
+    <text x="420" y="126" fill="#1F2937">全セッション</text>
+    <text x="420" y="196" fill="#1F2937">商品ページを見た</text>
+    <text x="420" y="266" fill="#FFFFFF">カートに入れた</text>
+    <text x="420" y="336" fill="#FFFFFF">購入手続き</text>
+    <text x="420" y="406" fill="#FFFFFF">購入完了</text>
+  </g>
+
+  <!-- numbers -->
+  <g font-size="15" fill="#1F2937">
+    <line x1="725" y1="120" x2="760" y2="120" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="770" y="125"><tspan font-weight="bold">100%</tspan>　約 14.8 万セッション</text>
+    <line x1="700" y1="190" x2="760" y2="190" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="770" y="195"><tspan font-weight="bold">約 63%</tspan>（page_type = product）</text>
+    <line x1="640" y1="260" x2="760" y2="260" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="770" y="265"><tspan font-weight="bold">約 12%</tspan>（cart）</text>
+    <line x1="510" y1="330" x2="760" y2="330" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="770" y="335"><tspan font-weight="bold">約 7%</tspan>（checkout）</text>
+    <line x1="480" y1="400" x2="760" y2="400" stroke="#D1D5DB" stroke-width="1.5"/>
+    <text x="770" y="405"><tspan font-weight="bold" fill="#BE185D">約 5%</tspan>（complete）＝ <tspan font-weight="bold" fill="#BE185D">CVR</tspan></text>
+  </g>
+
+  <!-- biggest drop -->
+  <g transform="translate(40,215)">
+    <rect x="0" y="0" width="150" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="75" y="28" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">いちばん多く</text>
+    <text x="75" y="50" font-size="14" font-weight="bold" fill="#DC2626" text-anchor="middle">離れている段階</text>
+  </g>
+  <path d="M190 250 H230" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+  <path d="M230 244 L242 250 L230 256 Z" fill="#DC2626"/>
+
+  <!-- note -->
+  <rect x="40" y="455" width="1120" height="50" rx="10" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="60" y="486" font-size="14" fill="#1F2937">数字は 2026-12-08 に生成したデータの例。ボットとエラーのページを除いて、セッションごとに「その段階のページを 1 回でも見たか」で数えている</text>
+</svg>

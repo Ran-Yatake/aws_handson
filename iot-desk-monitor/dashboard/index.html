@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>デスク環境モニター</title>
+  <!-- グラフ描画ライブラリ Chart.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #f3f4f6; --card: #ffffff; --text: #1f2937; --sub: #6b7280; --border: #e5e7eb;
+      --ok: #059669; --warn: #d97706; --alert: #dc2626;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #111827; --card: #1f2937; --text: #f9fafb; --sub: #9ca3af; --border: #374151; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 24px 16px; background: var(--bg); color: var(--text);
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif;
+    }
+    main { max-width: 1100px; margin: 0 auto; }
+    h1 { font-size: 1.5rem; margin: 0 0 16px; }
+    form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
+    input, select, button {
+      font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+      background: var(--card); color: var(--text);
+    }
+    input[name=apiUrl] { flex: 1 1 360px; min-width: 0; }
+    button { background: #2563eb; color: #fff; border: none; cursor: pointer; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .card .label { color: var(--sub); font-size: .9rem; }
+    .card .value { font-size: 2rem; font-weight: 700; margin-top: 4px; }
+    .card .value small { font-size: 1rem; font-weight: 400; color: var(--sub); }
+    .co2-ok { color: var(--ok); } .co2-warn { color: var(--warn); } .co2-alert { color: var(--alert); }
+    .charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px; }
+    .chart-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; height: 280px; }
+    #status { color: var(--sub); font-size: .9rem; margin-bottom: 12px; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>🖥️ デスク環境モニター</h1>
+
+  <form id="settings">
+    <input name="apiUrl" placeholder="cdk deploy の出力 ApiUrl を貼り付け（…/readings）" required>
+    <input name="deviceId" value="desk-01" size="10" aria-label="デバイス ID">
+    <select name="minutes" aria-label="表示期間">
+      <option value="15">直近 15 分</option>
+      <option value="60" selected>直近 1 時間</option>
+      <option value="360">直近 6 時間</option>
+      <option value="1440">直近 24 時間</option>
+    </select>
+    <button type="submit">表示</button>
+  </form>
+
+  <div id="status"></div>
+
+  <section class="cards">
+    <div class="card"><div class="label">温度</div><div class="value" id="temperature">-- <small>℃</small></div></div>
+    <div class="card"><div class="label">湿度</div><div class="value" id="humidity">-- <small>%</small></div></div>
+    <div class="card"><div class="label">CO2</div><div class="value" id="co2">-- <small>ppm</small></div></div>
+  </section>
+
+  <section class="charts">
+    <div class="chart-box"><canvas id="chart-temperature"></canvas></div>
+    <div class="chart-box"><canvas id="chart-humidity"></canvas></div>
+    <div class="chart-box"><canvas id="chart-co2"></canvas></div>
+  </section>
+</main>
+
+<script>
+  const REFRESH_MS = 10000; // 10 秒ごとに自動更新
+  const form = document.getElementById('settings');
+  const statusEl = document.getElementById('status');
+  let timer = null;
+
+  // 入力した API の URL はブラウザに保存しておく（次回入力しなくて済むように）
+  try {
+    const saved = localStorage.getItem('deskMonitorApiUrl');
+    if (saved) form.apiUrl.value = saved;
+  } catch (e) { /* 保存できない環境では何もしない */ }
+
+  function makeChart(id, label, color, extra = {}) {
+    return new Chart(document.getElementById(id), {
+      type: 'line',
+      data: { labels: [], datasets: [{ label, data: [], borderColor: color, backgroundColor: color, pointRadius: 0, tension: 0.3 }] },
+      options: { animation: false, maintainAspectRatio: false, scales: { x: { ticks: { maxTicksLimit: 6 } } }, ...extra },
+    });
+  }
+  const charts = {
+    temperature: makeChart('chart-temperature', '温度 (℃)', '#ea580c'),
+    humidity: makeChart('chart-humidity', '湿度 (%)', '#2563eb'),
+    co2: makeChart('chart-co2', 'CO2 (ppm)', '#7c3aed'),
+  };
+
+  async function load() {
+    const url = new URL(form.apiUrl.value.trim());
+    url.searchParams.set('deviceId', form.deviceId.value.trim());
+    url.searchParams.set('minutes', form.minutes.value);
+
+    statusEl.textContent = '読み込み中…';
+    try {
+      // ① API Gateway に GET リクエスト → ② Lambda → ③ DynamoDB Query → ④ JSON が返ってくる
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const body = await res.json();
+      render(body.readings);
+      statusEl.textContent = `${body.count} 件のデータ（最終更新 ${new Date().toLocaleTimeString()}）`;
+    } catch (err) {
+      statusEl.textContent = `取得に失敗しました: ${err.message}`;
+    }
+  }
+
+  function render(readings) {
+    const labels = readings.map(r => new Date(r.ts).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' }));
+    for (const key of Object.keys(charts)) {
+      charts[key].data.labels = labels;
+      charts[key].data.datasets[0].data = readings.map(r => r[key]);
+      charts[key].update();
+    }
+    const latest = readings[readings.length - 1];
+    if (!latest) return;
+    document.getElementById('temperature').innerHTML = `${latest.temperature.toFixed(1)} <small>℃</small>`;
+    document.getElementById('humidity').innerHTML = `${latest.humidity.toFixed(1)} <small>%</small>`;
+    const co2El = document.getElementById('co2');
+    co2El.innerHTML = `${Math.round(latest.co2)} <small>ppm</small>`;
+    co2El.className = 'value ' + (latest.co2 > 1000 ? 'co2-alert' : latest.co2 > 800 ? 'co2-warn' : 'co2-ok');
+  }
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    try { localStorage.setItem('deskMonitorApiUrl', form.apiUrl.value.trim()); } catch (e) { }
+    clearInterval(timer);
+    load();
+    timer = setInterval(load, REFRESH_MS);
+  });
+</script>
+</body>
+</html>

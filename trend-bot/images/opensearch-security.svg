@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">誰がどうやって OpenSearch にアクセスするか</text>
+  <rect x="32" y="84" width="270" height="202" rx="14" fill="none" stroke="#EA580C" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <rect x="40" y="95" width="250" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <polygon points="68,117 56,137 65,137 59,151 75,131 66,131 72,117" fill="#EA580C"/>
+  <text x="86" y="129" font-size="18" font-weight="bold" fill="#1F2937">Lambda</text>
+  <text x="86" y="155" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">trend-bot-analyzer</text>
+  <rect x="40" y="190" width="250" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <polygon points="68,212 56,232 65,232 59,246 75,226 66,226 72,212" fill="#EA580C"/>
+  <text x="86" y="224" font-size="18" font-weight="bold" fill="#1F2937">Lambda</text>
+  <text x="86" y="250" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">trend-bot-api</text>
+  <text x="165" y="304" font-size="13" fill="#4B5563" text-anchor="middle">コールドスタート時に 1 回だけ取得</text>
+  <rect x="400" y="90" width="300" height="100" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="428" cy="128" r="11" fill="none" stroke="#475569" stroke-width="3.5"/>
+  <path d="M438,128 L462,128 M454,128 L454,138 M461,128 L461,136" stroke="#475569" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <text x="474" y="134" font-size="18" font-weight="bold" fill="#1F2937">Secrets Manager</text>
+  <text x="418" y="162" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">trend-bot/opensearch-admin</text>
+  <text x="418" y="181" font-size="13" fill="#4B5563">admin のパスワードを保管</text>
+  <line x1="302" y1="130" x2="396" y2="135" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="350" cy="112" r="14" fill="#111827"/>
+  <text x="350" y="117" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="400" y1="175" x2="306" y2="200" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+  <text x="322" y="178" font-size="13" font-weight="bold" fill="#475569" transform="rotate(-15 322 178)">パスワード</text>
+  <line x1="302" y1="235" x2="816" y2="235" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="340" cy="235" r="14" fill="#111827"/>
+  <text x="340" y="240" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="560" y="225" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">HTTPS + Basic 認証（admin / パスワード）</text>
+  <text x="560" y="256" font-size="13" fill="#4B5563" text-anchor="middle">SDK で REST API を呼ぶ（_mget, _bulk, _search）</text>
+  <rect x="820" y="85" width="440" height="345" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="852" cy="118" r="12" fill="none" stroke="#2563EB" stroke-width="3.5"/>
+  <line x1="861" y1="127" x2="872" y2="138" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <text x="884" y="122" font-size="19" font-weight="bold" fill="#1F2937">OpenSearch Service</text>
+  <text x="884" y="146" font-size="14" fill="#4B5563">ドメイン trend-bot</text>
+  <rect x="840" y="165" width="400" height="64" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="856" y="191" width="22" height="18" rx="3" fill="#2563EB"/>
+  <path d="M860,191 L860,185 A7,7 0 0 1 874,185 L874,191" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <text x="892" y="193" font-size="16" font-weight="bold" fill="#1F2937">きめ細かなアクセス制御 (FGAC)</text>
+  <text x="892" y="216" font-size="14" fill="#4B5563">マスターユーザー admin</text>
+  <rect x="840" y="241" width="400" height="64" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <rect x="856" y="267" width="22" height="18" rx="3" fill="#2563EB"/>
+  <path d="M860,267 L860,261 A7,7 0 0 1 874,261 L874,267" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <text x="892" y="269" font-size="16" font-weight="bold" fill="#1F2937">HTTPS 必須・保存時暗号化</text>
+  <text x="892" y="292" font-size="14" fill="#4B5563">通信も保存データも暗号化</text>
+  <rect x="840" y="325" width="400" height="88" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="858" y="355" font-size="17" font-weight="bold" fill="#1F2937">OpenSearch Dashboards</text>
+  <text x="858" y="380" font-size="14" fill="#4B5563">ブラウザで検索・グラフ作成</text>
+  <text x="858" y="401" font-size="14" fill="#4B5563">（ドメインに付属する画面）</text>
+  <rect x="40" y="320" width="250" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="72" cy="350" r="10" fill="#0D9488"/>
+  <path d="M56,384 Q72,358 88,384 Z" fill="#0D9488"/>
+  <text x="102" y="357" font-size="18" font-weight="bold" fill="#1F2937">学生のブラウザ</text>
+  <text x="102" y="384" font-size="14" fill="#4B5563">Dashboards を開く</text>
+  <text x="40" y="432" font-size="13" fill="#4B5563">パスワードの確認（CLI）：</text>
+  <text x="40" y="452" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">aws secretsmanager get-secret-value</text>
+  <line x1="290" y1="365" x2="396" y2="365" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="400" y="290" width="300" height="140" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="550" y="316" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">ログイン</text>
+  <text x="418" y="345" font-size="13" fill="#4B5563">ユーザー名</text>
+  <rect x="500" y="330" width="180" height="24" rx="4" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="510" y="347" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">admin</text>
+  <text x="418" y="379" font-size="13" fill="#4B5563">パスワード</text>
+  <rect x="500" y="364" width="180" height="24" rx="4" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="510" y="382" font-size="13" fill="#374151">● ● ● ● ● ● ● ●</text>
+  <rect x="580" y="396" width="100" height="26" rx="6" fill="#0D9488" stroke="#0D9488" stroke-width="1.5"/>
+  <text x="630" y="414" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">ログイン</text>
+  <line x1="700" y1="369" x2="836" y2="369" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <rect x="40" y="470" width="600" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="58,514.0 75,486.0 92,514.0" fill="#DC2626"/>
+  <text x="75" y="511.0" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="106" y="506.0" font-size="17" font-weight="bold" fill="#DC2626">パスワードをコードやチャットに貼らない</text>
+  <rect x="660" y="470" width="600" height="60" rx="12" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="680" y="495" font-size="15" font-weight="bold" fill="#4B5563">本番では</text>
+  <text x="680" y="518" font-size="15" fill="#4B5563">IAM ロールのマッピングや SAML / Cognito でログイン</text>
+</svg>

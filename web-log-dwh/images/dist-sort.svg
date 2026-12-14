@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ソートキーと分散スタイル</text>
+
+  <!-- ===== Sort key ===== -->
+  <rect x="40" y="80" width="560" height="480" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="60" y="112" font-size="19" font-weight="bold" fill="#2563EB">ソートキー：どの順番に並べるか</text>
+  <rect x="60" y="126" width="520" height="28" rx="6" fill="#1F2937"/>
+  <text x="72" y="145" font-size="13" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace">… WHERE ts BETWEEN '2026-12-05 00:00' AND '… 23:59'</text>
+
+  <!-- unsorted -->
+  <text x="60" y="188" font-size="15" font-weight="bold" fill="#1F2937">並べていない場合</text>
+  <g font-size="11" font-family="Consolas,'Courier New',monospace" fill="#1F2937" text-anchor="middle">
+    <rect x="60" y="200" width="120" height="56" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="120" y="222">min 12-01</text><text x="120" y="242">max 12-07</text>
+    <rect x="190" y="200" width="120" height="56" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="250" y="222">min 12-01</text><text x="250" y="242">max 12-07</text>
+    <rect x="320" y="200" width="120" height="56" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="380" y="222">min 12-02</text><text x="380" y="242">max 12-07</text>
+    <rect x="450" y="200" width="120" height="56" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+    <text x="510" y="222">min 12-01</text><text x="510" y="242">max 12-06</text>
+  </g>
+  <text x="60" y="282" font-size="14" fill="#DC2626" font-weight="bold">どのブロックにも 12-05 がありうる → 全部読む</text>
+
+  <!-- sorted -->
+  <text x="60" y="326" font-size="15" font-weight="bold" fill="#1F2937">SORTKEY (ts) の場合</text>
+  <g font-size="11" font-family="Consolas,'Courier New',monospace" fill="#1F2937" text-anchor="middle">
+    <rect x="60" y="338" width="120" height="56" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+    <text x="120" y="360">min 12-01</text><text x="120" y="380">max 12-02</text>
+    <rect x="190" y="338" width="120" height="56" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2"/>
+    <text x="250" y="360">min 12-02</text><text x="250" y="380">max 12-04</text>
+    <rect x="320" y="338" width="120" height="56" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+    <text x="380" y="360">min 12-04</text><text x="380" y="380">max 12-05</text>
+    <rect x="450" y="338" width="120" height="56" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="3"/>
+    <text x="510" y="360">min 12-05</text><text x="510" y="380">max 12-07</text>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2.5">
+    <line x1="70" y1="344" x2="170" y2="388"/><line x1="170" y1="344" x2="70" y2="388"/>
+    <line x1="200" y1="344" x2="300" y2="388"/><line x1="300" y1="344" x2="200" y2="388"/>
+  </g>
+  <text x="60" y="420" font-size="14" fill="#059669" font-weight="bold">範囲外のブロックは読み飛ばせる → 速い</text>
+
+  <rect x="60" y="440" width="520" height="100" rx="10" fill="#EFF6FF"/>
+  <text x="76" y="468" font-size="13" fill="#1F2937">・ブロックごとの最小値・最大値の表 = <tspan font-weight="bold">ゾーンマップ</tspan></text>
+  <text x="76" y="494" font-size="13" fill="#1F2937">・よく絞り込みに使う列（日時など）をソートキーにする</text>
+  <text x="76" y="520" font-size="13" fill="#1F2937">・Parquet の統計情報・Athena のパーティションと同じ考え方</text>
+
+  <!-- ===== Distribution ===== -->
+  <rect x="620" y="80" width="540" height="480" rx="14" fill="#FFFFFF" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="640" y="112" font-size="19" font-weight="bold" fill="#DB2777">分散スタイル：どう配るか</text>
+  <text x="640" y="138" font-size="13" fill="#4B5563">データを複数の「スライス」（処理の担当者）に配って並列に処理する</text>
+
+  <!-- EVEN -->
+  <text x="640" y="180" font-size="16" font-weight="bold" fill="#1F2937">EVEN</text>
+  <text x="700" y="180" font-size="13" fill="#4B5563">順番に均等に配る</text>
+  <g>
+    <rect x="900" y="160" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <rect x="1030" y="160" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <circle cx="920" cy="180" r="7" fill="#2563EB"/><circle cx="940" cy="180" r="7" fill="#F59E0B"/><circle cx="960" cy="180" r="7" fill="#2563EB"/>
+    <circle cx="1050" cy="180" r="7" fill="#F59E0B"/><circle cx="1070" cy="180" r="7" fill="#2563EB"/><circle cx="1090" cy="180" r="7" fill="#F59E0B"/>
+  </g>
+
+  <!-- KEY -->
+  <text x="640" y="250" font-size="16" font-weight="bold" fill="#1F2937">KEY</text>
+  <text x="700" y="250" font-size="13" fill="#4B5563">同じ値は同じスライスへ</text>
+  <text x="700" y="270" font-size="12" fill="#4B5563">（その列での JOIN が速い）</text>
+  <g>
+    <rect x="900" y="230" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <rect x="1030" y="230" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <circle cx="920" cy="250" r="7" fill="#2563EB"/><circle cx="940" cy="250" r="7" fill="#2563EB"/><circle cx="960" cy="250" r="7" fill="#2563EB"/>
+    <circle cx="1050" cy="250" r="7" fill="#F59E0B"/><circle cx="1070" cy="250" r="7" fill="#F59E0B"/><circle cx="1090" cy="250" r="7" fill="#F59E0B"/>
+  </g>
+
+  <!-- ALL -->
+  <text x="640" y="320" font-size="16" font-weight="bold" fill="#1F2937">ALL</text>
+  <text x="700" y="320" font-size="13" fill="#4B5563">全スライスに丸ごとコピー</text>
+  <text x="700" y="340" font-size="12" fill="#4B5563">（小さなマスター表向き）</text>
+  <g>
+    <rect x="900" y="300" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <rect x="1030" y="300" width="110" height="40" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+    <rect x="915" y="312" width="80" height="16" rx="3" fill="#6B7280"/>
+    <rect x="1045" y="312" width="80" height="16" rx="3" fill="#6B7280"/>
+  </g>
+
+  <!-- AUTO -->
+  <rect x="640" y="370" width="500" height="70" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <text x="660" y="400" font-size="16" font-weight="bold" fill="#DB2777">AUTO（今回）</text>
+  <text x="780" y="400" font-size="13" fill="#1F2937">データの量を見て Redshift が自動で選ぶ</text>
+  <text x="780" y="424" font-size="12" fill="#4B5563">小さいうちは ALL、大きくなると EVEN など</text>
+
+  <rect x="640" y="460" width="500" height="80" rx="10" fill="#F9FAFB"/>
+  <text x="656" y="490" font-size="13" fill="#1F2937">・迷ったら AUTO で始めて、遅いクエリが出たら見直す</text>
+  <text x="656" y="516" font-size="13" fill="#1F2937">・自動テーブル最適化で、Redshift が調整してくれることもある</text>
+</svg>

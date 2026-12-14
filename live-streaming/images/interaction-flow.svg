@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="440" viewBox="0 0 1300 440" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">投票・応援が映像の上に出るまで</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">たくさんの操作を DynamoDB に集め、数秒ごとに 1 回の PutMetadata にまとめる（1 秒に 5 回・1 KB までの制限を守る）</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="220" y1="200" x2="256" y2="200" marker-end="url(#arr)"/>
+    <line x1="456" y1="200" x2="492" y2="200" marker-end="url(#arr)"/>
+    <line x1="692" y1="200" x2="728" y2="200" marker-end="url(#arr)"/>
+    <line x1="948" y1="200" x2="984" y2="200" marker-end="url(#arr)"/>
+    <path d="M1100 270 V340 H120 V274" marker-end="url(#arr)"/>
+  </g>
+
+  <rect x="40" y="130" width="180" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <circle cx="68" cy="156" r="13" fill="#1F2937"/><text x="68" y="161" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="90" y="162" font-size="15" font-weight="bold" fill="#1F2937">視聴者</text>
+  <text x="58" y="196" font-size="13" fill="#1F2937">「500 pt 応援」</text>
+  <text x="58" y="220" font-size="13" fill="#1F2937">「ねこに投票」</text>
+  <text x="58" y="252" font-size="12" fill="#4B5563">×100 人が同時に</text>
+
+  <rect x="260" y="130" width="196" height="140" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <circle cx="288" cy="156" r="13" fill="#1F2937"/><text x="288" y="161" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="310" y="162" font-size="15" font-weight="bold" fill="#1F2937">API + Lambda</text>
+  <text x="278" y="196" font-size="13" fill="#1F2937">ポイントを減らす</text>
+  <text x="278" y="220" font-size="13" fill="#1F2937">1 人 1 票を確かめる</text>
+  <text x="278" y="252" font-size="12" fill="#4B5563">トランザクションでまとめて書く</text>
+
+  <rect x="496" y="130" width="196" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="524" cy="156" r="13" fill="#1F2937"/><text x="524" y="161" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="546" y="162" font-size="15" font-weight="bold" fill="#1F2937">DynamoDB</text>
+  <text x="514" y="196" font-size="13" fill="#1F2937">POLL・CHEER・TOTAL</text>
+  <text x="514" y="220" font-size="13" fill="#1F2937">の項目が変わる</text>
+  <text x="514" y="252" font-size="12" fill="#4B5563">変更は Streams に流れる</text>
+
+  <rect x="732" y="130" width="216" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="760" cy="156" r="13" fill="#1F2937"/><text x="760" y="161" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="782" y="162" font-size="15" font-weight="bold" fill="#1F2937">Lambda（metadata）</text>
+  <text x="750" y="196" font-size="13" fill="#1F2937">最大 3 秒ためて 1 回で起動</text>
+  <text x="750" y="220" font-size="13" fill="#1F2937">集計と最新 5 件を 1 KB に</text>
+  <text x="750" y="252" font-size="12" fill="#4B5563">POLL と CHEER だけを受け取る</text>
+
+  <rect x="988" y="130" width="230" height="140" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <circle cx="1016" cy="156" r="13" fill="#1F2937"/><text x="1016" y="161" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="1038" y="162" font-size="15" font-weight="bold" fill="#1F2937">IVS（PutMetadata）</text>
+  <text x="1006" y="196" font-size="13" fill="#1F2937">映像の流れに埋め込む</text>
+  <text x="1006" y="220" font-size="13" fill="#1F2937">配信していないときは失敗</text>
+  <text x="1006" y="252" font-size="12" fill="#4B5563">（ChannelNotBroadcasting）</text>
+
+  <text x="610" y="332" font-size="13" fill="#4B5563" text-anchor="middle">映像といっしょに全員のプレイヤーへ → TEXT_METADATA_CUE で投票のグラフ・応援の帯を表示</text>
+
+  <rect x="40" y="370" width="1180" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="401" font-size="14" fill="#1F2937">⚠ 応援のポイントは架空のもの（最初に 3000 pt 配られ、1 日で消える）。実際のお金・決済には一切つながらない</text>
+</svg>

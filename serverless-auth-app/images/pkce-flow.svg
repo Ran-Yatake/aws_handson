@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">認可コードフロー + PKCE の流れ</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">パスワードを入力するのは Cognito の画面だけ。自分のサイトはパスワードに触れない</text>
+
+  <!-- lifelines -->
+  <g font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">
+    <rect x="60" y="100" width="220" height="56" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+    <text x="170" y="124">ブラウザ</text>
+    <text x="170" y="144" font-size="12" font-weight="normal" fill="#4B5563">web/js/auth.js</text>
+    <rect x="420" y="100" width="240" height="56" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="540" y="124">マネージドログイン</text>
+    <text x="540" y="144" font-size="12" font-weight="normal" fill="#4B5563">/oauth2/authorize・ログイン画面</text>
+    <rect x="800" y="100" width="240" height="56" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="920" y="124">トークンエンドポイント</text>
+    <text x="920" y="144" font-size="12" font-weight="normal" fill="#4B5563">/oauth2/token</text>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5">
+    <line x1="170" y1="156" x2="170" y2="650"/>
+    <line x1="540" y1="156" x2="540" y2="650"/>
+    <line x1="920" y1="156" x2="920" y2="650"/>
+  </g>
+
+  <!-- step 1: local -->
+  <rect x="60" y="176" width="300" height="70" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <circle cx="82" cy="196" r="12" fill="#1F2937"/><text x="82" y="201" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="100" y="201" font-size="13" fill="#1F2937">秘密の文字列 code_verifier を作る</text>
+  <text x="80" y="230" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">challenge = SHA-256(verifier)</text>
+
+  <!-- step 2 -->
+  <line x1="172" y1="282" x2="536" y2="282" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="196" cy="268" r="12" fill="#1F2937"/><text x="196" y="273" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="214" y="272" font-size="13" fill="#1F2937">移動（code_challenge と state を付ける）</text>
+
+  <!-- step 3 -->
+  <rect x="560" y="300" width="300" height="56" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="582" cy="320" r="12" fill="#1F2937"/><text x="582" y="325" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="600" y="325" font-size="13" fill="#1F2937">メール・パスワード・MFA を入力</text>
+  <text x="580" y="346" font-size="12" fill="#4B5563">（サインアップ・確認コードもここで）</text>
+
+  <!-- step 4 -->
+  <line x1="538" y1="396" x2="174" y2="396" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="514" cy="382" r="12" fill="#1F2937"/><text x="514" y="387" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="200" y="386" font-size="13" fill="#1F2937">戻る: redirect_uri?code=…&amp;state=…</text>
+
+  <!-- step 5 -->
+  <line x1="172" y1="450" x2="916" y2="450" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="196" cy="436" r="12" fill="#1F2937"/><text x="196" y="441" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="214" y="440" font-size="13" fill="#1F2937">POST: code + code_verifier（state が同じか先に確認）</text>
+
+  <!-- step 6 -->
+  <rect x="700" y="466" width="360" height="56" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="722" cy="486" r="12" fill="#1F2937"/><text x="722" y="491" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="740" y="491" font-size="13" fill="#1F2937">SHA-256(verifier) = challenge か確認</text>
+  <text x="720" y="512" font-size="12" fill="#4B5563">一致しなければ断る（code を盗まれても使えない）</text>
+
+  <!-- step 7 -->
+  <line x1="918" y1="560" x2="174" y2="560" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <circle cx="896" cy="546" r="12" fill="#1F2937"/><text x="896" y="551" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+  <text x="200" y="550" font-size="13" fill="#1F2937">ID トークン・アクセストークン・リフレッシュトークン</text>
+
+  <!-- step 8 -->
+  <rect x="60" y="580" width="420" height="60" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <circle cx="82" cy="600" r="12" fill="#1F2937"/><text x="82" y="605" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">8</text>
+  <text x="100" y="605" font-size="13" fill="#1F2937">API を呼ぶ（05 章）</text>
+  <text x="80" y="628" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">Authorization: Bearer &lt;アクセストークン&gt;</text>
+</svg>

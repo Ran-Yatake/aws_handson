@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">電話番号なしで試す 3 つの方法</text>
+  <text x="40" y="86" font-size="15" fill="#4B5563">日本の電話番号（050・0120 など）は書類の提出と審査が必要なため、この教材はブラウザだけで試せる方法を主にする</text>
+  <rect x="40" y="120" width="350" height="290" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="72" cy="155" r="16" fill="#111827"/>
+  <text x="72" y="160" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">A</text>
+  <text x="98" y="161" font-size="18" fill="#1F2937" font-weight="bold">チャットをテスト</text>
+  <text x="62" y="196" font-size="13" fill="#4B5563">管理画面の機能（すぐ使える）</text>
+  <text x="62" y="240" font-size="14" fill="#1F2937">・フローを選んでチャットで試す</text>
+  <text x="62" y="274" font-size="14" fill="#1F2937">・ボットの文字の会話を確認</text>
+  <text x="62" y="308" font-size="14" fill="#1F2937">・オペレーターの画面も同じ画面に</text>
+  <text x="62" y="342" font-size="14" fill="#1F2937">・04・05・06 章で使う</text>
+  <rect x="420" y="120" width="350" height="290" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <circle cx="452" cy="155" r="16" fill="#111827"/>
+  <text x="452" y="160" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">B</text>
+  <text x="478" y="161" font-size="18" fill="#1F2937" font-weight="bold">ウェブ通話（ウィジェット）</text>
+  <text x="442" y="196" font-size="13" fill="#4B5563">お客様役のページから音声で</text>
+  <text x="442" y="240" font-size="14" fill="#1F2937">・ブラウザのマイクで話す</text>
+  <text x="442" y="274" font-size="14" fill="#1F2937">・Lex の音声認識と Polly の声</text>
+  <text x="442" y="308" font-size="14" fill="#1F2937">・Contact Lens の通話の分析</text>
+  <text x="442" y="342" font-size="14" fill="#1F2937">・05・06・07 章で使う</text>
+  <rect x="800" y="120" width="350" height="290" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <circle cx="832" cy="155" r="16" fill="#111827"/>
+  <text x="832" y="160" font-size="14" fill="#FFFFFF" font-weight="bold" text-anchor="middle">C</text>
+  <text x="858" y="161" font-size="18" fill="#1F2937" font-weight="bold">テストとシミュレーション</text>
+  <text x="822" y="196" font-size="13" fill="#4B5563">管理画面のテストケース</text>
+  <text x="822" y="240" font-size="14" fill="#1F2937">・フローの動きを自動で確かめる</text>
+  <text x="822" y="274" font-size="14" fill="#1F2937">・決めた発話を送って確認</text>
+  <text x="822" y="308" font-size="14" fill="#1F2937">・（発展。09 章で紹介）</text>
+  <rect x="40" y="440" width="1120" height="170" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="474" font-size="17" fill="#1F2937" font-weight="bold">（任意）日本の電話番号を使う場合</text>
+  <text x="60" y="506" font-size="14" fill="#1F2937">・050（全国）・0120 / 0800（フリーダイヤル）・03 / 06（東京・大阪）は、AWS サポートに申請して、会社の登記書類・代表者の身分証明書・</text>
+  <text x="60" y="530" font-size="14" fill="#1F2937">  住所の証明書類（6 か月以内）を出す必要がある（個人では取得できない）。届くまで 2〜6 週間、長いと 60 日ほどかかることがある</text>
+  <text x="60" y="558" font-size="14" fill="#1F2937">・電話番号は、使っていなくても 1 日ごとに費用がかかる。講師が用意し、授業のあとすぐに解放する</text>
+  <text x="60" y="586" font-size="14" fill="#4B5563">・番号の例はこの教材では +81-50-xxxx-xxxx のように伏せて書く</text>
+</svg>

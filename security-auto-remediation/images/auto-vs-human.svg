@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">自動で直してよいもの・人が判断すべきもの</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「直し方が 1 つに決まる」「直しても困る人がいない」「すぐ戻せる」がそろえば自動化の候補</text>
+  <rect x="40" y="120" width="540" height="300" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="310.0" y="221.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">自動で直す（この教材の例）</text>
+  <text x="310.0" y="250.0" font-size="15" text-anchor="middle" fill="#374151">SG の 0.0.0.0/0 → 22 番 を削除する</text>
+  <text x="310.0" y="271.0" font-size="15" text-anchor="middle" fill="#374151">→ だれでも SSH できる状態は、ほぼ常に誤り</text>
+  <text x="310.0" y="292.0" font-size="15" text-anchor="middle" fill="#374151">S3 のパブリックアクセスブロックを戻す</text>
+  <text x="310.0" y="313.0" font-size="15" text-anchor="middle" fill="#374151">→ 公開する理由がないバケット</text>
+  <text x="310.0" y="334.0" font-size="15" text-anchor="middle" fill="#374151">条件：教材のタグ付き・DRY_RUN でない</text>
+  <rect x="620" y="120" width="540" height="300" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="890.0" y="221.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">人が判断する（通知・承認）</text>
+  <text x="890.0" y="250.0" font-size="15" text-anchor="middle" fill="#374151">EC2 の隔離（07 章：承認してから）</text>
+  <text x="890.0" y="271.0" font-size="15" text-anchor="middle" fill="#374151">→ 止めると業務やお客さんに影響する</text>
+  <text x="890.0" y="292.0" font-size="15" text-anchor="middle" fill="#374151">IAM のアクセスキー・ポリシー（通知だけ）</text>
+  <text x="890.0" y="313.0" font-size="15" text-anchor="middle" fill="#374151">→ 消すと動かなくなるシステムがあるかも</text>
+  <text x="890.0" y="334.0" font-size="15" text-anchor="middle" fill="#374151">ルートのサインイン・監視の停止（通知だけ）</text>
+  <rect x="40" y="450" width="1120" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="482" font-size="15" font-weight="bold" fill="#374151">迷ったら「通知だけ」から始め、監査ログで誤検知の少なさを確かめてから「自動」に上げる</text>
+  <text x="60" y="512" font-size="15" fill="#374151">自動修復でも、何をしたかは必ず記録し、人に知らせる（黙って直さない）</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ネットワークの 3 つの選択肢</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">タスクが ECR・CloudWatch Logs・Secrets Manager に出ていく道</text>
+  <rect x="40" y="110" width="420" height="470" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="250" y="145" font-size="19" font-weight="bold" text-anchor="middle" fill="#DC2626">A. NAT ゲートウェイ</text>
+  <rect x="290" y="170" width="150" height="70" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="365" y="200" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">ECR・Logs</text>
+  <text x="365" y="220" font-size="13" text-anchor="middle" fill="#1F2937">Secrets Manager</text>
+  <rect x="60" y="525" width="380" height="36" rx="18.0" fill="#DC2626"/>
+  <text x="250.0" y="548.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">放置したときの費用: 大</text>
+  <text x="250" y="510" font-size="13" text-anchor="middle" fill="#4B5563">AZ ごとの時間課金 + データ処理料</text>
+  <rect x="490" y="110" width="420" height="470" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="700" y="145" font-size="19" font-weight="bold" text-anchor="middle" fill="#B45309">B. VPC エンドポイント</text>
+  <rect x="740" y="170" width="150" height="70" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="815" y="200" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">ECR・Logs</text>
+  <text x="815" y="220" font-size="13" text-anchor="middle" fill="#1F2937">Secrets Manager</text>
+  <rect x="510" y="525" width="380" height="36" rx="18.0" fill="#F59E0B"/>
+  <text x="700.0" y="548.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">放置したときの費用: 中</text>
+  <text x="700" y="510" font-size="13" text-anchor="middle" fill="#4B5563">エンドポイントの数 × AZ の数の時間課金</text>
+  <rect x="940" y="110" width="420" height="470" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="4"/>
+  <text x="1150" y="145" font-size="19" font-weight="bold" text-anchor="middle" fill="#059669">C. パブリック IP（この教材）</text>
+  <rect x="1190" y="170" width="150" height="70" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="1265" y="200" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">ECR・Logs</text>
+  <text x="1265" y="220" font-size="13" text-anchor="middle" fill="#1F2937">Secrets Manager</text>
+  <rect x="960" y="525" width="380" height="36" rx="18.0" fill="#059669"/>
+  <text x="1150.0" y="548.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">放置したときの費用: 小</text>
+  <text x="1150" y="510" font-size="13" text-anchor="middle" fill="#4B5563">パブリック IPv4 アドレスの時間課金</text>
+  <rect x="60" y="260" width="380" height="110" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="72" y="280" font-size="12" font-weight="bold" fill="#047857">パブリックサブネット</text>
+  <rect x="80" y="292" width="120" height="60" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="140" y="318" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">NAT</text>
+  <text x="140" y="337" font-size="12" text-anchor="middle" fill="#1F2937">ゲートウェイ</text>
+  <rect x="290" y="292" width="130" height="60" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="355" y="318" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">インターネット</text>
+  <text x="355" y="336" font-size="12" text-anchor="middle" fill="#1F2937">ゲートウェイ</text>
+  <rect x="60" y="385" width="380" height="100" rx="10" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="72" y="405" font-size="12" font-weight="bold" fill="#1D4ED8">プライベートサブネット</text>
+  <rect x="80" y="420" width="120" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="140" y="449" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">タスク</text>
+  <line x1="140" y1="418" x2="140" y2="354" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="200" y1="322" x2="288" y2="322" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="355" y1="290" x2="360" y2="242" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="510" y="260" width="380" height="225" rx="10" fill="#EFF6FF" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="522" y="280" font-size="12" font-weight="bold" fill="#1D4ED8">プライベートサブネット</text>
+  <rect x="530" y="292" width="110" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="585" y="317" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">ECR api</text>
+  <rect x="650" y="292" width="110" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="705" y="317" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">ECR dkr</text>
+  <rect x="770" y="292" width="110" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="825" y="317" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">S3（無料）</text>
+  <rect x="530" y="344" width="110" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="585" y="369" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">Logs</text>
+  <rect x="650" y="344" width="110" height="42" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="705" y="369" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">Secrets</text>
+  <rect x="530" y="420" width="120" height="50" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="590" y="449" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">タスク</text>
+  <line x1="650" y1="440" x2="740" y2="400" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="750" y="455" font-size="13" fill="#4B5563">AWS の中だけを通る</text>
+  <line x1="815" y1="292" x2="815" y2="242" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <rect x="960" y="260" width="380" height="225" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="972" y="280" font-size="12" font-weight="bold" fill="#047857">パブリックサブネット</text>
+  <rect x="1190" y="300" width="130" height="60" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="1255" y="326" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">インターネット</text>
+  <text x="1255" y="344" font-size="12" text-anchor="middle" fill="#1F2937">ゲートウェイ</text>
+  <rect x="980" y="400" width="150" height="60" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="1055" y="434" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">タスク</text>
+  <text x="1055" y="480" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">パブリック IP 付き</text>
+  <line x1="1130" y1="410" x2="1188" y2="345" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1255" y1="298" x2="1260" y2="242" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1145" y="445" font-size="12" fill="#4B5563">入ってくるのは</text>
+  <text x="1145" y="463" font-size="12" font-weight="bold" fill="#4B5563">ALB からだけ（SG）</text>
+</svg>

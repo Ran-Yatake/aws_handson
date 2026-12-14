@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">可観測性の 3 本柱</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「何か変だ」に気づき（メトリクス）、どこで起きたかをたどり（トレース）、なぜかを読む（ログ）</text>
+  <rect x="40" y="120" width="350" height="300" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="215" y="165" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">メトリクス</text>
+  <text x="215" y="195" font-size="15" text-anchor="middle" fill="#374151">数字の時系列</text>
+  <text x="64" y="240" font-size="15" fill="#1F2937">例: エラー率 12%、p95 2.3 秒</text>
+  <text x="64" y="272" font-size="15" fill="#1F2937">得意: 気づく・傾向を見る</text>
+  <text x="64" y="304" font-size="15" fill="#1F2937">苦手: 1 件ずつの事情</text>
+  <text x="64" y="336" font-size="15" fill="#1F2937">この教材: ALB・ECS・</text>
+  <text x="64" y="368" font-size="15" fill="#1F2937">Application Signals・アラーム</text>
+  <rect x="420" y="120" width="350" height="300" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="595" y="165" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">トレース</text>
+  <text x="595" y="195" font-size="15" text-anchor="middle" fill="#374151">1 つのリクエストの旅</text>
+  <text x="444" y="240" font-size="15" fill="#1F2937">例: storefront → orders →</text>
+  <text x="444" y="272" font-size="15" fill="#1F2937">inventory → DynamoDB で 1.6 秒</text>
+  <text x="444" y="304" font-size="15" fill="#1F2937">得意: どこが遅い・壊れたか</text>
+  <text x="444" y="336" font-size="15" fill="#1F2937">この教材: X-Ray（ADOT が</text>
+  <text x="444" y="368" font-size="15" fill="#1F2937">自動で計測）</text>
+  <rect x="800" y="120" width="350" height="300" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="975" y="165" font-size="26" font-weight="bold" text-anchor="middle" fill="#C2410C">ログ</text>
+  <text x="975" y="195" font-size="15" text-anchor="middle" fill="#374151">出来事の記録</text>
+  <text x="824" y="240" font-size="15" fill="#1F2937">例: KeyError: 3（注文 ID …）</text>
+  <text x="824" y="272" font-size="15" fill="#1F2937">得意: なぜ起きたかの詳細</text>
+  <text x="824" y="304" font-size="15" fill="#1F2937">苦手: 全体の傾向</text>
+  <text x="824" y="336" font-size="15" fill="#1F2937">この教材: 1 行 1 JSON →</text>
+  <text x="824" y="368" font-size="15" fill="#1F2937">Logs Insights で検索</text>
+  <line x1="390" y1="270" x2="418" y2="270" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="770" y1="270" x2="798" y2="270" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="450" width="1110" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="482" font-size="15" font-weight="bold" fill="#1F2937">★ 3 つを「トレース ID」と「サービス名」でつなぐのがコツ。メトリクスで気づく → トレースで場所をしぼる → 同じトレース ID のログで理由を読む</text>
+  <text x="60" y="510" font-size="14" fill="#4B5563">　（この教材のログには、すべて traceId が入っています。06 章）</text>
+</svg>

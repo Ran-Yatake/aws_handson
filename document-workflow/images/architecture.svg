@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0D9488"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">全体構成図 — まめ経費の書類読み取りと承認ワークフロー</text>
+  <rect x="260" y="82" width="920" height="680" rx="16" fill="#F9FAFB" stroke="#6B7280" stroke-width="2" stroke-dasharray="10 6"/>
+  <text x="280" y="110" font-size="16" fill="#1F2937" font-weight="bold">東京リージョン（ap-northeast-1）</text>
+  <text x="1165" y="110" font-size="12" fill="#4B5563" text-anchor="end">DocumentWorkflowStack</text>
+  <text x="135" y="110" font-size="16" fill="#4B5563" font-weight="bold" text-anchor="middle">学生の PC</text>
+  <rect x="40" y="130" width="190" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="158" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">申請者のブラウザ</text>
+  <text x="135.0" y="182" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">web/index.html</text>
+  <text x="135.0" y="202" font-size="13" fill="#4B5563" text-anchor="middle">申請・状態の表示</text>
+  <rect x="40" y="300" width="190" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="328" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">確認者（経理部）</text>
+  <text x="135.0" y="352" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">web/review.html</text>
+  <text x="135.0" y="372" font-size="13" fill="#4B5563" text-anchor="middle">書類と結果を見比べる</text>
+  <rect x="40" y="470" width="190" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="498" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">tools/</text>
+  <text x="135.0" y="522" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">submit.py・scenarios.py</text>
+  <text x="135.0" y="542" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">show.py・compare.py</text>
+  <text x="135.0" y="562" font-size="13" fill="#4B5563" text-anchor="middle">IAM の権限で直接読む</text>
+  <rect x="40" y="640" width="190" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="135.0" y="668" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">メールの受信箱</text>
+  <text x="135.0" y="692" font-size="13" fill="#4B5563" text-anchor="middle">申請者: 承認 / 差し戻し</text>
+  <text x="135.0" y="712" font-size="13" fill="#4B5563" text-anchor="middle">確認者: 確認の依頼</text>
+  <rect x="300" y="130" width="170" height="100" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="385.0" y="158" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">API Gateway</text>
+  <text x="385.0" y="182" font-size="13" fill="#4B5563" text-anchor="middle">HTTP API</text>
+  <text x="385.0" y="202" font-size="13" fill="#4B5563" text-anchor="middle">スロットリング</text>
+  <rect x="520" y="130" width="170" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="605.0" y="158" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Lambda（api）</text>
+  <text x="605.0" y="182" font-size="13" fill="#4B5563" text-anchor="middle">署名付き URL</text>
+  <text x="605.0" y="202" font-size="13" fill="#4B5563" text-anchor="middle">確認者の API</text>
+  <rect x="980" y="130" width="170" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1065.0" y="158" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">DynamoDB</text>
+  <text x="1065.0" y="182" font-size="13" fill="#4B5563" text-anchor="middle">申請・明細</text>
+  <text x="1065.0" y="202" font-size="13" fill="#4B5563" text-anchor="middle">監査ログ・二重提出キー</text>
+  <rect x="300" y="430" width="170" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="385.0" y="458" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Amazon S3</text>
+  <text x="385.0" y="482" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">uploads/ 原本</text>
+  <text x="385.0" y="502" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">extracted/ 読み取り結果</text>
+  <rect x="520" y="430" width="170" height="100" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="605.0" y="458" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">EventBridge</text>
+  <text x="605.0" y="482" font-size="13" fill="#4B5563" text-anchor="middle">Object Created</text>
+  <text x="605.0" y="502" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">uploads/ だけ</text>
+  <rect x="520" y="640" width="170" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="605.0" y="668" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Amazon SES</text>
+  <text x="605.0" y="692" font-size="13" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">sesv2:SendEmail</text>
+  <text x="605.0" y="712" font-size="13" fill="#4B5563" text-anchor="middle">（SDK 統合）</text>
+  <rect x="740" y="290" width="420" height="450" rx="14" fill="#FAF5FF" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="760" y="318" font-size="15" fill="#1F2937" font-weight="bold">Step Functions（標準ワークフロー・JSONata）</text>
+  <rect x="758" y="335" width="384" height="150" rx="10" fill="#F5F7FF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="772" y="356" font-size="13" fill="#3730A3" font-weight="bold">読み取り（Parallel：2 つの方式を同時に）</text>
+  <rect x="772" y="368" width="172" height="104" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="858.0" y="396" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">A: Textract</text>
+  <text x="858.0" y="420" font-size="12" fill="#4B5563" text-anchor="middle">AnalyzeDocument</text>
+  <text x="858.0" y="439" font-size="12" fill="#4B5563" text-anchor="middle">表・レイアウト・信頼度</text>
+  <rect x="956" y="368" width="172" height="104" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1042.0" y="396" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">B: Bedrock</text>
+  <text x="1042.0" y="420" font-size="12" fill="#4B5563" text-anchor="middle">Claude Haiku</text>
+  <text x="1042.0" y="439" font-size="12" fill="#4B5563" text-anchor="middle">画像・PDF → JSON</text>
+  <rect x="758" y="505" width="384" height="70" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="950.0" y="533" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">検証（Lambda）</text>
+  <text x="950.0" y="557" font-size="12" fill="#4B5563" text-anchor="middle">規程のルール・信頼度・二重提出</text>
+  <rect x="758" y="595" width="384" height="56" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="950.0" y="623" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">行き先を決める</text>
+  <text x="950" y="641" font-size="12" fill="#4B5563" text-anchor="middle">自動で承認 ／ 人が確認 ／ 自動で差し戻し</text>
+  <rect x="758" y="670" width="384" height="56" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2.5"/>
+  <text x="950.0" y="698" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">人の確認を待つ（.waitForTaskToken）</text>
+  <line x1="950" y1="485" x2="950" y2="503" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="950" y1="575" x2="950" y2="593" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="950" y1="651" x2="950" y2="668" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="230" y1="170" x2="298" y2="170" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="264" y="160" font-size="12" fill="#4B5563" text-anchor="middle">① 申請</text>
+  <line x1="470" y1="180" x2="518" y2="180" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="690" y1="170" x2="978" y2="170" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="834" y="160" font-size="12" fill="#4B5563" text-anchor="middle">申請を記録（アップロード待ち）</text>
+  <path d="M230,215 L262,215 L262,480 L298,480" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="385" y="552" font-size="12" fill="#4B5563" text-anchor="middle">② 直接アップロード</text>
+  <line x1="470" y1="480" x2="518" y2="480" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="494" y="470" font-size="12" fill="#4B5563" text-anchor="middle">③</text>
+  <line x1="690" y1="480" x2="738" y2="480" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="714" y="470" font-size="12" fill="#4B5563" text-anchor="middle">④</text>
+  <path d="M230,355 L385,355 L385,232" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="300" y="346" font-size="12" fill="#4B5563" text-anchor="middle">⑤ 確認・判断</text>
+  <path d="M605,230 L605,330 L738,330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="612" y="318" font-size="11" fill="#4B5563">再開（SendTaskSuccess）</text>
+  <line x1="1060" y1="290" x2="1060" y2="232" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1050" y="268" font-size="11" fill="#4B5563" text-anchor="end">状態・明細・監査ログ</text>
+  <line x1="740" y1="690" x2="692" y2="690" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="716" y="680" font-size="12" fill="#4B5563" text-anchor="middle">⑥</text>
+  <line x1="520" y1="690" x2="232" y2="690" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="376" y="680" font-size="12" fill="#4B5563" text-anchor="middle">結果・確認の依頼をメールで</text>
+  <text x="40" y="795" font-size="14" fill="#4B5563">① 申請を作り署名付き URL をもらう → ② S3 に直接置く → ③ イベント → ④ ワークフローを起動 → ⑤ 迷うものだけ人が確認 → ⑥ メールで知らせる</text>
+</svg>

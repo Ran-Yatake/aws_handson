@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>洋食屋 ほしまめ亭（架空の店・お客様役のテストページ）</title>
+  <style>
+    body { margin: 0; font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; color: #1F2937; background: #FFFBEB; }
+    header { background: #B45309; color: #FFFFFF; padding: 28px 24px; }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin: 6px 0 0; opacity: .9; }
+    main { max-width: 760px; margin: 0 auto; padding: 24px; }
+    section { background: #FFFFFF; border: 2px solid #FCD34D; border-radius: 12px; padding: 18px 22px; margin-bottom: 18px; }
+    h2 { font-size: 19px; margin: 0 0 10px; }
+    table { border-collapse: collapse; }
+    td { padding: 4px 14px 4px 0; vertical-align: top; }
+    .status { font-weight: bold; }
+    .ok { color: #047857; }
+    .ng { color: #B91C1C; }
+    code { background: #F3F4F6; padding: 1px 5px; border-radius: 4px; }
+    small { color: #6B7280; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>洋食屋 ほしまめ亭</h1>
+    <p>オムライスとハンバーグの小さなお店（この店は教材用の架空の店です）</p>
+  </header>
+  <main>
+    <section>
+      <h2>営業時間</h2>
+      <table>
+        <tr><td>ランチ</td><td>11:00〜14:30</td></tr>
+        <tr><td>ディナー</td><td>17:00〜21:00（ラストオーダー 20:30）</td></tr>
+        <tr><td>定休日</td><td>毎週月曜日</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>お問い合わせ（ブラウザ通話・チャット）</h2>
+      <p>右下のボタンから、<strong>ブラウザで電話（ウェブ通話）</strong> または <strong>チャット</strong> でお問い合わせできます。
+        予約の確認・変更、営業時間のご案内は AI のボットが 24 時間受け付けます。</p>
+      <p>ウィジェットの状態：<span id="widget-status" class="status">確認中…</span></p>
+      <p><small>ウィジェットは、Amazon Connect の管理画面で作り、<code>tools/publish_widget.py</code> でこのページに置きます（05 章）。
+        ブラウザ通話ではマイクを使います。ブラウザに「マイクの使用を許可しますか？」と聞かれたら、許可してください。</small></p>
+    </section>
+    <section>
+      <h2>練習用の予約番号</h2>
+      <p><code>tools/seed_data.py</code> で入れた架空の予約です（<code>python seed_data.py --list</code> で一覧を表示）。例：<code>1001</code>〜<code>1008</code></p>
+    </section>
+  </main>
+  <script>
+    // widget.js（Connect が作ったウィジェットの読み込み用スクリプト）があれば読み込む
+    (async () => {
+      const status = document.getElementById('widget-status');
+      try {
+        const res = await fetch('widget.js', { method: 'HEAD', cache: 'no-store' });
+        if (!res.ok) throw new Error(String(res.status));
+        const s = document.createElement('script');
+        s.src = 'widget.js?t=' + Date.now();
+        document.body.appendChild(s);
+        status.textContent = '読み込みました（右下のボタンを押してください）';
+        status.className = 'status ok';
+      } catch (e) {
+        status.textContent = 'まだ置かれていません（05 章の手順で publish_widget.py を実行）';
+        status.className = 'status ng';
+      }
+    })();
+  </script>
+</body>
+</html>

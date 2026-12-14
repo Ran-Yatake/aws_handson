@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="600" viewBox="0 0 1240 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">サービスの選び方（2026 年 12 月時点）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">提供終了・新規受付停止のサービスは使わず、いま使える方法に置き換えています</text>
+
+  <!-- headers -->
+  <text x="60" y="128" font-size="15" font-weight="bold" fill="#4B5563">やりたいこと</text>
+  <text x="270" y="128" font-size="15" font-weight="bold" fill="#4B5563">よく紹介されるサービス（状況）</text>
+  <text x="820" y="128" font-size="15" font-weight="bold" fill="#4B5563">この教材で使うもの</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="752" y1="177" x2="808" y2="177" marker-end="url(#arr)"/>
+    <line x1="752" y1="267" x2="808" y2="267" marker-end="url(#arr)"/>
+    <line x1="752" y1="357" x2="808" y2="357" marker-end="url(#arr)"/>
+    <line x1="752" y1="447" x2="808" y2="447" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- Row 1: 3D -->
+  <text x="60" y="182" font-size="16" font-weight="bold" fill="#1F2937">3D のデジタルツイン</text>
+  <rect x="260" y="142" width="490" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="278" y="170" font-size="15" font-weight="bold" fill="#1F2937">AWS IoT TwinMaker</text>
+  <rect x="440" y="154" width="70" height="22" rx="11" fill="#F59E0B"/><text x="475" y="170" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">提供中</text>
+  <text x="278" y="198" font-size="13" fill="#4B5563">ライブ表示に Grafana が必要・3D モデル (glTF) の準備が重い</text>
+  <rect x="820" y="142" width="380" height="70" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="838" y="170" font-size="15" font-weight="bold" fill="#1F2937">Three.js で自作する 3D ビュー</text>
+  <text x="838" y="198" font-size="13" fill="#4B5563">SiteWise の値を API 経由で読んで色・動きに反映</text>
+
+  <!-- Row 2: dashboard -->
+  <text x="60" y="272" font-size="16" font-weight="bold" fill="#1F2937">ダッシュボード</text>
+  <rect x="260" y="232" width="490" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="278" y="260" font-size="15" font-weight="bold" fill="#1F2937">IoT SiteWise Monitor</text>
+  <rect x="472" y="244" width="120" height="22" rx="11" fill="#DC2626"/><text x="532" y="260" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">新規受付停止</text>
+  <text x="278" y="288" font-size="13" fill="#4B5563">2025-11-07 から新しいお客様は使えない（メンテナンス）</text>
+  <rect x="820" y="232" width="380" height="70" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="838" y="260" font-size="15" font-weight="bold" fill="#1F2937">自作 3D ビュー + 履歴グラフ</text>
+  <text x="838" y="288" font-size="13" fill="#4B5563">API Gateway + Lambda で SiteWise を読む</text>
+
+  <!-- Row 3: alarm -->
+  <text x="60" y="362" font-size="16" font-weight="bold" fill="#1F2937">しきい値で通知</text>
+  <rect x="260" y="322" width="490" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="278" y="350" font-size="15" font-weight="bold" fill="#1F2937">SiteWise アラーム（IoT Events）</text>
+  <rect x="566" y="334" width="110" height="22" rx="11" fill="#DC2626"/><text x="621" y="350" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">サポート終了</text>
+  <text x="278" y="378" font-size="13" fill="#4B5563">AWS IoT Events は 2026-05-20 にサポート終了</text>
+  <rect x="820" y="322" width="380" height="70" rx="10" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <text x="838" y="350" font-size="15" font-weight="bold" fill="#1F2937">CloudWatch アラーム + SNS</text>
+  <text x="838" y="378" font-size="13" fill="#4B5563">AWS の移行ガイドでも案内されている方法</text>
+
+  <!-- Row 4: anomaly detection -->
+  <text x="60" y="452" font-size="16" font-weight="bold" fill="#1F2937">設備の異常検知</text>
+  <rect x="260" y="412" width="490" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="278" y="440" font-size="15" font-weight="bold" fill="#1F2937">Amazon Lookout for Equipment</text>
+  <rect x="540" y="424" width="110" height="22" rx="11" fill="#DC2626"/><text x="595" y="440" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">サポート終了</text>
+  <text x="278" y="468" font-size="13" fill="#4B5563">2026-10-07 にサポート終了</text>
+  <rect x="820" y="412" width="380" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+  <text x="838" y="440" font-size="15" font-weight="bold" fill="#1F2937">SageMaker AI の Random Cut Forest</text>
+  <text x="838" y="468" font-size="13" fill="#4B5563">組み込みアルゴリズム + サーバーレス推論</text>
+
+  <!-- footer -->
+  <rect x="40" y="510" width="1160" height="60" rx="10" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="60" y="547" font-size="15" fill="#1F2937"><tspan font-weight="bold">そのまま使うもの：</tspan>AWS IoT Core ／ AWS IoT SiteWise（アセット・測定値・変換・メトリクス）／ SageMaker AI（学習ジョブ・サーバーレス推論）</text>
+</svg>

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}厨房{% endblock %}
+{% block content %}
+<h2>厨房（学習用: だれでも操作できます）</h2>
+<table>
+  <thead><tr><th>番号</th><th>商品</th><th>数量</th><th>状態</th><th>受けたバージョン</th><th>操作</th></tr></thead>
+  <tbody>
+  {% for o in orders %}
+    <tr>
+      <td class="num">{{ o.ticket_no }}</td>
+      <td>{{ names.get(o.item_id, o.item_id) }}</td>
+      <td class="num">{{ o.quantity }}</td>
+      <td>{{ "調理中" if o.status == "COOKING" else "できあがり" }}</td>
+      <td><code>{{ o.taken_by }}</code></td>
+      <td>
+        {% if o.status == "COOKING" %}
+        <form method="post" action="/kitchen/{{ o.id }}/ready"><button>できあがり</button></form>
+        {% else %}
+        <form method="post" action="/kitchen/{{ o.id }}/pickup"><button class="secondary">受け渡し済み</button></form>
+        {% endif %}
+      </td>
+    </tr>
+  {% else %}
+    <tr><td colspan="6" class="empty">注文はまだありません</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

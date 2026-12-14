@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">スライディング（HOP）ウィンドウで移動平均を出す</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">幅 20 秒のウィンドウを、2 秒ずつずらしながら計算する（1 つのティックは 10 個のウィンドウに入る）</text>
+
+  <!-- time axis: 0..40s => x 120..1080 (24px/s) -->
+  <line x1="120" y1="150" x2="1090" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <g font-size="13" fill="#4B5563" text-anchor="middle">
+    <line x1="120" y1="144" x2="120" y2="156" stroke="#374151" stroke-width="2"/><text x="120" y="135">0 秒</text>
+    <line x1="360" y1="144" x2="360" y2="156" stroke="#374151" stroke-width="2"/><text x="360" y="135">10</text>
+    <line x1="600" y1="144" x2="600" y2="156" stroke="#374151" stroke-width="2"/><text x="600" y="135">20</text>
+    <line x1="840" y1="144" x2="840" y2="156" stroke="#374151" stroke-width="2"/><text x="840" y="135">30</text>
+    <line x1="1080" y1="144" x2="1080" y2="156" stroke="#374151" stroke-width="2"/><text x="1080" y="135">40</text>
+  </g>
+  <text x="40" y="155" font-size="14" font-weight="bold" fill="#1F2937">ティック</text>
+  <!-- ticks (MOCHI) every 0.5s shown sparsely -->
+  <g fill="#F59E0B">
+    <circle cx="132" cy="175" r="4"/><circle cx="180" cy="175" r="4"/><circle cx="228" cy="175" r="4"/><circle cx="276" cy="175" r="4"/>
+    <circle cx="324" cy="175" r="4"/><circle cx="372" cy="175" r="4"/><circle cx="420" cy="175" r="4"/><circle cx="468" cy="175" r="4"/>
+    <circle cx="516" cy="175" r="4"/><circle cx="564" cy="175" r="4"/><circle cx="612" cy="175" r="4"/><circle cx="660" cy="175" r="4"/>
+    <circle cx="708" cy="175" r="4"/><circle cx="756" cy="175" r="4"/>
+  </g>
+  <text x="790" y="180" font-size="13" fill="#4B5563">…（0.5 秒ごとに届く）</text>
+
+  <!-- HOP windows -->
+  <text x="40" y="225" font-size="14" font-weight="bold" fill="#0D9488">HOP</text>
+  <g font-size="13" fill="#1F2937">
+    <rect x="120" y="205" width="480" height="28" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="132" y="224">0〜20 秒 → 平均 1201.3</text>
+    <rect x="168" y="241" width="480" height="28" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="180" y="260">2〜22 秒 → 平均 1201.9</text>
+    <rect x="216" y="277" width="480" height="28" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="228" y="296">4〜24 秒 → 平均 1202.4</text>
+    <rect x="264" y="313" width="480" height="28" rx="6" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+    <text x="276" y="332">6〜26 秒 → 平均 1203.0</text>
+  </g>
+  <text x="760" y="332" font-size="13" fill="#0F766E" font-weight="bold">… 2 秒ごとに 1 つ結果が出る</text>
+  <path d="M120 350 V362 H168" fill="none" stroke="#0D9488" stroke-width="2"/>
+  <text x="178" y="367" font-size="12" fill="#0F766E">ずらす間隔 = 2 秒（slide）</text>
+
+  <!-- TUMBLE -->
+  <text x="40" y="415" font-size="14" font-weight="bold" fill="#6B7280">（参考）</text>
+  <text x="40" y="435" font-size="14" font-weight="bold" fill="#6B7280">TUMBLE</text>
+  <rect x="120" y="402" width="480" height="28" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="132" y="421" font-size="13" fill="#1F2937">0〜20 秒</text>
+  <rect x="600" y="402" width="480" height="28" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="612" y="421" font-size="13" fill="#1F2937">20〜40 秒（重ならない・20 秒に 1 回だけ）</text>
+
+  <!-- watermark -->
+  <line x1="624" y1="190" x2="624" y2="390" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <rect x="632" y="196" width="220" height="48" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="642" y="216" font-size="13" font-weight="bold" fill="#DC2626">ウォーターマーク ＝ 21 秒</text>
+  <text x="642" y="236" font-size="12" fill="#1F2937">「20 秒までのデータは出そろった」</text>
+
+  <!-- explanation -->
+  <rect x="40" y="460" width="1120" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="490" font-size="14" fill="#1F2937">・ウォーターマーク ＝ 届いた中で最新のイベント時刻 − 1 秒。これがウィンドウの終わりを過ぎると、そのウィンドウの結果が確定して出力される</text>
+  <text x="60" y="518" font-size="14" fill="#1F2937">・ティックが止まるとウォーターマークも進まないため、最後のウィンドウは出力されない（ticker.py を止めると移動平均も止まる）</text>
+</svg>

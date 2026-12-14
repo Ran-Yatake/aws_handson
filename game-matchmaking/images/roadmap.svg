@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="200" y="55" font-size="15" fill="#4B5563">01 から順番に進めよう</text>
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="280" y1="150" x2="308" y2="150" marker-end="url(#arr)"/>
+    <line x1="550" y1="150" x2="578" y2="150" marker-end="url(#arr)"/>
+    <line x1="820" y1="150" x2="848" y2="150" marker-end="url(#arr)"/>
+    <line x1="1090" y1="150" x2="1118" y2="150" marker-end="url(#arr)"/>
+    <line x1="1240" y1="210" x2="1240" y2="268" marker-end="url(#arr)"/>
+    <line x1="1120" y1="330" x2="1092" y2="330" marker-end="url(#arr)"/>
+    <line x1="850" y1="330" x2="822" y2="330" marker-end="url(#arr)"/>
+    <line x1="580" y1="330" x2="552" y2="330" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 01 -->
+  <rect x="40" y="90" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <g transform="translate(58,106)">
+    <path d="M0 4 L10 0 L20 4 L30 0 V26 L20 30 L10 26 L0 30 Z" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M10 0 V26 M20 4 V30" stroke="#0D9488" stroke-width="2"/>
+  </g>
+  <text x="102" y="132" font-size="24" font-weight="bold" fill="#0D9488">01</text>
+  <text x="58" y="170" font-size="17" font-weight="bold" fill="#1F2937">全体像</text>
+  <text x="58" y="194" font-size="14" fill="#4B5563">マッチングとランキング</text>
+
+  <!-- 02 -->
+  <rect x="310" y="90" width="240" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <rect x="331" y="106" width="26" height="32" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/><path d="M336 116 l3 3 l5 -6 M336 128 l3 3 l5 -6" fill="none" stroke="#059669" stroke-width="2.5"/><line x1="347" y1="117" x2="353" y2="117" stroke="#6B7280" stroke-width="2"/><line x1="347" y1="129" x2="353" y2="129" stroke="#6B7280" stroke-width="2"/>
+  <text x="372" y="132" font-size="24" font-weight="bold" fill="#6B7280">02</text>
+  <text x="328" y="170" font-size="17" font-weight="bold" fill="#1F2937">事前準備</text>
+  <text x="328" y="194" font-size="14" fill="#4B5563">ツール・Go・予算アラート</text>
+
+  <!-- 03 -->
+  <rect x="580" y="90" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <rect x="598" y="124" width="14" height="14" rx="2" fill="#059669"/><rect x="615" y="124" width="14" height="14" rx="2" fill="#059669"/><rect x="606" y="107" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="642" y="132" font-size="24" font-weight="bold" fill="#059669">03</text>
+  <text x="598" y="170" font-size="17" font-weight="bold" fill="#1F2937">インフラ構築 (CDK)</text>
+  <text x="598" y="194" font-size="14" fill="#4B5563">cdk deploy</text>
+
+  <!-- 04 -->
+  <rect x="850" y="90" width="240" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <g transform="translate(868,106)">
+    <rect x="0" y="0" width="30" height="11" rx="2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+    <rect x="0" y="16" width="30" height="11" rx="2" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2.5"/>
+    <circle cx="24" cy="5.5" r="2" fill="#7C3AED"/><circle cx="24" cy="21.5" r="2" fill="#7C3AED"/>
+  </g>
+  <text x="912" y="132" font-size="24" font-weight="bold" fill="#7C3AED">04</text>
+  <text x="868" y="170" font-size="17" font-weight="bold" fill="#1F2937">GameLift につなぐ</text>
+  <text x="868" y="194" font-size="14" fill="#4B5563">Anywhere・ゲームサーバー</text>
+
+  <!-- 05 -->
+  <rect x="1120" y="90" width="240" height="120" rx="12" fill="#CFFAFE" stroke="#0891B2" stroke-width="2.5"/>
+  <g transform="translate(1138,106)">
+    <circle cx="8" cy="8" r="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+    <circle cx="26" cy="8" r="6" fill="#FFFFFF" stroke="#0891B2" stroke-width="2.5"/>
+    <path d="M0 28 Q8 16 16 28 M18 28 Q26 16 34 28" fill="none" stroke="#0891B2" stroke-width="2.5"/>
+  </g>
+  <text x="1182" y="132" font-size="24" font-weight="bold" fill="#0891B2">05</text>
+  <text x="1138" y="170" font-size="17" font-weight="bold" fill="#1F2937">FlexMatch でマッチング</text>
+  <text x="1138" y="194" font-size="14" fill="#4B5563">ルールセット・ボット</text>
+
+  <!-- 06 -->
+  <rect x="1120" y="270" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <g transform="translate(1138,286)">
+    <ellipse cx="14" cy="5" rx="13" ry="4.5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M1 5 V24 Q14 32 27 24 V5" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <path d="M1 14 Q14 22 27 14" fill="none" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+  <text x="1182" y="312" font-size="24" font-weight="bold" fill="#F59E0B">06</text>
+  <text x="1138" y="350" font-size="17" font-weight="bold" fill="#1F2937">対戦結果の記録</text>
+  <text x="1138" y="374" font-size="14" fill="#4B5563">DynamoDB・レーティング</text>
+
+  <!-- 07 -->
+  <rect x="850" y="270" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <g transform="translate(868,284)">
+    <rect x="0" y="18" width="8" height="14" rx="1" fill="#DC2626"/>
+    <rect x="11" y="6" width="8" height="26" rx="1" fill="#DC2626"/>
+    <rect x="22" y="12" width="8" height="20" rx="1" fill="#DC2626"/>
+  </g>
+  <text x="912" y="312" font-size="24" font-weight="bold" fill="#DC2626">07</text>
+  <text x="868" y="350" font-size="17" font-weight="bold" fill="#1F2937">リーダーボード</text>
+  <text x="868" y="374" font-size="14" fill="#4B5563">Valkey の Sorted Set</text>
+
+  <!-- 08 -->
+  <rect x="580" y="270" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <g transform="translate(600,286)">
+    <path d="M2 8 H28 M8 8 V4 H22 V8 M5 8 L7 30 H23 L25 8" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <text x="642" y="312" font-size="24" font-weight="bold" fill="#EA580C">08</text>
+  <text x="598" y="350" font-size="17" font-weight="bold" fill="#1F2937">後片付け（必ず実施）</text>
+  <text x="598" y="374" font-size="14" fill="#4B5563">登録解除・cdk destroy</text>
+
+  <!-- 09 -->
+  <rect x="310" y="270" width="240" height="120" rx="12" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2.5"/>
+  <g transform="translate(330,286)">
+    <path d="M15 0 L19 10 L30 11 L22 18 L24 29 L15 23 L6 29 L8 18 L0 11 L11 10 Z" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+  <text x="372" y="312" font-size="24" font-weight="bold" fill="#6D28D9">09</text>
+  <text x="328" y="350" font-size="17" font-weight="bold" fill="#1F2937">発展課題</text>
+  <text x="328" y="374" font-size="14" fill="#4B5563">トラブルシューティング</text>
+</svg>

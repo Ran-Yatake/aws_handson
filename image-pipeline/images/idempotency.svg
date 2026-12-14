@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">冪等性：同じイベントが 2 回届いても 1 回だけ処理する</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">DynamoDB の条件付き書き込み「WAITING_UPLOAD のときだけ PROCESSING にする」は、1 回しか成功しない</text>
+
+  <!-- event -->
+  <rect x="40" y="200" width="180" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="130" y="236" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">同じイベント</text>
+  <text x="130" y="260" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">uploads/123-ab.jpg</text>
+  <text x="130" y="286" font-size="12" fill="#4B5563" text-anchor="middle">「少なくとも 1 回」</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <path d="M220 230 H260 V160 H296" marker-end="url(#arr)"/>
+    <path d="M220 280 H260 V360 H296" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- execution 1 -->
+  <rect x="300" y="115" width="250" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="425" y="148" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">実行 1：ClaimImage</text>
+  <text x="425" y="176" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">if status = WAITING_UPLOAD</text>
+  <text x="425" y="194" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">then PROCESSING</text>
+
+  <!-- execution 2 -->
+  <rect x="300" y="315" width="250" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="425" y="348" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">実行 2：ClaimImage</text>
+  <text x="425" y="376" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">if status = WAITING_UPLOAD</text>
+  <text x="425" y="394" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">→ もう PROCESSING</text>
+
+  <!-- DynamoDB -->
+  <rect x="610" y="215" width="190" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="705" y="248" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">DynamoDB</text>
+  <text x="705" y="274" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">IMG#123-ab</text>
+  <text x="705" y="292" font-size="12" fill="#4B5563" text-anchor="middle">status</text>
+  <g stroke="#374151" stroke-width="2" fill="none" stroke-dasharray="5 4">
+    <path d="M550 175 H580 V240 H606" marker-end="url(#arr)"/>
+    <path d="M550 345 H580 V280 H606" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- results -->
+  <rect x="860" y="115" width="300" height="90" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+  <text x="880" y="148" font-size="15" font-weight="bold" fill="#15803D">成功 → 解析・判定・公開へ</text>
+  <text x="880" y="176" font-size="13" fill="#4B5563">Rekognition も通知も 1 回だけ</text>
+  <rect x="860" y="315" width="300" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="880" y="348" font-size="15" font-weight="bold" fill="#1F2937">ConditionalCheckFailed</text>
+  <text x="880" y="376" font-size="13" fill="#4B5563">→ Catch → AlreadyHandled（成功）で終わる</text>
+  <g stroke="#374151" stroke-width="2.5">
+    <line x1="550" y1="140" x2="856" y2="140" marker-end="url(#arr)"/>
+    <line x1="550" y1="380" x2="856" y2="380" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- other tricks -->
+  <rect x="40" y="430" width="1120" height="70" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="60" y="460" font-size="14" fill="#1F2937">ほかの冪等の工夫：サムネイルは画像 ID から決まる名前に上書き ／ ないものを消しても成功する削除 ／ 新着フィードのキー = 公開日時 + 画像 ID</text>
+  <text x="60" y="484" font-size="13" fill="#4B5563">確かめ方：python replay.py &lt;画像 ID&gt;（同じ入力で再実行）、python scenarios.py direct-put（API を通さずに置く）</text>
+</svg>

@@ -1,0 +1,125 @@
+# SNS トレンド分析ボットを作ろう 〜ストリーム処理 × AI × 検索エンジン入門ハンズオン〜
+
+![SNS トレンド分析ボットを作ろう](images/cover.svg)
+
+ニュースや SNS の投稿を **定期的に自動で集め**、
+
+- **AI（Amazon Comprehend）** で、投稿が「ポジティブ / ネガティブ」なのかを判定する
+- 投稿から **キーワード** を取り出す
+- **検索エンジン（Amazon OpenSearch Service）** に貯めて、検索・集計する
+- 「いま何が話題か」「評判は良いか悪いか」を **ダッシュボード** で可視化する
+
+「SNS トレンド分析ボット」を、AWS 上に一から作ります。
+
+データは、**Hacker News の公式 API**（英語のテック系ニュース）と、架空のゲーム「スターフォージ」の発売前後を想定した **架空の SNS 投稿（日本語）** を使います。実在の SNS のアカウントや有料の API は必要ありません。
+
+---
+
+## 完成する構成
+
+![全体構成図](images/architecture.svg)
+
+| # | 何が起きるか | 使う AWS サービス |
+|---|---|---|
+| 1 | 15 分ごとに収集の Lambda を起動する | **Amazon EventBridge Scheduler** |
+| 2 | ニュースや投稿を集める | **AWS Lambda**（collector） |
+| 3 | 集めたデータを流す | **Amazon Kinesis Data Streams** |
+| 4 | まとめて受け取る | **AWS Lambda**（analyzer） |
+| 5 | 感情とキーフレーズを分析する | **Amazon Comprehend** |
+| 6 | 保存して、検索・集計できるようにする | **Amazon OpenSearch Service** / **AWS Secrets Manager** |
+| 7 | 可視化する | **OpenSearch Dashboards** / **Amazon API Gateway** + 自作のトレンドページ |
+
+インフラはすべて **AWS CDK (TypeScript)** でコード化されているので、コマンド 1 つで作成・削除できます。
+
+## この教材で学べること
+
+- **定期実行**：EventBridge Scheduler の `rate` 式と `cron` 式
+- **ストリーム処理**：Kinesis Data Streams で「集める」と「分析する」を切り離す
+- **AI サービスの活用**：Comprehend の感情分析・キーフレーズ抽出（モデルの学習は不要）
+- **検索エンジンの基本**：OpenSearch の転置インデックス、日本語の形態素解析 (kuromoji)、マッピング
+- **集計**：OpenSearch の aggregation（SQL の GROUP BY に相当）
+- **可視化**：OpenSearch Dashboards と、Chart.js で作る自作ページ
+- **秘密情報の管理**：Secrets Manager にパスワードを保存して使う
+- **コストを意識した設計**：分析済みのデータをスキップして AI の料金を節約する
+
+## 学習の流れ
+
+![学習の流れ](images/roadmap.svg)
+
+| 章 | 内容 | 目安時間 |
+|---|---|---|
+| [01 全体像をつかもう](docs/01-overview.md) | 各サービスの役割とデータの流れ | 20 分 |
+| [02 事前準備](docs/02-setup.md) | ツールのインストール、AWS の認証、予算アラート | 30 分 |
+| [03 インフラを構築しよう (CDK)](docs/03-deploy-infra.md) | CDK コードを読んでデプロイ（**OpenSearch の作成に約 20 分**） | 40 分 |
+| [04 データを集めよう](docs/04-collect.md) | Scheduler と collector、架空の SNS 投稿の送信 | 30 分 |
+| [05 AI で分析しよう](docs/05-analyze.md) | Comprehend の感情分析とキーフレーズ抽出 | 30 分 |
+| [06 OpenSearch で検索・集計しよう](docs/06-opensearch.md) | Dev Tools でクエリを書く | 40 分 |
+| [07 ダッシュボードで可視化しよう](docs/07-visualize.md) | OpenSearch Dashboards とトレンドページ | 40 分 |
+| [08 後片付け（必ず実施）](docs/08-cleanup.md) | 課金を止めるための削除手順 | 20 分 |
+| [09 発展課題とトラブルシューティング](docs/09-next-steps.md) | 通知の追加、データソースの追加、困ったときの対処 | ― |
+
+## フォルダ構成
+
+```text
+trend-bot/
+├── README.md              ← この教材の入り口
+├── docs/                  ← 各章の手順書
+├── images/                ← 図・イラスト
+├── infra/                 ← AWS CDK (TypeScript) のインフラ定義
+│   ├── bin/app.ts
+│   ├── lib/trend-bot-stack.ts
+│   └── sources.json       ← 収集するデータソースの設定
+├── lambda/trend/
+│   ├── collector.py       ← データを集めて Kinesis に送る
+│   ├── analyzer.py        ← Comprehend で分析して OpenSearch に保存
+│   ├── api.py             ← トレンドページ用の集計 API
+│   └── os_client.py       ← OpenSearch に接続する小さなヘルパー
+├── samples/posts_ja.json  ← 架空の SNS 投稿（48 件）
+├── tools/post_samples.py  ← 架空の投稿を Kinesis に送るスクリプト
+└── dashboard/index.html   ← ブラウザで開くトレンドページ
+```
+
+## 費用について（必ず読んでください）
+
+> [!WARNING]
+> この教材では、**使っていなくても時間単位で課金されるリソース** を 2 つ作成します。
+> - **OpenSearch Service のドメイン**（t3.small.search × 1 台）
+> - **Kinesis Data Streams のシャード**（1 本）
+>
+> 実習が終わったら、**その日のうちに** 必ず [08 後片付け](docs/08-cleanup.md) を実施してください。
+
+- 実習中（数時間）の費用は、ほとんどの場合 **数十円〜百円程度** です。
+- **1 日つけっぱなしにすると数百円、1 か月放置すると数千円以上** かかります。
+- Comprehend は分析した文字数に応じて課金されます。この教材では分析済みの投稿をスキップするので、ごくわずかです。
+- 料金は変わることがあるため、正確な金額は各サービスの公式料金ページで確認してください。
+- [02 事前準備](docs/02-setup.md) で **AWS Budgets の予算アラート** を必ず設定しましょう。
+
+## 講師向けメモ
+
+- 想定リージョンは **東京 (ap-northeast-1)** です。Comprehend と OpenSearch Service が使えるリージョンであれば、他のリージョンでも動きます。
+- **OpenSearch のドメインの作成には 15〜25 分、削除には 10〜20 分かかります。** 授業の最初にデプロイを始めて、その間に 01 章の解説をするのがおすすめです。
+- リソース名（`trend-bot`、`trend-bot-stream` など）は固定なので、同じアカウント・同じリージョンでは 1 人 1 セットしか作れません。
+- OpenSearch には、学習用に **ユーザー名とパスワード（Basic 認証）** でアクセスしています。パスワードは Secrets Manager に自動生成されます。本番では IAM ロールや SAML / Cognito でのログインを使います。
+- トレンドページ用の API は **学習用に認証なし** です。URL を外部に公開しないよう指導してください。
+- RSS フィードを追加する場合は、**フィードの利用規約を確認** してから `infra/sources.json` に設定してください（09 章）。
+
+## 姉妹教材
+
+| 教材 | 主なテーマ |
+|---|---|
+| [デスク環境モニター](../iot-desk-monitor/README.md) | IoT Core × Kinesis でセンサーのデータを集める |
+| [位置情報トラッキング](../location-tracker/README.md) | Amazon Location Service で位置を地図に表示する |
+| [ゲームのプレイログ分析基盤](../game-log-analytics/README.md) | Kinesis × Flink × Redshift でプレイログを集めて分析する |
+| [疑似マーケットのリアルタイムダッシュボード](../market-dashboard/README.md) | Flink × AppSync Events で刻々と変わるデータを配信する |
+| [工場ライン異常検知](../factory-digital-twin/README.md) | IoT SiteWise × SageMaker で設備の異常を見つける |
+| [Web アクセスログの DWH](../web-log-dwh/README.md) | Firehose × Athena × Redshift でデータレイクと DWH を比べる |
+| [社内手順書 Q&A アシスタント](../manual-qa-assistant/README.md) | Bedrock Knowledge Bases × Guardrails で RAG を作る |
+| [オンライン対戦ゲームのマッチングとリーダーボード](../game-matchmaking/README.md) | GameLift Servers × FlexMatch × Valkey で対戦基盤を作る |
+| [認証付きのサーバーレス・チームボード](../serverless-auth-app/README.md) | Cognito × API Gateway × WAF でログインと認可を作る |
+| [画像投稿アプリの非同期処理パイプライン](../image-pipeline/README.md) | Step Functions × Rekognition × SQS で失敗に強い非同期処理を作る |
+| [コンテナで動く Web アプリと CI/CD](../container-cicd/README.md) | ECS on Fargate × CodePipeline でブルー/グリーンデプロイを作る |
+| [ライブ配信とリアルタイムチャット](../live-streaming/README.md) | Amazon IVS × IVS Chat × MediaConvert で配信・チャット・アーカイブを作る |
+| [書類の自動読み取りと承認ワークフロー](../document-workflow/README.md) | Textract × Bedrock × Step Functions で読み取りと人の確認を作る |
+| [AI コールセンター](../ai-contact-center/README.md) | Amazon Connect × Lex × Contact Lens で予約窓口を自動化する |
+| [わざと壊して学ぶ障害訓練](../chaos-drill/README.md) | Application Signals × AWS FIS で監視・障害注入・復旧を体験する |
+| [セキュリティ監視と自動対処](../security-auto-remediation/README.md) | GuardDuty・Config・EventBridge で検知し、Lambda と承認フローで自動修復する |

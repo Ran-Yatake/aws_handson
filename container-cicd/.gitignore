@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 05 章で CodeCommit から clone する作業用のフォルダ（中身は CodeCommit にある）
+work/
+
+.env

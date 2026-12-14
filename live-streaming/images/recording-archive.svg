@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="480" viewBox="0 0 1170 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">録画から「見逃し配信」の MP4 ができるまで</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">IVS が S3 に HLS で録画 → 終わったらイベント → MediaConvert で 1 本の MP4 に → 完了したらメール</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="250" y1="190" x2="296" y2="190" marker-end="url(#arr)"/>
+    <line x1="560" y1="190" x2="606" y2="190" marker-end="url(#arr)"/>
+    <line x1="826" y1="190" x2="872" y2="190" marker-end="url(#arr)"/>
+    <path d="M1000 250 V300" marker-end="url(#arr)"/>
+    <line x1="872" y1="360" x2="826" y2="360" marker-end="url(#arr)"/>
+    <line x1="606" y1="360" x2="560" y2="360" marker-end="url(#arr)"/>
+    <path d="M430 250 V300" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  </g>
+
+  <rect x="40" y="130" width="210" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <circle cx="66" cy="154" r="13" fill="#1F2937"/><text x="66" y="159" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="160" font-size="15" font-weight="bold" fill="#1F2937">IVS チャンネル</text>
+  <text x="58" y="194" font-size="13" fill="#1F2937">配信中、自動で録画</text>
+  <text x="58" y="218" font-size="12" fill="#4B5563">切れても 30 秒以内なら</text>
+  <text x="58" y="236" font-size="12" fill="#4B5563">同じ録画につなげる</text>
+
+  <rect x="300" y="130" width="260" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="326" cy="154" r="13" fill="#1F2937"/><text x="326" y="159" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="348" y="160" font-size="15" font-weight="bold" fill="#1F2937">S3（ivs/v1/…）</text>
+  <text x="318" y="192" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">media/hls/720p30/…</text>
+  <text x="318" y="212" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">media/thumbnails/…</text>
+  <text x="318" y="232" font-size="12" fill="#1F2937" font-family="Consolas,'Courier New',monospace">events/recording-ended.json</text>
+
+  <rect x="610" y="130" width="216" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="636" cy="154" r="13" fill="#1F2937"/><text x="636" y="159" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="658" y="160" font-size="15" font-weight="bold" fill="#1F2937">EventBridge</text>
+  <text x="628" y="194" font-size="13" fill="#1F2937">IVS Recording</text>
+  <text x="628" y="216" font-size="13" fill="#1F2937">State Change</text>
+  <text x="628" y="238" font-size="12" fill="#4B5563">（Recording End）</text>
+
+  <rect x="876" y="130" width="250" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="902" cy="154" r="13" fill="#1F2937"/><text x="902" y="159" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="924" y="160" font-size="15" font-weight="bold" fill="#1F2937">Lambda（archive）</text>
+  <text x="894" y="194" font-size="13" fill="#1F2937">一番高い画質を選ぶ</text>
+  <text x="894" y="216" font-size="13" fill="#1F2937">長すぎたら変換しない</text>
+  <text x="894" y="238" font-size="12" fill="#4B5563">テンプレートでジョブを作る</text>
+
+  <rect x="876" y="304" width="250" height="120" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <circle cx="902" cy="328" r="13" fill="#1F2937"/><text x="902" y="333" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="924" y="334" font-size="15" font-weight="bold" fill="#1F2937">MediaConvert</text>
+  <text x="894" y="368" font-size="13" fill="#1F2937">HLS → MP4（H.264 / AAC）</text>
+  <text x="894" y="392" font-size="13" fill="#1F2937">archives/&lt;セッション&gt;/ に保存</text>
+  <text x="894" y="412" font-size="12" fill="#4B5563">出力の分数で課金</text>
+
+  <rect x="610" y="304" width="216" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="636" cy="328" r="13" fill="#1F2937"/><text x="636" y="333" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="658" y="334" font-size="15" font-weight="bold" fill="#1F2937">EventBridge</text>
+  <text x="628" y="368" font-size="13" fill="#1F2937">Job State Change</text>
+  <text x="628" y="392" font-size="12" fill="#4B5563">COMPLETE / ERROR</text>
+  <text x="628" y="412" font-size="12" fill="#4B5563">→ もう一度 archive へ</text>
+
+  <rect x="300" y="304" width="260" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="326" cy="328" r="13" fill="#1F2937"/><text x="326" y="333" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">7</text>
+  <text x="348" y="334" font-size="15" font-weight="bold" fill="#1F2937">DynamoDB + SNS</text>
+  <text x="318" y="368" font-size="13" fill="#1F2937">ARCHIVE の状態を COMPLETE に</text>
+  <text x="318" y="392" font-size="13" fill="#1F2937">「見逃し配信ができました」</text>
+  <text x="318" y="412" font-size="12" fill="#4B5563">メールで知らせる</text>
+
+  <rect x="40" y="304" width="210" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="58" y="334" font-size="15" font-weight="bold" fill="#1F2937">視聴ページ</text>
+  <text x="58" y="368" font-size="13" fill="#1F2937">見逃し配信の一覧</text>
+  <text x="58" y="392" font-size="12" fill="#4B5563">署名付き URL で</text>
+  <text x="58" y="412" font-size="12" fill="#4B5563">サムネイル・MP4 を開く</text>
+  <line x1="300" y1="360" x2="254" y2="360" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="440" y="280" font-size="12" fill="#4B5563">サムネイル</text>
+
+  <text x="40" y="460" font-size="13" fill="#4B5563">録画そのもの（ivs/…）は 7 日で自動的に消える設定。MP4 は cdk destroy までの間だけ残る</text>
+</svg>

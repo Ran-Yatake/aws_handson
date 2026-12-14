@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# stack_outputs.py --web が作る視聴ページの設定（API・再生 URL）
+web/config.json
+
+# 自分で用意した配信用の動画など（著作物を入れない）
+media/
+
+.env

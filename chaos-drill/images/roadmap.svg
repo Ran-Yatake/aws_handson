@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「壊す → 気づく → 突き止める → 直す」を、改善の前と後で 2 回まわす</text>
+  <rect x="40" y="140" width="130" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="105.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">全体像</text>
+  <text x="105.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">なぜ壊すのか</text>
+  <circle cx="58" cy="158" r="15" fill="#1F2937"/>
+  <text x="58" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="170" y1="200" x2="179" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="180" y="140" width="130" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="245.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">事前準備</text>
+  <text x="245.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">ツール・予算</text>
+  <circle cx="198" cy="158" r="15" fill="#1F2937"/>
+  <text x="198" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="310" y1="200" x2="319" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="320" y="140" width="130" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="385.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">インフラ構築</text>
+  <text x="385.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">CDK ①〜⑮</text>
+  <circle cx="338" cy="158" r="15" fill="#1F2937"/>
+  <text x="338" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <line x1="450" y1="200" x2="459" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="460" y="140" width="130" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="525.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">平常時を観察</text>
+  <text x="525.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">地図・SLO</text>
+  <circle cx="478" cy="158" r="15" fill="#1F2937"/>
+  <text x="478" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="590" y1="200" x2="599" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="600" y="140" width="130" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="665.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">障害を注入</text>
+  <text x="665.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">FIS・停止条件</text>
+  <circle cx="618" cy="158" r="15" fill="#1F2937"/>
+  <text x="618" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <line x1="730" y1="200" x2="739" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="740" y="140" width="130" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="805.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">原因を突き止める</text>
+  <text x="805.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">トレース・ログ</text>
+  <circle cx="758" cy="158" r="15" fill="#1F2937"/>
+  <text x="758" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <line x1="870" y1="200" x2="879" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="880" y="140" width="130" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="945.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">直して強くする</text>
+  <text x="945.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">改善の前後を比べる</text>
+  <circle cx="898" cy="158" r="15" fill="#1F2937"/>
+  <text x="898" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+  <line x1="1010" y1="200" x2="1019" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1020" y="140" width="130" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1085.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">後片付け</text>
+  <text x="1085.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">必ず実施</text>
+  <circle cx="1038" cy="158" r="15" fill="#1F2937"/>
+  <text x="1038" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">08</text>
+  <line x1="1150" y1="200" x2="1159" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1160" y="140" width="130" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1225.0" y="196.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">発展課題</text>
+  <text x="1225.0" y="218.2" font-size="12" text-anchor="middle" fill="#374151">困ったとき</text>
+  <circle cx="1178" cy="158" r="15" fill="#1F2937"/>
+  <text x="1178" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <path d="M 805 262 C 805 360, 595 360, 595 266" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="700" y="380" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">07 章: 改善後の設定で、05 章の実験をやり直す</text>
+  <rect x="40" y="410" width="1220" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="446" font-size="15" fill="#374151">目安: 03 章のデプロイ 20〜30 分（待ち時間に 04 章を読む）／ 05〜07 章は 1 つの実験に 15〜20 分（5 分の実験 + 観察 + 記録）</text>
+</svg>

@@ -1,0 +1,15 @@
+# Flink のコネクタ（tools/fetch_flink_connector.py でダウンロードする。大きいのでコミットしない）
+flink/lib/*.jar
+flink/lib/*.part
+
+# Python
+.venv/
+__pycache__/
+
+# 確認用に PC へ書き出した過去データ
+history/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json

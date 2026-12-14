@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの順番</text>
+  <text x="250" y="55" font-size="15" fill="#4B5563">順番を守らないと、cdk destroy が失敗したり、課金が残ったりします</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="260" y1="190" x2="288" y2="190" marker-end="url(#arr)"/>
+    <line x1="500" y1="190" x2="528" y2="190" marker-end="url(#arr)"/>
+    <line x1="740" y1="190" x2="768" y2="190" marker-end="url(#arr)"/>
+    <line x1="980" y1="190" x2="1008" y2="190" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- 1 stop -->
+  <rect x="40" y="100" width="220" height="190" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="70" cy="130" r="16" fill="#111827"/><text x="70" y="136" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="136" font-size="17" font-weight="bold" fill="#1F2937">送信を止める</text>
+  <text x="58" y="180" font-size="14" fill="#1F2937">simulator.py を</text>
+  <text x="58" y="202" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">Ctrl + C</text>
+  <text x="58" y="234" font-size="13" fill="#4B5563">3D ビューのタブも閉じる</text>
+  <text x="58" y="256" font-size="13" fill="#4B5563">（データが届かなければ</text>
+  <text x="58" y="274" font-size="13" fill="#4B5563">　課金もほぼ止まる）</text>
+
+  <!-- 2 SageMaker -->
+  <rect x="290" y="100" width="210" height="190" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <circle cx="320" cy="130" r="16" fill="#111827"/><text x="320" y="136" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="346" y="136" font-size="17" font-weight="bold" fill="#1F2937">SageMaker</text>
+  <text x="306" y="180" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">delete_ml_</text>
+  <text x="306" y="198" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">resources.py</text>
+  <text x="306" y="230" font-size="13" fill="#4B5563">エンドポイント</text>
+  <text x="306" y="250" font-size="13" fill="#4B5563">エンドポイント設定</text>
+  <text x="306" y="270" font-size="13" fill="#4B5563">モデル</text>
+
+  <!-- 3 Certificate -->
+  <rect x="530" y="100" width="210" height="190" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="560" cy="130" r="16" fill="#111827"/><text x="560" y="136" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="586" y="136" font-size="17" font-weight="bold" fill="#1F2937">証明書</text>
+  <text x="546" y="180" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">unregister_</text>
+  <text x="546" y="198" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">device.py</text>
+  <text x="546" y="230" font-size="13" fill="#4B5563">モノ・ポリシーから外して</text>
+  <text x="546" y="250" font-size="13" fill="#4B5563">証明書を削除</text>
+  <text x="546" y="270" font-size="13" fill="#4B5563">（PC の鍵ファイルも）</text>
+
+  <!-- 4 cdk destroy -->
+  <rect x="770" y="100" width="210" height="190" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="4"/>
+  <circle cx="800" cy="130" r="16" fill="#111827"/><text x="800" y="136" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="826" y="136" font-size="17" font-weight="bold" fill="#1F2937">スタック</text>
+  <text x="786" y="184" font-size="14" fill="#1F2937" font-family="Consolas,'Courier New',monospace">npx cdk destroy</text>
+  <text x="786" y="218" font-size="13" fill="#4B5563">SiteWise・IoT ルール</text>
+  <text x="786" y="238" font-size="13" fill="#4B5563">Lambda・S3・アラーム</text>
+  <text x="786" y="258" font-size="13" fill="#4B5563">SNS・API など</text>
+  <text x="786" y="278" font-size="13" fill="#4B5563">（10〜20 分）</text>
+
+  <!-- 5 leftover -->
+  <rect x="1010" y="100" width="200" height="190" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="1040" cy="130" r="16" fill="#111827"/><text x="1040" y="136" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="1066" y="136" font-size="17" font-weight="bold" fill="#1F2937">残りを確認</text>
+  <text x="1026" y="180" font-size="13" fill="#4B5563">SiteWise の</text>
+  <text x="1026" y="200" font-size="13" fill="#4B5563">データストリーム</text>
+  <text x="1026" y="220" font-size="13" fill="#4B5563">（time series）が</text>
+  <text x="1026" y="240" font-size="13" fill="#4B5563">残っていたら削除</text>
+  <text x="1026" y="272" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">list-time-series</text>
+
+  <!-- why order -->
+  <rect x="40" y="320" width="1170" height="210" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="64" y="356" font-size="17" font-weight="bold" fill="#1F2937">なぜこの順番？</text>
+  <g font-size="15" fill="#1F2937">
+    <text x="64" y="392">・<tspan font-weight="bold">2 → 4</tspan>：SageMaker のエンドポイントは CDK の外（スクリプト）で作ったので、cdk destroy では消えません。</text>
+    <text x="64" y="424">・<tspan font-weight="bold">3 → 4</tspan>：証明書がモノ・ポリシーにつながったままだと、モノとポリシーを削除できず、cdk destroy が失敗します。</text>
+    <text x="64" y="456">・<tspan font-weight="bold">4 → 5</tspan>：送信を止め忘れると、アセットに紐づかないデータの「入れ物」（データストリーム）が残ることがあります。</text>
+    <text x="64" y="488">・最後に、<tspan font-weight="bold">数日後に請求書</tspan>（Billing）で、SiteWise・SageMaker・IoT Core の料金が増えていないかを確認します。</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="600" viewBox="0 0 1100 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">3 つのトークンと、置き場所</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">役割の違うトークンを、役割に合った場所で使う</text>
+
+  <!-- ID token -->
+  <rect x="40" y="104" width="330" height="230" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="40" y="104" width="330" height="44" rx="14" fill="#FEE2E2"/>
+  <rect x="40" y="130" width="330" height="18" fill="#FEE2E2"/>
+  <text x="60" y="133" font-size="18" font-weight="bold" fill="#B91C1C">ID トークン</text>
+  <text x="350" y="133" font-size="12" fill="#B91C1C" text-anchor="end">JWT・有効 30 分</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="176">「この人はだれか」の情報</text>
+    <text x="60" y="204" font-family="Consolas,'Courier New',monospace" font-size="13">email・sub・aud（クライアント ID）</text>
+    <text x="60" y="232">使い道：画面に名前やメールを出す</text>
+    <text x="60" y="260">API の認可には使わない</text>
+  </g>
+  <text x="60" y="310" font-size="13" fill="#4B5563">token_use: id</text>
+
+  <!-- Access token -->
+  <rect x="385" y="104" width="330" height="230" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.5"/>
+  <rect x="385" y="104" width="330" height="44" rx="14" fill="#DBEAFE"/>
+  <rect x="385" y="130" width="330" height="18" fill="#DBEAFE"/>
+  <text x="405" y="133" font-size="18" font-weight="bold" fill="#1D4ED8">アクセストークン</text>
+  <text x="695" y="133" font-size="12" fill="#1D4ED8" text-anchor="end">JWT・有効 30 分</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="405" y="176">「何をしてよいか」の材料</text>
+    <text x="405" y="204" font-family="Consolas,'Courier New',monospace" font-size="13">sub・client_id・scope・cognito:groups</text>
+    <text x="405" y="232">使い道：API に送る</text>
+    <text x="405" y="260" font-family="Consolas,'Courier New',monospace" font-size="13">Authorization: Bearer …</text>
+  </g>
+  <text x="405" y="310" font-size="13" fill="#4B5563">token_use: access</text>
+
+  <!-- Refresh token -->
+  <rect x="730" y="104" width="330" height="230" rx="14" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <rect x="730" y="104" width="330" height="44" rx="14" fill="#D1FAE5"/>
+  <rect x="730" y="130" width="330" height="18" fill="#D1FAE5"/>
+  <text x="750" y="133" font-size="18" font-weight="bold" fill="#047857">リフレッシュトークン</text>
+  <text x="1040" y="133" font-size="12" fill="#047857" text-anchor="end">有効 1 日</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="750" y="176">新しい ID・アクセストークンをもらう券</text>
+    <text x="750" y="204">使うたびに新しい券に入れ替わる</text>
+    <text x="750" y="226" font-size="12" fill="#4B5563">（リフレッシュトークンのローテーション）</text>
+    <text x="750" y="256">ログアウトで無効にする（revoke）</text>
+  </g>
+  <text x="750" y="310" font-size="13" fill="#4B5563">いちばん大事に扱う</text>
+
+  <!-- storage -->
+  <text x="40" y="378" font-size="20" font-weight="bold" fill="#1F2937">ブラウザでの置き場所（XSS で盗まれにくいのは？）</text>
+  <g font-size="14">
+    <rect x="40" y="396" width="250" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+    <text x="60" y="426" font-weight="bold" fill="#047857">JS の変数（メモリ）</text>
+    <text x="60" y="452" fill="#1F2937">この教材の方法</text>
+    <text x="60" y="478" fill="#1F2937">○ ページを閉じると消える</text>
+    <text x="60" y="504" fill="#1F2937">△ 再読み込みで消える</text>
+    <text x="60" y="530" font-size="12" fill="#4B5563">→ ログイン画面の Cookie で</text>
+    <text x="60" y="548" font-size="12" fill="#4B5563">入力なしで取り直す</text>
+
+    <rect x="310" y="396" width="250" height="170" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+    <text x="330" y="426" font-weight="bold" fill="#B45309">sessionStorage</text>
+    <text x="330" y="452" fill="#1F2937">タブを閉じると消える</text>
+    <text x="330" y="478" fill="#1F2937">× 同じページの JS から読める</text>
+    <text x="330" y="504" fill="#1F2937">この教材では PKCE の</text>
+    <text x="330" y="530" fill="#1F2937">一時的な値だけに使う</text>
+
+    <rect x="580" y="396" width="250" height="170" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+    <text x="600" y="426" font-weight="bold" fill="#B91C1C">localStorage</text>
+    <text x="600" y="452" fill="#1F2937">ずっと残る</text>
+    <text x="600" y="478" fill="#1F2937">× JS から読める</text>
+    <text x="600" y="504" fill="#1F2937">× XSS が 1 つあると</text>
+    <text x="600" y="530" fill="#1F2937">長く使える券を盗まれる</text>
+
+    <rect x="850" y="396" width="210" height="170" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+    <text x="870" y="426" font-weight="bold" fill="#4338CA">HttpOnly Cookie</text>
+    <text x="870" y="452" fill="#1F2937">JS から読めない</text>
+    <text x="870" y="478" fill="#1F2937">○ 本番向き</text>
+    <text x="870" y="504" fill="#1F2937">サーバー側の仕組み</text>
+    <text x="870" y="530" fill="#1F2937">（BFF）が必要（09 章）</text>
+  </g>
+</svg>

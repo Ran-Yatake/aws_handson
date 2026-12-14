@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Dockerfile のステージとレイヤー</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">マルチステージビルド: テストと本番で、同じ土台（base）を使う</text>
+  <rect x="40" y="120" width="420" height="400" rx="14" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="60" y="150" font-size="18" font-weight="bold" fill="#374151">base（共通の土台）</text>
+  <rect x="60" y="170" width="380" height="50" rx="8" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="250" y="200" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">FROM python:3.12-slim（ECR Public）</text>
+  <rect x="60" y="232" width="380" height="50" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="250" y="262" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">COPY requirements.txt</text>
+  <rect x="60" y="294" width="380" height="50" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="250" y="324" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">RUN pip install …（本番用）</text>
+  <rect x="60" y="356" width="380" height="50" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="250" y="386" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">COPY app ./app</text>
+  <text x="60" y="440" font-size="13" fill="#059669">↑ 変わりにくい（キャッシュが効く）</text>
+  <text x="60" y="465" font-size="13" fill="#B45309">↓ 変わりやすい（ここだけ作り直す）</text>
+  <text x="60" y="495" font-size="13" font-weight="bold" fill="#374151">コードだけ直したら、pip install はやり直さない</text>
+  <rect x="560" y="120" width="330" height="190" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="576" y="150" font-size="18" font-weight="bold" fill="#EA580C">test</text>
+  <text x="576" y="178" font-size="15" fill="#1F2937">+ requirements-dev.txt（pytest）</text>
+  <text x="576" y="202" font-size="15" fill="#1F2937">+ tests/</text>
+  <text x="576" y="226" font-size="15" fill="#1F2937">RUN python -m pytest -q</text>
+  <text x="576" y="250" font-size="15" fill="#1F2937">→ 失敗したらビルドが止まる</text>
+  <rect x="560" y="340" width="330" height="180" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="576" y="370" font-size="18" font-weight="bold" fill="#2563EB">runtime（本番のイメージ）</text>
+  <text x="576" y="398" font-size="15" fill="#1F2937">+ ENV APP_VERSION（タグ）</text>
+  <text x="576" y="422" font-size="15" fill="#1F2937">+ USER appuser（root でない）</text>
+  <text x="576" y="446" font-size="15" fill="#1F2937">CMD uvicorn … --port 8000</text>
+  <text x="576" y="470" font-size="15" fill="#1F2937">テストのものは入らない</text>
+  <line x1="460" y1="250" x2="558" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="460" y1="380" x2="558" y2="430" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="980" y="150" width="270" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1115" y="190" font-size="16" font-weight="bold" text-anchor="middle" fill="#DC2626">テストに落ちた</text>
+  <text x="1115" y="211" font-size="14" text-anchor="middle" fill="#1F2937">→ push しない</text>
+  <text x="1115" y="232" font-size="14" text-anchor="middle" fill="#1F2937">→ デプロイされない</text>
+  <rect x="980" y="370" width="270" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1115" y="412" font-size="16" font-weight="bold" text-anchor="middle" fill="#EA580C">ECR へ push</text>
+  <text x="1115" y="432" font-size="13" text-anchor="middle" fill="#1F2937">container-cicd-app</text>
+  <text x="1115" y="451" font-size="13" text-anchor="middle" fill="#4B5563">:&lt;コミット&gt;-b&lt;番号&gt;</text>
+  <line x1="890" y1="215" x2="978" y2="205" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="890" y1="430" x2="978" y2="425" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,12 @@
+node_modules/
+cdk.out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+cdk.context.json
+.env
+.env.*
+.claude/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ゲームサーバーをどこで動かすか</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">Amazon GameLift Servers のフリートの種類（この教材は Anywhere を使う）</text>
+
+  <!-- row labels -->
+  <g font-size="15" font-weight="bold" fill="#4B5563">
+    <text x="40" y="208">動く場所</text>
+    <text x="40" y="268">費用</text>
+    <text x="40" y="328">放置したとき</text>
+    <text x="40" y="388">準備</text>
+    <text x="40" y="448">向いている用途</text>
+  </g>
+  <g stroke="#E5E7EB" stroke-width="1.5">
+    <line x1="40" y1="230" x2="1160" y2="230"/>
+    <line x1="40" y1="290" x2="1160" y2="290"/>
+    <line x1="40" y1="350" x2="1160" y2="350"/>
+    <line x1="40" y1="410" x2="1160" y2="410"/>
+  </g>
+
+  <!-- Anywhere -->
+  <rect x="190" y="110" width="310" height="420" rx="14" fill="#D1FAE5" fill-opacity="0.45" stroke="#059669" stroke-width="3"/>
+  <rect x="190" y="110" width="310" height="58" rx="14" fill="#059669"/>
+  <rect x="190" y="150" width="310" height="18" fill="#059669"/>
+  <text x="345" y="140" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Anywhere フリート</text>
+  <text x="345" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">この教材</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="345" y="208">自分の PC・自分のサーバー</text>
+    <text x="345" y="260">ゲームセッション数と</text>
+    <text x="345" y="280">接続時間に応じて（EC2 代なし）</text>
+    <text x="345" y="322">プロセスを止めれば</text>
+    <text x="345" y="342">ほぼかからない</text>
+    <text x="345" y="382">登録・トークン・起動を</text>
+    <text x="345" y="402">自分でやる（スクリプト）</text>
+    <text x="345" y="442">開発中のテスト・</text>
+    <text x="345" y="462">自前のサーバーとの併用</text>
+  </g>
+  <text x="345" y="508" font-size="14" font-weight="bold" fill="#059669" text-anchor="middle">◎ 学習向き：しくみが見える</text>
+
+  <!-- Managed EC2 -->
+  <rect x="520" y="110" width="310" height="420" rx="14" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <rect x="520" y="110" width="310" height="58" rx="14" fill="#EA580C"/>
+  <rect x="520" y="150" width="310" height="18" fill="#EA580C"/>
+  <text x="675" y="140" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">マネージド EC2 フリート</text>
+  <text x="675" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">09 章の発展課題</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="675" y="208">AWS が用意する EC2 インスタンス</text>
+    <text x="675" y="260">インスタンスの時間課金</text>
+    <text x="675" y="280">（台数 × 時間）</text>
+    <text x="675" y="322" fill="#DC2626" font-weight="bold">インスタンスがある限り</text>
+    <text x="675" y="342" fill="#DC2626" font-weight="bold">かかり続ける</text>
+    <text x="675" y="382">ビルドをアップロード。</text>
+    <text x="675" y="402">起動・スケールは AWS 任せ</text>
+    <text x="675" y="442">本番の運用・</text>
+    <text x="675" y="462">世界中のリージョンに配置</text>
+  </g>
+  <text x="675" y="508" font-size="14" font-weight="bold" fill="#EA580C" text-anchor="middle">△ 消し忘れに注意</text>
+
+  <!-- Container -->
+  <rect x="850" y="110" width="310" height="420" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="850" y="110" width="310" height="58" rx="14" fill="#2563EB"/>
+  <rect x="850" y="150" width="310" height="18" fill="#2563EB"/>
+  <text x="1005" y="140" font-size="18" font-weight="bold" fill="#FFFFFF" text-anchor="middle">マネージドコンテナフリート</text>
+  <text x="1005" y="160" font-size="12" fill="#FFFFFF" text-anchor="middle">09 章で紹介</text>
+  <g font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="1005" y="208">EC2 の上でコンテナとして動く</text>
+    <text x="1005" y="260">インスタンスの時間課金</text>
+    <text x="1005" y="280">（台数 × 時間）</text>
+    <text x="1005" y="322" fill="#DC2626" font-weight="bold">インスタンスがある限り</text>
+    <text x="1005" y="342" fill="#DC2626" font-weight="bold">かかり続ける</text>
+    <text x="1005" y="382">コンテナイメージを ECR に置き、</text>
+    <text x="1005" y="402">コンテナグループを定義する</text>
+    <text x="1005" y="442">コンテナで開発している</text>
+    <text x="1005" y="462">チームの本番運用</text>
+  </g>
+  <text x="1005" y="508" font-size="14" font-weight="bold" fill="#2563EB" text-anchor="middle">△ 消し忘れに注意</text>
+</svg>

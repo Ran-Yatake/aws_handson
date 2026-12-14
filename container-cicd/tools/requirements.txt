@@ -1,0 +1,3 @@
+boto3>=1.40.0
+# git で CodeCommit を使うための補助（AWS の認証情報で clone / push できる）
+git-remote-codecommit>=1.17

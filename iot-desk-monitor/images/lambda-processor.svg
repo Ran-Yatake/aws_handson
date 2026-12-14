@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="620" viewBox="0 0 1300 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">processor Lambda の中で起きていること</text>
+
+  <!-- Kinesis event -->
+  <rect x="40" y="150" width="200" height="140" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <!-- conveyor icon -->
+  <rect x="62" y="158" width="12" height="10" fill="#7C3AED"/>
+  <rect x="82" y="158" width="12" height="10" fill="#7C3AED"/>
+  <rect x="102" y="158" width="12" height="10" fill="#7C3AED"/>
+  <rect x="55" y="170" width="70" height="14" rx="7" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+  <circle cx="62" cy="177" r="3" fill="#7C3AED"/>
+  <circle cx="118" cy="177" r="3" fill="#7C3AED"/>
+  <text x="140" y="222" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">Kinesis イベント</text>
+  <text x="140" y="248" font-size="15" fill="#4B5563" text-anchor="middle">Records 配列</text>
+  <text x="140" y="272" font-size="14" fill="#4B5563" text-anchor="middle">（複数レコードの束）</text>
+
+  <!-- Lambda container -->
+  <rect x="270" y="95" width="990" height="250" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <path d="M302,106 L290,124 L299,124 L294,140 L308,118 L299,118 Z" fill="#EA580C"/>
+  <text x="318" y="130" font-size="20" font-weight="bold" fill="#1F2937">Lambda「processor」（Python）</text>
+
+  <!-- arrow Kinesis -> step1 -->
+  <line x1="240" y1="220" x2="286" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 1 -->
+  <rect x="290" y="155" width="160" height="135" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="370" cy="155" r="14" fill="#111827"/>
+  <text x="370" y="160" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="370" y="200" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">base64 を</text>
+  <text x="370" y="224" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">デコード</text>
+  <text x="370" y="262" font-size="14" fill="#4B5563" text-anchor="middle">kinesis.data</text>
+  <text x="370" y="281" font-size="14" fill="#4B5563" text-anchor="middle">→ 文字列</text>
+
+  <line x1="450" y1="220" x2="481" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 2 -->
+  <rect x="485" y="155" width="160" height="135" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="565" cy="155" r="14" fill="#111827"/>
+  <text x="565" y="160" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="565" y="212" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">JSON に変換</text>
+  <text x="565" y="262" font-size="14" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">json.loads()</text>
+
+  <line x1="645" y1="220" x2="676" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 3 DynamoDB -->
+  <rect x="680" y="155" width="160" height="135" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="760" cy="155" r="14" fill="#111827"/>
+  <text x="760" y="160" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="760" y="200" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">DynamoDB に</text>
+  <text x="760" y="224" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">保存</text>
+  <text x="760" y="258" font-size="14" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">put_item</text>
+  <text x="760" y="279" font-size="14" fill="#4B5563" text-anchor="middle">expiresAt を付与</text>
+
+  <line x1="840" y1="220" x2="871" y2="220" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Step 4 -->
+  <rect x="875" y="155" width="160" height="135" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <circle cx="955" cy="155" r="14" fill="#111827"/>
+  <text x="955" y="160" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="955" y="212" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">CO2 判定</text>
+  <text x="955" y="252" font-size="14" fill="#4B5563" text-anchor="middle">1000 超 → アラート</text>
+  <text x="955" y="274" font-size="14" fill="#4B5563" text-anchor="middle">800 未満 → 回復</text>
+
+  <line x1="1035" y1="220" x2="1066" y2="220" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="1052" y="320" font-size="14" font-weight="bold" fill="#DB2777" text-anchor="middle">↑ 状態が変わった時だけ</text>
+
+  <!-- Step 5 SNS -->
+  <rect x="1070" y="155" width="160" height="135" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <circle cx="1150" cy="155" r="14" fill="#111827"/>
+  <text x="1150" y="160" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="1132" y="178" width="36" height="24" rx="3" fill="#FFFFFF" stroke="#DB2777" stroke-width="2"/>
+  <polyline points="1132,180 1150,193 1168,180" fill="none" stroke="#DB2777" stroke-width="2"/>
+  <text x="1150" y="232" font-size="18" font-weight="bold" fill="#1F2937" text-anchor="middle">SNS に通知</text>
+  <text x="1150" y="262" font-size="14" fill="#4B5563" text-anchor="middle">メールが届く</text>
+
+  <!-- decoded record snippet -->
+  <rect x="40" y="375" width="700" height="215" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+  <text x="60" y="404" font-size="16" font-weight="bold" fill="#1F2937">1 レコードの中身（例）</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937">
+    <text x="60" y="434"><tspan fill="#7C3AED">record["kinesis"]["data"]</tspan> = "eyJ0ZW1wZXJhdHVyZSI6IDI0LjMs..."</text>
+    <text x="60" y="490">{"temperature": 24.3, "humidity": 45.1, "co2": 820,</text>
+    <text x="60" y="512"> "ts": 1765000000000, "deviceId": "desk-01",</text>
+    <text x="60" y="534"> "receivedAt": 1765000000123}</text>
+  </g>
+  <text x="60" y="462" font-size="14" fill="#4B5563">↓ 1 base64 デコード → 2 JSON に変換すると…</text>
+  <text x="60" y="570" font-size="14" fill="#4B5563">→ deviceId と ts をキーにして DynamoDB に保存（3）</text>
+
+  <!-- side notes -->
+  <rect x="770" y="375" width="490" height="95" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="790,418 805,392 820,418" fill="#DC2626"/>
+  <text x="805" y="415" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="835" y="412" font-size="18" font-weight="bold" fill="#1F2937">失敗するとバッチごとリトライ</text>
+  <text x="790" y="450" font-size="14" fill="#4B5563">例外が出ると、同じレコードの束がもう一度処理される</text>
+
+  <rect x="770" y="490" width="490" height="100" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5"/>
+  <rect x="790" y="510" width="34" height="40" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <line x1="797" y1="521" x2="817" y2="521" stroke="#6B7280" stroke-width="2"/>
+  <line x1="797" y1="530" x2="817" y2="530" stroke="#6B7280" stroke-width="2"/>
+  <line x1="797" y1="539" x2="811" y2="539" stroke="#6B7280" stroke-width="2"/>
+  <text x="840" y="530" font-size="18" font-weight="bold" fill="#1F2937">ログは CloudWatch Logs へ</text>
+  <text x="840" y="565" font-size="14" fill="#4B5563">print() の出力やエラーはここで確認できる</text>
+</svg>

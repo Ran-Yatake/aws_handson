@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+    <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+    <marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">1 つのタスクの中身（サイドカー）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">3 つのコンテナが、同じネットワーク（localhost）とプロセスの空間（pidMode: task）を共有する</text>
+  <rect x="40" y="110" width="820" height="400" rx="12" fill="#F5F3FF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#4F46E5">Fargate のタスク（0.5 vCPU・1 GB・x86_64）</text>
+  <rect x="70" y="170" width="240" height="300" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="190.0" y="257.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#2563EB">app</text>
+  <text x="190.0" y="283.0" font-size="14" text-anchor="middle" fill="#374151">FastAPI（uvicorn）</text>
+  <text x="190.0" y="303.0" font-size="14" text-anchor="middle" fill="#374151">opentelemetry-instrument</text>
+  <text x="190.0" y="323.0" font-size="14" text-anchor="middle" fill="#374151">で起動（ADOT）</text>
+  <text x="190.0" y="343.0" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="190.0" y="363.0" font-size="14" text-anchor="middle" fill="#374151">SERVICE_ROLE で</text>
+  <text x="190.0" y="383.0" font-size="14" text-anchor="middle" fill="#374151">storefront / orders /</text>
+  <text x="190.0" y="403.0" font-size="14" text-anchor="middle" fill="#374151">inventory になる</text>
+  <rect x="340" y="170" width="240" height="300" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="460.0" y="266.6" font-size="19" font-weight="bold" text-anchor="middle" fill="#059669">ecs-cwagent</text>
+  <text x="460.0" y="292.2" font-size="14" text-anchor="middle" fill="#374151">CloudWatch エージェント</text>
+  <text x="460.0" y="312.2" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="460.0" y="332.2" font-size="14" text-anchor="middle" fill="#374151">:4316 でトレースと</text>
+  <text x="460.0" y="352.2" font-size="14" text-anchor="middle" fill="#374151">メトリクスを受け取る</text>
+  <text x="460.0" y="372.2" font-size="14" text-anchor="middle" fill="#374151">:2000 で X-Ray の</text>
+  <text x="460.0" y="392.2" font-size="14" text-anchor="middle" fill="#374151">サンプリング</text>
+  <rect x="610" y="170" width="230" height="300" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="725.0" y="265.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">amazon-ssm-agent</text>
+  <text x="725.0" y="290.8" font-size="14" text-anchor="middle" fill="#374151">タスクを SSM に登録</text>
+  <text x="725.0" y="310.8" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="725.0" y="330.8" font-size="14" text-anchor="middle" fill="#374151">FIS の指示で</text>
+  <text x="725.0" y="350.8" font-size="14" text-anchor="middle" fill="#374151">CPU 負荷・</text>
+  <text x="725.0" y="370.8" font-size="14" text-anchor="middle" fill="#374151">ネットワークの遅延</text>
+  <text x="725.0" y="390.8" font-size="14" text-anchor="middle" fill="#374151">を起こす</text>
+  <line x1="310" y1="300" x2="338" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="324.0" y="292.0" font-size="13" text-anchor="middle" fill="#374151">OTLP</text>
+  <rect x="900" y="140" width="260" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1030.0" y="186.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">Application Signals</text>
+  <text x="1030.0" y="209.5" font-size="13" text-anchor="middle" fill="#374151">サービスマップ・SLO</text>
+  <rect x="900" y="260" width="260" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1030.0" y="296.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">X-Ray</text>
+  <text x="1030.0" y="319.5" font-size="13" text-anchor="middle" fill="#374151">トレース</text>
+  <rect x="900" y="380" width="260" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1030.0" y="426.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">AWS FIS → SSM</text>
+  <text x="1030.0" y="449.5" font-size="13" text-anchor="middle" fill="#374151">SendCommand</text>
+  <line x1="580" y1="230" x2="898" y2="190" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="580" y1="280" x2="898" y2="300" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="898" y1="430" x2="842" y2="400" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="40" y="545" font-size="14" fill="#374151">essential（必須）は app だけ。サイドカーが止まってもタスクは止まらない ／ enableFaultInjection: true で、ECS の障害注入の API が使える</text>
+</svg>

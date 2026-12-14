@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">4 種類のプロパティ</text>
+  <text x="300" y="55" font-size="15" fill="#4B5563">時間の流れ（左 → 右）の中で、それぞれがいつ値を持つか</text>
+
+  <!-- time axis -->
+  <line x1="420" y1="510" x2="1200" y2="510" stroke="#9CA3AF" stroke-width="2"/>
+  <g font-size="12" fill="#4B5563" text-anchor="middle">
+    <text x="420" y="530">10:00</text><text x="680" y="530">10:05</text><text x="940" y="530">10:10</text><text x="1200" y="530">10:15</text>
+  </g>
+  <g stroke="#E5E7EB" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="680" y1="90" x2="680" y2="505"/><line x1="940" y1="90" x2="940" y2="505"/><line x1="1200" y1="90" x2="1200" y2="505"/>
+  </g>
+
+  <!-- Attribute -->
+  <rect x="40" y="90" width="360" height="90" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2.5"/>
+  <text x="60" y="120" font-size="17" font-weight="bold" fill="#1F2937">属性 (Attribute)</text>
+  <text x="60" y="144" font-size="13" fill="#4B5563">めったに変わらない設定値</text>
+  <text x="60" y="166" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">voltage = 200</text>
+  <line x1="420" y1="135" x2="1200" y2="135" stroke="#475569" stroke-width="4"/>
+  <text x="430" y="125" font-size="13" fill="#475569">ずっと 200（値を書き換えるまで同じ）</text>
+
+  <!-- Measurement -->
+  <rect x="40" y="200" width="360" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="60" y="230" font-size="17" font-weight="bold" fill="#1F2937">測定値 (Measurement)</text>
+  <text x="60" y="254" font-size="13" fill="#4B5563">センサーから届く生データ</text>
+  <text x="60" y="276" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">current（5 秒ごと）</text>
+  <g fill="#059669">
+    <circle cx="430" cy="250" r="4"/><circle cx="452" cy="246" r="4"/><circle cx="474" cy="252" r="4"/><circle cx="496" cy="248" r="4"/><circle cx="518" cy="244" r="4"/><circle cx="540" cy="250" r="4"/><circle cx="562" cy="247" r="4"/><circle cx="584" cy="252" r="4"/><circle cx="606" cy="246" r="4"/><circle cx="628" cy="249" r="4"/><circle cx="650" cy="244" r="4"/><circle cx="672" cy="250" r="4"/>
+    <circle cx="694" cy="246" r="4"/><circle cx="716" cy="250" r="4"/><circle cx="738" cy="244" r="4"/><circle cx="760" cy="248" r="4"/><circle cx="782" cy="252" r="4"/><circle cx="804" cy="246" r="4"/><circle cx="826" cy="249" r="4"/><circle cx="848" cy="245" r="4"/><circle cx="870" cy="250" r="4"/><circle cx="892" cy="247" r="4"/><circle cx="914" cy="251" r="4"/><circle cx="936" cy="246" r="4"/>
+    <circle cx="958" cy="248" r="4"/><circle cx="980" cy="244" r="4"/><circle cx="1002" cy="250" r="4"/><circle cx="1024" cy="246" r="4"/><circle cx="1046" cy="236" r="4"/><circle cx="1068" cy="230" r="4"/><circle cx="1090" cy="226" r="4"/><circle cx="1112" cy="222" r="4"/><circle cx="1134" cy="218" r="4"/><circle cx="1156" cy="215" r="4"/><circle cx="1178" cy="212" r="4"/>
+  </g>
+
+  <!-- Transform -->
+  <rect x="40" y="310" width="360" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="60" y="340" font-size="17" font-weight="bold" fill="#1F2937">変換 (Transform)</text>
+  <text x="60" y="364" font-size="13" fill="#4B5563">届いた値を 1 件ずつ計算し直す</text>
+  <text x="60" y="386" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">power_kw = √3·v·i·pf/1000</text>
+  <g fill="#EA580C">
+    <rect x="426" y="356" width="8" height="8"/><rect x="448" y="352" width="8" height="8"/><rect x="470" y="358" width="8" height="8"/><rect x="492" y="354" width="8" height="8"/><rect x="514" y="350" width="8" height="8"/><rect x="536" y="356" width="8" height="8"/><rect x="558" y="353" width="8" height="8"/><rect x="580" y="358" width="8" height="8"/><rect x="602" y="352" width="8" height="8"/><rect x="624" y="355" width="8" height="8"/><rect x="646" y="350" width="8" height="8"/><rect x="668" y="356" width="8" height="8"/>
+    <rect x="690" y="352" width="8" height="8"/><rect x="712" y="356" width="8" height="8"/><rect x="734" y="350" width="8" height="8"/><rect x="756" y="354" width="8" height="8"/><rect x="778" y="358" width="8" height="8"/><rect x="800" y="352" width="8" height="8"/><rect x="822" y="355" width="8" height="8"/><rect x="844" y="351" width="8" height="8"/><rect x="866" y="356" width="8" height="8"/><rect x="888" y="353" width="8" height="8"/><rect x="910" y="357" width="8" height="8"/><rect x="932" y="352" width="8" height="8"/>
+    <rect x="954" y="354" width="8" height="8"/><rect x="976" y="350" width="8" height="8"/><rect x="998" y="356" width="8" height="8"/><rect x="1020" y="352" width="8" height="8"/><rect x="1042" y="342" width="8" height="8"/><rect x="1064" y="336" width="8" height="8"/><rect x="1086" y="332" width="8" height="8"/><rect x="1108" y="328" width="8" height="8"/><rect x="1130" y="324" width="8" height="8"/><rect x="1152" y="321" width="8" height="8"/><rect x="1174" y="318" width="8" height="8"/>
+  </g>
+  <text x="430" y="392" font-size="13" fill="#EA580C">測定値 1 件 → 変換 1 件（同じ時刻）</text>
+
+  <!-- Metric -->
+  <rect x="40" y="420" width="360" height="80" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="60" y="450" font-size="17" font-weight="bold" fill="#1F2937">メトリクス (Metric)</text>
+  <text x="60" y="476" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">vibration_max_5m = max(v)</text>
+  <g fill="#7C3AED">
+    <rect x="420" y="452" width="260" height="34" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-dasharray="5 4"/>
+    <rect x="680" y="452" width="260" height="34" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-dasharray="5 4"/>
+    <rect x="940" y="452" width="260" height="34" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-dasharray="5 4"/>
+    <circle cx="680" cy="469" r="8"/><circle cx="940" cy="469" r="8"/><circle cx="1200" cy="469" r="8"/>
+  </g>
+  <text x="550" y="474" font-size="13" fill="#7C3AED" text-anchor="middle">5 分間を集計</text>
+  <text x="810" y="474" font-size="13" fill="#7C3AED" text-anchor="middle">5 分間を集計</text>
+  <text x="1070" y="474" font-size="13" fill="#7C3AED" text-anchor="middle">5 分間を集計</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "metadataAttributes": {
+    "doc_id": "M-07",
+    "title": "システム障害の一次対応（エスカレーション）",
+    "department": "devops",
+    "department_ja": "開発運用部",
+    "category": "operation",
+    "revised_on": 20260201
+  }
+}

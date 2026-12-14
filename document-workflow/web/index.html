@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>まめ経費（経費精算の申請）</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <nav><a href="index.html">申請する</a><a href="review.html">確認者の画面</a></nav>
+  <h1>まめ経費 ― 経費精算の申請</h1>
+  <p class="sub">株式会社ほしまめ工房（架空の会社）の経費精算システムです（教材用）。規程は「経費精算手順書（M-01）」
+    （姉妹教材 manual-qa-assistant の manuals/01-expense-reimbursement.md）を見てください。</p>
+</header>
+
+<main>
+  <div class="warn">学習用の画面です。ログインはありません。実在の領収書や個人情報はアップロードしないでください（tools/make_samples.py が作る架空の書類を使います）。</div>
+
+  <section class="card" id="settings-card">
+    <form id="settings" class="row">
+      <label>API の URL <input id="apiUrl" placeholder="https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com" required></label>
+      <button type="submit" style="flex:0 0 auto">保存</button>
+    </form>
+    <div id="settings-status" class="meta"></div>
+  </section>
+
+  <div class="columns">
+    <section class="card">
+      <h2>申請する</h2>
+      <form id="claim">
+        <div class="row">
+          <label>申請者 <input name="applicant" maxlength="30" required value="星野 まめ子"></label>
+          <label>結果を受け取るメール <input name="email" type="email" maxlength="100" required placeholder="SES で検証したアドレス"></label>
+        </div>
+        <div class="row">
+          <label>費用の種類
+            <select name="category" required>
+              <option value="supplies">消耗品費</option>
+              <option value="transport">外出の交通費</option>
+              <option value="books">書籍・資料代</option>
+              <option value="entertainment">交際費</option>
+              <option value="communication">通信費</option>
+            </select>
+          </label>
+          <label>参加人数（交際費） <input name="attendees" type="number" min="0" max="100" value="0"></label>
+        </div>
+        <label>目的（誰と、何のために） <input name="purpose" maxlength="200" required placeholder="例：チームの文房具の補充"></label>
+        <div class="row">
+          <label class="inline"><input type="checkbox" name="preApproved"> 事前承認・事前申請を受けている</label>
+          <label class="inline"><input type="checkbox" name="hostIsManager"> 部長以上が主催（交際費）</label>
+        </div>
+        <label>書類（PNG / JPEG / PDF 1 ページ、3 MB まで）
+          <input name="file" type="file" accept="image/png,image/jpeg,application/pdf" required></label>
+        <button type="submit" id="submit-btn">申請する</button>
+      </form>
+      <pre class="result" id="progress" hidden></pre>
+    </section>
+
+    <section class="card">
+      <h2>自分の申請</h2>
+      <p class="meta">このブラウザで申請したものを表示します（3 秒ごとに状態を確認します）。</p>
+      <ul class="list" id="mine"></ul>
+      <button class="secondary" id="clear">一覧を消す（このブラウザの記録だけ）</button>
+    </section>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/apply.js"></script>
+</body>
+</html>

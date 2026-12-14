@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">preflight.py：すでに有効かどうかで、CDK の設定を変える</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">同じサービスを 2 回「有効にする」と、デプロイが失敗したり、組織の設定とぶつかったりする</text>
+  <rect x="40" y="200" width="220" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="150.0" y="248.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">preflight.py</text>
+  <text x="150.0" y="276.5" font-size="14" text-anchor="middle" fill="#374151">読むだけ</text>
+  <text x="150.0" y="296.5" font-size="14" text-anchor="middle" fill="#374151">何も変えない</text>
+  <rect x="320" y="120" width="260" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="450.0" y="163.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">GuardDuty</text>
+  <text x="450.0" y="191.5" font-size="14" text-anchor="middle" fill="#374151">ディテクターがある？</text>
+  <line x1="260" y1="265" x2="318" y2="170" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="640" y="120" width="240" height="45" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="760.0" y="148.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ない → true</text>
+  <rect x="640" y="175" width="240" height="45" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="760.0" y="203.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ある → false</text>
+  <line x1="580" y1="160" x2="638" y2="142" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="180" x2="638" y2="198" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="900" y="176" font-size="15" font-weight="bold" fill="#1F2937">enableGuardDuty</text>
+  <rect x="320" y="250" width="260" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="450.0" y="293.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">Config</text>
+  <text x="450.0" y="321.5" font-size="14" text-anchor="middle" fill="#374151">レコーダーがある？</text>
+  <line x1="260" y1="265" x2="318" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="640" y="250" width="240" height="45" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="760.0" y="278.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ない → true</text>
+  <rect x="640" y="305" width="240" height="45" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="760.0" y="333.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ある → false</text>
+  <line x1="580" y1="290" x2="638" y2="272" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="310" x2="638" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="900" y="306" font-size="15" font-weight="bold" fill="#1F2937">enableConfigRecorder</text>
+  <rect x="320" y="380" width="260" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="450.0" y="423.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">Security Hub</text>
+  <text x="450.0" y="451.5" font-size="14" text-anchor="middle" fill="#374151">すでに有効？</text>
+  <line x1="260" y1="265" x2="318" y2="430" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="640" y="380" width="240" height="45" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="760.0" y="408.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ない → true</text>
+  <rect x="640" y="435" width="240" height="45" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="760.0" y="463.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ある → false</text>
+  <line x1="580" y1="420" x2="638" y2="402" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="440" x2="638" y2="458" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="900" y="436" font-size="15" font-weight="bold" fill="#1F2937">enableSecurityHub</text>
+  <rect x="40" y="510" width="1120" height="40" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="60" y="536" font-size="15" font-weight="bold" fill="#B91C1C">★ Organizations の配下・会社や学校の共用アカウントでは実習しない（組織の委任管理者の設定とぶつかる）</text>
+</svg>

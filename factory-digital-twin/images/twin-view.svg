@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="520" viewBox="0 0 1240 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">自作 3D ビューのしくみ</text>
+  <text x="372" y="55" font-size="15" fill="#4B5563">「現実の設備の状態」を「画面の中の 3D モデル」に映す ＝ デジタルツイン</text>
+
+  <!-- browser -->
+  <rect x="40" y="90" width="520" height="390" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <rect x="40" y="90" width="520" height="34" rx="14" fill="#CCFBF1"/>
+  <circle cx="62" cy="107" r="6" fill="#F87171"/><circle cx="80" cy="107" r="6" fill="#FBBF24"/><circle cx="98" cy="107" r="6" fill="#34D399"/>
+  <text x="120" y="112" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">dashboard/index.html</text>
+  <!-- 3d floor -->
+  <path d="M70 400 L170 300 H530 L430 400 Z" fill="#E5E7EB" stroke="#CBD5E1" stroke-width="2"/>
+  <!-- conveyor -->
+  <path d="M110 370 L140 340 H240 L210 370 Z" fill="#16A34A"/>
+  <rect x="160" y="328" width="20" height="14" fill="#B45309"/>
+  <!-- press -->
+  <rect x="268" y="250" width="12" height="90" fill="#D97706"/><rect x="330" y="250" width="12" height="90" fill="#D97706"/>
+  <rect x="262" y="238" width="86" height="20" fill="#D97706"/><rect x="286" y="284" width="38" height="18" fill="#334155"/>
+  <rect x="262" y="340" width="86" height="16" fill="#64748B"/>
+  <!-- motor -->
+  <rect x="400" y="300" width="80" height="44" rx="22" fill="#DC2626"/>
+  <rect x="396" y="344" width="88" height="12" fill="#64748B"/>
+  <g font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <rect x="120" y="282" width="96" height="40" rx="6" fill="#111827" opacity="0.85"/><text x="168" y="298">コンベア 正常</text><text x="168" y="314" font-weight="normal">スコア 1.02</text>
+    <rect x="255" y="190" width="100" height="40" rx="6" fill="#111827" opacity="0.85"/><text x="305" y="206">プレス機 注意</text><text x="305" y="222" font-weight="normal">スコア 1.98</text>
+    <rect x="390" y="252" width="104" height="40" rx="6" fill="#DC2626"/><text x="442" y="268">モーター 異常</text><text x="442" y="284" font-weight="normal">スコア 3.41</text>
+  </g>
+  <text x="60" y="150" font-size="14" font-weight="bold" fill="#1F2937">Three.js（WebGL）で箱と円柱を組み合わせて描く</text>
+  <text x="60" y="172" font-size="13" fill="#4B5563">ドラッグで回転・ホイールで拡大（OrbitControls）</text>
+  <text x="60" y="440" font-size="13" fill="#4B5563">異常のときは赤く点滅し、小刻みに揺れる</text>
+  <text x="60" y="462" font-size="13" fill="#4B5563">設備をクリックすると、下の履歴グラフが切り替わる</text>
+
+  <!-- arrows -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="560" y1="170" x2="638" y2="170" marker-end="url(#arr)"/>
+    <line x1="860" y1="170" x2="928" y2="170" marker-end="url(#arr)"/>
+  </g>
+  <text x="600" y="160" font-size="12" fill="#4B5563" text-anchor="middle">5 秒ごと</text>
+  <text x="600" y="190" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">/status</text>
+
+  <!-- api -->
+  <rect x="640" y="100" width="220" height="140" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="750" y="132" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">API Gateway</text>
+  <text x="750" y="154" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">+ Lambda (api)</text>
+  <text x="750" y="182" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">DescribeAsset</text>
+  <text x="750" y="200" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">BatchGetAsset</text>
+  <text x="750" y="216" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">PropertyValue</text>
+
+  <!-- sitewise -->
+  <rect x="930" y="100" width="270" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1065" y="132" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">IoT SiteWise</text>
+  <text x="1065" y="160" font-size="13" fill="#4B5563" text-anchor="middle">各アセットの最新値</text>
+  <text x="1065" y="182" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">temperature / vibration</text>
+  <text x="1065" y="200" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">anomaly_score / power_kw</text>
+  <text x="1065" y="218" font-size="12" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">anomaly_count_5m …</text>
+
+  <!-- color rule -->
+  <rect x="640" y="280" width="560" height="200" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="660" y="312" font-size="16" font-weight="bold" fill="#1F2937">異常スコア → 色のルール（index.html の stateOf）</text>
+  <g font-size="14" fill="#1F2937">
+    <rect x="660" y="332" width="70" height="28" rx="14" fill="#16A34A"/><text x="695" y="351" fill="#FFFFFF" font-weight="bold" text-anchor="middle">正常</text>
+    <text x="746" y="351">スコア ≦ しきい値 × 0.7</text>
+    <rect x="660" y="372" width="70" height="28" rx="14" fill="#D97706"/><text x="695" y="391" fill="#FFFFFF" font-weight="bold" text-anchor="middle">注意</text>
+    <text x="746" y="391">しきい値 × 0.7 ＜ スコア ≦ しきい値</text>
+    <rect x="660" y="412" width="70" height="28" rx="14" fill="#DC2626"/><text x="695" y="431" fill="#FFFFFF" font-weight="bold" text-anchor="middle">異常</text>
+    <text x="746" y="431">スコア ＞ しきい値（赤く点滅）</text>
+    <text x="660" y="464" font-size="13" fill="#4B5563">しきい値は API が返す threshold（cdk.json の anomalyThreshold）</text>
+  </g>
+</svg>

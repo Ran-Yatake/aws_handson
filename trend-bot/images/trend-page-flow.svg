@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">トレンドページが表示されるまで</text>
+  <rect x="40" y="80" width="670" height="400" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <path d="M52,80 L698,80 A12,12 0 0 1 710,92 L710,116 L40,116 L40,92 A12,12 0 0 1 52,80 Z" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <circle cx="60" cy="98" r="5.5" fill="#F87171"/>
+  <circle cx="78" cy="98" r="5.5" fill="#FBBF24"/>
+  <circle cx="96" cy="98" r="5.5" fill="#34D399"/>
+  <rect x="124" y="88" width="270" height="22" rx="11" fill="#FFFFFF" stroke="#99F6E4" stroke-width="1.5"/>
+  <text x="138" y="104" font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">dashboard/index.html</text>
+  <rect x="520" y="87" width="178" height="24" rx="12" fill="#111827" stroke="#111827" stroke-width="1"/>
+  <circle cx="534" cy="99" r="10" fill="#FFFFFF"/>
+  <text x="534" y="104" font-size="13" font-weight="bold" fill="#111827" text-anchor="middle">5</text>
+  <text x="552" y="104" font-size="13" font-weight="bold" fill="#FFFFFF">Chart.js で描画</text>
+  <rect x="55" y="128" width="310" height="164" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="67" y="150" font-size="15" font-weight="bold" fill="#1F2937">キーワードランキング</text>
+  <rect x="385" y="128" width="310" height="164" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="397" y="150" font-size="15" font-weight="bold" fill="#1F2937">感情の割合</text>
+  <rect x="55" y="302" width="310" height="164" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="67" y="324" font-size="15" font-weight="bold" fill="#1F2937">時間ごとの投稿数</text>
+  <rect x="385" y="302" width="310" height="164" rx="8" fill="#F9FAFB" stroke="#E5E7EB" stroke-width="1.5"/>
+  <text x="397" y="324" font-size="15" font-weight="bold" fill="#1F2937">最近のネガティブな投稿</text>
+  <text x="165" y="174" font-size="13" fill="#1F2937" text-anchor="end">スターフォージ</text>
+  <rect x="172" y="162" width="163" height="15" rx="3" fill="#2563EB"/>
+  <text x="341.2" y="174" font-size="13" fill="#4B5563">48</text>
+  <text x="165" y="199" font-size="13" fill="#1F2937" text-anchor="end">サーバー</text>
+  <rect x="172" y="187" width="119" height="15" rx="3" fill="#2563EB"/>
+  <text x="297.0" y="199" font-size="13" fill="#4B5563">35</text>
+  <text x="165" y="224" font-size="13" fill="#1F2937" text-anchor="end">グラフィック</text>
+  <rect x="172" y="212" width="92" height="15" rx="3" fill="#2563EB"/>
+  <text x="269.8" y="224" font-size="13" fill="#4B5563">27</text>
+  <text x="165" y="249" font-size="13" fill="#1F2937" text-anchor="end">発売日</text>
+  <rect x="172" y="237" width="71" height="15" rx="3" fill="#2563EB"/>
+  <text x="249.39999999999998" y="249" font-size="13" fill="#4B5563">21</text>
+  <text x="165" y="274" font-size="13" fill="#1F2937" text-anchor="end">アップデート</text>
+  <rect x="172" y="262" width="48" height="15" rx="3" fill="#2563EB"/>
+  <text x="225.6" y="274" font-size="13" fill="#4B5563">14</text>
+  <circle cx="470" cy="215" r="45" fill="none" stroke="#16A34A" stroke-width="22" stroke-dasharray="118.75 163.99" stroke-dashoffset="0.00" transform="rotate(-90 470 215)"/>
+  <circle cx="470" cy="215" r="45" fill="none" stroke="#6B7280" stroke-width="22" stroke-dasharray="87.65 195.09" stroke-dashoffset="-118.75" transform="rotate(-90 470 215)"/>
+  <circle cx="470" cy="215" r="45" fill="none" stroke="#DC2626" stroke-width="22" stroke-dasharray="50.89 231.85" stroke-dashoffset="-206.40" transform="rotate(-90 470 215)"/>
+  <circle cx="470" cy="215" r="45" fill="none" stroke="#D97706" stroke-width="22" stroke-dasharray="25.45 257.30" stroke-dashoffset="-257.30" transform="rotate(-90 470 215)"/>
+  <rect x="548" y="172" width="12" height="12" rx="2" fill="#16A34A"/>
+  <text x="566" y="183" font-size="13" font-weight="bold" fill="#16A34A" font-family="Consolas,'Courier New',monospace">POSITIVE</text>
+  <text x="682" y="183" font-size="13" fill="#1F2937" text-anchor="end">42%</text>
+  <rect x="548" y="196" width="12" height="12" rx="2" fill="#6B7280"/>
+  <text x="566" y="207" font-size="13" font-weight="bold" fill="#6B7280" font-family="Consolas,'Courier New',monospace">NEUTRAL</text>
+  <text x="682" y="207" font-size="13" fill="#1F2937" text-anchor="end">31%</text>
+  <rect x="548" y="220" width="12" height="12" rx="2" fill="#DC2626"/>
+  <text x="566" y="231" font-size="13" font-weight="bold" fill="#DC2626" font-family="Consolas,'Courier New',monospace">NEGATIVE</text>
+  <text x="682" y="231" font-size="13" fill="#1F2937" text-anchor="end">18%</text>
+  <rect x="548" y="244" width="12" height="12" rx="2" fill="#D97706"/>
+  <text x="566" y="255" font-size="13" font-weight="bold" fill="#D97706" font-family="Consolas,'Courier New',monospace">MIXED</text>
+  <text x="682" y="255" font-size="13" fill="#1F2937" text-anchor="end">9%</text>
+  <rect x="80" y="430" width="20" height="18" fill="#16A34A"/>
+  <rect x="80" y="424" width="20" height="6" fill="#DC2626"/>
+  <rect x="80" y="412" width="20" height="12" fill="#6B7280"/>
+  <rect x="114" y="424" width="20" height="24" fill="#16A34A"/>
+  <rect x="114" y="418" width="20" height="6" fill="#DC2626"/>
+  <rect x="114" y="400" width="20" height="18" fill="#6B7280"/>
+  <rect x="114" y="394" width="20" height="6" fill="#D97706"/>
+  <rect x="148" y="412" width="20" height="36" fill="#16A34A"/>
+  <rect x="148" y="400" width="20" height="12" fill="#DC2626"/>
+  <rect x="148" y="382" width="20" height="18" fill="#6B7280"/>
+  <rect x="182" y="418" width="20" height="30" fill="#16A34A"/>
+  <rect x="182" y="376" width="20" height="42" fill="#DC2626"/>
+  <rect x="182" y="358" width="20" height="18" fill="#6B7280"/>
+  <rect x="182" y="352" width="20" height="6" fill="#D97706"/>
+  <rect x="216" y="424" width="20" height="24" fill="#16A34A"/>
+  <rect x="216" y="370" width="20" height="54" fill="#DC2626"/>
+  <rect x="216" y="358" width="20" height="12" fill="#6B7280"/>
+  <rect x="216" y="352" width="20" height="6" fill="#D97706"/>
+  <rect x="250" y="418" width="20" height="30" fill="#16A34A"/>
+  <rect x="250" y="394" width="20" height="24" fill="#DC2626"/>
+  <rect x="250" y="376" width="20" height="18" fill="#6B7280"/>
+  <rect x="250" y="370" width="20" height="6" fill="#D97706"/>
+  <rect x="284" y="406" width="20" height="42" fill="#16A34A"/>
+  <rect x="284" y="394" width="20" height="12" fill="#DC2626"/>
+  <rect x="284" y="370" width="20" height="24" fill="#6B7280"/>
+  <rect x="284" y="364" width="20" height="6" fill="#D97706"/>
+  <rect x="318" y="400" width="20" height="48" fill="#16A34A"/>
+  <rect x="318" y="394" width="20" height="6" fill="#DC2626"/>
+  <rect x="318" y="376" width="20" height="18" fill="#6B7280"/>
+  <line x1="72" y1="448" x2="350" y2="448" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="80" y="464" font-size="13" fill="#4B5563">9時</text>
+  <text x="330" y="464" font-size="13" fill="#4B5563" text-anchor="end">16時</text>
+  <rect x="397" y="336" width="286" height="34" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="412" cy="353" r="5" fill="#DC2626"/>
+  <text x="424" y="358" font-size="13" fill="#1F2937">発売日にサーバーが落ちて…</text>
+  <text x="673" y="358" font-size="13" fill="#6B7280" text-anchor="end" font-family="Consolas,'Courier New',monospace">13:42</text>
+  <rect x="397" y="378" width="286" height="34" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="412" cy="395" r="5" fill="#DC2626"/>
+  <text x="424" y="400" font-size="13" fill="#1F2937">ログインできない、なんで…</text>
+  <text x="673" y="400" font-size="13" fill="#6B7280" text-anchor="end" font-family="Consolas,'Courier New',monospace">13:15</text>
+  <rect x="397" y="420" width="286" height="34" rx="6" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.5"/>
+  <circle cx="412" cy="437" r="5" fill="#DC2626"/>
+  <text x="424" y="442" font-size="13" fill="#1F2937">アプデ後にロードが長い…</text>
+  <text x="673" y="442" font-size="13" fill="#6B7280" text-anchor="end" font-family="Consolas,'Courier New',monospace">12:58</text>
+  <rect x="810" y="85" width="450" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="830" y="116" font-size="18" font-weight="bold" fill="#1F2937">API Gateway（HTTP API）</text>
+  <text x="830" y="146" font-size="15" fill="#1F2937" font-family="Consolas,'Courier New',monospace">GET /trends?hours=24</text>
+  <rect x="810" y="215" width="450" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <polygon points="840,238 828,258 837,258 831,272 847,252 838,252 844,238" fill="#EA580C"/>
+  <text x="858" y="250" font-size="18" font-weight="bold" fill="#1F2937">Lambda</text>
+  <text x="858" y="278" font-size="15" fill="#1F2937" font-family="Consolas,'Courier New',monospace">trend-bot-api</text>
+  <text x="1000" y="250" font-size="14" fill="#4B5563">検索条件と集計を</text>
+  <text x="1000" y="274" font-size="14" fill="#4B5563">組み立てて OpenSearch へ</text>
+  <rect x="810" y="345" width="450" height="135" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="830" y="376" font-size="18" font-weight="bold" fill="#1F2937">OpenSearch</text>
+  <text x="950" y="376" font-size="14" fill="#2563EB">_search（size: 0 で集計）</text>
+  <text x="838" y="402" font-size="14" fill="#1F2937">・terms: keyPhrases（上位 20）</text>
+  <text x="838" y="423" font-size="14" fill="#1F2937">・terms: sentiment</text>
+  <text x="838" y="444" font-size="14" fill="#1F2937">・date_histogram: collectedAt（1 時間ごと）</text>
+  <text x="838" y="465" font-size="14" fill="#1F2937">・＋ 最新の NEGATIVE 投稿</text>
+  <line x1="710" y1="130" x2="806" y2="130" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="758" cy="130" r="14" fill="#111827"/>
+  <text x="758" y="135" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="1035" y1="175" x2="1035" y2="211" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="1010" cy="193" r="14" fill="#111827"/>
+  <text x="1010" y="198" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <line x1="1035" y1="305" x2="1035" y2="341" stroke="#374151" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <circle cx="1010" cy="323" r="14" fill="#111827"/>
+  <text x="1010" y="328" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="806" y1="260" x2="714" y2="260" stroke="#374151" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+  <circle cx="758" cy="260" r="14" fill="#111827"/>
+  <text x="758" y="265" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="758" y="292" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">JSON</text>
+  <rect x="40" y="496" width="1220" height="48" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <polygon points="58,534.0 75,506.0 92,534.0" fill="#DC2626"/>
+  <text x="75" y="531.0" font-size="15" font-weight="bold" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="106" y="526.0" font-size="17" font-weight="bold" fill="#DC2626">学習用のため API は認証なし。URL を公開しない</text>
+</svg>

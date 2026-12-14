@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">レート制限が効くまで（rate_test.py のイメージ）</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">WAF は約 10 秒ごとに、直近の評価期間（この教材は 60 秒）のリクエスト数を数える。上限は「ぴったり」ではない</text>
+
+  <!-- axes -->
+  <line x1="100" y1="400" x2="1040" y2="400" stroke="#374151" stroke-width="2"/>
+  <line x1="100" y1="400" x2="100" y2="120" stroke="#374151" stroke-width="2"/>
+  <text x="1040" y="430" font-size="13" fill="#4B5563" text-anchor="end">経過時間（秒）</text>
+  <text x="60" y="130" font-size="13" fill="#4B5563">回数</text>
+  <g font-size="12" fill="#4B5563" text-anchor="middle">
+    <text x="100" y="420">0</text><text x="290" y="420">30</text><text x="480" y="420">60</text><text x="670" y="420">90</text><text x="860" y="420">120</text>
+  </g>
+
+  <!-- threshold -->
+  <line x1="100" y1="230" x2="1040" y2="230" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1036" y="222" font-size="13" font-weight="bold" fill="#DC2626" text-anchor="end">上限（cdk.json の rateLimitPerMinute = 100）</text>
+
+  <!-- cumulative count line (requests in last 60s) -->
+  <path d="M100 400 L290 300 L410 238 L480 200 L670 200 L860 200 L1040 200" fill="none" stroke="#2563EB" stroke-width="3"/>
+  <text x="560" y="190" font-size="13" fill="#1D4ED8">直近 60 秒のリクエスト数</text>
+
+  <!-- blocked area -->
+  <rect x="525" y="130" width="515" height="40" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="545" y="156" font-size="14" font-weight="bold" fill="#B91C1C">429 Too Many Requests（WAF がブロック）</text>
+  <rect x="100" y="130" width="415" height="40" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="120" y="156" font-size="14" font-weight="bold" fill="#047857">200 OK</text>
+  <line x1="430" y1="170" x2="430" y2="400" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="424" y="390" font-size="12" fill="#4B5563" text-anchor="end">上限を超えたところ</text>
+  <line x1="520" y1="170" x2="520" y2="400" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="528" y="372" font-size="12" fill="#4B5563">ブロック開始</text>
+  <text x="528" y="390" font-size="12" fill="#4B5563">（判定には数秒〜数十秒の遅れがある）</text>
+
+  <g font-size="13" fill="#1F2937">
+    <text x="100" y="460">・ブロックされたリクエストは、API Gateway にも Lambda にも届かない（その分の料金はかからない）</text>
+    <text x="100" y="484">・送るのをやめると、直近 60 秒の回数が下がり、しばらくすると自動で解除される</text>
+  </g>
+</svg>

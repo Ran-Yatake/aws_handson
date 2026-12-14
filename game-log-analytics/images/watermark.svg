@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">イベント時刻とウォーターマーク</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">「10:00〜10:01 の窓」は、いつ締め切って結果を出せばいい？</text>
+
+  <!-- axis labels -->
+  <text x="40" y="160" font-size="15" font-weight="bold" fill="#1F2937">ゲームで</text>
+  <text x="40" y="180" font-size="15" font-weight="bold" fill="#1F2937">起きた時刻</text>
+  <text x="40" y="300" font-size="15" font-weight="bold" fill="#1F2937">Flink に</text>
+  <text x="40" y="320" font-size="15" font-weight="bold" fill="#1F2937">届いた時刻</text>
+
+  <!-- x = 160 + (sec-50)*20 for 10:00:50..10:01:35 -->
+  <line x1="150" y1="170" x2="1070" y2="170" stroke="#374151" stroke-width="2.5"/>
+  <line x1="150" y1="310" x2="1070" y2="310" stroke="#374151" stroke-width="2.5"/>
+  <rect x="150" y="120" width="210" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="255" y="141" font-size="13" fill="#1F2937" text-anchor="middle">窓 10:00〜10:01 の終わり</text>
+  <line x1="360" y1="110" x2="360" y2="330" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <rect x="326" y="199" width="68" height="18" fill="#FFFFFF"/>
+  <g font-size="13" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">
+    <text x="160" y="192">:50</text><text x="360" y="212">10:01:00</text><text x="560" y="192">:10</text><text x="760" y="192">:20</text><text x="960" y="192">:30</text>
+    <text x="160" y="332">:50</text><text x="560" y="332">:10</text><text x="760" y="332">:20</text><text x="960" y="332">:30</text>
+  </g>
+
+  <!-- events: (event sec, arrival sec) -->
+  <!-- e1 55 -> 56 ; e2 58 -> 61 ; e3 59 -> 71(late but within) ; e4 62 -> 63 ; e5 66 -> 67 -->
+  <g stroke="#9CA3AF" stroke-width="1.5">
+    <line x1="260" y1="170" x2="280" y2="310"/>
+    <line x1="320" y1="170" x2="380" y2="310"/>
+    <line x1="340" y1="170" x2="580" y2="310"/>
+    <line x1="400" y1="170" x2="420" y2="310"/>
+    <line x1="480" y1="170" x2="500" y2="310"/>
+  </g>
+  <g fill="#DC2626">
+    <circle cx="260" cy="170" r="7"/><circle cx="320" cy="170" r="7"/><circle cx="340" cy="170" r="7"/>
+    <circle cx="280" cy="310" r="7"/><circle cx="380" cy="310" r="7"/><circle cx="580" cy="310" r="7"/>
+  </g>
+  <g fill="#6B7280">
+    <circle cx="400" cy="170" r="7"/><circle cx="480" cy="170" r="7"/>
+    <circle cx="420" cy="310" r="7"/><circle cx="500" cy="310" r="7"/>
+  </g>
+  <text x="596" y="272" font-size="13" fill="#DC2626">10:00:59 の出来事が遅れて届いた。でも 10:01:07 の時点で</text>
+  <text x="596" y="291" font-size="13" fill="#DC2626">窓は締め切り済み（遅すぎ）なので数えられない</text>
+
+  <!-- watermark explanation -->
+  <rect x="150" y="370" width="920" height="170" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="170" y="402" font-size="17" font-weight="bold" fill="#B45309">ウォーターマーク ＝「これより前の出来事は、もう全部届いたはず」という目印</text>
+  <g font-size="14.5" fill="#1F2937">
+    <text x="170" y="434">・この教材では「これまでに届いた一番新しいイベント時刻 − 5 秒」（WATERMARK … - INTERVAL '5' SECOND）</text>
+    <text x="170" y="462">・10:01:05 以降の出来事が届くと、ウォーターマークが 10:01:00 を越え、窓 10:00〜10:01 の結果が出る</text>
+    <text x="170" y="490">・ウォーターマークを越えてから届いたイベントは「遅すぎ」として集計から外れる</text>
+    <text x="170" y="518">・新しいイベントが来ないと、ウォーターマークが進まず、最後の窓の結果は出ない（シミュレーターを止めたとき）</text>
+  </g>
+</svg>

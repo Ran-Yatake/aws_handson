@@ -1,0 +1,17 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/app.ts",
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "**/*.d.ts", "**/*.js", "tsconfig.json", "package*.json", "node_modules"]
+  },
+  "context": {
+    "region": "ap-northeast-1",
+    "instanceAlias": "hoshimame-change-me",
+    "shopName": "洋食屋 ほしまめ亭",
+    "voiceId": "Kazuha",
+    "operatorOpen": "09:00",
+    "operatorClose": "21:00",
+    "operatorClosedDays": [],
+    "retentionDays": 30
+  }
+}

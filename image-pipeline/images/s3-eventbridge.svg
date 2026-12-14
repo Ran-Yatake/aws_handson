@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">S3 のイベントを受け取る 2 つの方法</text>
+
+  <!-- ===== left: S3 event notification ===== -->
+  <rect x="40" y="80" width="540" height="410" rx="14" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="60" y="114" font-size="19" font-weight="bold" fill="#1F2937">A. S3 のイベント通知</text>
+  <text x="60" y="140" font-size="14" fill="#4B5563">バケットに、送り先ごとの設定を書く</text>
+
+  <rect x="70" y="190" width="150" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="145" y="230" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">S3</text>
+  <text x="145" y="256" font-size="12" fill="#4B5563" text-anchor="middle">prefix・suffix</text>
+  <text x="145" y="276" font-size="12" fill="#4B5563" text-anchor="middle">だけで絞る</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <path d="M220 215 H300 V180 H346" marker-end="url(#arr)"/>
+    <line x1="220" y1="245" x2="346" y2="245" marker-end="url(#arr)"/>
+    <path d="M220 275 H300 V310 H346" marker-end="url(#arr)"/>
+  </g>
+  <rect x="350" y="160" width="200" height="40" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="450" y="185" font-size="14" fill="#1F2937" text-anchor="middle">Lambda</text>
+  <rect x="350" y="225" width="200" height="40" rx="8" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="450" y="250" font-size="14" fill="#1F2937" text-anchor="middle">SQS</text>
+  <rect x="350" y="290" width="200" height="40" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="450" y="315" font-size="14" fill="#1F2937" text-anchor="middle">SNS</text>
+  <rect x="350" y="345" width="200" height="34" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="450" y="367" font-size="13" fill="#B91C1C" text-anchor="middle">Step Functions は直接は×</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="420">✓ 設定が少なく、速い</text>
+    <text x="60" y="446" fill="#B45309">△ 送り先は 3 種類だけ・重なる条件は設定できない</text>
+    <text x="60" y="472" fill="#B45309">△ 再試行・DLQ は送り先まかせ</text>
+  </g>
+
+  <!-- ===== right: EventBridge ===== -->
+  <rect x="620" y="80" width="540" height="410" rx="14" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+  <text x="640" y="114" font-size="19" font-weight="bold" fill="#B91C1C">B. S3 → EventBridge（この教材）</text>
+  <text x="640" y="140" font-size="14" fill="#4B5563">バケットは「送る」をオンにするだけ。条件はルールに書く</text>
+
+  <rect x="645" y="190" width="120" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="705" y="235" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">S3</text>
+  <text x="705" y="260" font-size="12" fill="#4B5563" text-anchor="middle">すべてのイベント</text>
+  <line x1="765" y1="245" x2="801" y2="245" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="805" y="170" width="150" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="880" y="200" font-size="15" font-weight="bold" fill="#1F2937" text-anchor="middle">EventBridge</text>
+  <rect x="818" y="214" width="124" height="44" rx="6" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="880" y="233" font-size="11" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">Object Created</text>
+  <text x="880" y="250" font-size="11" fill="#1F2937" text-anchor="middle" font-family="Consolas,'Courier New',monospace">key: uploads/*</text>
+  <text x="880" y="282" font-size="12" fill="#4B5563" text-anchor="middle">ルール（パターン）</text>
+  <text x="880" y="302" font-size="12" fill="#4B5563" text-anchor="middle">+ 再試行・DLQ</text>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <path d="M955 215 H985 V190 H1001" marker-end="url(#arr)"/>
+    <path d="M955 275 H985 V300 H1001" marker-end="url(#arr)"/>
+  </g>
+  <rect x="1005" y="168" width="140" height="44" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="1075" y="195" font-size="13" fill="#1F2937" text-anchor="middle">Step Functions</text>
+  <rect x="1005" y="278" width="140" height="44" rx="8" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="1075" y="305" font-size="13" fill="#6B7280" text-anchor="middle">ほかのルール</text>
+  <rect x="1005" y="335" width="140" height="40" rx="8" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="1075" y="360" font-size="13" fill="#1F2937" text-anchor="middle">DLQ（SQS）</text>
+  <path d="M880 320 V355 H1001" stroke="#DC2626" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="890" y="345" font-size="11" fill="#B91C1C">起動できなかったら</text>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="640" y="420">✓ ステートマシンを直接起動できる</text>
+    <text x="640" y="446">✓ 中身で細かく絞れる・ルールを足すだけで受け取る側を増やせる</text>
+    <text x="640" y="472" fill="#B45309">△ わずかに遅れることがある・「少なくとも 1 回」</text>
+  </g>
+</svg>

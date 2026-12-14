@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">S3 のフォルダ構成（Hive 形式のパーティション）</text>
+
+  <!-- tree panel -->
+  <rect x="40" y="80" width="600" height="430" rx="14" fill="#F0FDF4" stroke="#059669" stroke-width="2.5"/>
+  <g font-size="15" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <!-- bucket -->
+    <g transform="translate(60,100)">
+      <path d="M0 5 Q12 0 24 5 V22 Q12 27 0 22 Z" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+      <ellipse cx="12" cy="5" rx="12" ry="4" fill="#059669"/>
+    </g>
+    <text x="94" y="120" font-weight="bold">weblog-dwh-data-&lt;アカウントID&gt;/</text>
+
+    <!-- folder icon helper style: small tab rect -->
+    <path d="M80 140 V470" stroke="#9CA3AF" stroke-width="1.5" fill="none"/>
+    <path d="M80 158 H100" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M104 150 h10 l3 -4 h11 v20 h-24 z" fill="#FCD34D"/>
+    <text x="136" y="164">parquet/</text>
+
+    <path d="M120 170 V340" stroke="#9CA3AF" stroke-width="1.5" fill="none"/>
+    <path d="M120 194 H140" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M144 186 h10 l3 -4 h11 v20 h-24 z" fill="#FCD34D"/>
+    <text x="176" y="200">dt=2026-12-01/</text>
+    <path d="M120 230 H140" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M144 222 h10 l3 -4 h11 v20 h-24 z" fill="#FCD34D"/>
+    <text x="176" y="236">dt=2026-12-02/</text>
+    <text x="176" y="266" fill="#6B7280">…</text>
+
+    <rect x="140" y="278" width="470" height="62" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+    <path d="M120 296 H140" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M150 288 h10 l3 -4 h11 v20 h-24 z" fill="#FCD34D"/>
+    <text x="182" y="302" font-weight="bold">dt=2026-12-05/</text>
+    <text x="182" y="328" font-size="13">weblog-dwh-parquet-1-2026-12-08-07-12-…parquet</text>
+
+    <path d="M80 372 H100" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M104 364 h10 l3 -4 h11 v20 h-24 z" fill="#FCD34D"/>
+    <text x="136" y="378">json/</text>
+    <text x="210" y="378" font-size="13" fill="#4B5563" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">（同じ構成。中身は JSON Lines）</text>
+
+    <path d="M80 418 H100" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M104 410 h10 l3 -4 h11 v20 h-24 z" fill="#FCA5A5"/>
+    <text x="136" y="424">errors/</text>
+    <text x="226" y="424" font-size="13" fill="#4B5563" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">（変換に失敗したレコード。7 日で自動削除）</text>
+
+    <path d="M80 464 H100" stroke="#9CA3AF" stroke-width="1.5"/>
+    <path d="M104 456 h10 l3 -4 h11 v20 h-24 z" fill="#D1D5DB"/>
+    <text x="136" y="470" fill="#6B7280">schema-only/</text>
+    <text x="270" y="470" font-size="13" fill="#4B5563" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">（設計図用。空のまま）</text>
+  </g>
+
+  <!-- annotations -->
+  <rect x="680" y="80" width="480" height="135" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="700" y="112" font-size="17" font-weight="bold" fill="#4F46E5"><tspan font-family="Consolas,'Courier New',monospace">列名=値</tspan> のフォルダ名</text>
+  <text x="700" y="142" font-size="14" fill="#1F2937">Athena・Redshift Spectrum は、フォルダ名を</text>
+  <text x="700" y="166" font-size="14" fill="#1F2937">列 <tspan font-family="Consolas,'Courier New',monospace" font-weight="bold">dt</tspan> として扱える（Hive 形式）</text>
+  <text x="700" y="196" font-size="13" fill="#4B5563">ログの <tspan font-family="Consolas,'Courier New',monospace">ts</tspan> の日付（日本時間）で決まる</text>
+
+  <rect x="680" y="235" width="480" height="135" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="700" y="252" width="440" height="28" rx="6" fill="#1F2937"/>
+  <text x="712" y="271" font-size="13" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace">… WHERE dt = '2026-12-05'</text>
+  <text x="700" y="308" font-size="15" font-weight="bold" fill="#16A34A">→ このフォルダだけを読む</text>
+  <text x="700" y="334" font-size="14" fill="#1F2937">ほかの日のファイルは開きもしない</text>
+  <text x="700" y="356" font-size="13" fill="#4B5563">（パーティションの刈り込み。06 章）</text>
+  <line x1="678" y1="308" x2="614" y2="308" stroke="#16A34A" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <rect x="680" y="390" width="480" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="700" y="420" font-size="16" font-weight="bold" fill="#92400E">ファイル名の時刻とは別物</text>
+  <text x="700" y="448" font-size="14" fill="#1F2937">ファイル名 … Firehose が <tspan font-weight="bold">受け取った</tspan> 時刻（UTC）</text>
+  <text x="700" y="474" font-size="14" fill="#1F2937">フォルダの dt … ログに <tspan font-weight="bold">書かれた</tspan> 時刻（日本時間）</text>
+  <text x="700" y="498" font-size="13" fill="#4B5563">12 月 8 日に送った 12 月 5 日のログ → dt=2026-12-05/</text>
+</svg>

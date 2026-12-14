@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DB2777"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">AppSync Events の WebSocket のやり取り</text>
+
+  <!-- lifeline heads -->
+  <rect x="90" y="85" width="220" height="56" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="200" y="110" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">ブラウザ</text>
+  <text x="200" y="130" font-size="12" fill="#4B5563" text-anchor="middle">購読（API キー）</text>
+  <rect x="490" y="85" width="220" height="56" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="600" y="110" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">AppSync Events</text>
+  <text x="600" y="130" font-size="12" fill="#4B5563" text-anchor="middle">チャネル名前空間 market</text>
+  <rect x="890" y="85" width="220" height="56" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1000" y="110" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">Lambda（writer）</text>
+  <text x="1000" y="130" font-size="12" fill="#4B5563" text-anchor="middle">発行（IAM / SigV4）</text>
+
+  <g stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 6">
+    <line x1="200" y1="141" x2="200" y2="610"/>
+    <line x1="600" y1="141" x2="600" y2="610"/>
+    <line x1="1000" y1="141" x2="1000" y2="610"/>
+  </g>
+
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="200" y1="190" x2="596" y2="190" marker-end="url(#arr)"/>
+    <line x1="200" y1="250" x2="596" y2="250" marker-end="url(#arr)"/>
+    <line x1="600" y1="295" x2="204" y2="295" marker-end="url(#arr)"/>
+    <line x1="200" y1="350" x2="596" y2="350" marker-end="url(#arr)"/>
+    <line x1="600" y1="395" x2="204" y2="395" marker-end="url(#arr)"/>
+    <line x1="600" y1="570" x2="204" y2="570" marker-end="url(#arr)"/>
+  </g>
+  <line x1="1000" y1="450" x2="604" y2="450" stroke="#DB2777" stroke-width="3" marker-end="url(#arrp)"/>
+  <line x1="600" y1="505" x2="204" y2="505" stroke="#DB2777" stroke-width="3" marker-end="url(#arrp)"/>
+
+  <g font-size="14" fill="#1F2937">
+    <text x="215" y="180"><tspan font-weight="bold">① 接続</tspan>　wss://…/event/realtime</text>
+    <text x="215" y="212" font-size="12" fill="#4B5563">API キーは「サブプロトコル」に入れて送る</text>
+    <text x="215" y="240"><tspan font-weight="bold">② </tspan><tspan font-family="Consolas,'Courier New',monospace">connection_init</tspan></text>
+    <text x="215" y="285"><tspan font-weight="bold">③ </tspan><tspan font-family="Consolas,'Courier New',monospace">connection_ack</tspan>（connectionTimeoutMs）</text>
+    <text x="215" y="340"><tspan font-weight="bold">④ </tspan><tspan font-family="Consolas,'Courier New',monospace">subscribe</tspan>　channel = /market/prices</text>
+    <text x="215" y="385"><tspan font-weight="bold">⑤ </tspan><tspan font-family="Consolas,'Courier New',monospace">subscribe_success</tspan></text>
+    <text x="615" y="440" fill="#9D174D"><tspan font-weight="bold">⑥ 発行</tspan>　POST https://…/event（SigV4 署名）</text>
+    <text x="615" y="472" font-size="12" fill="#4B5563" font-family="Consolas,'Courier New',monospace">{"channel":"/market/prices","events":["{…}"]}</text>
+    <text x="215" y="495" fill="#9D174D"><tspan font-weight="bold">⑦ </tspan><tspan font-family="Consolas,'Courier New',monospace">data</tspan>　購読している全員に届く</text>
+    <text x="215" y="560"><tspan font-weight="bold">⑧ </tspan><tspan font-family="Consolas,'Courier New',monospace">ka</tspan>（キープアライブ。来なくなったら再接続）</text>
+  </g>
+
+  <!-- side note -->
+  <rect x="640" y="170" width="520" height="230" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="660" y="202" font-size="16" font-weight="bold" fill="#1F2937">認証のしかたを分けている理由</text>
+  <text x="660" y="234" font-size="14" fill="#1F2937">・API キーは HTML に書くので、誰でも見られる</text>
+  <text x="660" y="262" font-size="14" fill="#1F2937">・そこで、market 名前空間は</text>
+  <text x="680" y="290" font-size="14" fill="#1F2937">発行 (publish) ＝ <tspan font-weight="bold">IAM だけ</tspan>（Lambda のロール）</text>
+  <text x="680" y="318" font-size="14" fill="#1F2937">購読 (subscribe) ＝ <tspan font-weight="bold">API キー</tspan></text>
+  <text x="660" y="348" font-size="14" fill="#1F2937">・API キーを盗まれても、偽の株価は流せない</text>
+  <text x="660" y="378" font-size="13" fill="#4B5563">（本番では購読にも Cognito などのログインを使う）</text>
+</svg>

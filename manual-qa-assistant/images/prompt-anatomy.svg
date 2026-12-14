@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Converse に送るプロンプトの中身（app モード）</text>
+  <text x="40" y="88" font-size="15" fill="#4B5563">lambda/qa/prompt.py と rag.py が組み立てる。ガードレールが見る部分に印を付けている</text>
+
+  <!-- system -->
+  <rect x="40" y="115" width="720" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="60" y="146" font-size="16" font-weight="bold" fill="#EA580C">system（役割とルール）</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="60" y="176">あなたは「ほしまめ工房」の社内ヘルプデスクです。</text>
+    <text x="60" y="200">・&lt;manuals&gt; の内容だけを根拠に答える　・根拠の番号を [1] のように書く</text>
+    <text x="60" y="224">・見つからなければ「手順書には記載が見つかりませんでした。」と答える</text>
+    <text x="60" y="248">・改定履歴がある値は最新の値を使う　・条件で答えが変わるときは分けて書く</text>
+  </g>
+
+  <!-- user message -->
+  <rect x="40" y="285" width="720" height="300" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="60" y="316" font-size="16" font-weight="bold" fill="#475569">messages[0]（role: user）の content</text>
+
+  <rect x="60" y="332" width="680" height="120" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <text x="76" y="356" font-size="13" font-weight="bold" fill="#0D9488">① guardContent（qualifiers: grounding_source）</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <text x="76" y="380">&lt;manuals&gt;</text>
+    <text x="92" y="400">&lt;excerpt number="1" title="出張申請と旅費規程"&gt;…宿泊費…&lt;/excerpt&gt;</text>
+    <text x="92" y="420">&lt;excerpt number="2" …&gt;…&lt;/excerpt&gt;  （検索結果 5 件）</text>
+    <text x="76" y="440">&lt;/manuals&gt;</text>
+  </g>
+
+  <rect x="60" y="462" width="680" height="44" rx="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="76" y="490" font-size="13" fill="#1F2937">② text：上の抜粋だけを使って、次の質問に日本語で答えてください。</text>
+
+  <rect x="60" y="516" width="680" height="56" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="76" y="540" font-size="13" font-weight="bold" fill="#B45309">③ guardContent（qualifiers: query, guard_content）</text>
+  <text x="76" y="562" font-size="14" fill="#1F2937">課長が大阪市内に出張するときの宿泊費の上限は？</text>
+
+  <!-- right side: what guardrail checks -->
+  <rect x="800" y="115" width="360" height="470" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="820" y="148" font-size="17" font-weight="bold" fill="#DC2626">ガードレールの見方</text>
+  <g font-size="14" fill="#1F2937">
+    <text x="820" y="186" font-weight="bold">③ 質問（入力）</text>
+    <text x="836" y="210">禁止トピック・有害表現・</text>
+    <text x="836" y="232">プロンプト攻撃・個人情報</text>
+    <text x="820" y="274" font-weight="bold">① 抜粋 = 根拠（grounding_source）</text>
+    <text x="836" y="298">チェックの対象にはしない</text>
+    <text x="836" y="320">回答が根拠に沿っているかの</text>
+    <text x="836" y="342">「ものさし」として使う</text>
+    <text x="820" y="384" font-weight="bold">回答（出力）</text>
+    <text x="836" y="408">グラウンディング：根拠にあるか</text>
+    <text x="836" y="430">関連性：質問に答えているか</text>
+    <text x="836" y="452">個人情報のマスキング</text>
+    <text x="820" y="494" font-weight="bold">② 指示文</text>
+    <text x="836" y="518">guardContent の外なので</text>
+    <text x="836" y="540">チェックしない</text>
+  </g>
+</svg>

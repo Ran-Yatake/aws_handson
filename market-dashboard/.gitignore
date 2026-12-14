@@ -1,0 +1,14 @@
+# Flink のコネクタ（tools/download_connector.py でダウンロードする）
+flink/lib/*.jar
+
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# ダッシュボードの設定（API キーを含む）をファイルに保存した場合
+dashboard/config.json

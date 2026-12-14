@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/>
+    </marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#059669"/>
+    </marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ターゲット追跡のオートスケーリング</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">サービスの平均の CPU 使用率が 50% に近くなるように、タスクの数を 2〜4 で増減する</text>
+  <line x1="120" y1="440" x2="1120" y2="440" stroke="#374151" stroke-width="2"/>
+  <line x1="120" y1="140" x2="120" y2="440" stroke="#374151" stroke-width="2"/>
+  <text x="1120" y="470" font-size="14" text-anchor="end" fill="#4B5563">時間</text>
+  <text x="1128" y="160" font-size="13" font-weight="bold" fill="#DC2626">赤 = CPU 使用率</text>
+  <text x="1128" y="182" font-size="13" font-weight="bold" fill="#2563EB">青 = タスクの数</text>
+  <text x="110" y="445.0" font-size="12" text-anchor="end" fill="#4B5563">0%</text>
+  <text x="110" y="295.0" font-size="12" text-anchor="end" fill="#4B5563">50%</text>
+  <text x="110" y="145.0" font-size="12" text-anchor="end" fill="#4B5563">100%</text>
+  <line x1="120" y1="290.0" x2="1120" y2="290.0" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="1128" y="295.0" font-size="13" font-weight="bold" fill="#DC2626">目標 50%</text>
+  <polyline points="120,380.0 200,374.0 280,230.0 360,194.0 440,254.0 520,275.0 600,296.0 680,290.0 760,380.0 840,404.0 920,410.0 1000,395.0 1120,386.0" fill="none" stroke="#DC2626" stroke-width="3"/>
+  <polyline points="120,340 350,340 350,290 450,290 450,240 1020,240 1020,290 1080,290 1080,340 1120,340" fill="none" stroke="#2563EB" stroke-width="4"/>
+  <text x="130" y="332" font-size="13" font-weight="bold" fill="#2563EB">タスクの数 2</text>
+  <text x="460" y="232" font-size="15" font-weight="bold" fill="#2563EB">4</text>
+  <rect x="260" y="480" width="300" height="30" rx="15.0" fill="#2563EB"/>
+  <text x="410.0" y="500.04" font-size="14" font-weight="bold" text-anchor="middle" fill="#FFFFFF">増やすのは速く（数分）</text>
+  <rect x="740" y="480" width="360" height="30" rx="15.0" fill="#6B7280"/>
+  <text x="920.0" y="500.04" font-size="14" font-weight="bold" text-anchor="middle" fill="#FFFFFF">減らすのはゆっくり（15 分ほど）</text>
+  <rect x="180" y="120" width="580" height="30" rx="15.0" fill="#F59E0B"/>
+  <text x="470.0" y="140.04" font-size="14" font-weight="bold" text-anchor="middle" fill="#FFFFFF">traffic.py load で負荷をかけている間</text>
+  <text x="760" y="180" font-size="14" font-weight="bold" fill="#4B5563">負荷を止めた</text>
+  <line x1="760" y1="190" x2="760" y2="440" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 自分で記入した手順書・事後報告（提出方法は講師の指示に従う）
+my-*.md
+report-*.md
+
+.env

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">自動修復の安全装置</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">関門を 1 つでも通れなければ、直さずに「記録して通知するだけ」にする</text>
+  <rect x="30" y="140" width="190" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="125.0" y="198.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">同じイベント？</text>
+  <text x="125.0" y="225.5" font-size="13" text-anchor="middle" fill="#374151">2 回目は処理しない</text>
+  <circle cx="30" cy="140" r="15" fill="#1F2937"/>
+  <text x="30" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="220" y1="205" x2="243" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="125" y1="270" x2="125" y2="338" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="245" y="140" width="190" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="340.0" y="198.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">直してよいルール？</text>
+  <text x="340.0" y="225.5" font-size="13" text-anchor="middle" fill="#374151">SSH と S3 の 2 つだけ</text>
+  <circle cx="245" cy="140" r="15" fill="#1F2937"/>
+  <text x="245" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="435" y1="205" x2="458" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="340" y1="270" x2="340" y2="338" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="460" y="140" width="190" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="555.0" y="189.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">教材のタグ付き？</text>
+  <text x="555.0" y="216.0" font-size="13" text-anchor="middle" fill="#374151">Project=security-</text>
+  <text x="555.0" y="235.0" font-size="13" text-anchor="middle" fill="#374151">auto-remediation</text>
+  <circle cx="460" cy="140" r="15" fill="#1F2937"/>
+  <text x="460" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="650" y1="205" x2="673" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="555" y1="270" x2="555" y2="338" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="675" y="140" width="190" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="770.0" y="198.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">まだ壊れている？</text>
+  <text x="770.0" y="225.5" font-size="13" text-anchor="middle" fill="#374151">直っていたら何もしない</text>
+  <circle cx="675" cy="140" r="15" fill="#1F2937"/>
+  <text x="675" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="865" y1="205" x2="888" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="770" y1="270" x2="770" y2="338" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="890" y="140" width="190" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="985.0" y="198.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">DRY_RUN でない？</text>
+  <text x="985.0" y="225.5" font-size="13" text-anchor="middle" fill="#374151">true なら記録だけ</text>
+  <circle cx="890" cy="140" r="15" fill="#1F2937"/>
+  <text x="890" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1080" y1="205" x2="1103" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="985" y1="270" x2="985" y2="338" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="1105" y="140" width="80" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1145.0" y="212.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">直す</text>
+  <rect x="30" y="340" width="1060" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="560" y="377" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">記録して通知するだけ（または何もしない）</text>
+  <rect x="30" y="430" width="1150" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="50" y="465" font-size="15" font-weight="bold" fill="#374151">＋ IAM でも二重に絞る：SG の削除は「教材のタグ付きの SG」だけ、S3 の変更は「練習用のバケット」だけを許可</text>
+  <text x="50" y="497" font-size="15" fill="#374151">　 コードにバグがあっても、ほかのリソースは IAM が守る（多層防御）</text>
+</svg>

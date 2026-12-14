@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">DynamoDB の 2 つのテーブル</text>
+
+  <!-- latest -->
+  <rect x="40" y="80" width="1120" height="200" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="60" y="112" font-size="18" font-weight="bold" fill="#1F2937">market-dashboard-latest <tspan font-size="14" font-weight="normal" fill="#4B5563">… 銘柄ごとの最新値（UpdateItem で上書きするので、いつも 6 件）</tspan></text>
+  <g font-size="13" fill="#1F2937">
+    <rect x="60" y="126" width="1080" height="32" fill="#BFDBFE"/>
+    <text x="72" y="147" font-weight="bold">symbol <tspan fill="#B45309">(PK)</tspan></text>
+    <text x="210" y="147" font-weight="bold">name</text>
+    <text x="370" y="147" font-weight="bold">price</text>
+    <text x="470" y="147" font-weight="bold">prevPrice</text>
+    <text x="580" y="147" font-weight="bold">changePct</text>
+    <text x="690" y="147" font-weight="bold">eventMs</text>
+    <text x="850" y="147" font-weight="bold">ma</text>
+    <text x="960" y="147" font-weight="bold">maWindowEnd</text>
+    <g font-family="Consolas,'Courier New',monospace">
+      <rect x="60" y="158" width="1080" height="32" fill="#FFFFFF"/>
+      <text x="72" y="179">MOCHI</text><text x="210" y="179">もちもち製菓</text><text x="370" y="179">1290.0</text><text x="470" y="179">1201.8</text><text x="580" y="179" fill="#DC2626">7.339</text><text x="690" y="179">1796…500</text><text x="850" y="179">1210.33</text><text x="960" y="179">12:00:02</text>
+      <rect x="60" y="190" width="1080" height="32" fill="#EFF6FF"/>
+      <text x="72" y="211">NEKO</text><text x="210" y="211">ねこのて運輸</text><text x="370" y="211">858.1</text><text x="470" y="211">857.4</text><text x="580" y="211">0.082</text><text x="690" y="211">1796…500</text><text x="850" y="211">857.96</text><text x="960" y="211">12:00:02</text>
+      <rect x="60" y="222" width="1080" height="32" fill="#FFFFFF"/>
+      <text x="72" y="243">SORA</text><text x="210" y="243">そらまめ航空</text><text x="370" y="243">2411.0</text><text x="470" y="243">2408.2</text><text x="580" y="243">0.116</text><text x="690" y="243">1796…500</text><text x="850" y="243">2405.12</text><text x="960" y="243">12:00:02</text>
+    </g>
+  </g>
+  <text x="72" y="272" font-size="12" fill="#4B5563">価格（tick から）と移動平均（ma から）は別々の UpdateItem で更新する → お互いを上書きしない</text>
+
+  <!-- alerts -->
+  <rect x="40" y="300" width="1120" height="200" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="60" y="332" font-size="18" font-weight="bold" fill="#1F2937">market-dashboard-alerts <tspan font-size="14" font-weight="normal" fill="#4B5563">… 急騰・急落の履歴（1 件ずつ追加・24 時間で自動削除）</tspan></text>
+  <g font-size="13" fill="#1F2937">
+    <rect x="60" y="346" width="1080" height="32" fill="#FECACA"/>
+    <text x="72" y="367" font-weight="bold">day <tspan fill="#B45309">(PK)</tspan></text>
+    <text x="210" y="367" font-weight="bold">sk <tspan fill="#B45309">(SK)</tspan></text>
+    <text x="470" y="367" font-weight="bold">alert</text>
+    <text x="600" y="367" font-weight="bold">symbol</text>
+    <text x="700" y="367" font-weight="bold">changePct</text>
+    <text x="810" y="367" font-weight="bold">price</text>
+    <text x="910" y="367" font-weight="bold">expiresAt <tspan fill="#B45309">(TTL)</tspan></text>
+    <g font-family="Consolas,'Courier New',monospace">
+      <rect x="60" y="378" width="1080" height="32" fill="#FFFFFF"/>
+      <text x="72" y="399">2026-12-08</text><text x="210" y="399">1796700000500#MOCHI</text><text x="470" y="399" fill="#DC2626">SPIKE_UP</text><text x="600" y="399">MOCHI</text><text x="700" y="399">7.339</text><text x="810" y="399">1290.0</text><text x="910" y="399">（24 時間後）</text>
+      <rect x="60" y="410" width="1080" height="32" fill="#FEF2F2"/>
+      <text x="72" y="431">2026-12-08</text><text x="210" y="431">1796699871000#HOSHI</text><text x="470" y="431" fill="#2563EB">SPIKE_DOWN</text><text x="600" y="431">HOSHI</text><text x="700" y="431">-5.214</text><text x="810" y="431">2988.6</text><text x="910" y="431">（24 時間後）</text>
+    </g>
+  </g>
+  <text x="72" y="470" font-size="12" fill="#4B5563">ソートキーは「時刻（13 桁）#記号」→ Query で day = 今日 を「降順」に読むと、新しいアラートから順に取れる</text>
+
+  <rect x="40" y="515" width="1120" height="34" rx="8" fill="#F3F4F6"/>
+  <text x="60" y="538" font-size="14" fill="#1F2937">どちらも <tspan font-weight="bold">オンデマンド</tspan>（読み書きした分だけ課金）。使っていないときの時間課金はない</text>
+</svg>

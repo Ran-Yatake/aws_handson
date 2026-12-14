@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">タンブリングウィンドウとスライディングウィンドウ</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">竜の谷 (D3) の死亡イベント（●）を、1 分の「窓」で区切って数える</text>
+
+  <!-- time axis: x = 120 + sec * 5.333 -->
+  <line x1="120" y1="150" x2="1090" y2="150" stroke="#374151" stroke-width="2.5"/>
+  <g stroke="#374151" stroke-width="2">
+    <line x1="120" y1="143" x2="120" y2="157"/><line x1="440" y1="143" x2="440" y2="157"/>
+    <line x1="760" y1="143" x2="760" y2="157"/><line x1="1080" y1="143" x2="1080" y2="157"/>
+  </g>
+  <g stroke="#9CA3AF" stroke-width="1.5">
+    <line x1="173" y1="146" x2="173" y2="154"/><line x1="227" y1="146" x2="227" y2="154"/><line x1="280" y1="146" x2="280" y2="154"/>
+    <line x1="333" y1="146" x2="333" y2="154"/><line x1="387" y1="146" x2="387" y2="154"/>
+    <line x1="493" y1="146" x2="493" y2="154"/><line x1="547" y1="146" x2="547" y2="154"/><line x1="600" y1="146" x2="600" y2="154"/>
+    <line x1="653" y1="146" x2="653" y2="154"/><line x1="707" y1="146" x2="707" y2="154"/>
+  </g>
+  <g font-size="14" fill="#4B5563" text-anchor="middle" font-family="Consolas,'Courier New',monospace">
+    <text x="120" y="178">10:00:00</text><text x="440" y="178">10:01:00</text><text x="760" y="178">10:02:00</text><text x="1080" y="178">10:03:00</text>
+  </g>
+  <text x="1100" y="155" font-size="14" fill="#4B5563">時刻</text>
+  <!-- events: 5,12,25,41,50,58,66,70,95,110,130,140,150,172 -->
+  <g fill="#DC2626">
+    <circle cx="147" cy="130" r="7"/><circle cx="184" cy="130" r="7"/><circle cx="253" cy="130" r="7"/>
+    <circle cx="339" cy="130" r="7"/><circle cx="387" cy="130" r="7"/><circle cx="429" cy="130" r="7"/>
+    <circle cx="472" cy="130" r="7"/><circle cx="493" cy="130" r="7"/><circle cx="627" cy="130" r="7"/>
+    <circle cx="707" cy="130" r="7"/><circle cx="813" cy="130" r="7"/><circle cx="867" cy="130" r="7"/>
+    <circle cx="920" cy="130" r="7"/><circle cx="1037" cy="130" r="7"/>
+  </g>
+
+  <!-- Tumbling -->
+  <text x="40" y="230" font-size="19" font-weight="bold" fill="#2563EB">(1) タンブリング：1 分ごとに区切る（重ならない）</text>
+  <g stroke="#2563EB" stroke-width="2.5">
+    <rect x="122" y="248" width="316" height="54" rx="8" fill="#DBEAFE"/>
+    <rect x="442" y="248" width="316" height="54" rx="8" fill="#DBEAFE"/>
+    <rect x="762" y="248" width="316" height="54" rx="8" fill="#DBEAFE"/>
+  </g>
+  <g font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">
+    <text x="280" y="282">6 回</text><text x="600" y="282">4 回</text><text x="920" y="282">4 回</text>
+  </g>
+  <text x="120" y="328" font-size="14" fill="#1F2937">→ 1 分に 1 回、結果が出る。どのイベントも、ちょうど 1 つの窓に入る（合計すると全体の件数になる）</text>
+
+  <!-- Sliding -->
+  <text x="40" y="378" font-size="19" font-weight="bold" fill="#DC2626">(2) スライディング（ホッピング）：幅 1 分の窓を 10 秒ずつずらす（重なる）</text>
+  <g stroke="#DC2626" stroke-width="2">
+    <rect x="122" y="394" width="316" height="26" rx="6" fill="#FEE2E2"/>
+    <rect x="175" y="426" width="316" height="26" rx="6" fill="#FEE2E2"/>
+    <rect x="229" y="458" width="316" height="26" rx="6" fill="#FEE2E2"/>
+    <rect x="282" y="490" width="316" height="26" rx="6" fill="#FEE2E2"/>
+    <rect x="335" y="522" width="316" height="26" rx="6" fill="#FEE2E2"/>
+    <rect x="389" y="554" width="316" height="26" rx="6" fill="#FEE2E2"/>
+  </g>
+  <g font-size="14" font-weight="bold" fill="#1F2937">
+    <text x="448" y="412">〜10:01:00 … 6 回</text>
+    <text x="501" y="444">〜10:01:10 … 6 回</text>
+    <text x="555" y="476">〜10:01:20 … 6 回</text>
+    <text x="608" y="508">〜10:01:30 … 5 回</text>
+    <text x="661" y="540">〜10:01:40 … 6 回</text>
+    <text x="715" y="572">〜10:01:50 … 5 回</text>
+  </g>
+  <text x="900" y="460" font-size="14" fill="#1F2937">10 秒ごとに</text>
+  <text x="900" y="482" font-size="14" fill="#1F2937">「直近 1 分」の値が出る</text>
+  <text x="900" y="504" font-size="14" fill="#1F2937">1 件のイベントが</text>
+  <text x="900" y="526" font-size="14" fill="#1F2937">最大 6 つの窓で数えられる</text>
+  <text x="120" y="616" font-size="14" fill="#4B5563">Flink SQL：TUMBLE(TABLE deaths, DESCRIPTOR(event_time), INTERVAL '1' MINUTE) ／ HOP(…, INTERVAL '10' SECOND, INTERVAL '1' MINUTE)</text>
+</svg>

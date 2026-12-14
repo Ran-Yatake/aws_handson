@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">MQTT の Pub/Sub（出版・購読）モデル</text>
+
+  <!-- column headers -->
+  <text x="145" y="112" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">パブリッシャー（送信側）</text>
+  <text x="1030" y="112" font-size="16" font-weight="bold" fill="#4B5563" text-anchor="middle">サブスクライバー（受信側）</text>
+
+  <!-- Publisher desk-01 -->
+  <rect x="40" y="150" width="210" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <g transform="translate(56,184)">
+    <rect x="4" y="4" width="24" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <rect x="11" y="11" width="10" height="10" fill="#F59E0B"/>
+    <path d="M10 0v4M16 0v4M22 0v4M10 28v4M16 28v4M22 28v4M0 10h4M0 16h4M0 22h4M28 10h4M28 16h4M28 22h4" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+  <text x="104" y="195" font-size="19" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">desk-01</text>
+  <text x="104" y="222" font-size="14" fill="#4B5563">温度・湿度・CO2</text>
+
+  <!-- Publisher desk-02 -->
+  <rect x="40" y="300" width="210" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <g transform="translate(56,334)">
+    <rect x="4" y="4" width="24" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+    <rect x="11" y="11" width="10" height="10" fill="#F59E0B"/>
+    <path d="M10 0v4M16 0v4M22 0v4M10 28v4M16 28v4M22 28v4M0 10h4M0 16h4M0 22h4M28 10h4M28 16h4M28 22h4" stroke="#F59E0B" stroke-width="2"/>
+  </g>
+  <text x="104" y="345" font-size="19" font-weight="bold" fill="#1F2937" font-family="Consolas,'Courier New',monospace">desk-02</text>
+  <text x="104" y="372" font-size="14" fill="#4B5563">温度・湿度・CO2</text>
+
+  <!-- Broker -->
+  <rect x="470" y="140" width="250" height="270" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <g transform="translate(568,156)">
+    <path d="M0 18 L29 0 L58 18 Z" fill="#059669"/>
+    <rect x="5" y="18" width="48" height="34" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+    <rect x="15" y="26" width="28" height="18" rx="2" fill="#FFFFFF" stroke="#DB2777" stroke-width="2"/>
+    <path d="M16 27 L29 36 L42 27" fill="none" stroke="#DB2777" stroke-width="2"/>
+  </g>
+  <text x="595" y="240" font-size="20" font-weight="bold" fill="#1F2937" text-anchor="middle">AWS IoT Core</text>
+  <text x="595" y="268" font-size="17" font-weight="bold" fill="#1F2937" text-anchor="middle">メッセージブローカー</text>
+  <text x="595" y="310" font-size="14" fill="#4B5563" text-anchor="middle">宛先（トピック）を見て</text>
+  <text x="595" y="332" font-size="14" fill="#4B5563" text-anchor="middle">購読者へ配る郵便局</text>
+  <text x="595" y="378" font-size="13" fill="#4B5563" text-anchor="middle">MQTT over TLS（8883）</text>
+
+  <!-- Subscriber: Rule -->
+  <rect x="900" y="125" width="260" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="920" y="155" font-size="18" font-weight="bold" fill="#1F2937">IoT ルール</text>
+  <text x="920" y="182" font-size="15" font-weight="bold" fill="#059669" font-family="Consolas,'Courier New',monospace">desk/+/telemetry</text>
+  <text x="920" y="210" font-size="14" fill="#1F2937">+ は1階層のワイルドカード</text>
+  <text x="920" y="236" font-size="14" fill="#4B5563">→ desk-01 も desk-02 も受信</text>
+
+  <!-- Subscriber: Test client -->
+  <rect x="900" y="290" width="260" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="920" y="320" font-size="17" font-weight="bold" fill="#1F2937">MQTT テストクライアント</text>
+  <text x="920" y="347" font-size="15" font-weight="bold" fill="#0D9488" font-family="Consolas,'Courier New',monospace">desk/#</text>
+  <text x="920" y="373" font-size="14" fill="#1F2937"># は下の階層すべて</text>
+  <text x="920" y="395" font-size="14" fill="#4B5563">（デバッグに便利）</text>
+
+  <!-- Arrows -->
+  <g stroke="#374151" stroke-width="2.5" fill="none">
+    <line x1="250" y1="200" x2="468" y2="200" marker-end="url(#arr)"/>
+    <line x1="250" y1="350" x2="468" y2="350" marker-end="url(#arr)"/>
+    <line x1="720" y1="195" x2="898" y2="195" marker-end="url(#arr)"/>
+    <line x1="720" y1="350" x2="898" y2="350" marker-end="url(#arr)"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1F2937" text-anchor="middle">
+    <text x="360" y="188">desk/desk-01/telemetry</text>
+    <text x="360" y="338">desk/desk-02/telemetry</text>
+  </g>
+  <g font-size="13" fill="#4B5563" text-anchor="middle">
+    <text x="360" y="222">publish</text>
+    <text x="360" y="372">publish</text>
+    <text x="810" y="183">両方を配信</text>
+    <text x="810" y="217">subscribe 中</text>
+    <text x="810" y="338">両方を配信</text>
+    <text x="810" y="372">subscribe 中</text>
+  </g>
+
+  <!-- Topic hierarchy -->
+  <text x="40" y="468" font-size="17" font-weight="bold" fill="#1F2937">トピックの階層（/ で区切る）</text>
+  <g font-family="Consolas,'Courier New',monospace" font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">
+    <rect x="40" y="482" width="100" height="44" rx="10" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+    <text x="90" y="510">desk</text>
+    <text x="155" y="511" fill="#6B7280">/</text>
+    <rect x="170" y="482" width="130" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+    <text x="235" y="510">desk-01</text>
+    <text x="315" y="511" fill="#6B7280">/</text>
+    <rect x="330" y="482" width="140" height="44" rx="10" fill="#F9FAFB" stroke="#6B7280" stroke-width="2"/>
+    <text x="400" y="510">telemetry</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#4B5563" text-anchor="middle">
+    <text x="90" y="550">topic(1)</text>
+    <text x="235" y="550">topic(2)</text>
+    <text x="400" y="550">topic(3)</text>
+  </g>
+  <text x="235" y="574" font-size="13" fill="#4B5563" text-anchor="middle">→ deviceId に使う</text>
+
+  <!-- Callout -->
+  <rect x="560" y="450" width="600" height="130" rx="12" fill="#F9FAFB" stroke="#059669" stroke-width="2.5"/>
+  <text x="585" y="485" font-size="18" font-weight="bold" fill="#059669">ポイント：送信側と受信側はお互いを知らない（疎結合）</text>
+  <text x="585" y="519" font-size="15" fill="#1F2937">・パブリッシャーはトピックに送るだけ。誰が受け取るかは知らない</text>
+  <text x="585" y="551" font-size="15" fill="#1F2937">・受信側を後から増やしても、デバイス側の変更は不要</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="460" viewBox="0 0 1300 460" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">ライブ配信の 4 つの段階</text>
+  <text x="40" y="84" font-size="15" fill="#4B5563">取り込み（Ingest）→ 変換（Transcode / Transmux）→ 配信（CDN）→ 再生（Player）</text>
+
+  <g stroke="#374151" stroke-width="3">
+    <line x1="290" y1="210" x2="336" y2="210" marker-end="url(#arr)"/>
+    <line x1="610" y1="210" x2="656" y2="210" marker-end="url(#arr)"/>
+    <line x1="930" y1="210" x2="976" y2="210" marker-end="url(#arr)"/>
+  </g>
+  <text x="313" y="196" font-size="12" fill="#4B5563" text-anchor="middle">RTMPS</text>
+  <text x="953" y="196" font-size="12" fill="#4B5563" text-anchor="middle">HTTPS</text>
+
+  <!-- 1 ingest -->
+  <rect x="40" y="120" width="250" height="180" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <circle cx="70" cy="148" r="13" fill="#1F2937"/><text x="70" y="153" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="92" y="154" font-size="17" font-weight="bold" fill="#1F2937">エンコーダー</text>
+  <text x="58" y="190" font-size="13" fill="#1F2937">OBS / ffmpeg が映像を圧縮</text>
+  <text x="58" y="214" font-size="13" fill="#1F2937">H.264 + AAC・720p30</text>
+  <text x="58" y="238" font-size="13" fill="#1F2937">キーフレームは 2 秒ごと</text>
+  <text x="58" y="276" font-size="12" fill="#4B5563">アップロードの回線が細いと、ここで詰まる</text>
+
+  <!-- 2 transcode -->
+  <rect x="340" y="120" width="270" height="180" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <circle cx="370" cy="148" r="13" fill="#1F2937"/><text x="370" y="153" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="392" y="154" font-size="17" font-weight="bold" fill="#1F2937">IVS チャンネル</text>
+  <text x="358" y="190" font-size="13" fill="#1F2937">BASIC：届いた画質のまま（Transmux）</text>
+  <text x="358" y="214" font-size="13" fill="#1F2937">STANDARD：複数の画質を作る</text>
+  <text x="374" y="234" font-size="13" fill="#1F2937">（Transcode。費用は高め）</text>
+  <text x="358" y="262" font-size="13" fill="#1F2937">数秒ずつの HLS セグメントに切る</text>
+  <text x="358" y="284" font-size="12" fill="#4B5563">Timed Metadata もここで埋め込む</text>
+
+  <!-- 3 CDN -->
+  <rect x="660" y="120" width="270" height="180" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <circle cx="690" cy="148" r="13" fill="#1F2937"/><text x="690" y="153" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="712" y="154" font-size="17" font-weight="bold" fill="#1F2937">配信網（CDN）</text>
+  <text x="678" y="190" font-size="13" fill="#1F2937">世界中の拠点にセグメントを置く</text>
+  <text x="678" y="214" font-size="13" fill="#1F2937">視聴者が増えても配信元は 1 本</text>
+  <text x="678" y="238" font-size="13" fill="#1F2937">再生 URL（.m3u8）で取りに行く</text>
+  <text x="678" y="276" font-size="12" fill="#4B5563">IVS に含まれる（自分で作らない）</text>
+
+  <!-- 4 player -->
+  <rect x="980" y="120" width="280" height="180" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <circle cx="1010" cy="148" r="13" fill="#1F2937"/><text x="1010" y="153" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="1032" y="154" font-size="17" font-weight="bold" fill="#1F2937">プレイヤー</text>
+  <text x="998" y="190" font-size="13" fill="#1F2937">IVS Player SDK がセグメントを</text>
+  <text x="998" y="214" font-size="13" fill="#1F2937">少しためて（バッファ）再生</text>
+  <text x="998" y="238" font-size="13" fill="#1F2937">回線に合わせて画質を切り替え</text>
+  <text x="998" y="276" font-size="12" fill="#4B5563">遅延が増えたら、追いつく工夫もする</text>
+
+  <!-- segments row -->
+  <text x="40" y="350" font-size="15" font-weight="bold" fill="#1F2937">HLS の考え方：映像を短いファイルに分けて、順番に取りに行く</text>
+  <g font-size="12" text-anchor="middle" fill="#1F2937">
+    <rect x="40" y="370" width="110" height="50" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/><text x="95" y="400">プレイリスト</text>
+    <rect x="170" y="370" width="80" height="50" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/><text x="210" y="400">#101</text>
+    <rect x="260" y="370" width="80" height="50" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/><text x="300" y="400">#102</text>
+    <rect x="350" y="370" width="80" height="50" rx="8" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/><text x="390" y="400">#103</text>
+    <rect x="440" y="370" width="80" height="50" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="5 4"/><text x="480" y="400">作成中…</text>
+  </g>
+  <text x="550" y="392" font-size="13" fill="#4B5563">セグメントが短いほど遅延は小さくなるが、通信の回数は増える。</text>
+  <text x="550" y="414" font-size="13" fill="#4B5563">IVS の「低遅延（LOW）」は、この仕組みを工夫して数秒の遅延にしている。</text>
+</svg>

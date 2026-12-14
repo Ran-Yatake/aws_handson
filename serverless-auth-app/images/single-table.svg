@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#1F2937">1 つのテーブルに、いろいろな種類の項目を入れる</text>
+  <text x="40" y="82" font-size="15" fill="#4B5563">同じ PK（パーティション）に、ボードに関係する項目をまとめる。SK の「接頭辞」で種類を見分ける</text>
+
+  <!-- header -->
+  <rect x="40" y="104" width="1120" height="36" rx="8" fill="#1F2937"/>
+  <g font-size="14" font-weight="bold" fill="#FFFFFF">
+    <text x="56" y="128">PK</text>
+    <text x="226" y="128">SK</text>
+    <text x="516" y="128">GSI1PK</text>
+    <text x="676" y="128">GSI1SK</text>
+    <text x="896" y="128">そのほかの属性（例）</text>
+  </g>
+
+  <!-- partition BOARD#b1 -->
+  <rect x="40" y="146" width="1120" height="292" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="56" y="296" font-size="15" font-weight="bold" fill="#1D4ED8" font-family="Consolas,'Courier New',monospace">BOARD#b1</text>
+  <text x="56" y="318" font-size="12" fill="#4B5563">写真部のボード</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <rect x="216" y="154" width="936" height="34" rx="6" fill="#FFFFFF"/>
+    <text x="226" y="176">META</text><text x="516" y="176">BOARDS</text><text x="676" y="176">2026-12-01…#b1</text>
+    <text x="896" y="176" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">name・ownerId</text>
+
+    <rect x="216" y="194" width="936" height="34" rx="6" fill="#FEF3C7"/>
+    <text x="226" y="216">MEMBER#u-aoi</text><text x="516" y="216">USER#u-aoi</text><text x="676" y="216">BOARD#b1</text>
+    <text x="896" y="216" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">role=admin・boardName</text>
+
+    <rect x="216" y="234" width="936" height="34" rx="6" fill="#FEF3C7"/>
+    <text x="226" y="256">MEMBER#u-ren</text><text x="516" y="256">USER#u-ren</text><text x="676" y="256">BOARD#b1</text>
+    <text x="896" y="256" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">role=member・boardName</text>
+
+    <rect x="216" y="274" width="936" height="34" rx="6" fill="#FFFFFF"/>
+    <text x="226" y="296">POST#1733…-a1</text><text x="516" y="296" fill="#9CA3AF">―</text><text x="676" y="296" fill="#9CA3AF">―</text>
+    <text x="896" y="296" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">title・body・authorId</text>
+
+    <rect x="216" y="314" width="936" height="34" rx="6" fill="#FFFFFF"/>
+    <text x="226" y="336">COMMENT#1733…-a1#…</text><text x="516" y="336" fill="#9CA3AF">―</text><text x="676" y="336" fill="#9CA3AF">―</text>
+    <text x="896" y="336" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">body・authorId</text>
+
+    <rect x="216" y="354" width="936" height="34" rx="6" fill="#DCFCE7"/>
+    <text x="226" y="376">TASK#1733…-c3</text><text x="516" y="376">USER#u-ren</text><text x="676" y="376">TASK#2026-12-20#…</text>
+    <text x="896" y="376" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">status・version・担当</text>
+
+    <rect x="216" y="394" width="936" height="34" rx="6" fill="#F3F4F6"/>
+    <text x="226" y="416">TASK#1733…-c4</text><text x="516" y="416" fill="#9CA3AF">（なし）</text><text x="676" y="416" fill="#9CA3AF">（なし）</text>
+    <text x="896" y="416" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">担当なし → GSI1 に入らない</text>
+  </g>
+
+  <!-- partition USER -->
+  <rect x="40" y="448" width="1120" height="52" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="56" y="480" font-size="15" font-weight="bold" fill="#B91C1C" font-family="Consolas,'Courier New',monospace">USER#u-ren</text>
+  <g font-size="13" fill="#1F2937" font-family="Consolas,'Courier New',monospace">
+    <rect x="216" y="456" width="936" height="36" rx="6" fill="#FFFFFF"/>
+    <text x="226" y="479">PROFILE</text><text x="516" y="479">EMAIL#ren@…</text><text x="676" y="479">PROFILE</text>
+    <text x="896" y="479" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',sans-serif">email・displayName</text>
+  </g>
+
+  <!-- notes -->
+  <g font-size="14" fill="#1F2937">
+    <rect x="40" y="516" width="360" height="66" rx="10" fill="#EFF6FF"/>
+    <text x="56" y="542">Query PK=BOARD#b1, SK begins_with POST#</text>
+    <text x="56" y="566" fill="#4B5563" font-size="13">→ 1 回で「ボードの投稿」だけを取れる</text>
+    <rect x="420" y="516" width="360" height="66" rx="10" fill="#FEF3C7"/>
+    <text x="436" y="542">GSI1 で Query GSI1PK=USER#u-ren</text>
+    <text x="436" y="566" fill="#4B5563" font-size="13">→「自分のボード」と「自分のタスク」</text>
+    <rect x="800" y="516" width="360" height="66" rx="10" fill="#DCFCE7"/>
+    <text x="816" y="542">SK の ID は時刻から作る</text>
+    <text x="816" y="566" fill="#4B5563" font-size="13">→ 並べると作った順（新しい順も簡単）</text>
+  </g>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">パイプラインの遅延を 4 つの区間に分けて測る</text>
+
+  <!-- timestamps -->
+  <g font-size="13" text-anchor="middle" font-family="Consolas,'Courier New',monospace" fill="#1F2937">
+    <text x="80" y="110">event_ms</text>
+    <text x="360" y="110">flink_ms</text>
+    <text x="600" y="110">arrival_ms</text>
+    <text x="840" y="110">publish_ms</text>
+    <text x="1100" y="110">受信時刻</text>
+  </g>
+  <g font-size="12" text-anchor="middle" fill="#4B5563">
+    <text x="80" y="92">ticker.py</text>
+    <text x="360" y="92">Flink</text>
+    <text x="600" y="92">Kinesis (signals)</text>
+    <text x="840" y="92">Lambda</text>
+    <text x="1100" y="92">ブラウザ</text>
+  </g>
+  <g stroke="#374151" stroke-width="2">
+    <line x1="80" y1="118" x2="80" y2="185"/><line x1="360" y1="118" x2="360" y2="185"/><line x1="600" y1="118" x2="600" y2="185"/>
+    <line x1="840" y1="118" x2="840" y2="185"/><line x1="1100" y1="118" x2="1100" y2="185"/>
+  </g>
+  <!-- bars -->
+  <rect x="80" y="130" width="280" height="44" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+  <rect x="360" y="130" width="240" height="44" fill="#F3E8FF" stroke="#6D28D9" stroke-width="2"/>
+  <rect x="600" y="130" width="240" height="44" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <rect x="840" y="130" width="260" height="44" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/>
+  <g font-size="16" font-weight="bold" fill="#1F2937" text-anchor="middle">
+    <text x="220" y="158">① 生成 → Flink 処理</text>
+    <text x="480" y="158">② Flink → 到着</text>
+    <text x="720" y="158">③ 到着 → 発行</text>
+    <text x="970" y="158">④ 発行 → 画面</text>
+  </g>
+  <line x1="80" y1="200" x2="1100" y2="200" stroke="#374151" stroke-width="2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+  <rect x="490" y="188" width="200" height="26" rx="13" fill="#FFFFFF"/>
+  <text x="590" y="206" font-size="14" font-weight="bold" fill="#1F2937" text-anchor="middle">合計 ＝ 受信時刻 − event_ms</text>
+
+  <!-- detail cards -->
+  <g font-size="13" fill="#1F2937">
+    <rect x="40" y="235" width="270" height="200" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+    <text x="56" y="262" font-weight="bold" font-size="14">何が含まれる？</text>
+    <text x="56" y="286">・PC → Kinesis の送信</text>
+    <text x="56" y="308">・Flink が Kinesis を読みに行く</text>
+    <text x="56" y="330">　間隔（ポーリング）</text>
+    <text x="56" y="352">・Python へのまとめ渡し</text>
+    <text x="56" y="380" font-weight="bold" fill="#0F766E">効く設定</text>
+    <text x="56" y="402" font-family="Consolas,'Courier New',monospace" font-size="12">python.fn-execution.</text>
+    <text x="56" y="420" font-family="Consolas,'Courier New',monospace" font-size="12">  bundle.time = 100</text>
+
+    <rect x="330" y="235" width="270" height="200" rx="12" fill="#FAF5FF" stroke="#6D28D9" stroke-width="2"/>
+    <text x="346" y="262" font-weight="bold" font-size="14">何が含まれる？</text>
+    <text x="346" y="286">・Python → Java への受け渡し</text>
+    <text x="346" y="308">・シンクがためてから送る</text>
+    <text x="346" y="330">　（バッファ）</text>
+    <text x="346" y="380" font-weight="bold" fill="#6D28D9">効く設定</text>
+    <text x="346" y="402" font-family="Consolas,'Courier New',monospace" font-size="12">sink.flush-buffer.timeout</text>
+    <text x="346" y="420" font-family="Consolas,'Courier New',monospace" font-size="12">  = 200（既定は 5 秒）</text>
+
+    <rect x="620" y="235" width="270" height="200" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+    <text x="636" y="262" font-weight="bold" font-size="14">何が含まれる？</text>
+    <text x="636" y="286">・Lambda が Kinesis を読みに</text>
+    <text x="636" y="308">　行く間隔（ポーリング）</text>
+    <text x="636" y="330">・コールドスタート（最初だけ）</text>
+    <text x="636" y="380" font-weight="bold" fill="#C2410C">効く設定</text>
+    <text x="636" y="402" font-family="Consolas,'Courier New',monospace" font-size="12">maxBatchingWindow = 0</text>
+    <text x="636" y="420" font-size="12">（待たずに呼ぶ）</text>
+
+    <rect x="910" y="235" width="250" height="200" rx="12" fill="#FDF2F8" stroke="#DB2777" stroke-width="2"/>
+    <text x="926" y="262" font-weight="bold" font-size="14">何が含まれる？</text>
+    <text x="926" y="286">・AppSync Events の配信</text>
+    <text x="926" y="308">・インターネットの通信</text>
+    <text x="926" y="380" font-weight="bold" fill="#BE185D">ポイント</text>
+    <text x="926" y="402">先に配信してから</text>
+    <text x="926" y="420">DynamoDB に保存する</text>
+  </g>
+
+  <!-- clock note -->
+  <rect x="40" y="455" width="1120" height="85" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="60" y="485" font-size="15" font-weight="bold" fill="#92400E">時計のずれに注意</text>
+  <text x="60" y="512" font-size="14" fill="#1F2937">event_ms と受信時刻は <tspan font-weight="bold">PC の時計</tspan>、flink_ms・arrival_ms・publish_ms は <tspan font-weight="bold">AWS の時計</tspan>。PC の時計がずれていると ① と ④ が</text>
+  <text x="60" y="532" font-size="14" fill="#1F2937">ずれる（マイナスになることも）。ただし ①＋④ と ②・③ と合計は、ずれの影響を受けない</text>
+</svg>

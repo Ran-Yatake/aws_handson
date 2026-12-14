@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+  </defs>
+
+  <!-- soft background shapes -->
+  <circle cx="1090" cy="70" r="90" fill="#E0E7FF" opacity="0.7"/>
+  <circle cx="900" cy="40" r="50" fill="#CCFBF1"/>
+  <circle cx="250" cy="340" r="150" fill="#FEF3C7" opacity="0.5"/>
+
+  <!-- Title -->
+  <text x="60" y="92" font-size="40" font-weight="bold" fill="#1F2937">ライブ配信とリアルタイムチャット</text>
+  <text x="62" y="130" font-size="18" fill="#4B5563">Amazon IVS（低遅延ストリーミング）× IVS Chat × Timed Metadata × MediaConvert</text>
+
+  <!-- ===== Streamer PC ===== -->
+  <rect x="70" y="190" width="200" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="3"/>
+  <rect x="88" y="206" width="164" height="92" rx="6" fill="#312E81"/>
+  <circle cx="110" cy="226" r="3" fill="#FDE68A"/><circle cx="200" cy="220" r="2.5" fill="#FDE68A"/><circle cx="236" cy="270" r="3" fill="#FDE68A"/>
+  <text x="170" y="262" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">21:00:05</text>
+  <rect x="150" y="330" width="40" height="18" fill="#9CA3AF"/>
+  <rect x="120" y="346" width="100" height="10" rx="4" fill="#6B7280"/>
+  <circle cx="232" cy="216" r="7" fill="#DC2626"/>
+  <text x="170" y="390" font-size="15" fill="#4B5563" text-anchor="middle">OBS / ffmpeg で配信</text>
+
+  <line x1="282" y1="260" x2="352" y2="260" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="317" y="246" font-size="13" fill="#4B5563" text-anchor="middle">RTMPS</text>
+
+  <!-- ===== IVS ===== -->
+  <rect x="362" y="190" width="220" height="140" rx="16" fill="#E0E7FF" stroke="#4F46E5" stroke-width="3"/>
+  <text x="472" y="222" font-size="18" font-weight="bold" fill="#3730A3" text-anchor="middle">Amazon IVS</text>
+  <g transform="translate(392,240)">
+    <rect x="0" y="0" width="34" height="56" rx="4" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <rect x="44" y="0" width="34" height="56" rx="4" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <rect x="88" y="0" width="34" height="56" rx="4" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+    <rect x="132" y="0" width="28" height="56" rx="4" fill="#C7D2FE" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="80" y="76" font-size="12" fill="#4338CA" text-anchor="middle">HLS のセグメント</text>
+  </g>
+
+  <line x1="594" y1="260" x2="664" y2="260" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="629" y="246" font-size="13" fill="#4B5563" text-anchor="middle">数秒の遅延</text>
+
+  <!-- ===== Viewer page ===== -->
+  <rect x="674" y="160" width="460" height="250" rx="14" fill="#FFFFFF" stroke="#6B7280" stroke-width="3"/>
+  <text x="694" y="190" font-size="15" font-weight="bold" fill="#1F2937">🌌 ほしぞらライブ</text>
+  <rect x="694" y="202" width="280" height="158" rx="8" fill="#312E81"/>
+  <text x="880" y="304" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle" font-family="Consolas,'Courier New',monospace">21:00:02</text>
+  <!-- cheer -->
+  <rect x="780" y="318" width="180" height="28" rx="14" fill="#D97706"/>
+  <text x="870" y="337" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">⭐ aoi さん 500 pt</text>
+  <!-- poll -->
+  <rect x="704" y="212" width="150" height="66" rx="8" fill="#111827" opacity="0.85"/>
+  <text x="714" y="232" font-size="12" font-weight="bold" fill="#FFFFFF">📊 次に見たいのは？</text>
+  <rect x="714" y="240" width="90" height="12" rx="4" fill="#6366F1"/>
+  <rect x="714" y="258" width="50" height="12" rx="4" fill="#6366F1"/>
+  <!-- chat -->
+  <rect x="986" y="202" width="134" height="158" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="2"/>
+  <text x="996" y="224" font-size="12" font-weight="bold" fill="#4F46E5">チャット</text>
+  <rect x="996" y="234" width="112" height="14" rx="4" fill="#E5E7EB"/>
+  <rect x="996" y="256" width="90" height="14" rx="4" fill="#E5E7EB"/>
+  <rect x="996" y="278" width="104" height="14" rx="4" fill="#FEF3C7"/>
+  <text x="1000" y="289" font-size="10" fill="#B45309">＊＊ に置き換え</text>
+  <rect x="996" y="300" width="80" height="14" rx="4" fill="#E5E7EB"/>
+  <text x="904" y="392" font-size="13" fill="#4B5563" text-anchor="middle">再生・遅延の表示・応援・投票・チャット・見逃し配信</text>
+
+  <text x="170" y="440" font-size="14" fill="#4B5563" text-anchor="middle">テストパターンでも OK</text>
+  <text x="472" y="440" font-size="14" fill="#4B5563" text-anchor="middle">録画は S3 → MP4 に変換</text>
+  <text x="904" y="440" font-size="14" fill="#4B5563" text-anchor="middle">映像と同じタイミングで画面に重ねる</text>
+</svg>
