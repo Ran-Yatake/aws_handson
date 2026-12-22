@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ロールの 2 つのポリシー</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">信頼ポリシー（だれが引き受けられるか）＋ 許可ポリシー（何ができるか）</text>
+  <rect x="40" y="170" width="220" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="150.0" y="220.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#2563EB">けん</text>
+  <text x="150.0" y="243.5" font-size="14" text-anchor="middle" fill="#374151">自分のポリシーで</text>
+  <text x="150.0" y="264.5" font-size="14" text-anchor="middle" fill="#374151">sts:AssumeRole を</text>
+  <text x="150.0" y="285.5" font-size="14" text-anchor="middle" fill="#374151">許可されている</text>
+  <rect x="330" y="120" width="520" height="300" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="590" y="155" font-size="20" font-weight="bold" text-anchor="middle" fill="#7E22CE">tsubame-s3-maintenance-role</text>
+  <rect x="355" y="180" width="230" height="210" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="470.0" y="238.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">信頼ポリシー</text>
+  <text x="470.0" y="261.8" font-size="14" text-anchor="middle" fill="#374151">だれが引き受けるか</text>
+  <text x="470.0" y="282.8" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="470.0" y="303.8" font-size="14" text-anchor="middle" fill="#374151">Principal:</text>
+  <text x="470.0" y="324.8" font-size="14" text-anchor="middle" fill="#374151">このアカウント</text>
+  <text x="470.0" y="345.8" font-size="14" text-anchor="middle" fill="#374151">（…:root）</text>
+  <rect x="605" y="180" width="225" height="210" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="717.5" y="238.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">許可ポリシー</text>
+  <text x="717.5" y="261.8" font-size="14" text-anchor="middle" fill="#374151">何ができるか</text>
+  <text x="717.5" y="282.8" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="717.5" y="303.8" font-size="14" text-anchor="middle" fill="#374151">tsubame-</text>
+  <text x="717.5" y="324.8" font-size="14" text-anchor="middle" fill="#374151">maintenance-s3</text>
+  <text x="717.5" y="345.8" font-size="14" text-anchor="middle" fill="#374151">（S3 の読み書き）</text>
+  <line x1="260" y1="245" x2="353" y2="245" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <text x="305" y="232" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">①</text>
+  <rect x="920" y="140" width="250" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1045.0" y="181.7" font-size="19" font-weight="bold" text-anchor="middle" fill="#0F766E">AWS STS</text>
+  <text x="1045.0" y="203.7" font-size="13" text-anchor="middle" fill="#374151">一時的な認証情報</text>
+  <text x="1045.0" y="223.7" font-size="13" text-anchor="middle" fill="#374151">ASIA…・セッショントークン</text>
+  <text x="1045.0" y="243.7" font-size="13" text-anchor="middle" fill="#374151">有効期限（1 時間）</text>
+  <line x1="850" y1="205" x2="918" y2="205" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <text x="884" y="192" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">②</text>
+  <rect x="920" y="320" width="250" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1045.0" y="366.1" font-size="19" font-weight="bold" text-anchor="middle" fill="#B45309">S3 バケット</text>
+  <text x="1045.0" y="389.1" font-size="14" text-anchor="middle" fill="#374151">shared/ を更新</text>
+  <line x1="1045" y1="270" x2="1045" y2="318" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <text x="1060" y="300" font-size="16" font-weight="bold" fill="#4F46E5">③</text>
+  <rect x="40" y="450" width="1130" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="482" font-size="15" font-weight="bold" fill="#1F2937">「ロールが信頼している（信頼ポリシー）」と「本人が許可されている（ID ベースのポリシー）」の両方がそろって、引き受けられる。</text>
+  <text x="60" y="510" font-size="14" fill="#374151">EC2 のロールでは、信頼ポリシーの Principal が ec2.amazonaws.com（AWS のサービス）になる。</text>
+</svg>

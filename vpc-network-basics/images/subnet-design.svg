@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">サブネットの設計（2 つの AZ × パブリック / プライベート）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">AZ = データセンターのまとまり。1 つの AZ が止まっても、もう 1 つで動けるように 2 つに分けておく</text>
+  <rect x="40" y="110" width="1120" height="480" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" fill="#4F46E5">VPC：midorino-vpc（10.0.0.0/16）</text>
+  <text x="330" y="170" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ap-northeast-1a</text>
+  <text x="810" y="170" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ap-northeast-1c</text>
+  <text x="70" y="265" font-size="18" font-weight="bold" fill="#059669">パブリック</text>
+  <text x="70" y="290" font-size="13" fill="#374151">（外から入れる）</text>
+  <text x="70" y="435" font-size="18" font-weight="bold" fill="#2563EB">プライベート</text>
+  <text x="70" y="460" font-size="13" fill="#374151">（外から入れない）</text>
+  <rect x="200" y="195" width="260" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="330.0" y="246.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">midorino-public-a</text>
+  <text x="330.0" y="274.9" font-size="14" text-anchor="middle" fill="#374151">10.0.0.0/24（251 個）</text>
+  <text x="330.0" y="294.9" font-size="14" text-anchor="middle" fill="#374151">Web 用 EC2・NAT</text>
+  <rect x="680" y="195" width="260" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="810.0" y="246.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">midorino-public-c</text>
+  <text x="810.0" y="274.9" font-size="14" text-anchor="middle" fill="#374151">10.0.1.0/24（251 個）</text>
+  <text x="810.0" y="294.9" font-size="14" text-anchor="middle" fill="#374151">予備</text>
+  <rect x="200" y="365" width="260" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="330.0" y="416.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">midorino-private-a</text>
+  <text x="330.0" y="444.9" font-size="14" text-anchor="middle" fill="#374151">10.0.2.0/24（251 個）</text>
+  <text x="330.0" y="464.9" font-size="14" text-anchor="middle" fill="#374151">社内用 EC2・エンドポイント</text>
+  <rect x="680" y="365" width="260" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="810.0" y="416.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">midorino-private-c</text>
+  <text x="810.0" y="444.9" font-size="14" text-anchor="middle" fill="#374151">10.0.3.0/24（251 個）</text>
+  <text x="810.0" y="464.9" font-size="14" text-anchor="middle" fill="#374151">予備</text>
+  <rect x="970" y="195" width="170" height="310" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="1055" y="230" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">空いている範囲</text>
+  <text x="1055" y="260" font-size="14" text-anchor="middle" fill="#374151">10.0.4.0 〜</text>
+  <text x="1055" y="282" font-size="14" text-anchor="middle" fill="#374151">10.0.255.255</text>
+  <text x="1055" y="320" font-size="14" text-anchor="middle" fill="#374151">あとから</text>
+  <text x="1055" y="342" font-size="14" text-anchor="middle" fill="#374151">サブネットを</text>
+  <text x="1055" y="364" font-size="14" text-anchor="middle" fill="#374151">足せる</text>
+  <text x="600" y="560" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">「パブリック」かどうかは名前ではなく、ルートテーブルにインターネットゲートウェイへのルートがあるかで決まる（03 章）</text>
+</svg>

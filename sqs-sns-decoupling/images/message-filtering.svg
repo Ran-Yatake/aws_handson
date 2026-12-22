@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">メッセージフィルタリング</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">購読ごとに「フィルターポリシー」を付けると、条件に合うメッセージだけが届く</text>
+  <rect x="40" y="140" width="330" height="200" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="56" y="166" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">発行するメッセージ</text>
+  <text x="60" y="205" font-size="14" text-anchor="start" fill="#374151">本文：注文の JSON</text>
+  <text x="60" y="240" font-size="14" text-anchor="start" fill="#374151">メッセージ属性：</text>
+  <text x="80" y="270" font-size="14" text-anchor="start" fill="#2563EB">amount = 6400（Number）</text>
+  <text x="80" y="300" font-size="14" text-anchor="start" fill="#2563EB">member = false（String）</text>
+  <rect x="470" y="120" width="210" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="575.0" y="158.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">在庫引当のキュー</text>
+  <rect x="700" y="130" width="350" height="50" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="875" y="161" font-size="13" text-anchor="middle" fill="#374151">フィルターなし</text>
+  <text x="1070" y="161" font-size="15" font-weight="bold" text-anchor="start" fill="#059669">届く ✓</text>
+  <line x1="370" y1="240" x2="468" y2="155" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <rect x="470" y="215" width="210" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="575.0" y="253.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">メール通知のキュー</text>
+  <rect x="700" y="225" width="350" height="50" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="875" y="256" font-size="13" text-anchor="middle" fill="#374151">フィルターなし</text>
+  <text x="1070" y="256" font-size="15" font-weight="bold" text-anchor="start" fill="#059669">届く ✓</text>
+  <line x1="370" y1="240" x2="468" y2="250" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <rect x="470" y="310" width="210" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="575.0" y="348.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">ポイントのキュー</text>
+  <rect x="700" y="320" width="350" height="50" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="875" y="351" font-size="13" text-anchor="middle" fill="#374151">{"member": ["true"]}</text>
+  <text x="1070" y="351" font-size="15" font-weight="bold" text-anchor="start" fill="#DC2626">届かない ✕</text>
+  <line x1="370" y1="240" x2="468" y2="345" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <rect x="470" y="405" width="210" height="70" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="575.0" y="443.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">メールの購読</text>
+  <rect x="700" y="415" width="350" height="50" rx="8" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="875" y="446" font-size="13" text-anchor="middle" fill="#374151">{"amount": [{"numeric": ["&gt;=", 5000]}]}</text>
+  <text x="1070" y="446" font-size="15" font-weight="bold" text-anchor="start" fill="#059669">届く ✓</text>
+  <line x1="370" y1="240" x2="468" y2="440" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <rect x="40" y="510" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="541.0" font-size="15" text-anchor="start" fill="#374151">フィルターはメッセージ属性（既定）か、本文（スコープを MessageBody に）に対して書ける。受け取る側で捨てるより安くて簡単</text>
+</svg>

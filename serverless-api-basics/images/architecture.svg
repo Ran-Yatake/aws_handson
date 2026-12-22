@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">完成する構成</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">学童クラブ「そらいろクラブ」のお知らせ掲示板 API（サーバーを 1 台も持たない）</text>
+  <rect x="30" y="120" width="250" height="520" rx="12" fill="#F9FAFB" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="155" y="148" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">学生の PC</text>
+  <rect x="50" y="170" width="210" height="110" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="155.0" y="210.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#0369A1">ブラウザ</text>
+  <text x="155.0" y="230.9" font-size="13" text-anchor="middle" fill="#374151">web/index.html</text>
+  <text x="155.0" y="250.9" font-size="13" text-anchor="middle" fill="#374151">localhost:8000 で開く</text>
+  <circle cx="70" cy="190" r="15" fill="#1F2937"/>
+  <text x="70" y="195.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <rect x="50" y="300" width="210" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="155.0" y="345.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">curl / PowerShell</text>
+  <text x="155.0" y="365.6" font-size="13" text-anchor="middle" fill="#374151">Invoke-RestMethod</text>
+  <circle cx="70" cy="320" r="15" fill="#1F2937"/>
+  <text x="70" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <rect x="50" y="420" width="210" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="155.0" y="455.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">tools/</text>
+  <text x="155.0" y="475.6" font-size="13" text-anchor="middle" fill="#374151">seed.py・burst.py</text>
+  <text x="155.0" y="495.6" font-size="13" text-anchor="middle" fill="#374151">leftovers.py</text>
+  <rect x="50" y="540" width="210" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="155.0" y="575.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">マネジメント</text>
+  <text x="155.0" y="595.2" font-size="13" text-anchor="middle" fill="#374151">コンソール（本編）</text>
+  <rect x="310" y="120" width="870" height="520" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="330" y="148" font-size="17" font-weight="bold" text-anchor="start" fill="#B45309">AWS クラウド ・ 東京リージョン（ap-northeast-1）</text>
+  <rect x="340" y="180" width="260" height="250" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="487" y="214" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">API Gateway（HTTP API）</text>
+  <circle cx="360" cy="200" r="15" fill="#1F2937"/>
+  <text x="360" y="205.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <rect x="355" y="235" width="230" height="32" rx="8" fill="#FFFFFF" stroke="#9333EA" stroke-width="1.5"/>
+  <text x="470" y="256" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">GET /notices</text>
+  <rect x="355" y="277" width="230" height="32" rx="8" fill="#FFFFFF" stroke="#9333EA" stroke-width="1.5"/>
+  <text x="470" y="298" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">POST /notices</text>
+  <rect x="355" y="319" width="230" height="32" rx="8" fill="#FFFFFF" stroke="#9333EA" stroke-width="1.5"/>
+  <text x="470" y="340" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">DELETE /notices/{noticeId}</text>
+  <text x="470" y="375" font-size="13" text-anchor="middle" fill="#374151">ステージ $default（自動デプロイ）</text>
+  <text x="470" y="398" font-size="13" text-anchor="middle" fill="#374151">CORS ・ スロットリング</text>
+  <line x1="260" y1="225" x2="338" y2="250" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrS)"/>
+  <line x1="260" y1="350" x2="338" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="260" y1="470" x2="338" y2="400" stroke="#374151" stroke-width="2.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <rect x="650" y="180" width="250" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="775.0" y="231.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda 関数</text>
+  <text x="775.0" y="251.3" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices-api</text>
+  <text x="775.0" y="271.3" font-size="13" text-anchor="middle" fill="#374151">Python 3.13 ・ 256 MB ・ 10 秒</text>
+  <text x="775.0" y="291.3" font-size="13" text-anchor="middle" fill="#374151">環境変数 TABLE_NAME</text>
+  <circle cx="670" cy="200" r="15" fill="#1F2937"/>
+  <text x="670" y="205.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="600" y1="255" x2="648" y2="255" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="624" y="245" font-size="12" font-weight="bold" text-anchor="middle" fill="#C2410C">統合</text>
+  <rect x="650" y="360" width="250" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="775.0" y="395.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">実行ロール（IAM）</text>
+  <text x="775.0" y="415.6" font-size="13" text-anchor="middle" fill="#374151">ログ + テーブルの読み書き</text>
+  <circle cx="670" cy="380" r="15" fill="#1F2937"/>
+  <text x="670" y="385.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="775" y1="332" x2="775" y2="358" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <rect x="940" y="180" width="220" height="150" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1050.0" y="231.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F766E">DynamoDB</text>
+  <text x="1050.0" y="251.3" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices</text>
+  <text x="1050.0" y="271.3" font-size="13" text-anchor="middle" fill="#374151">キー: noticeId</text>
+  <text x="1050.0" y="291.3" font-size="13" text-anchor="middle" fill="#374151">オンデマンド</text>
+  <circle cx="960" cy="200" r="15" fill="#1F2937"/>
+  <text x="960" y="205.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="900" y1="255" x2="938" y2="255" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)" marker-start="url(#arrG)"/>
+  <rect x="940" y="360" width="220" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1050.0" y="400.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">CloudWatch Logs</text>
+  <text x="1050.0" y="420.6" font-size="13" text-anchor="middle" fill="#374151">/aws/lambda/</text>
+  <text x="1050.0" y="440.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices-api</text>
+  <circle cx="960" cy="380" r="15" fill="#1F2937"/>
+  <text x="960" y="385.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <path d="M 900 300 C 920 330, 920 380, 938 400" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="340" y="470" width="260" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="470.0" y="515.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda 関数（練習用）</text>
+  <text x="470.0" y="535.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-hello</text>
+  <text x="470.0" y="555.6" font-size="13" text-anchor="middle" fill="#374151">テストイベント・ログ</text>
+  <text x="470.0" y="575.6" font-size="13" text-anchor="middle" fill="#374151">タイムアウト・メモリ</text>
+  <circle cx="360" cy="490" r="15" fill="#1F2937"/>
+  <text x="360" y="495.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <rect x="650" y="490" width="510" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="905.0" y="535.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">07 章：同じ構成を CDK で</text>
+  <text x="905.0" y="556.0" font-size="14" text-anchor="middle" fill="#374151">ServerlessApiBasicsStack</text>
+  <text x="905.0" y="577.0" font-size="14" text-anchor="middle" fill="#374151">（serverless-api-basics-*）</text>
+  <circle cx="670" cy="510" r="15" fill="#1F2937"/>
+  <text x="670" y="515.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+</svg>

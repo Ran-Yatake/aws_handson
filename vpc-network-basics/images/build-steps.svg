@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">「VPC のみ」から部品を 1 つずつ足していく（03 章）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">コンソールの「VPC など」なら一度に作れるが、この教材では部品の役割がわかるように手で組み立てる</text>
+  <rect x="40" y="130" width="185" height="150" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="132.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">VPC のみ</text>
+  <text x="132.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">10.0.0.0/16</text>
+  <text x="132.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">DNS ホスト名 ON</text>
+  <circle cx="40" cy="130" r="15" fill="#1F2937"/>
+  <text x="40" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="225" y1="205" x2="247" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="250" y="130" width="185" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="342.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">サブネット ×4</text>
+  <text x="342.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">2 AZ ×</text>
+  <text x="342.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">パブリック/プライベート</text>
+  <circle cx="250" cy="130" r="15" fill="#1F2937"/>
+  <text x="250" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="435" y1="205" x2="457" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="460" y="130" width="185" height="150" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="552.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">IGW</text>
+  <text x="552.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">作成して</text>
+  <text x="552.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">VPC にアタッチ</text>
+  <circle cx="460" cy="130" r="15" fill="#1F2937"/>
+  <text x="460" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="645" y1="205" x2="667" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="670" y="130" width="185" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="762.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">ルートテーブル ×2</text>
+  <text x="762.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">public-rt に</text>
+  <text x="762.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">0.0.0.0/0 → IGW</text>
+  <circle cx="670" cy="130" r="15" fill="#1F2937"/>
+  <text x="670" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="855" y1="205" x2="877" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="880" y="130" width="185" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="972.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">関連付け</text>
+  <text x="972.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">public-rt → 公開側</text>
+  <text x="972.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">private-rt → 非公開側</text>
+  <circle cx="880" cy="130" r="15" fill="#1F2937"/>
+  <text x="880" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1065" y1="205" x2="1087" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1090" y="130" width="185" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1182.5" y="187.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">IP 自動割当</text>
+  <text x="1182.5" y="214.9" font-size="13" text-anchor="middle" fill="#374151">パブリックの</text>
+  <text x="1182.5" y="233.9" font-size="13" text-anchor="middle" fill="#374151">サブネットだけ ON</text>
+  <circle cx="1090" cy="130" r="15" fill="#1F2937"/>
+  <text x="1090" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="320" width="1220" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="355" font-size="15" fill="#374151">ここまでで「パブリックサブネットの EC2 がインターネットとやり取りできる」状態になる（料金がかかる部品はまだない）</text>
+  <text x="60" y="388" font-size="15" fill="#374151">private-rt には local のルートだけ。VPC を作ったときの「メインルートテーブル」は使わない（さわらない）</text>
+  <text x="60" y="421" font-size="15" font-weight="bold" fill="#2563EB">→ 04 章で EC2 とエンドポイント、05 章で S3 ゲートウェイエンドポイントと NAT を足す</text>
+</svg>

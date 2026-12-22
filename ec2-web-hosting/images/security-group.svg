@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">セキュリティグループは「ステートフル」</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">入ってくる通信を許可すれば、その返事（戻りの通信）は自動で通る。許可していない通信はすべて拒否</text>
+  <rect x="40" y="130" width="260" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="170.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さんのブラウザ</text>
+  <text x="170.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">送信元ポートは 50123 など</text>
+  <text x="170.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">（毎回ちがう番号）</text>
+  <rect x="40" y="300" width="260" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="170.0" y="346.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">知らない人</text>
+  <text x="170.0" y="368.0" font-size="13" text-anchor="middle" fill="#374151">SSH 22 番で入ろうとする</text>
+  <rect x="560" y="115" width="40" height="300" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="580" y="440" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">SG（門番）</text>
+  <rect x="860" y="130" width="300" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1010.0" y="191.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2（Apache）</text>
+  <text x="1010.0" y="214.0" font-size="14" text-anchor="middle" fill="#374151">80 番で待ち受け</text>
+  <line x1="300" y1="170" x2="858" y2="170" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="430" y="160" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">① HTTP（宛先 80 番）→ ルールで許可</text>
+  <line x1="858" y1="225" x2="302" y2="225" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="430" y="250" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">② 返事は自動で通る（戻りのルールは不要）</text>
+  <line x1="300" y1="350" x2="556" y2="350" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="430" y="340" font-size="14" font-weight="bold" text-anchor="middle" fill="#DC2626">ルールがない → 拒否</text>
+  <rect x="40" y="470" width="1120" height="90" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="500" font-size="15" font-weight="bold" text-anchor="start" fill="#374151">komugido-web-sg のルール</text>
+  <text x="60" y="530" font-size="14" text-anchor="start" fill="#374151">インバウンド：HTTP  TCP 80  0.0.0.0/0（これだけ。SSH 22 番は作らない）</text>
+  <text x="620" y="530" font-size="14" text-anchor="start" fill="#374151">アウトバウンド：すべて許可（既定。dnf・SSM に使う）</text>
+  <rect x="40" y="575" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="606.5" font-size="15" text-anchor="start" fill="#374151">比較：ネットワーク ACL（サブネットの門）は「ステートレス」。戻りの通信（一時ポート）も別に許可が必要で、拒否ルールも書ける</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">メトリクスを特定する 5 つの要素</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ「CPUUtilization」でも、ディメンションが違えば別のメトリクス</text>
+  <rect x="40" y="130" width="210" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="145.0" y="180.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">名前空間</text>
+  <text x="145.0" y="203.3" font-size="14" text-anchor="middle" fill="#374151">AWS/EC2</text>
+  <text x="145.0" y="224.3" font-size="14" text-anchor="middle" fill="#374151">（どのサービスか）</text>
+  <circle cx="58" cy="148" r="15" fill="#1F2937"/>
+  <text x="58" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="268" y="130" width="210" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="373.0" y="180.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">メトリクス名</text>
+  <text x="373.0" y="203.3" font-size="14" text-anchor="middle" fill="#374151">CPUUtilization</text>
+  <text x="373.0" y="224.3" font-size="14" text-anchor="middle" fill="#374151">（何を測るか）</text>
+  <circle cx="286" cy="148" r="15" fill="#1F2937"/>
+  <text x="286" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="496" y="130" width="210" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="601.0" y="180.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">ディメンション</text>
+  <text x="601.0" y="203.3" font-size="14" text-anchor="middle" fill="#374151">InstanceId=i-0abc…</text>
+  <text x="601.0" y="224.3" font-size="14" text-anchor="middle" fill="#374151">（どれの値か）</text>
+  <circle cx="514" cy="148" r="15" fill="#1F2937"/>
+  <text x="514" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="724" y="130" width="210" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="829.0" y="180.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">統計</text>
+  <text x="829.0" y="203.3" font-size="14" text-anchor="middle" fill="#374151">Average・Maximum</text>
+  <text x="829.0" y="224.3" font-size="14" text-anchor="middle" fill="#374151">Sum・SampleCount</text>
+  <circle cx="742" cy="148" r="15" fill="#1F2937"/>
+  <text x="742" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="952" y="130" width="210" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1057.0" y="180.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">期間</text>
+  <text x="1057.0" y="203.3" font-size="14" text-anchor="middle" fill="#374151">1 分・5 分…</text>
+  <text x="1057.0" y="224.3" font-size="14" text-anchor="middle" fill="#374151">（まとめる幅）</text>
+  <circle cx="970" cy="148" r="15" fill="#1F2937"/>
+  <text x="970" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="40" y="300" width="1120" height="120" rx="12" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="60" y="335" font-size="18" font-weight="bold" text-anchor="start" fill="#1F2937">例：「AWS/EC2 の CPUUtilization、InstanceId=i-0abc の、1 分ごとの平均（Average）」</text>
+  <text x="60" y="370" font-size="18" font-weight="bold" text-anchor="start" fill="#1F2937">例：「CWAgent の mem_used_percent、InstanceId=i-0abc の、5 分ごとの最大（Maximum）」</text>
+  <text x="60" y="402" font-size="18" font-weight="bold" text-anchor="start" fill="#1F2937">例：「Yunoka/Web の Http5xxCount（ディメンションなし）の、1 分ごとの合計（Sum）」</text>
+  <rect x="40" y="450" width="1120" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="491.88" font-size="16" text-anchor="start" fill="#374151">名前空間 AWS/ で始まるもの＝AWS が送る標準メトリクス。それ以外（CWAgent・Yunoka/Web）＝カスタムメトリクス（有料）</text>
+</svg>

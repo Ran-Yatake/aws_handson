@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C3AED"/><stop offset="0.55" stop-color="#F97316"/><stop offset="1" stop-color="#FDE68A"/></linearGradient></defs>
+  <rect width="320" height="240" fill="url(#sky)"/>
+  <circle cx="160" cy="165" r="38" fill="#FDBA74"/>
+  <rect y="170" width="320" height="70" fill="#92400E"/>
+  <rect x="30" y="120" width="6" height="50" fill="#1F2937"/><rect x="36" y="120" width="40" height="4" fill="#1F2937"/><rect x="72" y="120" width="4" height="50" fill="#1F2937"/>
+  <text x="300" y="228" font-size="12" text-anchor="end" fill="#FFFFFF" font-family="sans-serif">DUMMY</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ポリシーの JSON の部品</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">policies/tsubame-designers-s3.json の 1 つのステートメント</text>
+  <rect x="40" y="110" width="600" height="470" rx="12" fill="#111827" stroke="#374151" stroke-width="1.5"/>
+  <text x="62" y="145" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">{</text>
+  <text x="62" y="170" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">  "Version": "2012-10-17",</text>
+  <text x="62" y="195" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">  "Statement": [</text>
+  <text x="62" y="220" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">    {</text>
+  <text x="62" y="245" font-size="15" fill="#9CA3AF" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      "Sid": "ListOnlyDesignAndSharedFolders",</text>
+  <text x="62" y="270" font-size="15" fill="#6EE7B7" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      "Effect": "Allow",</text>
+  <text x="62" y="295" font-size="15" fill="#93C5FD" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      "Action": "s3:ListBucket",</text>
+  <text x="62" y="320" font-size="15" fill="#FDBA74" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      "Resource":</text>
+  <text x="62" y="345" font-size="15" fill="#FDBA74" font-family="Consolas,'Courier New',monospace" xml:space="preserve">        "arn:aws:s3:::tsubame-files-&lt;ACCOUNT_ID&gt;",</text>
+  <text x="62" y="370" font-size="15" fill="#D8B4FE" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      "Condition": {</text>
+  <text x="62" y="395" font-size="15" fill="#D8B4FE" font-family="Consolas,'Courier New',monospace" xml:space="preserve">        "StringLike": {</text>
+  <text x="62" y="420" font-size="15" fill="#D8B4FE" font-family="Consolas,'Courier New',monospace" xml:space="preserve">          "s3:prefix": ["", "design/*", "shared/*"]</text>
+  <text x="62" y="445" font-size="15" fill="#D8B4FE" font-family="Consolas,'Courier New',monospace" xml:space="preserve">        }</text>
+  <text x="62" y="470" font-size="15" fill="#D8B4FE" font-family="Consolas,'Courier New',monospace" xml:space="preserve">      }</text>
+  <text x="62" y="495" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">    }</text>
+  <text x="62" y="520" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">  ]</text>
+  <text x="62" y="545" font-size="15" fill="#E5E7EB" font-family="Consolas,'Courier New',monospace" xml:space="preserve">}</text>
+  <rect x="690" y="170" width="470" height="62" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="710" y="207" font-size="19" font-weight="bold" fill="#059669">Effect</text>
+  <text x="840" y="207" font-size="15" fill="#374151">Allow（許可）か Deny（拒否）</text>
+  <rect x="690" y="245" width="470" height="62" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="710" y="282" font-size="19" font-weight="bold" fill="#2563EB">Action</text>
+  <text x="840" y="282" font-size="15" fill="#374151">操作。サービス:API 名（s3:ListBucket）</text>
+  <rect x="690" y="320" width="470" height="62" rx="10" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="710" y="357" font-size="19" font-weight="bold" fill="#C2410C">Resource</text>
+  <text x="840" y="357" font-size="15" fill="#374151">対象の ARN（ListBucket はバケット）</text>
+  <rect x="690" y="400" width="470" height="62" rx="10" fill="#F3E8FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="710" y="437" font-size="19" font-weight="bold" fill="#7E22CE">Condition</text>
+  <text x="840" y="437" font-size="15" fill="#374151">条件。演算子 { 条件キー: 値 }</text>
+  <line x1="640" y1="265" x2="688" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="640" y1="290" x2="688" y2="275" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="640" y1="330" x2="688" y2="350" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="640" y1="420" x2="688" y2="430" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <rect x="690" y="500" width="470" height="85" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="710" y="530" font-size="16" font-weight="bold" fill="#374151">Principal（だれに）は書かない</text>
+  <text x="710" y="556" font-size="14" fill="#374151">付けた相手（グループ・ユーザー・ロール）が主語になる</text>
+  <text x="710" y="576" font-size="13" fill="#6B7280">※ バケットポリシー・信頼ポリシーには書く</text>
+</svg>

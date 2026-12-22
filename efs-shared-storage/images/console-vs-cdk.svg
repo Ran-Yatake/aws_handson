@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">コンソール編と CDK 版のちがい</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ「2 台で EFS を共有」でも、作り方と消え方が違う</text>
+  <rect x="40" y="110" width="590" height="420" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="335" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#C2410C">コンソール編（03〜06 章）</text>
+  <text x="70" y="190" font-size="15" text-anchor="start" fill="#374151">・VPC：デフォルト VPC の 1a・1c</text>
+  <text x="70" y="236" font-size="15" text-anchor="start" fill="#374151">・EFS：画面で作成（自動バックアップはオフ）</text>
+  <text x="70" y="282" font-size="15" text-anchor="start" fill="#374151">・マウント：Session Manager で手で mount</text>
+  <text x="70" y="328" font-size="15" text-anchor="start" fill="#374151">・再起動対策：/etc/fstab に手で追記</text>
+  <text x="70" y="374" font-size="15" text-anchor="start" fill="#374151">・EBS：手で mkfs・mount・スナップショット</text>
+  <text x="70" y="420" font-size="15" text-anchor="start" fill="#374151">・S3：kamome-drafts-&lt;ID&gt;（名前を自分で）</text>
+  <text x="70" y="466" font-size="15" text-anchor="start" fill="#374151">・後片付け：08 章の順番で 1 つずつ</text>
+  <rect x="670" y="110" width="590" height="420" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="965" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#7E22CE">CDK 版（07 章）</text>
+  <text x="700" y="190" font-size="15" text-anchor="start" fill="#374151">・VPC：自分で作る 2 AZ の VPC（10.0.0.0/16）</text>
+  <text x="700" y="236" font-size="15" text-anchor="start" fill="#374151">・EFS：RemovalPolicy.DESTROY・Elastic・IA 30 日</text>
+  <text x="700" y="282" font-size="15" text-anchor="start" fill="#374151">・マウント：user data が起動時に自動で</text>
+  <text x="700" y="328" font-size="15" text-anchor="start" fill="#374151">・再起動対策：user data が /etc/fstab に書く</text>
+  <text x="700" y="374" font-size="15" text-anchor="start" fill="#374151">・EBS：ec2.Volume（AZ 必須）＋ user data</text>
+  <text x="700" y="420" font-size="15" text-anchor="start" fill="#374151">・S3：名前は自動・autoDeleteObjects</text>
+  <text x="700" y="466" font-size="15" text-anchor="start" fill="#374151">・後片付け：npx cdk destroy でまとめて</text>
+</svg>

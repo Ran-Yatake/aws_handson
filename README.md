@@ -1,12 +1,31 @@
 # AWS ハンズオン教材集
 
 AWS のサービスを組み合わせて、実際に動くシステムを作りながら学ぶ日本語のハンズオン教材です。
-各教材は CDK（TypeScript）でインフラを構築し、Lambda やツールは Python で書かれています。章ごとの手順書（Markdown）と構成図（SVG）が付いています。
+入門編はマネジメントコンソールで手を動かし、最後に同じ構成を CDK（TypeScript）で作って答え合わせをします。応用編は CDK でインフラを構築し、Lambda やツールは Python で書かれています。章ごとの手順書（Markdown）と構成図（SVG）が付いています。
 
 > [!CAUTION]
 > 教材の手順を実行すると AWS の料金が発生します。必ず自分の学習用アカウントで行い、各教材の「後片付け」の章に従ってリソースを削除してください。
 
 ## 教材一覧
+
+### 入門編（SAA レベル・マネジメントコンソール中心）
+
+はじめて AWS を触る人向けです。上から順に進めるのがおすすめです。
+
+| 教材 | テーマ |
+|---|---|
+| [はじめての EC2 で Web サイトを公開しよう](ec2-web-hosting/README.md) | EC2・セキュリティグループ・user data・AMI |
+| [VPC とネットワークの基本を作って学ぼう](vpc-network-basics/README.md) | サブネット・ルートテーブル・NAT・エンドポイント |
+| [ALB と Auto Scaling で落ちない Web サイトにしよう](alb-autoscaling/README.md) | マルチ AZ・負荷分散・自動復旧・自動拡張 |
+| [EC2 と RDS で 2 層構成の Web アプリを作ろう](rds-two-tier/README.md) | プライベートサブネットの DB・Secrets Manager・バックアップ |
+| [S3 と CloudFront で静的サイトを世界に配信しよう](s3-cloudfront-site/README.md) | S3・CloudFront・OAC・キャッシュ |
+| [EBS・EFS・S3 を比べて共有ストレージを作ろう](efs-shared-storage/README.md) | EBS・EFS・S3 の違い・マウントターゲット・スナップショット |
+| [Lambda と API Gateway ではじめるサーバーレス API](serverless-api-basics/README.md) | Lambda・API Gateway（HTTP API）・DynamoDB |
+| [IAM で安全な権限設計を学ぼう](iam-basics/README.md) | ユーザー・グループ・ロール・ポリシーと最小権限 |
+| [SQS と SNS でシステムを疎結合にしよう](sqs-sns-decoupling/README.md) | キュー・DLQ・FIFO・ファンアウト・再試行 |
+| [CloudWatch で監視とアラートを始めよう](cloudwatch-monitoring/README.md) | メトリクス・ログ・アラーム・ダッシュボード |
+
+### 応用編（CDK で構築）
 
 | 教材 | テーマ |
 |---|---|

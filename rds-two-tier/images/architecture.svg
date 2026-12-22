@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">架空のカフェ「ほしぞら珈琲」の予約アプリ：Web 層（パブリック）と DB 層（プライベート）の 2 層構成</text>
+  <rect x="20" y="330" width="150" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="95.0" y="368.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">利用者</text>
+  <text x="95.0" y="394.0" font-size="13" text-anchor="middle" fill="#374151">ブラウザ</text>
+  <circle cx="38" cy="348" r="15" fill="#1F2937"/>
+  <text x="38" y="353.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="200" y="110" width="980" height="710" rx="14" fill="#F3F4F6" fill-opacity="0.45" stroke="#6B7280" stroke-width="2"/>
+  <text x="214" y="132" font-size="14" font-weight="bold" fill="#374151">AWS クラウド（東京リージョン ap-northeast-1）</text>
+  <rect x="240" y="150" width="640" height="650" rx="14" fill="#E0E7FF" fill-opacity="0.45" stroke="#4F46E5" stroke-width="2"/>
+  <text x="254" y="172" font-size="14" font-weight="bold" fill="#4F46E5">VPC  hoshizora-vpc（10.0.0.0/16）</text>
+  <rect x="270" y="185" width="290" height="540" rx="14" fill="#FFFFFF" fill-opacity="0.45" stroke="#374151" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="284" y="207" font-size="14" font-weight="bold" fill="#1F2937">AZ  ap-northeast-1a</text>
+  <rect x="575" y="185" width="290" height="540" rx="14" fill="#FFFFFF" fill-opacity="0.45" stroke="#374151" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="589" y="207" font-size="14" font-weight="bold" fill="#1F2937">AZ  ap-northeast-1c</text>
+  <rect x="285" y="220" width="260" height="220" rx="14" fill="#DBEAFE" fill-opacity="0.45" stroke="#2563EB" stroke-width="2"/>
+  <text x="299" y="242" font-size="13" font-weight="bold" fill="#2563EB">パブリックサブネット 10.0.0.0/20</text>
+  <rect x="590" y="220" width="260" height="220" rx="14" fill="#DBEAFE" fill-opacity="0.45" stroke="#2563EB" stroke-width="2"/>
+  <text x="604" y="242" font-size="13" font-weight="bold" fill="#2563EB">パブリックサブネット 10.0.16.0/20</text>
+  <rect x="280" y="463" width="575" height="254" rx="16" fill="none" stroke="#0D9488" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <rect x="285" y="470" width="260" height="240" rx="14" fill="#D1FAE5" fill-opacity="0.45" stroke="#059669" stroke-width="2"/>
+  <text x="299" y="492" font-size="12" font-weight="bold" fill="#059669">プライベートサブネット 10.0.128.0/20</text>
+  <rect x="590" y="470" width="260" height="240" rx="14" fill="#D1FAE5" fill-opacity="0.45" stroke="#059669" stroke-width="2"/>
+  <text x="604" y="492" font-size="12" font-weight="bold" fill="#059669">プライベートサブネット 10.0.144.0/20</text>
+  <rect x="305" y="260" width="220" height="160" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="415.0" y="304.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">Web サーバー（EC2）</text>
+  <text x="415.0" y="328.0" font-size="12" text-anchor="middle" fill="#374151">t4g.micro・Amazon Linux 2023</text>
+  <text x="415.0" y="347.0" font-size="12" text-anchor="middle" fill="#374151">Flask ＋ gunicorn</text>
+  <text x="415.0" y="366.0" font-size="12" text-anchor="middle" fill="#374151">SG: hoshizora-web-sg</text>
+  <text x="415.0" y="385.0" font-size="12" text-anchor="middle" fill="#374151">IAM ロール付き</text>
+  <circle cx="323" cy="278" r="15" fill="#1F2937"/>
+  <text x="323" y="283.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <text x="720" y="420" font-size="12" text-anchor="middle" fill="#6B7280">（発展：2 台目の Web サーバー）</text>
+  <rect x="305" y="510" width="220" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="415.0" y="559.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">RDS for MySQL 8.4</text>
+  <text x="415.0" y="583.0" font-size="12" text-anchor="middle" fill="#374151">db.t4g.micro・シングル AZ</text>
+  <text x="415.0" y="602.0" font-size="12" text-anchor="middle" fill="#374151">gp3 20 GB・暗号化あり</text>
+  <text x="415.0" y="621.0" font-size="12" text-anchor="middle" fill="#374151">SG: hoshizora-db-sg</text>
+  <text x="415.0" y="640.0" font-size="12" text-anchor="middle" fill="#374151">自動バックアップ 1 日</text>
+  <circle cx="323" cy="528" r="15" fill="#1F2937"/>
+  <text x="323" y="533.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="615" y="610" width="210" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="720.0" y="641.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">（スタンバイ用）</text>
+  <text x="720.0" y="663.5" font-size="12" text-anchor="middle" fill="#374151">マルチ AZ にすると使う</text>
+  <circle cx="700" cy="452" r="12" fill="#1F2937"/>
+  <text x="700" y="457.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="694.6" y="445" width="190.7" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="790" y="458" font-size="12" font-weight="bold" text-anchor="middle" fill="#0F766E">DB サブネットグループ（2 AZ）</text>
+  <rect x="215" y="345" width="70" height="60" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="250.0" y="376.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">IGW</text>
+  <line x1="170" y1="375" x2="213" y2="375" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="285" y1="360" x2="303" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="220.6" y="327" width="58.7" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="250" y="340" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">HTTP 80</text>
+  <line x1="415" y1="422" x2="415" y2="508" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="428.6" y="452" width="82.7" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="470" y="465" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">3306（TLS）</text>
+  <rect x="300" y="735" width="300" height="44" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="450.0" y="758.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">S3 ゲートウェイエンドポイント</text>
+  <text x="615" y="763" font-size="12" fill="#B45309">← プライベートサブネットのルートテーブルに付く</text>
+  <rect x="920" y="170" width="240" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1040.0" y="198.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">Secrets Manager</text>
+  <text x="1040.0" y="222.0" font-size="12" text-anchor="middle" fill="#374151">DB のユーザー名とパスワード</text>
+  <text x="1040.0" y="241.0" font-size="12" text-anchor="middle" fill="#374151">（RDS が管理・自動ローテーション）</text>
+  <circle cx="938" cy="188" r="15" fill="#1F2937"/>
+  <text x="938" y="193.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="920" y="290" width="240" height="80" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1040.0" y="322.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">Systems Manager</text>
+  <text x="1040.0" y="346.5" font-size="12" text-anchor="middle" fill="#374151">Session Manager（SSH なし）</text>
+  <circle cx="938" cy="308" r="15" fill="#1F2937"/>
+  <text x="938" y="313.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">8</text>
+  <rect x="920" y="420" width="240" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1040.0" y="448.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">CloudWatch</text>
+  <text x="1040.0" y="472.0" font-size="12" text-anchor="middle" fill="#374151">メトリクス・Database Insights</text>
+  <text x="1040.0" y="491.0" font-size="12" text-anchor="middle" fill="#374151">（スタンダード）</text>
+  <circle cx="938" cy="438" r="15" fill="#1F2937"/>
+  <text x="938" y="443.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">7</text>
+  <rect x="920" y="540" width="240" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1040.0" y="563.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">バックアップ</text>
+  <text x="1040.0" y="587.5" font-size="12" text-anchor="middle" fill="#374151">自動バックアップ（PITR）</text>
+  <text x="1040.0" y="606.5" font-size="12" text-anchor="middle" fill="#374151">手動スナップショット</text>
+  <text x="1040.0" y="625.5" font-size="12" text-anchor="middle" fill="#374151">（保存先は AWS が管理）</text>
+  <circle cx="938" cy="558" r="15" fill="#1F2937"/>
+  <text x="938" y="563.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <path d="M 527 290 C 700 290, 800 215, 918 215" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <rect x="666.3" y="267" width="107.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="720" y="280" font-size="12" font-weight="bold" text-anchor="middle" fill="#7E22CE">GetSecretValue</text>
+  <path d="M 918 330 C 760 330, 640 350, 527 352" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <path d="M 527 540 C 700 540, 820 470, 918 465" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <path d="M 527 580 C 700 580, 820 590, 918 590" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+</svg>

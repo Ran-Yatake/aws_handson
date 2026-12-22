@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">キューの基本：送る・受ける・消す</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">受信しただけでは消えない。処理が終わったら、受け取った側が削除する</text>
+  <rect x="40" y="200" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="140.0" y="240.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">プロデューサー</text>
+  <text x="140.0" y="262.0" font-size="13" text-anchor="middle" fill="#374151">送る側</text>
+  <text x="140.0" y="282.0" font-size="13" text-anchor="middle" fill="#374151">（注文受付）</text>
+  <rect x="420" y="160" width="330" height="200" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="585" y="190" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">SQS キュー shioridou-stock-queue</text>
+  <rect x="450" y="230" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="473.0" y="249.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">A</text>
+  <rect x="510" y="230" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="533.0" y="249.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">B</text>
+  <rect x="570" y="230" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="593.0" y="249.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">C</text>
+  <rect x="650" y="230" width="46" height="30" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="673.0" y="249.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">D</text>
+  <text x="535" y="290" font-size="13" text-anchor="middle" fill="#374151">待機中（受信できる）</text>
+  <text x="673" y="290" font-size="13" text-anchor="middle" fill="#374151">処理中</text>
+  <text x="673" y="308" font-size="12" text-anchor="middle" fill="#6B7280">（見えない）</text>
+  <rect x="930" y="200" width="220" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1040.0" y="240.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">コンシューマー</text>
+  <text x="1040.0" y="262.0" font-size="13" text-anchor="middle" fill="#374151">受け取る側</text>
+  <text x="1040.0" y="282.0" font-size="13" text-anchor="middle" fill="#374151">（在庫引当の係）</text>
+  <line x1="240" y1="255" x2="418" y2="255" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="329.0" y="243" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">① 送信 SendMessage</text>
+  <line x1="752" y1="230" x2="928" y2="230" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="840.0" y="218" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">② 受信 ReceiveMessage</text>
+  <line x1="928" y1="290" x2="752" y2="290" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="840.0" y="318" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">③ 削除 DeleteMessage</text>
+  <circle cx="330" cy="285" r="15" fill="#1F2937"/>
+  <text x="330" y="290.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <circle cx="840" cy="195" r="15" fill="#1F2937"/>
+  <text x="840" y="200.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <circle cx="840" cy="335" r="15" fill="#1F2937"/>
+  <text x="840" y="340.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="40" y="400" width="1110" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="431.0" font-size="15" text-anchor="start" fill="#374151">② で受け取ったメッセージは「処理中」になり、可視性タイムアウトの間、ほかの人には見えない</text>
+  <rect x="40" y="465" width="1110" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="496.0" font-size="15" text-anchor="start" fill="#374151">③ の削除をしないまま時間が過ぎると、また「待機中」に戻る（＝失敗したら自動でやり直しになる）</text>
+</svg>

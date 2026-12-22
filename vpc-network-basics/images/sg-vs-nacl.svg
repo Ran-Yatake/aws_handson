@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">セキュリティグループとネットワーク ACL</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">NACL はサブネットの「門」、SG は EC2 の「部屋の鍵」。2 つとも通れたときだけ届く</text>
+  <rect x="40" y="110" width="560" height="330" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" fill="#4F46E5">VPC</text>
+  <rect x="110" y="150" width="470" height="270" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="122" y="174" font-size="15" font-weight="bold" fill="#059669">public-a（NACL はサブネットの境目でチェック）</text>
+  <rect x="100" y="150" width="20" height="240" fill="#FCA5A5" stroke="#DC2626" stroke-width="2"/>
+  <text x="110" y="412" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">NACL</text>
+  <rect x="300" y="220" width="220" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="410.0" y="286.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">Web 用 EC2</text>
+  <text x="410.0" y="314.9" font-size="14" text-anchor="middle" fill="#374151">httpd</text>
+  <rect x="290" y="210" width="240" height="170" rx="12" fill="none" stroke="#2563EB" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="410" y="400" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">SG（EC2 ごとにチェック）</text>
+  <line x1="20" y1="295" x2="98" y2="295" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="122" y1="295" x2="288" y2="295" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="630" y="140" font-size="15" font-weight="bold" fill="#1F2937"></text>
+  <text x="740" y="140" font-size="15" font-weight="bold" fill="#2563EB">セキュリティグループ</text>
+  <text x="975" y="140" font-size="15" font-weight="bold" fill="#B91C1C">ネットワーク ACL</text>
+  <line x1="630" y1="152" x2="1180" y2="152" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="630" y="190" font-size="15" font-weight="bold" fill="#1F2937">付ける場所</text>
+  <text x="740" y="190" font-size="15" fill="#374151">EC2（ENI）ごと</text>
+  <text x="975" y="190" font-size="15" fill="#374151">サブネットごと</text>
+  <text x="630" y="240" font-size="15" font-weight="bold" fill="#1F2937">ルール</text>
+  <text x="740" y="240" font-size="15" fill="#374151">許可だけ</text>
+  <text x="975" y="240" font-size="15" fill="#374151">許可と拒否</text>
+  <text x="630" y="290" font-size="15" font-weight="bold" fill="#1F2937">状態</text>
+  <text x="740" y="290" font-size="15" fill="#374151">ステートフル（戻りは自動）</text>
+  <text x="975" y="290" font-size="15" fill="#374151">ステートレス（戻りも書く）</text>
+  <text x="630" y="340" font-size="15" font-weight="bold" fill="#1F2937">評価</text>
+  <text x="740" y="340" font-size="15" fill="#374151">すべてのルールを見る</text>
+  <text x="975" y="340" font-size="15" fill="#374151">番号の小さい順に評価</text>
+  <text x="630" y="390" font-size="15" font-weight="bold" fill="#1F2937">既定</text>
+  <text x="740" y="390" font-size="15" fill="#374151">新規 SG：受信なし・送信すべて</text>
+  <text x="975" y="390" font-size="15" fill="#374151">既定 NACL：すべて許可</text>
+  <text x="630" y="465" font-size="12" fill="#4B5563">※ 「状態」の行の文字は短くまとめたもの。くわしくは 06 章</text>
+  <rect x="40" y="480" width="1140" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="515" font-size="17" font-weight="bold" fill="#1F2937">使い分けの目安</text>
+  <text x="60" y="548" font-size="15" fill="#374151">・ふだんは SG で守る（ステートフルで書きやすい。SG を送信元にして「Web からだけ」のように書ける）</text>
+  <text x="60" y="580" font-size="15" fill="#374151">・NACL は「特定の IP を拒否したい」「サブネット単位でまとめて禁止したい」ときの追加の防御</text>
+</svg>

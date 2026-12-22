@@ -1,0 +1,5 @@
+# EC2 の上の venv に入れるパッケージ（user-data.sh が pip で入れる）
+flask>=3.0,<4
+gunicorn>=23,<25
+pymysql>=1.1,<2
+boto3>=1.40

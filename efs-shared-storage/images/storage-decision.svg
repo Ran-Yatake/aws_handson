@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="660" viewBox="0 0 1300 660" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">どのストレージを選ぶか（SAA の考え方）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">迷ったら「何台から・どうやって使うか」から考える</text>
+  <rect x="420" y="110" width="460" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="650.0" y="149.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">複数のサーバーから、同時に「ファイル」として使う？</text>
+  <rect x="120" y="250" width="380" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="310.0" y="289.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Windows（SMB）・Active Directory？</text>
+  <rect x="800" y="250" width="400" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1000.0" y="289.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">1 台のサーバーのディスク（OS・DB）？</text>
+  <line x1="560" y1="180" x2="330" y2="248" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="420" y="215" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <line x1="740" y1="180" x2="980" y2="248" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="880" y="215" font-size="14" font-weight="bold" text-anchor="middle" fill="#DC2626">いいえ</text>
+  <rect x="40" y="410" width="220" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="150.0" y="455.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">FSx for Windows</text>
+  <text x="150.0" y="479.0" font-size="13" text-anchor="middle" fill="#374151">File Server</text>
+  <rect x="300" y="410" width="280" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="440.0" y="449.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">HPC・機械学習で超高速？</text>
+  <line x1="250" y1="320" x2="160" y2="408" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="185" y="365" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <line x1="380" y1="320" x2="430" y2="408" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="425" y="365" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">いいえ</text>
+  <rect x="240" y="540" width="200" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="340.0" y="580.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">FSx for Lustre</text>
+  <text x="340.0" y="604.0" font-size="13" text-anchor="middle" fill="#374151">S3 と連携</text>
+  <rect x="470" y="540" width="260" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="600.0" y="581.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">Amazon EFS</text>
+  <text x="600.0" y="605.0" font-size="13" text-anchor="middle" fill="#374151">Linux・NFS・マルチ AZ</text>
+  <line x1="390" y1="482" x2="340" y2="538" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <line x1="500" y1="482" x2="580" y2="538" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="345" y="512" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <text x="565" y="505" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">いいえ</text>
+  <rect x="780" y="410" width="260" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="910.0" y="449.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">消えてもよい一時データ？</text>
+  <rect x="1080" y="410" width="180" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1170.0" y="446.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">Amazon S3</text>
+  <text x="1170.0" y="469.0" font-size="12" text-anchor="middle" fill="#374151">API・大量・長期</text>
+  <text x="1170.0" y="488.0" font-size="12" text-anchor="middle" fill="#374151">配信・バックアップ</text>
+  <line x1="940" y1="320" x2="910" y2="408" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="905" y="365" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <line x1="1100" y1="320" x2="1160" y2="408" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="1150" y="365" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">いいえ</text>
+  <rect x="770" y="540" width="220" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="880.0" y="580.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">インスタンスストア</text>
+  <text x="880.0" y="604.0" font-size="13" text-anchor="middle" fill="#374151">停止・終了で消える</text>
+  <rect x="1020" y="540" width="240" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1140.0" y="581.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">Amazon EBS</text>
+  <text x="1140.0" y="605.0" font-size="13" text-anchor="middle" fill="#374151">1 つの AZ・gp3 / io2</text>
+  <line x1="860" y1="482" x2="870" y2="538" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <line x1="980" y1="482" x2="1100" y2="538" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="845" y="515" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <text x="1060" y="500" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">いいえ</text>
+</svg>

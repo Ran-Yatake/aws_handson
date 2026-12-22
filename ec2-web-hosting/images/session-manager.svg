@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">Session Manager でつなぐ（鍵も 22 番も不要）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">サーバーの SSM Agent が、IAM ロールの権限で Systems Manager に「外向き」につなぎに行く</text>
+  <rect x="40" y="150" width="240" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="160.0" y="195.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">あなたのブラウザ</text>
+  <text x="160.0" y="218.5" font-size="14" text-anchor="middle" fill="#374151">コンソールの</text>
+  <text x="160.0" y="239.5" font-size="14" text-anchor="middle" fill="#374151">「接続」ボタン</text>
+  <rect x="420" y="150" width="300" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="570.0" y="195.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">AWS Systems Manager</text>
+  <text x="570.0" y="218.5" font-size="14" text-anchor="middle" fill="#374151">Session Manager</text>
+  <text x="570.0" y="239.5" font-size="14" text-anchor="middle" fill="#374151">（だれが接続したかを記録）</text>
+  <rect x="860" y="130" width="300" height="300" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1010.0" y="286.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5"></text>
+  <text x="1010" y="165" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2（komugido-web）</text>
+  <rect x="890" y="190" width="240" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1010.0" y="226.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">SSM Agent</text>
+  <text x="1010.0" y="247.0" font-size="12" text-anchor="middle" fill="#374151">AL2023 に最初から入っている</text>
+  <rect x="890" y="300" width="240" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1010.0" y="336.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">IAM ロール</text>
+  <text x="1010.0" y="357.5" font-size="12" text-anchor="middle" fill="#374151">AmazonSSMManaged</text>
+  <text x="1010.0" y="376.5" font-size="12" text-anchor="middle" fill="#374151">InstanceCore</text>
+  <line x1="280" y1="210" x2="418" y2="210" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="349" y="195" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">HTTPS</text>
+  <line x1="888" y1="225" x2="722" y2="225" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="805" y="212" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">443 で外向き</text>
+  <text x="805" y="250" font-size="12" text-anchor="middle" fill="#7E22CE">（SG のインバウンド不要）</text>
+  <line x1="1010" y1="300" x2="1010" y2="272" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <text x="1150" y="290" font-size="12" text-anchor="end" fill="#7E22CE">権限</text>
+  <rect x="40" y="330" width="680" height="160" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="360" font-size="16" font-weight="bold" text-anchor="start" fill="#B45309">くらべてみよう：昔ながらの SSH</text>
+  <text x="60" y="390" font-size="14" text-anchor="start" fill="#374151">・キーペア（秘密鍵ファイル）を配って、なくさないように管理する</text>
+  <text x="60" y="418" font-size="14" text-anchor="start" fill="#374151">・SG で 22 番を開ける必要がある（0.0.0.0/0 にすると世界中から試される）</text>
+  <text x="60" y="446" font-size="14" text-anchor="start" fill="#374151">・だれがいつ入ったかの記録は、自分で仕組みを作る</text>
+  <text x="60" y="474" font-size="14" font-weight="bold" text-anchor="start" fill="#059669">→ Session Manager なら、権限は IAM で管理し、記録も残せる</text>
+  <rect x="40" y="530" width="1120" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="566.5" font-size="15" text-anchor="start" fill="#374151">アクセスキーをサーバーに置かない：EC2 からは IAM ロールの一時的な認証情報が自動で使われる（IMDSv2 経由）</text>
+</svg>

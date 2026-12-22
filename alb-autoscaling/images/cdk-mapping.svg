@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">コンソールで作ったもの ↔ CDK のコード</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">07 章の答え合わせ。左の 1 行（コンソールで数画面）が、右の数行のコードになる</text>
+  <rect x="40" y="110" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="137" font-size="15" fill="#1F2937">VPC（VPC など）・サブネット 2 つ</text>
+  <rect x="690" y="110" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="137" font-size="15" fill="#1F2937">① new ec2.Vpc（natGateways: 0）</text>
+  <line x1="515" y1="131" x2="685" y2="131" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="162" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="189" font-size="15" fill="#1F2937">hikari-alb-sg / hikari-web-sg</text>
+  <rect x="690" y="162" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="189" font-size="15" fill="#1F2937">②③ new ec2.SecurityGroup ＋ addIngressRule</text>
+  <line x1="515" y1="183" x2="685" y2="183" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="214" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="241" font-size="15" fill="#1F2937">IAM ロール hikari-web-ec2-role</text>
+  <rect x="690" y="214" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="241" font-size="15" fill="#1F2937">④ new iam.Role（SSM のポリシー）</text>
+  <line x1="515" y1="235" x2="685" y2="235" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="266" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="293" font-size="15" fill="#1F2937">起動テンプレート hikari-web-lt</text>
+  <rect x="690" y="266" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="293" font-size="15" fill="#1F2937">⑤ new ec2.LaunchTemplate</text>
+  <line x1="515" y1="287" x2="685" y2="287" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="318" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="345" font-size="15" fill="#1F2937">Auto Scaling グループ hikari-asg</text>
+  <rect x="690" y="318" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="345" font-size="15" fill="#1F2937">⑥ new autoscaling.AutoScalingGroup</text>
+  <line x1="515" y1="339" x2="685" y2="339" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="370" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="397" font-size="15" fill="#1F2937">ターゲットグループ hikari-web-tg</text>
+  <rect x="690" y="370" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="397" font-size="15" fill="#1F2937">⑦ new elbv2.ApplicationTargetGroup</text>
+  <line x1="515" y1="391" x2="685" y2="391" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="422" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="449" font-size="15" fill="#1F2937">ALB hikari-alb ＋ リスナー</text>
+  <rect x="690" y="422" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="449" font-size="15" fill="#1F2937">⑧ new elbv2.ApplicationLoadBalancer</text>
+  <line x1="515" y1="443" x2="685" y2="443" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="474" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="501" font-size="15" fill="#1F2937">動的スケーリングポリシー（CPU 50%）</text>
+  <rect x="690" y="474" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="501" font-size="15" fill="#1F2937">⑨ asg.scaleOnCpuUtilization</text>
+  <line x1="515" y1="495" x2="685" y2="495" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="40" y="526" width="470" height="42" rx="10" fill="#FFF7ED" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="553" font-size="15" fill="#1F2937">/info のルール・hikari-info-tg（任意）</text>
+  <rect x="690" y="526" width="470" height="42" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <text x="710" y="553" font-size="15" fill="#1F2937">⑩ new elbv2.ApplicationListenerRule</text>
+  <line x1="515" y1="547" x2="685" y2="547" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="275" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">コンソール（03〜06 章）</text>
+  <text x="925" y="100" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">CDK（infra/lib/alb-autoscaling-stack.ts）</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EBS のボリュームタイプとインスタンスストア</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">IOPS ＝ 1 秒あたりの回数、スループット ＝ 1 秒あたりの量（数字は執筆時点の主なもの）</text>
+  <rect x="40" y="120" width="230" height="260" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="155.0" y="215.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">gp3（汎用 SSD）</text>
+  <text x="155.0" y="239.0" font-size="13" text-anchor="middle" fill="#374151">この教材で使う</text>
+  <text x="155.0" y="259.0" font-size="13" text-anchor="middle" fill="#374151">基準 3,000 IOPS・125 MiB/秒</text>
+  <text x="155.0" y="279.0" font-size="13" text-anchor="middle" fill="#374151">容量と別に追加できる</text>
+  <text x="155.0" y="299.0" font-size="13" text-anchor="middle" fill="#374151">最大 80,000 IOPS（2025 年〜）</text>
+  <rect x="286" y="120" width="230" height="260" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="401.0" y="215.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">io2 Block Express</text>
+  <text x="401.0" y="239.0" font-size="13" text-anchor="middle" fill="#374151">プロビジョンド IOPS SSD</text>
+  <text x="401.0" y="259.0" font-size="13" text-anchor="middle" fill="#374151">高い IOPS・低い遅延</text>
+  <text x="401.0" y="279.0" font-size="13" text-anchor="middle" fill="#374151">大事なデータベース向け</text>
+  <text x="401.0" y="299.0" font-size="13" text-anchor="middle" fill="#374151">マルチアタッチ可（io1・io2）</text>
+  <rect x="532" y="120" width="230" height="260" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="647.0" y="215.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">st1（スループット HDD）</text>
+  <text x="647.0" y="239.0" font-size="13" text-anchor="middle" fill="#374151">大きなファイルを順に読む</text>
+  <text x="647.0" y="259.0" font-size="13" text-anchor="middle" fill="#374151">ログ・ビッグデータ</text>
+  <text x="647.0" y="279.0" font-size="13" text-anchor="middle" fill="#374151">起動ボリュームにできない</text>
+  <text x="647.0" y="299.0" font-size="13" text-anchor="middle" fill="#374151">安い</text>
+  <rect x="778" y="120" width="230" height="260" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="893.0" y="225.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">sc1（コールド HDD）</text>
+  <text x="893.0" y="249.0" font-size="13" text-anchor="middle" fill="#374151">めったに読まないデータ</text>
+  <text x="893.0" y="269.0" font-size="13" text-anchor="middle" fill="#374151">いちばん安い EBS</text>
+  <text x="893.0" y="289.0" font-size="13" text-anchor="middle" fill="#374151">起動ボリュームにできない</text>
+  <rect x="1024" y="120" width="230" height="260" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1139.0" y="215.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">インスタンスストア</text>
+  <text x="1139.0" y="239.0" font-size="13" text-anchor="middle" fill="#374151">物理サーバーのディスク</text>
+  <text x="1139.0" y="259.0" font-size="13" text-anchor="middle" fill="#374151">とても速い・料金込み</text>
+  <text x="1139.0" y="279.0" font-size="13" text-anchor="middle" fill="#374151">停止・終了で消える</text>
+  <text x="1139.0" y="299.0" font-size="13" text-anchor="middle" fill="#374151">一時データ・キャッシュ向け</text>
+  <rect x="40" y="400" width="1220" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="432" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">選び方の目安（SAA）</text>
+  <text x="60" y="460" font-size="14" text-anchor="start" fill="#374151">・迷ったら gp3（gp2 より安く、容量と別に性能を決められる）　・高い IOPS が必要な DB → io2 Block Express</text>
+  <text x="60" y="486" font-size="14" text-anchor="start" fill="#374151">・大量のデータを順に読む → st1、ほとんど読まない → sc1（HDD は起動ボリューム不可）</text>
+  <text x="60" y="512" font-size="14" text-anchor="start" fill="#374151">・データが消えてよく、最速が欲しい → インスタンスストア（m5d・c6id など「d」付きのタイプ）</text>
+</svg>

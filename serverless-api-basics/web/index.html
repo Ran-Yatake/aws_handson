@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>そらいろクラブ お知らせ掲示板</title>
+  <style>
+    :root { --sky: #0284C7; --sky-light: #E0F2FE; --ink: #1F2937; --gray: #6B7280; --red: #DC2626; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', Meiryo, sans-serif; color: var(--ink); background: #F8FAFC; }
+    header { background: linear-gradient(90deg, #38BDF8, #0284C7); color: #fff; padding: 20px 24px; }
+    header h1 { margin: 0; font-size: 1.5rem; }
+    header p { margin: 4px 0 0; opacity: .9; }
+    main { max-width: 860px; margin: 0 auto; padding: 16px; }
+    section { background: #fff; border: 1px solid #E5E7EB; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+    h2 { margin: 0 0 12px; font-size: 1.1rem; color: var(--sky); }
+    label { display: block; font-size: .9rem; margin: 8px 0 4px; }
+    input, textarea, select { width: 100%; padding: 8px; border: 1px solid #CBD5E1; border-radius: 8px; font: inherit; }
+    textarea { min-height: 80px; }
+    button { background: var(--sky); color: #fff; border: 0; border-radius: 8px; padding: 8px 16px; font: inherit; cursor: pointer; margin-top: 10px; }
+    button.secondary { background: #fff; color: var(--sky); border: 1px solid var(--sky); }
+    button.danger { background: #fff; color: var(--red); border: 1px solid var(--red); padding: 4px 10px; margin-top: 0; }
+    .row { display: flex; gap: 8px; align-items: flex-end; }
+    .row > * { flex: 1; }
+    .row > button { flex: 0 0 auto; }
+    .notice { border-left: 4px solid var(--sky); background: var(--sky-light); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
+    .notice h3 { margin: 0 0 4px; font-size: 1rem; }
+    .notice .meta { font-size: .8rem; color: var(--gray); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .notice p { margin: 6px 0; white-space: pre-wrap; }
+    .tag { display: inline-block; background: #fff; border: 1px solid var(--sky); color: var(--sky); border-radius: 999px; padding: 0 8px; font-size: .75rem; margin-right: 6px; }
+    #status { font-family: Consolas, monospace; font-size: .85rem; background: #0F172A; color: #E2E8F0; border-radius: 8px; padding: 10px; white-space: pre-wrap; min-height: 2.5em; }
+    .note { font-size: .8rem; color: var(--gray); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☁ そらいろクラブ お知らせ掲示板</h1>
+    <p>学童クラブ「そらいろクラブ」（架空）の、先生から保護者へのお知らせ</p>
+  </header>
+  <main>
+    <section>
+      <h2>① API の URL</h2>
+      <div class="row">
+        <div>
+          <label for="apiUrl">API Gateway の URL（例: https://abc123defg.execute-api.ap-northeast-1.amazonaws.com）</label>
+          <input id="apiUrl" placeholder="https://xxxxxxxxxx.execute-api.ap-northeast-1.amazonaws.com">
+        </div>
+        <button id="saveUrl" class="secondary">保存して読み込む</button>
+      </div>
+      <p class="note">URL はこのブラウザ（localStorage）にだけ保存されます。最後の「/」や「/notices」は付けなくてかまいません。</p>
+    </section>
+
+    <section>
+      <h2>② お知らせを書く</h2>
+      <label for="title">タイトル（40 文字まで）</label>
+      <input id="title" maxlength="40" placeholder="例: 冬休みの開所時間">
+      <label for="body">本文（400 文字まで）</label>
+      <textarea id="body" maxlength="400" placeholder="例: 12 月 28 日から 1 月 3 日はお休みです。"></textarea>
+      <div class="row">
+        <div>
+          <label for="author">書いた人（20 文字まで）</label>
+          <input id="author" maxlength="20" value="そらいろクラブ 先生">
+        </div>
+        <div>
+          <label for="category">種類</label>
+          <select id="category">
+            <option>お知らせ</option><option>持ち物</option><option>行事</option><option>おやつ</option>
+          </select>
+        </div>
+      </div>
+      <button id="post">投稿する</button>
+    </section>
+
+    <section>
+      <h2>③ お知らせの一覧 <button id="reload" class="secondary" style="margin:0 0 0 8px;padding:2px 10px">再読み込み</button></h2>
+      <div id="list"><p class="note">API の URL を入れて「保存して読み込む」を押してください。</p></div>
+    </section>
+
+    <section>
+      <h2>④ 通信の記録（ステータスコードと応答）</h2>
+      <div id="status">まだ通信していません。</div>
+      <p class="note">CORS のエラーは、ここではなくブラウザの開発者ツール（F12）の「コンソール」に表示されます。</p>
+    </section>
+  </main>
+
+  <script>
+    'use strict';
+    const $ = (id) => document.getElementById(id);
+    const KEY = 'sorairo-api-url';
+
+    function baseUrl() {
+      return $('apiUrl').value.trim().replace(/\/+$/, '').replace(/\/notices$/, '');
+    }
+
+    function log(text) {
+      const time = new Date().toLocaleTimeString('ja-JP');
+      $('status').textContent = `[${time}] ${text}`;
+    }
+
+    // API を呼ぶ共通の関数。ステータスコードと本文を記録に出す
+    async function callApi(method, path, body) {
+      const url = baseUrl();
+      if (!url.startsWith('https://')) {
+        log('API の URL（https:// から始まる）を入れてください。');
+        throw new Error('no url');
+      }
+      const options = { method, headers: {} };
+      if (body !== undefined) {
+        options.headers['Content-Type'] = 'application/json';
+        options.body = JSON.stringify(body);
+      }
+      let res;
+      try {
+        res = await fetch(url + path, options);
+      } catch (e) {
+        // CORS で止められたときも、ここに来る（理由はコンソールにだけ出る）
+        log(`${method} ${path} → 通信できませんでした（${e.message}）\nCORS の設定・URL を確かめ、F12 のコンソールを見てください。`);
+        throw e;
+      }
+      const text = await res.text();
+      let data = null;
+      try { data = text ? JSON.parse(text) : null; } catch (_) { data = text; }
+      log(`${method} ${path} → ${res.status} ${res.statusText}\n${JSON.stringify(data, null, 2)}`);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return data;
+    }
+
+    function renderList(data) {
+      const list = $('list');
+      list.replaceChildren();
+      const meta = document.createElement('p');
+      meta.className = 'note';
+      const m = data.meta || {};
+      meta.textContent = `${data.club || ''}：${data.count} 件 ／ 返した実行環境 envId=${m.envId}（コールドスタート: ${m.coldStart ? 'はい' : 'いいえ'}、この環境で ${m.invocationsInThisEnv} 回目）`;
+      list.appendChild(meta);
+      if (!data.items || data.items.length === 0) {
+        const p = document.createElement('p');
+        p.textContent = 'お知らせはまだありません。';
+        list.appendChild(p);
+        return;
+      }
+      for (const n of data.items) {
+        // ★ textContent を使う（innerHTML に入れると、投稿に書かれた HTML が動いてしまう）
+        const box = document.createElement('div');
+        box.className = 'notice';
+        const h = document.createElement('h3');
+        const tag = document.createElement('span');
+        tag.className = 'tag';
+        tag.textContent = n.category;
+        h.append(tag, document.createTextNode(n.title));
+        const p = document.createElement('p');
+        p.textContent = n.body;
+        const metaRow = document.createElement('div');
+        metaRow.className = 'meta';
+        const who = document.createElement('span');
+        who.textContent = `${n.author} ／ ${n.createdAt} ／ ID: ${n.noticeId}`;
+        const del = document.createElement('button');
+        del.className = 'danger';
+        del.textContent = '削除';
+        del.addEventListener('click', () => removeNotice(n.noticeId, n.title));
+        metaRow.append(who, del);
+        box.append(h, p, metaRow);
+        list.appendChild(box);
+      }
+    }
+
+    async function loadNotices() {
+      try {
+        renderList(await callApi('GET', '/notices'));
+      } catch (_) { /* 記録に表示済み */ }
+    }
+
+    async function postNotice() {
+      const body = {
+        title: $('title').value, body: $('body').value,
+        author: $('author').value, category: $('category').value,
+      };
+      try {
+        await callApi('POST', '/notices', body);
+        $('title').value = '';
+        $('body').value = '';
+        await loadNotices();
+      } catch (_) { /* 400 などは記録に表示済み */ }
+    }
+
+    async function removeNotice(id, title) {
+      if (!confirm(`「${title}」を削除しますか？`)) return;
+      try {
+        await callApi('DELETE', '/notices/' + encodeURIComponent(id));
+        await loadNotices();
+      } catch (_) { /* 記録に表示済み */ }
+    }
+
+    $('apiUrl').value = localStorage.getItem(KEY) || '';
+    $('saveUrl').addEventListener('click', () => { localStorage.setItem(KEY, baseUrl()); loadNotices(); });
+    $('reload').addEventListener('click', loadNotices);
+    $('post').addEventListener('click', postNotice);
+    if ($('apiUrl').value) loadNotices();
+  </script>
+</body>
+</html>

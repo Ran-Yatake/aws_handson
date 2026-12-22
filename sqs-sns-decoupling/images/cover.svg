@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#2563EB"/>
+  <rect x="60" y="50" width="120" height="40" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="120.0" y="75.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F46E5">入門編</text>
+  <text x="60" y="150" font-size="44" font-weight="bold" text-anchor="start" fill="#1F2937">SQS と SNS でシステムを疎結合にしよう</text>
+  <text x="60" y="200" font-size="28" font-weight="bold" text-anchor="start" fill="#2563EB">〜キュー・ファンアウト・再試行〜</text>
+  <text x="60" y="240" font-size="17" text-anchor="start" fill="#4B5563">架空のオンライン古本屋「しおり堂」の注文処理を、止まらない・あふれない形に作り変える</text>
+  <rect x="60" y="300" width="170" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="145.0" y="350.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">注文受付</text>
+  <text x="145.0" y="372.5" font-size="13" text-anchor="middle" fill="#374151">お客さんの注文</text>
+  <rect x="300" y="300" width="170" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="385.0" y="350.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">SNS トピック</text>
+  <text x="385.0" y="372.5" font-size="13" text-anchor="middle" fill="#374151">order-events</text>
+  <rect x="560" y="270" width="230" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="675.0" y="304.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">在庫引当のキュー</text>
+  <rect x="560" y="345" width="230" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="675.0" y="379.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">メール通知のキュー</text>
+  <rect x="560" y="420" width="230" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="675.0" y="454.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">ポイントのキュー</text>
+  <rect x="860" y="270" width="200" height="60" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="960.0" y="304.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda（在庫）</text>
+  <rect x="860" y="345" width="200" height="60" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="960.0" y="379.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">メール通知係</text>
+  <rect x="860" y="420" width="200" height="60" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="960.0" y="454.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">ポイント係</text>
+  <rect x="860" y="500" width="200" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="960.0" y="534.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">DLQ（保留棚）</text>
+  <line x1="230" y1="355" x2="298" y2="355" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="470" y1="355" x2="558" y2="300" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <line x1="470" y1="355" x2="558" y2="375" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <line x1="470" y1="355" x2="558" y2="450" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <line x1="790" y1="300" x2="858" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="790" y1="375" x2="858" y2="375" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="790" y1="450" x2="858" y2="450" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M 1062 300 C 1110 300, 1110 530, 1064 530" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <text x="1150" y="420" font-size="14" font-weight="bold" text-anchor="middle" fill="#DC2626">3 回失敗</text>
+  <text x="60" y="600" font-size="16" text-anchor="start" fill="#4B5563">Amazon SQS ・ Amazon SNS ・ AWS Lambda ・ AWS CDK（答え合わせ）</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">入口（API）から順に止めて、最後に権限を消す。ロググループは関数を消しても残る</text>
+  <rect x="40" y="140" width="170" height="150" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="125.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">cdk destroy</text>
+  <text x="125.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">CDK 版を</text>
+  <text x="125.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">まとめて削除</text>
+  <circle cx="60" cy="160" r="15" fill="#1F2937"/>
+  <text x="60" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="210" y1="215" x2="228" y2="215" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="230" y="140" width="170" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="315.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">API Gateway</text>
+  <text x="315.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices-</text>
+  <text x="315.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">http-api</text>
+  <circle cx="250" cy="160" r="15" fill="#1F2937"/>
+  <text x="250" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="400" y1="215" x2="418" y2="215" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="420" y="140" width="170" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="505.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda 関数</text>
+  <text x="505.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices-api</text>
+  <text x="505.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-hello</text>
+  <circle cx="440" cy="160" r="15" fill="#1F2937"/>
+  <text x="440" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="590" y1="215" x2="608" y2="215" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="610" y="140" width="170" height="150" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="695.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">DynamoDB</text>
+  <text x="695.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-notices</text>
+  <text x="695.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">（データごと）</text>
+  <circle cx="630" cy="160" r="15" fill="#1F2937"/>
+  <text x="630" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="780" y1="215" x2="798" y2="215" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="800" y="140" width="170" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="885.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">ロググループ</text>
+  <text x="885.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">/aws/lambda/</text>
+  <text x="885.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-*</text>
+  <circle cx="820" cy="160" r="15" fill="#1F2937"/>
+  <text x="820" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="970" y1="215" x2="988" y2="215" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="990" y="140" width="170" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1075.0" y="200.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">IAM ロール</text>
+  <text x="1075.0" y="220.6" font-size="13" text-anchor="middle" fill="#374151">sorairo-*-role-*</text>
+  <text x="1075.0" y="240.6" font-size="13" text-anchor="middle" fill="#374151">（実行ロール 2 つ）</text>
+  <circle cx="1010" cy="160" r="15" fill="#1F2937"/>
+  <text x="1010" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="330" width="1120" height="150" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="368" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">7. 確かめる：tools/leftovers.py（読むだけ）・各サービスの一覧・CloudFormation のスタック</text>
+  <text x="60" y="405" font-size="16" text-anchor="start" fill="#374151">8. 翌日：Cost Explorer で Lambda・API Gateway・DynamoDB・CloudWatch の費用が増えていないか</text>
+  <text x="60" y="442" font-size="15" text-anchor="start" fill="#B91C1C">★ API を先に消す ＝ 外から呼ばれる入口を最初にふさぐ。IAM ロールは最後（使っている関数がなくなってから）</text>
+</svg>

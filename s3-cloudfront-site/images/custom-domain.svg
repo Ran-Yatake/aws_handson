@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">（任意）独自ドメインで HTTPS：ACM の証明書は us-east-1</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">CloudFront はグローバルなサービスなので、使う証明書は バージニア北部（us-east-1）の ACM で作る</text>
+  <rect x="40" y="150" width="200" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="140.0" y="192.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">ブラウザ</text>
+  <text x="140.0" y="217.4" font-size="13" text-anchor="middle" fill="#374151">gallery.example.com</text>
+  <rect x="330" y="130" width="280" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="470.0" y="173.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">DNS（Route 53 など）</text>
+  <text x="470.0" y="198.4" font-size="13" text-anchor="middle" fill="#374151">gallery.example.com</text>
+  <text x="470.0" y="217.4" font-size="13" text-anchor="middle" fill="#374151">→ dxxxx.cloudfront.net</text>
+  <text x="470.0" y="236.4" font-size="13" text-anchor="middle" fill="#374151">（エイリアス／CNAME）</text>
+  <rect x="700" y="130" width="240" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="820.0" y="182.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="820.0" y="207.9" font-size="13" text-anchor="middle" fill="#374151">代替ドメイン名</text>
+  <text x="820.0" y="226.9" font-size="13" text-anchor="middle" fill="#374151">カスタム SSL 証明書</text>
+  <rect x="1000" y="150" width="170" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1085.0" y="192.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">S3（東京）</text>
+  <text x="1085.0" y="217.4" font-size="13" text-anchor="middle" fill="#374151">非公開</text>
+  <line x1="240" y1="200" x2="328" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="610" y1="200" x2="698" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="940" y1="200" x2="998" y2="200" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="560" y="320" width="300" height="170" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="576" y="346" font-size="16" font-weight="bold" fill="#F59E0B">us-east-1（バージニア北部）</text>
+  <rect x="590" y="365" width="240" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="710.0" y="397.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">ACM 証明書</text>
+  <text x="710.0" y="422.9" font-size="13" text-anchor="middle" fill="#374151">DNS 検証</text>
+  <text x="710.0" y="441.9" font-size="13" text-anchor="middle" fill="#374151">公開証明書は無料</text>
+  <line x1="710" y1="363" x2="800" y2="272" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <rect x="890" y="320" width="280" height="170" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="906" y="346" font-size="16" font-weight="bold" fill="#DC2626">東京（ap-northeast-1）</text>
+  <rect x="915" y="365" width="230" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1030.0" y="397.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">ACM 証明書</text>
+  <text x="1030.0" y="422.9" font-size="13" text-anchor="middle" fill="#374151">CloudFront では</text>
+  <text x="1030.0" y="441.9" font-size="13" text-anchor="middle" fill="#374151">使えない</text>
+  <circle cx="1120" cy="365" r="18" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <path d="M1113.0 358.0 L1127.0 372.0 M1127.0 358.0 L1113.0 372.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <rect x="40" y="320" width="480" height="170" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="56" y="368.9" font-size="17" font-weight="bold" fill="#1F2937">費用の注意（執筆時点）</text>
+  <text x="56" y="393.9" font-size="13" fill="#374151">ドメインの登録料（年額・返金されない）</text>
+  <text x="56" y="412.9" font-size="13" fill="#374151">Route 53 のホストゾーン（月額）</text>
+  <text x="56" y="431.9" font-size="13" fill="#374151">ACM の公開証明書は無料</text>
+  <text x="56" y="450.9" font-size="13" fill="#374151">→ 任意。予算と相談して講師の指示に従う</text>
+  <text x="600" y="540" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">SAA：ALB に付ける証明書は「ALB と同じリージョン」の ACM、CloudFront は「us-east-1」の ACM</text>
+</svg>

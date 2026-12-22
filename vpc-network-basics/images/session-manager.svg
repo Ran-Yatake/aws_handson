@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Session Manager でプライベートの EC2 に入るしくみ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">SSH の 22 番も、キーペアも、踏み台サーバーもいらない。EC2 の中の SSM エージェントが「外へ」つなぎに行く</text>
+  <rect x="40" y="230" width="200" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="140.0" y="276.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">あなたのブラウザ</text>
+  <text x="140.0" y="304.9" font-size="14" text-anchor="middle" fill="#374151">コンソールの</text>
+  <text x="140.0" y="324.9" font-size="14" text-anchor="middle" fill="#374151">「接続」ボタン</text>
+  <rect x="330" y="230" width="220" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="440.0" y="276.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">Systems Manager</text>
+  <text x="440.0" y="304.9" font-size="14" text-anchor="middle" fill="#374151">（AWS のサービス）</text>
+  <text x="440.0" y="324.9" font-size="14" text-anchor="middle" fill="#374151">IAM で権限を確認</text>
+  <line x1="240" y1="295" x2="328" y2="295" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="284" y="280" font-size="13" text-anchor="middle" fill="#374151">HTTPS</text>
+  <rect x="620" y="110" width="560" height="460" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="636" y="136" font-size="16" font-weight="bold" fill="#4F46E5">VPC（10.0.0.0/16）</text>
+  <rect x="645" y="150" width="510" height="400" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="657" y="174" font-size="15" font-weight="bold" fill="#2563EB">private-a（10.0.2.0/24）</text>
+  <rect x="670" y="200" width="220" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="780.0" y="241.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">エンドポイント ×3</text>
+  <text x="780.0" y="269.6" font-size="14" text-anchor="middle" fill="#374151">ssm</text>
+  <text x="780.0" y="289.6" font-size="14" text-anchor="middle" fill="#374151">ssmmessages</text>
+  <text x="780.0" y="309.6" font-size="14" text-anchor="middle" fill="#374151">ec2messages</text>
+  <rect x="670" y="380" width="220" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="780.0" y="432.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">endpoint-sg</text>
+  <text x="780.0" y="459.6" font-size="13" text-anchor="middle" fill="#374151">443 番を</text>
+  <text x="780.0" y="478.6" font-size="13" text-anchor="middle" fill="#374151">10.0.0.0/16 から許可</text>
+  <rect x="930" y="200" width="200" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1030.0" y="252.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">社内用 EC2</text>
+  <text x="1030.0" y="279.6" font-size="13" text-anchor="middle" fill="#374151">SSM エージェント</text>
+  <text x="1030.0" y="298.6" font-size="13" text-anchor="middle" fill="#374151">IAM ロール付き</text>
+  <line x1="928" y1="270" x2="892" y2="270" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="910" y="255" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">443</text>
+  <line x1="668" y1="270" x2="552" y2="295" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)" marker-start="url(#arr)"/>
+  <text x="440" y="395" font-size="13" text-anchor="middle" fill="#374151">↑ エンドポイントとは AWS の中で通信する</text>
+  <rect x="930" y="380" width="200" height="140" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="1030" y="412" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">プライベート DNS</text>
+  <text x="1030" y="440" font-size="12" text-anchor="middle" fill="#374151">ssm.ap-northeast-1</text>
+  <text x="1030" y="458" font-size="12" text-anchor="middle" fill="#374151">.amazonaws.com を</text>
+  <text x="1030" y="482" font-size="13" text-anchor="middle" fill="#374151">エンドポイントの</text>
+  <text x="1030" y="502" font-size="13" text-anchor="middle" fill="#374151">IP（10.0.2.x）に向ける</text>
+  <text x="40" y="420" font-size="17" font-weight="bold" fill="#1F2937">必要な 3 つ</text>
+  <text x="40" y="450" font-size="15" fill="#374151">① EC2 の IAM ロール</text>
+  <text x="40" y="476" font-size="13" fill="#374151">（AmazonSSMManagedInstanceCore）</text>
+  <text x="40" y="505" font-size="15" fill="#374151">② SSM へ届く道（エンドポイントか NAT）</text>
+  <text x="40" y="534" font-size="15" fill="#374151">③ VPC の DNS 解決と DNS ホスト名を ON</text>
+</svg>

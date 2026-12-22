@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">EC2 のロールのしくみ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">サーバーにアクセスキーを置かず、メタデータ（IMDSv2）から一時的な認証情報を受け取る</text>
+  <rect x="40" y="120" width="470" height="340" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="275" y="152" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">EC2 インスタンス（tsubame-ec2-test）</text>
+  <rect x="65" y="175" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="165.0" y="225.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">アプリ / AWS CLI</text>
+  <text x="165.0" y="248.1" font-size="14" text-anchor="middle" fill="#374151">aws s3 ls …</text>
+  <rect x="285" y="175" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="385.0" y="215.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">IMDSv2</text>
+  <text x="385.0" y="237.6" font-size="13" text-anchor="middle" fill="#374151">169.254.169.254</text>
+  <text x="385.0" y="257.6" font-size="13" text-anchor="middle" fill="#374151">トークン必須</text>
+  <line x1="265" y1="230" x2="283" y2="230" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="65" y="310" width="420" height="125" rx="10" fill="#FFF5F5" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="275" y="345" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">~/.aws/credentials（アクセスキー）</text>
+  <text x="275" y="372" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">は置かない・作らない</text>
+  <circle cx="275" cy="405" r="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <path d="M268.7 398.7 L281.3 411.3 M281.3 398.7 L268.7 411.3" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <rect x="590" y="140" width="260" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="720.0" y="185.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">インスタンスプロファイル</text>
+  <text x="720.0" y="207.9" font-size="13" text-anchor="middle" fill="#374151">ロールを EC2 に</text>
+  <text x="720.0" y="227.9" font-size="13" text-anchor="middle" fill="#374151">渡す入れ物</text>
+  <rect x="590" y="300" width="260" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="720.0" y="350.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">tsubame-ec2-app-role</text>
+  <text x="720.0" y="372.6" font-size="13" text-anchor="middle" fill="#374151">信頼：ec2.amazonaws.com</text>
+  <text x="720.0" y="392.6" font-size="13" text-anchor="middle" fill="#374151">SSM（Session Manager）</text>
+  <text x="720.0" y="412.6" font-size="13" text-anchor="middle" fill="#374151">shared/ の読み取りだけ</text>
+  <line x1="485" y1="210" x2="588" y2="200" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <line x1="720" y1="260" x2="720" y2="298" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <rect x="930" y="140" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1050.0" y="185.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">一時的な認証情報</text>
+  <text x="1050.0" y="207.9" font-size="13" text-anchor="middle" fill="#374151">有効期限の前に</text>
+  <text x="1050.0" y="227.9" font-size="13" text-anchor="middle" fill="#374151">自動で更新</text>
+  <line x1="850" y1="200" x2="928" y2="200" stroke="#4F46E5" stroke-width="2.5" marker-end="url(#arrI)"/>
+  <rect x="930" y="300" width="240" height="70" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1050.0" y="340.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">shared/ を読む</text>
+  <rect x="930" y="390" width="240" height="70" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1050.0" y="430.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">accounting/</text>
+  <circle cx="1150" cy="300" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <path d="M1144.15 300 L1148.7 305.2 L1156.5 294.8" fill="none" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="1150" cy="390" r="13" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <path d="M1144.15 384.15 L1155.85 395.85 M1155.85 384.15 L1144.15 395.85" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <line x1="850" y1="360" x2="928" y2="335" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="850" y1="400" x2="928" y2="425" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="40" y="485" width="1130" height="55" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="519" font-size="15" font-weight="bold" fill="#1F2937">get-caller-identity の結果：arn:aws:sts::&lt;アカウント ID&gt;:assumed-role/tsubame-ec2-app-role/i-xxxxxxxx</text>
+</svg>

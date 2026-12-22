@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="520" viewBox="0 0 1300 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">上から順に。トリガーを先に消すと、空のキューへのポーリングが止まる</text>
+  <rect x="40" y="150" width="180" height="150" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="130.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">cdk destroy</text>
+  <text x="130.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">CDK 版を</text>
+  <text x="130.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">まとめて削除</text>
+  <circle cx="58" cy="168" r="15" fill="#1F2937"/>
+  <text x="58" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="220" y1="225" x2="243" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="245" y="150" width="180" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="335.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda</text>
+  <text x="335.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">トリガー → 関数</text>
+  <text x="335.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">ロググループ</text>
+  <circle cx="263" cy="168" r="15" fill="#1F2937"/>
+  <text x="263" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="425" y1="225" x2="448" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="450" y="150" width="180" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="540.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">SNS</text>
+  <text x="540.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">トピックを削除</text>
+  <text x="540.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">（購読も消える）</text>
+  <circle cx="468" cy="168" r="15" fill="#1F2937"/>
+  <text x="468" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="630" y1="225" x2="653" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="655" y="150" width="180" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="745.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">SQS</text>
+  <text x="745.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">キュー 5 つ</text>
+  <text x="745.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">（DLQ も）</text>
+  <circle cx="673" cy="168" r="15" fill="#1F2937"/>
+  <text x="673" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="835" y1="225" x2="858" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="860" y="150" width="180" height="150" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="950.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">IAM ロール</text>
+  <text x="950.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">Lambda の</text>
+  <text x="950.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">実行ロール</text>
+  <circle cx="878" cy="168" r="15" fill="#1F2937"/>
+  <text x="878" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1040" y1="225" x2="1063" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1065" y="150" width="180" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1155.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">確認</text>
+  <text x="1155.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">leftovers.py</text>
+  <text x="1155.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">翌日の請求</text>
+  <circle cx="1083" cy="168" r="15" fill="#1F2937"/>
+  <text x="1083" y="173.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="340" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="371.0" font-size="15" text-anchor="start" fill="#374151">購読の「確認待ち」のメールは、トピックを消すと一緒に消える。CloudWatch Logs のロググループは自動では消えない</text>
+  <rect x="40" y="405" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="436.0" font-size="15" text-anchor="start" fill="#374151">ルートユーザー・IAM Identity Center のユーザー・予算アラート・CDK のブートストラップは残してよい</text>
+</svg>

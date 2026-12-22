@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="770" viewBox="0 0 1300 770" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">全体構成図（コンソール編）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">東京リージョン・デフォルト VPC の 2 つの AZ。06 章が終わったときの姿（丸数字は章の番号）</text>
+  <rect x="40" y="150" width="190" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="135.0" y="185.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">あなた（管理者）</text>
+  <text x="135.0" y="209.0" font-size="13" text-anchor="middle" fill="#374151">マネジメント</text>
+  <text x="135.0" y="229.0" font-size="13" text-anchor="middle" fill="#374151">コンソール</text>
+  <rect x="260" y="110" width="1010" height="640" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="276" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">東京リージョン（ap-northeast-1）</text>
+  <rect x="280" y="150" width="690" height="580" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="296" y="176" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">デフォルト VPC（172.31.0.0/16）</text>
+  <rect x="300" y="190" width="315" height="350" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="316" y="216" font-size="15" font-weight="bold" text-anchor="start" fill="#0F766E">パブリックサブネット（AZ: 1a）</text>
+  <rect x="315" y="230" width="285" height="120" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="327" y="250" font-size="12" font-weight="bold" text-anchor="start" fill="#DC2626">SG: kamome-ec2-sg（インバウンドなし）</text>
+  <rect x="335" y="262" width="245" height="78" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="457.5" y="286.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">kamome-ec2-a</text>
+  <text x="457.5" y="309.5" font-size="12" text-anchor="middle" fill="#374151">取材班</text>
+  <text x="457.5" y="328.5" font-size="12" text-anchor="middle" fill="#374151">/mnt/efs（EFS）・/data（EBS）</text>
+  <rect x="315" y="365" width="135" height="75" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="382.5" y="389.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">EBS</text>
+  <text x="382.5" y="411.0" font-size="11" text-anchor="middle" fill="#374151">kamome-ebs-a</text>
+  <text x="382.5" y="429.0" font-size="11" text-anchor="middle" fill="#374151">04 章で作成・mkfs</text>
+  <circle cx="315" cy="365" r="15" fill="#1F2937"/>
+  <text x="315" y="370.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="382" y1="365" x2="382" y2="342" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <rect x="465" y="365" width="135" height="75" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="532.5" y="387.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">マウント</text>
+  <text x="532.5" y="410.5" font-size="12" text-anchor="middle" fill="#374151">ターゲット</text>
+  <text x="532.5" y="429.5" font-size="12" text-anchor="middle" fill="#374151">SG: kamome-efs-sg</text>
+  <circle cx="465" cy="365" r="15" fill="#1F2937"/>
+  <text x="465" y="370.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="532" y1="342" x2="532" y2="363" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="540" y="357" font-size="11" font-weight="bold" text-anchor="start" fill="#059669">2049</text>
+  <text x="457" y="470" font-size="12" text-anchor="middle" fill="#374151">サーバーは同じ AZ の</text>
+  <text x="457" y="488" font-size="12" text-anchor="middle" fill="#374151">マウントターゲットを使う</text>
+  <line x1="532" y1="442" x2="532" y2="568" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="635" y="190" width="315" height="350" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="651" y="216" font-size="15" font-weight="bold" text-anchor="start" fill="#0F766E">パブリックサブネット（AZ: 1c）</text>
+  <rect x="650" y="230" width="285" height="120" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="662" y="250" font-size="12" font-weight="bold" text-anchor="start" fill="#DC2626">SG: kamome-ec2-sg（インバウンドなし）</text>
+  <rect x="670" y="262" width="245" height="78" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="792.5" y="286.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">kamome-ec2-c</text>
+  <text x="792.5" y="309.5" font-size="12" text-anchor="middle" fill="#374151">校閲班</text>
+  <text x="792.5" y="328.5" font-size="12" text-anchor="middle" fill="#374151">/mnt/efs（EFS）・/data（EBS）</text>
+  <rect x="650" y="365" width="135" height="75" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="717.5" y="389.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">EBS</text>
+  <text x="717.5" y="411.0" font-size="11" text-anchor="middle" fill="#374151">kamome-ebs-c</text>
+  <text x="717.5" y="429.0" font-size="11" text-anchor="middle" fill="#374151">スナップショットから</text>
+  <circle cx="650" cy="365" r="15" fill="#1F2937"/>
+  <text x="650" y="370.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="717" y1="365" x2="717" y2="342" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <rect x="800" y="365" width="135" height="75" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="867.5" y="387.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">マウント</text>
+  <text x="867.5" y="410.5" font-size="12" text-anchor="middle" fill="#374151">ターゲット</text>
+  <text x="867.5" y="429.5" font-size="12" text-anchor="middle" fill="#374151">SG: kamome-efs-sg</text>
+  <circle cx="800" cy="365" r="15" fill="#1F2937"/>
+  <text x="800" y="370.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="867" y1="342" x2="867" y2="363" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="875" y="357" font-size="11" font-weight="bold" text-anchor="start" fill="#059669">2049</text>
+  <text x="792" y="470" font-size="12" text-anchor="middle" fill="#374151">サーバーは同じ AZ の</text>
+  <text x="792" y="488" font-size="12" text-anchor="middle" fill="#374151">マウントターゲットを使う</text>
+  <line x1="867" y1="442" x2="867" y2="568" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="300" y="570" width="650" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="625.0" y="604.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">Amazon EFS：kamome-drafts-efs（リージョン・複数の AZ に保存）</text>
+  <text x="625.0" y="628.5" font-size="13" text-anchor="middle" fill="#374151">drafts/（下書き）・desk/（アクセスポイント）・30 日で IA へ</text>
+  <circle cx="300" cy="570" r="15" fill="#1F2937"/>
+  <text x="300" y="575.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <text x="625" y="690" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">2 台が同じファイルを同時に読み書きできる</text>
+  <rect x="1000" y="160" width="250" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1125.0" y="200.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">Systems Manager</text>
+  <text x="1125.0" y="224.0" font-size="13" text-anchor="middle" fill="#374151">Session Manager</text>
+  <circle cx="1000" cy="160" r="15" fill="#1F2937"/>
+  <text x="1000" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="1000" y="290" width="250" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1125.0" y="329.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">EBS スナップショット</text>
+  <text x="1125.0" y="353.5" font-size="13" text-anchor="middle" fill="#374151">kamome-ebs-a-snap</text>
+  <text x="1125.0" y="373.5" font-size="13" text-anchor="middle" fill="#374151">（リージョン・裏側は S3）</text>
+  <circle cx="1000" cy="290" r="15" fill="#1F2937"/>
+  <text x="1000" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="1000" y="450" width="250" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1125.0" y="485.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">Amazon S3</text>
+  <text x="1125.0" y="509.0" font-size="13" text-anchor="middle" fill="#374151">kamome-drafts-&lt;ID&gt;</text>
+  <text x="1125.0" y="529.0" font-size="13" text-anchor="middle" fill="#374151">HTTPS の API で</text>
+  <text x="1125.0" y="549.0" font-size="13" text-anchor="middle" fill="#374151">置く・取り出す</text>
+  <circle cx="1000" cy="450" r="15" fill="#1F2937"/>
+  <text x="1000" y="455.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <path d="M 135 150 C 300 70, 900 70, 1110 158" fill="none" stroke="#9333EA" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrP)"/>
+  <text x="780" y="140" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">コンソールから「接続」（22 番は開けない）</text>
+  <path d="M 382 442 L 382 555 L 985 555 L 985 340 L 996 340" fill="none" stroke="#EA580C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+  <path d="M 998 385 L 965 385 L 965 548 L 717 548 L 717 444" fill="none" stroke="#EA580C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+  <text x="1125" y="425" font-size="13" font-weight="bold" text-anchor="middle" fill="#C2410C">写し → 別の AZ へ（04 章）</text>
+  <line x1="915" y1="300" x2="998" y2="500" stroke="#2563EB" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <text x="1125" y="595" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">aws s3 cp（HTTPS の API）</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="470" viewBox="0 0 1300 470" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">コンソールで 3 種類のストレージを作って比べ（03〜06）、最後に同じ構成をコードで作って答え合わせ（07）</text>
+  <rect x="40" y="140" width="110" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="95.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">全体像</text>
+  <text x="95.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">3 つの種類</text>
+  <circle cx="58" cy="158" r="15" fill="#1F2937"/>
+  <text x="58" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="150" y1="200" x2="161" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="163" y="140" width="110" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="218.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">事前準備</text>
+  <text x="218.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">MFA・予算</text>
+  <circle cx="181" cy="158" r="15" fill="#1F2937"/>
+  <text x="181" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="273" y1="200" x2="284" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="286" y="140" width="110" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="341.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">サーバー</text>
+  <text x="341.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">2 つの AZ に</text>
+  <circle cx="304" cy="158" r="15" fill="#1F2937"/>
+  <text x="304" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <line x1="396" y1="200" x2="407" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="409" y="140" width="110" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="464.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">EBS</text>
+  <text x="464.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">AZ の壁</text>
+  <circle cx="427" cy="158" r="15" fill="#1F2937"/>
+  <text x="427" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="519" y1="200" x2="530" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="532" y="140" width="110" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="587.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">EFS</text>
+  <text x="587.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">2 台で共有</text>
+  <circle cx="550" cy="158" r="15" fill="#1F2937"/>
+  <text x="550" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <line x1="642" y1="200" x2="653" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="655" y="140" width="110" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="710.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">使いこなす</text>
+  <text x="710.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">IA・S3 比較</text>
+  <circle cx="673" cy="158" r="15" fill="#1F2937"/>
+  <text x="673" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <line x1="765" y1="200" x2="776" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="778" y="140" width="110" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="833.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">CDK</text>
+  <text x="833.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">答え合わせ</text>
+  <circle cx="796" cy="158" r="15" fill="#1F2937"/>
+  <text x="796" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+  <line x1="888" y1="200" x2="899" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="901" y="140" width="110" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="956.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">後片付け</text>
+  <text x="956.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">必ず実施</text>
+  <circle cx="919" cy="158" r="15" fill="#1F2937"/>
+  <text x="919" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">08</text>
+  <line x1="1011" y1="200" x2="1022" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1024" y="140" width="110" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1079.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">発展課題</text>
+  <text x="1079.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">困ったとき</text>
+  <circle cx="1042" cy="158" r="15" fill="#1F2937"/>
+  <text x="1042" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <line x1="1134" y1="200" x2="1145" y2="200" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1147" y="140" width="110" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1202.0" y="195.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">確認テスト</text>
+  <text x="1202.0" y="218.0" font-size="12" text-anchor="middle" fill="#374151">10 問</text>
+  <circle cx="1165" cy="158" r="15" fill="#1F2937"/>
+  <text x="1165" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">Q</text>
+  <rect x="40" y="300" width="1220" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="335" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">この教材で体験する 3 つの「なるほど」</text>
+  <text x="60" y="365" font-size="14" text-anchor="start" fill="#374151">04 章：1a の EBS は 1c のサーバーに付けられない。スナップショットで写しても「コピー」で「共有」ではない</text>
+  <text x="60" y="392" font-size="14" text-anchor="start" fill="#374151">05 章：EFS なら、1a と 1c の 2 台で同じフォルダを同時に読み書きできる（/etc/fstab で再起動後も自動）</text>
+  <text x="60" y="419" font-size="14" text-anchor="start" fill="#374151">06 章：S3 にも置けるが、マウントせずに API でまるごと置く・取り出す（追記は取り出して置き直す）</text>
+</svg>

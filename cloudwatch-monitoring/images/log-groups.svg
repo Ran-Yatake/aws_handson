@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">CloudWatch Logs のしくみ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">ロググループ（入れ物）＞ ログストリーム（出どころ）＞ ログイベント（1 行）</text>
+  <rect x="40" y="110" width="700" height="330" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">ロググループ: /yunoka/web/access（保持期間: 1 週間）</text>
+  <rect x="70" y="160" width="640" height="120" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="86" y="186" font-size="16" font-weight="bold" text-anchor="start" fill="#0D9488">ログストリーム: i-0abc…（サーバー 1 台目）</text>
+  <text x="95" y="215" font-size="14" text-anchor="start" fill="#1F2937">{"time":"…10:01","path":"/","status":200,"duration_ms":3}</text>
+  <text x="95" y="245" font-size="14" text-anchor="start" fill="#1F2937">{"time":"…10:01","path":"/spa/kawara.html","status":404,…}</text>
+  <rect x="70" y="300" width="640" height="120" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="86" y="326" font-size="16" font-weight="bold" text-anchor="start" fill="#0D9488">ログストリーム: i-0def…（台数が増えたら）</text>
+  <text x="95" y="355" font-size="14" text-anchor="start" fill="#1F2937">{"time":"…10:02","path":"/cgi-bin/konzatsu","status":500,…}</text>
+  <text x="95" y="385" font-size="14" text-anchor="start" fill="#1F2937">…</text>
+  <rect x="790" y="110" width="370" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="975.0" y="145.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">保持期間（retention）</text>
+  <text x="975.0" y="167.6" font-size="13" text-anchor="middle" fill="#374151">既定は「失効しない」＝ずっと課金</text>
+  <text x="975.0" y="187.6" font-size="13" text-anchor="middle" fill="#374151">1 日〜10 年から選ぶ</text>
+  <rect x="790" y="225" width="370" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="975.0" y="270.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">Logs Insights</text>
+  <text x="975.0" y="292.6" font-size="13" text-anchor="middle" fill="#374151">クエリで集計（スキャン量で課金）</text>
+  <rect x="790" y="340" width="370" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="975.0" y="375.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">長く取っておく</text>
+  <text x="975.0" y="397.6" font-size="13" text-anchor="middle" fill="#374151">S3 へエクスポート</text>
+  <text x="975.0" y="417.6" font-size="13" text-anchor="middle" fill="#374151">サブスクリプション → Firehose</text>
+  <line x1="742" y1="160" x2="788" y2="160" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="742" y1="275" x2="788" y2="275" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="742" y1="390" x2="788" y2="390" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="40" y="470" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="501.45" font-size="15" text-anchor="start" fill="#374151">費用は「取り込み（GB）」＋「保存（GB・月）」＋「Insights のスキャン（GB）」。保持期間を決めるのが節約の第一歩</text>
+  <rect x="40" y="530" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="561.45" font-size="15" text-anchor="start" fill="#374151">ログクラス：標準（Standard）と、取り込みが安い代わりに機能が少ない低頻度アクセス（Infrequent Access）</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/app.ts",
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "**/*.d.ts", "**/*.js", "tsconfig.json", "package*.json", "node_modules"]
+  },
+  "context": {
+    "region": "ap-northeast-1",
+    "clubName": "そらいろクラブ",
+    "allowedOrigins": "http://localhost:8000,http://127.0.0.1:8000",
+    "lambdaMemoryMb": 256,
+    "lambdaTimeoutSeconds": 10,
+    "throttleRateLimit": 10,
+    "throttleBurstLimit": 5
+  }
+}

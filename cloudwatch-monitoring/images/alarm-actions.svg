@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="620" viewBox="0 0 1250 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">アラームとイベントで「知らせる」「直す」</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">アラーム＝数字のしきい値で判断、EventBridge＝できごと（状態の変化）で判断</text>
+  <rect x="40" y="120" width="260" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="170.0" y="160.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">yunoka-cpu-high</text>
+  <text x="170.0" y="182.6" font-size="13" text-anchor="middle" fill="#374151">CPU 70% 以上 × 3 分</text>
+  <rect x="40" y="225" width="260" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="170.0" y="265.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">yunoka-5xx-high</text>
+  <text x="170.0" y="287.6" font-size="13" text-anchor="middle" fill="#374151">5xx が 1 分に 3 回以上</text>
+  <rect x="40" y="330" width="260" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="170.0" y="364.9" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">yunoka-system-check-recover</text>
+  <text x="170.0" y="386.9" font-size="13" text-anchor="middle" fill="#374151">システムのステータスチェック</text>
+  <text x="170.0" y="406.9" font-size="13" text-anchor="middle" fill="#374151">失敗 × 2 分</text>
+  <rect x="400" y="160" width="270" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="535.0" y="200.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">複合アラーム</text>
+  <text x="535.0" y="222.9" font-size="13" text-anchor="middle" fill="#374151">yunoka-site-trouble</text>
+  <text x="535.0" y="242.9" font-size="13" text-anchor="middle" fill="#374151">CPU 高 AND 5xx 多発</text>
+  <line x1="302" y1="165" x2="398" y2="200" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="302" y1="270" x2="398" y2="235" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="780" y="200" width="230" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="895.0" y="245.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">SNS トピック</text>
+  <text x="895.0" y="267.9" font-size="13" text-anchor="middle" fill="#374151">yunoka-alerts</text>
+  <rect x="1060" y="200" width="150" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1135.0" y="245.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">メール</text>
+  <text x="1135.0" y="267.9" font-size="13" text-anchor="middle" fill="#374151">example.com</text>
+  <line x1="672" y1="215" x2="778" y2="240" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="302" y1="380" x2="778" y2="270" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <line x1="1012" y1="250" x2="1058" y2="250" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="400" y="360" width="270" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="535.0" y="395.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2 アクション</text>
+  <text x="535.0" y="417.9" font-size="13" text-anchor="middle" fill="#374151">このインスタンスを復旧</text>
+  <text x="535.0" y="437.9" font-size="13" text-anchor="middle" fill="#374151">（別のホストへ移る）</text>
+  <line x1="302" y1="400" x2="398" y2="410" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <rect x="40" y="480" width="260" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="170.0" y="515.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">EC2 インスタンス</text>
+  <text x="170.0" y="537.6" font-size="13" text-anchor="middle" fill="#374151">stopping・stopped・</text>
+  <text x="170.0" y="557.6" font-size="13" text-anchor="middle" fill="#374151">terminated になった</text>
+  <rect x="400" y="480" width="270" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="535.0" y="516.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">EventBridge ルール</text>
+  <text x="535.0" y="538.0" font-size="13" text-anchor="middle" fill="#374151">yunoka-ec2-state</text>
+  <text x="535.0" y="558.0" font-size="13" text-anchor="middle" fill="#374151">入力トランスフォーマー</text>
+  <line x1="302" y1="530" x2="398" y2="530" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <path d="M 672 530 C 760 530, 860 420, 890 302" fill="none" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="780" y="480" width="430" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="800" y="536.45" font-size="15" text-anchor="start" fill="#374151">通知が多すぎると見なくなる</text>
+  <text x="800" y="555" font-size="14" text-anchor="start" fill="#374151">→ 複合アラームで「本当に大事」だけ通知</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">コールドスタートとウォームスタート</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">実行環境（関数を動かす小さな入れ物）は、しばらく再利用される</text>
+  <text x="40" y="150" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">1 回目</text>
+  <text x="40" y="170" font-size="13" text-anchor="start" fill="#6B7280">（コールド）</text>
+  <rect x="150" y="130" width="230" height="46" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="265.0" y="159" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">実行環境を作る</text>
+  <rect x="385" y="130" width="300" height="46" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="535.0" y="159" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">初期化（ハンドラの外のコード）</text>
+  <rect x="690" y="130" width="200" height="46" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="790.0" y="159" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">ハンドラを実行</text>
+  <text x="535" y="200" font-size="13" text-anchor="middle" fill="#B45309">Init Duration（ログの REPORT 行に出る）</text>
+  <text x="790" y="200" font-size="13" text-anchor="middle" fill="#C2410C">Duration</text>
+  <text x="40" y="260" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">2 回目</text>
+  <text x="40" y="280" font-size="13" text-anchor="start" fill="#6B7280">（ウォーム）</text>
+  <rect x="150" y="240" width="200" height="46" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="250.0" y="269" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">ハンドラを実行</text>
+  <text x="370" y="269" font-size="14" text-anchor="start" fill="#374151">← 同じ実行環境を再利用。初期化は飛ばすので速い</text>
+  <text x="40" y="370" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">しばらく</text>
+  <text x="40" y="390" font-size="13" text-anchor="start" fill="#6B7280">呼ばれない</text>
+  <rect x="150" y="350" width="300" height="46" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="300" y="379" font-size="14" font-weight="bold" text-anchor="middle" fill="#6B7280">実行環境は片付けられる</text>
+  <text x="470" y="379" font-size="14" text-anchor="start" fill="#374151">→ 次の呼び出しは、また コールドスタート</text>
+  <text x="40" y="470" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">同時に</text>
+  <text x="40" y="490" font-size="13" text-anchor="start" fill="#6B7280">2 つ</text>
+  <rect x="150" y="440" width="200" height="46" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="250.0" y="469" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">環境 A で実行</text>
+  <rect x="150" y="492" width="200" height="46" rx="8" fill="#FFEDD5" stroke="#EA580C" stroke-width="2"/>
+  <text x="250.0" y="521" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">環境 B を新しく作る</text>
+  <text x="370" y="482" font-size="14" text-anchor="start" fill="#374151">← 1 つの実行環境は、同時に 1 つのリクエストだけ。足りなければ増える（＝同時実行数）</text>
+  <rect x="920" y="120" width="250" height="230" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1045.0" y="177.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">コツ</text>
+  <text x="1045.0" y="198.9" font-size="14" text-anchor="middle" fill="#374151">boto3 のクライアントや</text>
+  <text x="1045.0" y="219.9" font-size="14" text-anchor="middle" fill="#374151">設定の読み込みは</text>
+  <text x="1045.0" y="240.9" font-size="14" text-anchor="middle" fill="#374151">ハンドラの外で 1 回だけ</text>
+  <text x="1045.0" y="261.9" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="1045.0" y="282.9" font-size="14" text-anchor="middle" fill="#374151">ハンドラの中は</text>
+  <text x="1045.0" y="303.9" font-size="14" text-anchor="middle" fill="#374151">毎回動く</text>
+</svg>

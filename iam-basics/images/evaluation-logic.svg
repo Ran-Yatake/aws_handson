@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ポリシーの評価ロジック（1 つのアカウントの中）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">Deny は最強。Allow は足し算。何もなければダメ</text>
+  <rect x="40" y="250" width="180" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="130.0" y="291.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">リクエスト</text>
+  <text x="130.0" y="313.3" font-size="13" text-anchor="middle" fill="#374151">だれが・何を・</text>
+  <text x="130.0" y="333.3" font-size="13" text-anchor="middle" fill="#374151">どのリソースに</text>
+  <rect x="280" y="250" width="220" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="390.0" y="291.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">明示的な Deny は？</text>
+  <text x="390.0" y="313.3" font-size="13" text-anchor="middle" fill="#374151">どこかのポリシーに</text>
+  <text x="390.0" y="333.3" font-size="13" text-anchor="middle" fill="#374151">当てはまる Deny</text>
+  <rect x="560" y="250" width="220" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="670.0" y="291.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">上限の範囲内？</text>
+  <text x="670.0" y="313.3" font-size="13" text-anchor="middle" fill="#374151">SCP・バウンダリ</text>
+  <text x="670.0" y="333.3" font-size="13" text-anchor="middle" fill="#374151">（あれば）</text>
+  <rect x="840" y="250" width="220" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="950.0" y="291.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">Allow はある？</text>
+  <text x="950.0" y="313.3" font-size="13" text-anchor="middle" fill="#374151">ID ベース または</text>
+  <text x="950.0" y="333.3" font-size="13" text-anchor="middle" fill="#374151">リソースベース</text>
+  <line x1="220" y1="305" x2="278" y2="305" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="500" y1="305" x2="558" y2="305" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="529" y="292" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">なし</text>
+  <line x1="780" y1="305" x2="838" y2="305" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="809" y="292" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">はい</text>
+  <line x1="1060" y1="305" x2="1100" y2="305" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="1100" y="255" width="80" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1140.0" y="312.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#059669">許可</text>
+  <line x1="390" y1="360" x2="390" y2="448" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="402" y="410" font-size="14" font-weight="bold" fill="#B91C1C">ある</text>
+  <line x1="670" y1="360" x2="670" y2="448" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="682" y="410" font-size="14" font-weight="bold" fill="#B91C1C">外</text>
+  <line x1="950" y1="360" x2="950" y2="448" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="962" y="410" font-size="14" font-weight="bold" fill="#B91C1C">なし</text>
+  <rect x="280" y="450" width="220" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="390.0" y="487.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#B91C1C">拒否</text>
+  <text x="390.0" y="509.0" font-size="13" text-anchor="middle" fill="#374151">明示的な拒否</text>
+  <text x="390.0" y="529.0" font-size="13" text-anchor="middle" fill="#374151">ほかの Allow は無視</text>
+  <rect x="560" y="450" width="220" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="670.0" y="497.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#B91C1C">拒否</text>
+  <text x="670.0" y="519.0" font-size="13" text-anchor="middle" fill="#374151">上限の外</text>
+  <rect x="840" y="450" width="220" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="950.0" y="487.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#B91C1C">拒否</text>
+  <text x="950.0" y="509.0" font-size="13" text-anchor="middle" fill="#374151">暗黙の拒否</text>
+  <text x="950.0" y="529.0" font-size="13" text-anchor="middle" fill="#374151">（許可がない）</text>
+  <rect x="40" y="120" width="1140" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="155" font-size="16" font-weight="bold" fill="#1F2937">はじめは、すべてのリクエストが「拒否」の状態（暗黙の拒否）から始まる。</text>
+  <text x="60" y="185" font-size="14" fill="#374151">同じアカウントなら、ID ベースとリソースベースの「どちらか」の Allow で許可。別のアカウントからは「両方」に Allow が必要。</text>
+  <text x="40" y="600" font-size="15" font-weight="bold" fill="#B91C1C">例：けん ＋ accounting/invoices.csv → ReadOnlyAccess の Allow があっても、tsubame-deny-accounting-folder の Deny で「拒否」</text>
+</svg>

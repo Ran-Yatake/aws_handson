@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">標準キューと FIFO キュー</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ 1・2・3 を送っても、届き方が違う</text>
+  <rect x="40" y="120" width="540" height="330" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="310" y="155" font-size="19" font-weight="bold" text-anchor="middle" fill="#B45309">標準キュー</text>
+  <rect x="80" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="103.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">1</text>
+  <rect x="135" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="158.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">2</text>
+  <rect x="190" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="213.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">3</text>
+  <line x1="250" y1="205" x2="330" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="345" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="368.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">2</text>
+  <rect x="400" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="423.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">1</text>
+  <rect x="455" y="190" width="46" height="30" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="478.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#B45309">3</text>
+  <rect x="510" y="190" width="46" height="30" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="533.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">3</text>
+  <text x="310" y="245" font-size="13" font-weight="bold" text-anchor="middle" fill="#B91C1C">順番が入れかわることがある・まれに 2 回届く</text>
+  <text x="70" y="300" font-size="15" text-anchor="start" fill="#374151">・スループット：ほぼ無制限</text>
+  <text x="70" y="334" font-size="15" text-anchor="start" fill="#374151">・少なくとも 1 回の配信（at-least-once）</text>
+  <text x="70" y="368" font-size="15" text-anchor="start" fill="#374151">・順序はベストエフォート</text>
+  <text x="70" y="402" font-size="15" text-anchor="start" fill="#374151">・受け取る側は「2 回来ても大丈夫」に作る（冪等）</text>
+  <rect x="620" y="120" width="540" height="330" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="890" y="155" font-size="19" font-weight="bold" text-anchor="middle" fill="#2563EB">FIFO キュー（名前が .fifo で終わる）</text>
+  <rect x="660" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="683.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">1</text>
+  <rect x="715" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="738.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">2</text>
+  <rect x="770" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="793.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">3</text>
+  <line x1="830" y1="205" x2="910" y2="205" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <rect x="925" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="948.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">1</text>
+  <rect x="980" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="1003.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">2</text>
+  <rect x="1035" y="190" width="46" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="1058.0" y="209.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">3</text>
+  <text x="890" y="245" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">グループの中では、送った順に 1 回だけ</text>
+  <text x="650" y="300" font-size="15" text-anchor="start" fill="#374151">・メッセージグループ ID ごとに順序を守る</text>
+  <text x="650" y="334" font-size="15" text-anchor="start" fill="#374151">・重複排除 ID：5 分間、同じものは 1 回だけ</text>
+  <text x="650" y="368" font-size="15" text-anchor="start" fill="#374151">・スループットに上限がある（高スループットモードあり）</text>
+  <text x="650" y="402" font-size="15" text-anchor="start" fill="#374151">・DLQ も FIFO キューにする</text>
+  <rect x="40" y="475" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="506.0" font-size="15" text-anchor="start" fill="#374151">選び方：順番や「1 回だけ」がどうしても必要なら FIFO。それ以外は、速くて安い標準キュー＋冪等な処理</text>
+  <text x="40" y="570" font-size="13" text-anchor="start" fill="#6B7280">※ 上限の数値は執筆時点のもの。SAA でも「FIFO のスループット」はよく問われるので、公式のクォータのページで確認しよう</text>
+</svg>

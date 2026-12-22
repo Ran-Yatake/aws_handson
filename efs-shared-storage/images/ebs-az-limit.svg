@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EBS は AZ の中のリソース</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ AZ のインスタンスにしか付けられない</text>
+  <rect x="40" y="110" width="520" height="300" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#0F766E">AZ: ap-northeast-1a</text>
+  <rect x="640" y="110" width="520" height="300" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="656" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#0F766E">AZ: ap-northeast-1c</text>
+  <rect x="90" y="170" width="200" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="190.0" y="210.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">kamome-ec2-a</text>
+  <text x="190.0" y="234.0" font-size="13" text-anchor="middle" fill="#374151">取材班</text>
+  <rect x="90" y="290" width="200" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="190.0" y="330.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">kamome-ebs-a</text>
+  <text x="190.0" y="354.0" font-size="13" text-anchor="middle" fill="#374151">gp3・1 GiB</text>
+  <line x1="190" y1="290" x2="190" y2="262" stroke="#059669" stroke-width="3" marker-end="url(#arrG)"/>
+  <text x="205" y="282" font-size="13" font-weight="bold" text-anchor="start" fill="#059669">アタッチ OK</text>
+  <rect x="810" y="170" width="200" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="910.0" y="210.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">kamome-ec2-c</text>
+  <text x="910.0" y="234.0" font-size="13" text-anchor="middle" fill="#374151">校閲班</text>
+  <path d="M 290 335 C 520 360, 700 330, 808 230" fill="none" stroke="#DC2626" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <text x="560" y="300" font-size="18" font-weight="bold" text-anchor="middle" fill="#DC2626">✕ 付けられない</text>
+  <text x="560" y="322" font-size="13" text-anchor="middle" fill="#B91C1C">InvalidVolume.ZoneMismatch</text>
+  <rect x="40" y="430" width="1120" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="471.5" font-size="15" text-anchor="start" fill="#374151"></text>
+  <text x="60" y="460" font-size="15" text-anchor="start" fill="#374151">コンソールの「ボリュームのアタッチ」でも、同じ AZ のインスタンスだけが候補に出る。</text>
+  <text x="60" y="485" font-size="15" font-weight="bold" text-anchor="start" fill="#B45309">別の AZ で使うには → スナップショットから、その AZ に新しいボリュームを作る（04 章 5.）</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "routeKey": "GET /notices",
+  "rawPath": "/notices",
+  "headers": {
+    "content-type": "application/json"
+  },
+  "requestContext": {
+    "http": {
+      "method": "GET",
+      "path": "/notices"
+    }
+  },
+  "isBase64Encoded": false
+}

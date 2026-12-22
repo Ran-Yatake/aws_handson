@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの順番（コンソール版）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「使っている側」から先に消す。RDS は最終スナップショットと自動バックアップの扱いに注意</text>
+  <rect x="40" y="130" width="170" height="160" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="125.0" y="193.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">復元した RDS</text>
+  <text x="125.0" y="217.0" font-size="12" text-anchor="middle" fill="#374151">06 章の 2 台</text>
+  <text x="125.0" y="236.0" font-size="12" text-anchor="middle" fill="#374151">最終スナップショットなし</text>
+  <circle cx="58" cy="148" r="15" fill="#1F2937"/>
+  <text x="58" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="210" y1="210" x2="228" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="230" y="130" width="170" height="160" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="315.0" y="193.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">元の RDS</text>
+  <text x="315.0" y="217.0" font-size="12" text-anchor="middle" fill="#374151">最終スナップショットなし</text>
+  <text x="315.0" y="236.0" font-size="12" text-anchor="middle" fill="#374151">自動バックアップも消す</text>
+  <circle cx="248" cy="148" r="15" fill="#1F2937"/>
+  <text x="248" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="400" y1="210" x2="418" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="420" y="130" width="170" height="160" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="505.0" y="193.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">手動スナップ</text>
+  <text x="505.0" y="217.0" font-size="12" text-anchor="middle" fill="#374151">インスタンスを消しても</text>
+  <text x="505.0" y="236.0" font-size="12" text-anchor="middle" fill="#374151">残るので手で消す</text>
+  <circle cx="438" cy="148" r="15" fill="#1F2937"/>
+  <text x="438" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="590" y1="210" x2="608" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="610" y="130" width="170" height="160" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="695.0" y="193.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2</text>
+  <text x="695.0" y="217.0" font-size="12" text-anchor="middle" fill="#374151">インスタンスを終了</text>
+  <text x="695.0" y="236.0" font-size="12" text-anchor="middle" fill="#374151">（パブリック IP も解放）</text>
+  <circle cx="628" cy="148" r="15" fill="#1F2937"/>
+  <text x="628" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="780" y1="210" x2="798" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="800" y="130" width="170" height="160" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="885.0" y="183.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">残りの設定</text>
+  <text x="885.0" y="207.5" font-size="12" text-anchor="middle" fill="#374151">DB サブネットグループ</text>
+  <text x="885.0" y="226.5" font-size="12" text-anchor="middle" fill="#374151">パラメータグループ</text>
+  <text x="885.0" y="245.5" font-size="12" text-anchor="middle" fill="#374151">SG・IAM ロール</text>
+  <circle cx="818" cy="148" r="15" fill="#1F2937"/>
+  <text x="818" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="970" y1="210" x2="988" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="990" y="130" width="170" height="160" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1075.0" y="183.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">VPC</text>
+  <text x="1075.0" y="207.5" font-size="12" text-anchor="middle" fill="#374151">VPC を削除</text>
+  <text x="1075.0" y="226.5" font-size="12" text-anchor="middle" fill="#374151">（サブネット・IGW・</text>
+  <text x="1075.0" y="245.5" font-size="12" text-anchor="middle" fill="#374151">エンドポイントも）</text>
+  <circle cx="1008" cy="148" r="15" fill="#1F2937"/>
+  <text x="1008" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="330" width="550" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="315.0" y="367.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CDK 版（07 章でデプロイした人）</text>
+  <text x="315.0" y="392.5" font-size="13" text-anchor="middle" fill="#374151">npx cdk destroy で、まとめて削除</text>
+  <text x="315.0" y="412.5" font-size="13" text-anchor="middle" fill="#374151">snapshotOnDelete=true にした人は最終スナップショットが残る</text>
+  <rect x="630" y="330" width="530" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="895.0" y="357.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">最後に確認</text>
+  <text x="895.0" y="382.5" font-size="13" text-anchor="middle" fill="#374151">RDS・EC2・スナップショット・Elastic IP が 0 件</text>
+  <text x="895.0" y="402.5" font-size="13" text-anchor="middle" fill="#374151">Secrets Manager の rds!db-... も消えたか</text>
+  <text x="895.0" y="422.5" font-size="13" text-anchor="middle" fill="#374151">翌日に Billing で費用が増えていないか</text>
+  <rect x="40" y="470" width="1120" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="505.5" font-size="15" fill="#374151">Secrets Manager の RDS 管理のシークレットは、RDS を削除すると一緒に削除される（自分で消さなくてよい）</text>
+</svg>

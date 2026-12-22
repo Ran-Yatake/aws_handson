@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">SNS → 複数の SQS へのファンアウト</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">注文受付は「1 回発行するだけ」。配る先を増やしても、注文受付は変えなくてよい</text>
+  <rect x="40" y="230" width="190" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="135.0" y="280.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">注文受付</text>
+  <text x="135.0" y="302.0" font-size="13" text-anchor="middle" fill="#374151">Publish 1 回</text>
+  <rect x="320" y="220" width="220" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="430.0" y="270.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">SNS トピック</text>
+  <text x="430.0" y="292.0" font-size="13" text-anchor="middle" fill="#374151">shioridou-</text>
+  <text x="430.0" y="312.0" font-size="13" text-anchor="middle" fill="#374151">order-events</text>
+  <line x1="230" y1="285" x2="318" y2="285" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="274.0" y="275" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">発行</text>
+  <rect x="680" y="90" width="260" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="810.0" y="124.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">在庫引当のキュー</text>
+  <text x="810.0" y="146.0" font-size="13" text-anchor="middle" fill="#374151">→ Lambda</text>
+  <line x1="540" y1="285" x2="678" y2="130" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="680" y="210" width="260" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="810.0" y="244.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">メール通知のキュー</text>
+  <text x="810.0" y="266.0" font-size="13" text-anchor="middle" fill="#374151">→ メール通知係</text>
+  <line x1="540" y1="285" x2="678" y2="250" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="680" y="330" width="260" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="810.0" y="364.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">ポイントのキュー</text>
+  <text x="810.0" y="386.0" font-size="13" text-anchor="middle" fill="#374151">→ ポイント係</text>
+  <line x1="540" y1="285" x2="678" y2="370" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="680" y="450" width="260" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="810.0" y="484.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">メールの購読</text>
+  <text x="810.0" y="506.0" font-size="13" text-anchor="middle" fill="#374151">→ 店長のメール</text>
+  <line x1="540" y1="285" x2="678" y2="490" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="990" y="135" font-size="14" text-anchor="start" fill="#374151">それぞれのキューに</text>
+  <text x="990" y="160" font-size="14" text-anchor="start" fill="#374151">同じ注文のコピーが届く</text>
+  <text x="990" y="255" font-size="14" text-anchor="start" fill="#374151">1 つの係が止まっても</text>
+  <text x="990" y="280" font-size="14" text-anchor="start" fill="#374151">ほかの係は影響なし</text>
+  <text x="990" y="375" font-size="14" text-anchor="start" fill="#374151">キューがあるので、</text>
+  <text x="990" y="400" font-size="14" text-anchor="start" fill="#374151">係のペースで処理できる</text>
+  <text x="990" y="495" font-size="14" text-anchor="start" fill="#374151">購読の確認が必要</text>
+  <rect x="40" y="545" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="573.1" font-size="14" text-anchor="start" fill="#374151">SNS → SQS で「raw メッセージ配信」をオンにすると、SNS の封筒なしで、注文の JSON がそのまま届く</text>
+</svg>

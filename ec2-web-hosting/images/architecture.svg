@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="730" viewBox="0 0 1300 730" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">全体構成図（コンソール編）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">東京リージョン・デフォルト VPC。06 章が終わったときの姿（丸数字は章の番号）</text>
+  <g transform="translate(0,40)">
+  <rect x="40" y="110" width="190" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="135.0" y="145.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">あなた（管理者）</text>
+  <text x="135.0" y="168.0" font-size="14" text-anchor="middle" fill="#374151">マネジメント</text>
+  <text x="135.0" y="189.0" font-size="14" text-anchor="middle" fill="#374151">コンソール</text>
+  <rect x="40" y="330" width="190" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="135.0" y="365.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <text x="135.0" y="388.5" font-size="14" text-anchor="middle" fill="#374151">ブラウザ</text>
+  <text x="135.0" y="409.5" font-size="14" text-anchor="middle" fill="#374151">http://&lt;IP&gt;/</text>
+  <rect x="280" y="100" width="990" height="500" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="296" y="126" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">東京リージョン（ap-northeast-1）</text>
+  <rect x="310" y="140" width="640" height="440" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="326" y="166" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">デフォルト VPC（172.31.0.0/16）</text>
+  <rect x="330" y="180" width="90" height="380" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="375.0" y="366.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">IGW</text>
+  <text x="375.0" y="387.0" font-size="12" text-anchor="middle" fill="#374151">出入口</text>
+  <rect x="445" y="180" width="485" height="380" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="461" y="206" font-size="16" font-weight="bold" text-anchor="start" fill="#0D9488">パブリックサブネット（AZ: a）</text>
+  <rect x="470" y="212" width="440" height="155" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="485" y="233" font-size="13" font-weight="bold" text-anchor="start" fill="#DC2626">SG: komugido-web-sg（80 番だけ）</text>
+  <rect x="490" y="262" width="190" height="95" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="585.0" y="296.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">komugido-web-2</text>
+  <text x="585.0" y="317.0" font-size="12" text-anchor="middle" fill="#374151">Apache（user data）</text>
+  <text x="585.0" y="336.0" font-size="12" text-anchor="middle" fill="#374151">EBS gp3 8 GiB</text>
+  <circle cx="490" cy="262" r="15" fill="#1F2937"/>
+  <text x="490" y="267.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="700" y="262" width="190" height="95" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="795.0" y="296.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">komugido-web-copy</text>
+  <text x="795.0" y="317.0" font-size="12" text-anchor="middle" fill="#374151">AMI から複製</text>
+  <text x="795.0" y="336.0" font-size="12" text-anchor="middle" fill="#374151">（任意で nginx）</text>
+  <circle cx="700" cy="262" r="15" fill="#1F2937"/>
+  <text x="700" y="267.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="490" y="400" width="190" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="585.0" y="431.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">Elastic IP</text>
+  <text x="585.0" y="452.0" font-size="12" text-anchor="middle" fill="#374151">固定のパブリック IP</text>
+  <circle cx="490" cy="400" r="15" fill="#1F2937"/>
+  <text x="490" y="405.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="585" y1="400" x2="585" y2="359" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <rect x="700" y="400" width="190" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="795.0" y="421.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">komugido-web-1</text>
+  <text x="795.0" y="442.5" font-size="12" text-anchor="middle" fill="#374151">手で作った 1 台目</text>
+  <text x="795.0" y="461.5" font-size="12" text-anchor="middle" fill="#374151">06 章で終了</text>
+  <circle cx="700" cy="400" r="15" fill="#1F2937"/>
+  <text x="700" y="405.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="470" y="490" width="440" height="55" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="690.0" y="522.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">IAM ロール：komugido-ec2-ssm-role（SSM 用）</text>
+  <circle cx="470" cy="490" r="15" fill="#1F2937"/>
+  <text x="470" y="495.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="990" y="150" width="250" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1115.0" y="195.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">Systems Manager</text>
+  <text x="1115.0" y="218.5" font-size="14" text-anchor="middle" fill="#374151">Session Manager</text>
+  <circle cx="990" cy="150" r="15" fill="#1F2937"/>
+  <text x="990" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="990" y="280" width="250" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1115.0" y="325.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">CloudWatch</text>
+  <text x="1115.0" y="348.5" font-size="14" text-anchor="middle" fill="#374151">CPU 使用率・アラーム</text>
+  <circle cx="990" cy="280" r="15" fill="#1F2937"/>
+  <text x="990" y="285.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="990" y="410" width="250" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1115.0" y="450.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">スナップショット・AMI</text>
+  <text x="1115.0" y="472.5" font-size="13" text-anchor="middle" fill="#374151">EBS の写し</text>
+  <text x="1115.0" y="492.5" font-size="13" text-anchor="middle" fill="#374151">（裏側は S3 に保存）</text>
+  <text x="1115.0" y="512.5" font-size="13" text-anchor="middle" fill="#374151">komugido-web-ami</text>
+  <circle cx="990" cy="410" r="15" fill="#1F2937"/>
+  <text x="990" y="415.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <path d="M 135 110 C 300 30, 900 30, 1080 148" fill="none" stroke="#9333EA" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrP)"/>
+  <text x="640" y="88" font-size="13" font-weight="bold" text-anchor="middle" fill="#7E22CE">コンソールから「接続」</text>
+  <line x1="230" y1="380" x2="328" y2="380" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="279" y="370" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">HTTP 80</text>
+  <line x1="420" y1="310" x2="488" y2="310" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="830" y1="262" x2="988" y2="215" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <line x1="892" y1="305" x2="988" y2="330" stroke="#EA580C" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+  <line x1="1115" y1="410" x2="892" y2="335" stroke="#059669" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  </g>
+  <rect x="280" y="660" width="990" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="300" y="691.5" font-size="15" text-anchor="start" fill="#374151">SSH（22 番）は開けない・キーペアは作らない。接続は IAM ロール + Session Manager（Agent が 443 で外向きに）</text>
+</svg>

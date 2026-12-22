@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 負荷のテストの記録など（提出方法は講師の指示に従う）
+my-*.md
+*.csv
+
+.env

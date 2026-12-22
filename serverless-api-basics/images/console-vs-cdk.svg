@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">コンソール編と CDK 版の対応</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ形のものを、ちがう名前で作る（同じアカウントに両方あっても、ぶつからない）</text>
+  <rect x="40" y="110" width="470" height="50" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="275.0" y="140.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">コンソール編（03〜06 章）</text>
+  <rect x="690" y="110" width="470" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="925.0" y="140.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">CDK 版（07 章）ServerlessApiBasicsStack</text>
+  <rect x="40" y="175" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="203" font-size="14" text-anchor="start" fill="#1F2937">sorairo-hello（練習用）</text>
+  <rect x="690" y="175" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="203" font-size="14" text-anchor="start" fill="#1F2937">（作らない）</text>
+  <line x1="512" y1="197" x2="688" y2="197" stroke="#2563EB" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#arrB)"/>
+  <rect x="40" y="231" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="259" font-size="14" text-anchor="start" fill="#1F2937">DynamoDB：sorairo-notices</text>
+  <rect x="690" y="231" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="259" font-size="14" text-anchor="start" fill="#1F2937">② serverless-api-basics-notices</text>
+  <line x1="512" y1="253" x2="688" y2="253" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="40" y="287" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="315" font-size="14" text-anchor="start" fill="#1F2937">ロググループ：保存期間「無期限」</text>
+  <rect x="690" y="287" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="315" font-size="14" text-anchor="start" fill="#1F2937">③ 1 週間で消える・destroy で消える</text>
+  <line x1="512" y1="309" x2="688" y2="309" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="40" y="343" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="371" font-size="14" text-anchor="start" fill="#1F2937">実行ロール：自動作成 ＋ インライン</text>
+  <rect x="690" y="343" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="371" font-size="14" text-anchor="start" fill="#1F2937">④ serverless-api-basics-notices-api-role</text>
+  <line x1="512" y1="365" x2="688" y2="365" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="40" y="399" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="427" font-size="14" text-anchor="start" fill="#1F2937">Lambda：sorairo-notices-api</text>
+  <rect x="690" y="399" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="427" font-size="14" text-anchor="start" fill="#1F2937">⑤ serverless-api-basics-notices-api</text>
+  <line x1="512" y1="421" x2="688" y2="421" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="40" y="455" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="483" font-size="14" text-anchor="start" fill="#1F2937">HTTP API：sorairo-notices-http-api</text>
+  <rect x="690" y="455" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="483" font-size="14" text-anchor="start" fill="#1F2937">⑥⑦ serverless-api-basics-api</text>
+  <line x1="512" y1="477" x2="688" y2="477" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="40" y="511" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="60" y="539" font-size="14" text-anchor="start" fill="#1F2937">ステージ $default ・ スロットリング</text>
+  <rect x="690" y="511" width="470" height="44" rx="8" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="710" y="539" font-size="14" text-anchor="start" fill="#1F2937">⑧ HttpStage（rate 10 / burst 5）</text>
+  <line x1="512" y1="533" x2="688" y2="533" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="600" y="580" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">Lambda のコードは同じファイル（lambda/notices/lambda_function.py）を使う</text>
+</svg>

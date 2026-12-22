@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="440" viewBox="0 0 1300 440" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EBS を使えるようにする 3 つの手順（＋自動マウント）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">コンソールでアタッチ → サーバーの中でフォーマットとマウント</text>
+  <rect x="40" y="130" width="280" height="170" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="180.0" y="189.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#B45309">アタッチ</text>
+  <text x="180.0" y="215.0" font-size="15" text-anchor="middle" fill="#374151">コンソール：/dev/sdf</text>
+  <text x="180.0" y="237.0" font-size="15" text-anchor="middle" fill="#374151">中では /dev/nvme1n1</text>
+  <text x="180.0" y="259.0" font-size="15" text-anchor="middle" fill="#374151">（同じ AZ だけ）</text>
+  <circle cx="58" cy="148" r="15" fill="#1F2937"/>
+  <text x="58" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="320" y1="215" x2="348" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="350" y="130" width="280" height="170" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="490.0" y="189.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#C2410C">フォーマット</text>
+  <text x="490.0" y="215.0" font-size="15" text-anchor="middle" fill="#374151">sudo mkfs -t xfs</text>
+  <text x="490.0" y="237.0" font-size="15" text-anchor="middle" fill="#374151">/dev/nvme1n1</text>
+  <text x="490.0" y="259.0" font-size="15" text-anchor="middle" fill="#374151">★ 中身はすべて消える</text>
+  <circle cx="368" cy="148" r="15" fill="#1F2937"/>
+  <text x="368" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="630" y1="215" x2="658" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="660" y="130" width="280" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="800.0" y="189.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#059669">マウント</text>
+  <text x="800.0" y="215.0" font-size="15" text-anchor="middle" fill="#374151">sudo mount</text>
+  <text x="800.0" y="237.0" font-size="15" text-anchor="middle" fill="#374151">/dev/nvme1n1 /data</text>
+  <text x="800.0" y="259.0" font-size="15" text-anchor="middle" fill="#374151">df -hT で確認</text>
+  <circle cx="678" cy="148" r="15" fill="#1F2937"/>
+  <text x="678" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="940" y1="215" x2="968" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="970" y="130" width="280" height="170" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1110.0" y="189.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#374151">（任意）自動マウント</text>
+  <text x="1110.0" y="215.0" font-size="15" text-anchor="middle" fill="#374151">/etc/fstab に</text>
+  <text x="1110.0" y="237.0" font-size="15" text-anchor="middle" fill="#374151">UUID=… /data xfs</text>
+  <text x="1110.0" y="259.0" font-size="15" text-anchor="middle" fill="#374151">defaults,nofail 0 2</text>
+  <circle cx="988" cy="148" r="15" fill="#1F2937"/>
+  <text x="988" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="40" y="330" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="361.5" font-size="15" text-anchor="start" fill="#374151">スナップショットから作ったボリュームは、すでにファイルシステムがある → フォーマットせずにマウントだけ（file -s で確かめる）</text>
+  <rect x="40" y="390" width="1220" height="40" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+  <text x="60" y="416.0" font-size="14" text-anchor="start" fill="#374151">EFS はフォーマット不要（AWS が管理するファイルシステムをマウントするだけ）</text>
+</svg>

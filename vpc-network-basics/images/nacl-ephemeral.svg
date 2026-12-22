@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">戻りの通信とエフェメラルポート</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">ブラウザは毎回ちがう「使い捨てのポート」（エフェメラルポート）から接続する。返事はそのポートあてに返る</text>
+  <rect x="40" y="150" width="240" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="160.0" y="196.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">あなたの PC</text>
+  <text x="160.0" y="224.9" font-size="14" text-anchor="middle" fill="#374151">198.51.100.7（例）</text>
+  <text x="160.0" y="244.9" font-size="14" text-anchor="middle" fill="#374151">ポート 50123 から</text>
+  <rect x="880" y="150" width="280" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1020.0" y="206.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">Web 用 EC2</text>
+  <text x="1020.0" y="234.9" font-size="14" text-anchor="middle" fill="#374151">10.0.0.25：80 番</text>
+  <rect x="580" y="120" width="26" height="420" fill="#FCA5A5" stroke="#DC2626" stroke-width="2"/>
+  <text x="593" y="112" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">NACL</text>
+  <line x1="282" y1="190" x2="878" y2="190" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="430" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">① 行き：宛先ポート 80</text>
+  <text x="745" y="180" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">受信ルール 80 → 許可</text>
+  <line x1="878" y1="250" x2="610" y2="250" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="560" y1="235" x2="590" y2="265" stroke="#DC2626" stroke-width="4"/><line x1="590" y1="235" x2="560" y2="265" stroke="#DC2626" stroke-width="4"/>
+  <text x="745" y="240" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">② 戻り：宛先ポート 50123</text>
+  <text x="745" y="275" font-size="14" font-weight="bold" text-anchor="middle" fill="#DC2626">送信ルールが 80 だけ → 拒否</text>
+  <rect x="40" y="330" width="520" height="230" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="356" font-size="15" font-weight="bold" fill="#DC2626">うまくいかない NACL（06 章の実験）</text>
+  <text x="60" y="395" font-size="15" fill="#374151">受信</text>
+  <text x="110" y="395" font-size="15" fill="#374151">100</text>
+  <text x="155" y="395" font-size="15" fill="#374151">TCP 80</text>
+  <text x="300" y="395" font-size="15" fill="#374151">0.0.0.0/0</text>
+  <text x="420" y="395" font-size="15" fill="#374151">許可</text>
+  <text x="60" y="425" font-size="15" fill="#374151">送信</text>
+  <text x="110" y="425" font-size="15" fill="#374151">100</text>
+  <text x="155" y="425" font-size="15" fill="#374151">TCP 80</text>
+  <text x="300" y="425" font-size="15" fill="#374151">0.0.0.0/0</text>
+  <text x="420" y="425" font-size="15" fill="#374151">許可</text>
+  <text x="60" y="455" font-size="15" fill="#374151">送信</text>
+  <text x="110" y="455" font-size="15" fill="#374151">*</text>
+  <text x="155" y="455" font-size="15" fill="#374151">すべて</text>
+  <text x="300" y="455" font-size="15" fill="#374151">0.0.0.0/0</text>
+  <text x="420" y="455" font-size="15" fill="#374151">拒否</text>
+  <text x="60" y="500" font-size="15" font-weight="bold" fill="#B91C1C">→ ブラウザは待たされて、タイムアウトになる</text>
+  <rect x="640" y="330" width="520" height="230" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="656" y="356" font-size="15" font-weight="bold" fill="#059669">直した NACL</text>
+  <text x="660" y="395" font-size="15" fill="#374151">受信</text>
+  <text x="710" y="395" font-size="15" fill="#374151">100</text>
+  <text x="755" y="395" font-size="15" fill="#374151">TCP 80</text>
+  <text x="900" y="395" font-size="15" fill="#374151">0.0.0.0/0</text>
+  <text x="1020" y="395" font-size="15" fill="#374151">許可</text>
+  <text x="660" y="425" font-size="15" font-weight="bold" fill="#059669">送信</text>
+  <text x="710" y="425" font-size="15" font-weight="bold" fill="#059669">100</text>
+  <text x="755" y="425" font-size="15" font-weight="bold" fill="#059669">TCP 1024-65535</text>
+  <text x="900" y="425" font-size="15" font-weight="bold" fill="#059669">0.0.0.0/0</text>
+  <text x="1020" y="425" font-size="15" font-weight="bold" fill="#059669">許可</text>
+  <text x="660" y="455" font-size="15" fill="#374151">送信</text>
+  <text x="710" y="455" font-size="15" fill="#374151">*</text>
+  <text x="755" y="455" font-size="15" fill="#374151">すべて</text>
+  <text x="900" y="455" font-size="15" fill="#374151">0.0.0.0/0</text>
+  <text x="1020" y="455" font-size="15" fill="#374151">拒否</text>
+  <text x="660" y="500" font-size="15" font-weight="bold" fill="#059669">→ 表示される。SG はステートフルなので、</text>
+  <text x="660" y="528" font-size="15" font-weight="bold" fill="#059669">    この「戻り」のルールが要らない</text>
+</svg>

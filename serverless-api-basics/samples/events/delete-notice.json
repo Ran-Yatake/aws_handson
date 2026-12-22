@@ -1,0 +1,15 @@
+{
+  "version": "2.0",
+  "routeKey": "DELETE /notices/{noticeId}",
+  "rawPath": "/notices/no-such-id",
+  "pathParameters": {
+    "noticeId": "no-such-id"
+  },
+  "requestContext": {
+    "http": {
+      "method": "DELETE",
+      "path": "/notices/no-such-id"
+    }
+  },
+  "isBase64Encoded": false
+}

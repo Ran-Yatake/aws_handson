@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ショートポーリングとロングポーリング</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">受信待機時間（WaitTimeSeconds）を 1〜20 秒にすると、メッセージが来るまで待ってくれる</text>
+  <rect x="40" y="120" width="540" height="300" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="310" y="155" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">ショートポーリング（待ち時間 0 秒）</text>
+  <line x1="80" y1="185" x2="300" y2="185" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="320" y="190" font-size="13" font-weight="bold" text-anchor="start" fill="#374151">空</text>
+  <line x1="80" y1="217" x2="300" y2="217" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="320" y="222" font-size="13" font-weight="bold" text-anchor="start" fill="#374151">空</text>
+  <line x1="80" y1="249" x2="300" y2="249" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="320" y="254" font-size="13" font-weight="bold" text-anchor="start" fill="#374151">空</text>
+  <line x1="80" y1="281" x2="300" y2="281" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="320" y="286" font-size="13" font-weight="bold" text-anchor="start" fill="#374151">空</text>
+  <line x1="80" y1="313" x2="300" y2="313" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="320" y="318" font-size="13" font-weight="bold" text-anchor="start" fill="#374151">空</text>
+  <line x1="80" y1="345" x2="300" y2="345" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="320" y="350" font-size="13" font-weight="bold" text-anchor="start" fill="#059669">1 件</text>
+  <text x="80" y="395" font-size="13" text-anchor="start" fill="#374151">すぐ返るが、空の応答が多い＝リクエストの数（料金）が増える</text>
+  <rect x="620" y="120" width="540" height="300" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890" y="155" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">ロングポーリング（待ち時間 20 秒）</text>
+  <rect x="660" y="185" width="300" height="28" rx="6" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  <text x="810" y="204" font-size="13" text-anchor="middle" fill="#374151">メッセージが来るまで待つ（最大 20 秒）</text>
+  <line x1="960" y1="199" x2="1060" y2="199" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <text x="1070" y="204" font-size="13" font-weight="bold" text-anchor="start" fill="#059669">1 件</text>
+  <text x="660" y="260" font-size="14" text-anchor="start" fill="#374151">・空の応答が減り、リクエストの数が減る</text>
+  <text x="660" y="290" font-size="14" text-anchor="start" fill="#374151">・届いてすぐ受け取れる（反応が速い）</text>
+  <text x="660" y="320" font-size="14" text-anchor="start" fill="#374151">・ショートは一部のサーバーだけを見るので、</text>
+  <text x="660" y="345" font-size="14" text-anchor="start" fill="#374151">　あるのに「空」が返ることもある</text>
+  <rect x="40" y="440" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="471.0" font-size="15" text-anchor="start" fill="#374151">キューの「メッセージ受信待機時間」を 20 秒にしておくと、受信する側が何も指定しなくてもロングポーリングになる</text>
+</svg>

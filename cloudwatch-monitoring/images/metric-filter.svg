@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="480" viewBox="0 0 1250 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">メトリクスフィルター：ログを「数字」にする</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">5xx の行を数えてメトリクスにすれば、アラームやグラフに使える</text>
+  <rect x="40" y="130" width="300" height="190" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="190.0" y="190.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">アクセスログ（JSON）</text>
+  <text x="190.0" y="212.6" font-size="13" text-anchor="middle" fill="#374151">status:200 …</text>
+  <text x="190.0" y="232.6" font-size="13" text-anchor="middle" fill="#374151">status:404 …</text>
+  <text x="190.0" y="252.6" font-size="13" text-anchor="middle" fill="#374151">status:500 ← 数える</text>
+  <text x="190.0" y="272.6" font-size="13" text-anchor="middle" fill="#374151">status:500 ← 数える</text>
+  <circle cx="40" cy="130" r="15" fill="#1F2937"/>
+  <text x="40" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="400" y="150" width="280" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="540.0" y="199.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">メトリクスフィルター</text>
+  <text x="540.0" y="222.1" font-size="14" text-anchor="middle" fill="#374151">{ $.status &gt;= 500 }</text>
+  <text x="540.0" y="243.1" font-size="14" text-anchor="middle" fill="#374151">一致したら 値 1</text>
+  <text x="540.0" y="264.1" font-size="14" text-anchor="middle" fill="#374151">なければ 既定値 0</text>
+  <circle cx="400" cy="150" r="15" fill="#1F2937"/>
+  <text x="400" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="740" y="150" width="220" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="850.0" y="199.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">カスタムメトリクス</text>
+  <text x="850.0" y="222.1" font-size="14" text-anchor="middle" fill="#374151">Yunoka/Web</text>
+  <text x="850.0" y="243.1" font-size="14" text-anchor="middle" fill="#374151">Http5xxCount</text>
+  <text x="850.0" y="264.1" font-size="14" text-anchor="middle" fill="#374151">1 分の Sum = 2</text>
+  <circle cx="740" cy="150" r="15" fill="#1F2937"/>
+  <text x="740" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="1010" y="150" width="200" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1110.0" y="199.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">アラーム</text>
+  <text x="1110.0" y="222.1" font-size="14" text-anchor="middle" fill="#374151">Sum &gt;= 3</text>
+  <text x="1110.0" y="243.1" font-size="14" text-anchor="middle" fill="#374151">→ ALARM</text>
+  <text x="1110.0" y="264.1" font-size="14" text-anchor="middle" fill="#374151">→ SNS メール</text>
+  <circle cx="1010" cy="150" r="15" fill="#1F2937"/>
+  <text x="1010" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="342" y1="225" x2="398" y2="225" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="682" y1="225" x2="738" y2="225" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="962" y1="225" x2="1008" y2="225" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <rect x="40" y="350" width="1170" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="381.45" font-size="15" text-anchor="start" fill="#374151">★ メトリクスフィルターは「作ったあと」に届いたログだけを数える（過去のログはさかのぼらない）</text>
+  <rect x="40" y="410" width="1170" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="441.45" font-size="15" text-anchor="start" fill="#374151">JSON のログは { $.項目 演算子 値 }、ふつうの文字のログは "ERROR" のような語句や [ip, …, status=5*, …] で書く</text>
+</svg>

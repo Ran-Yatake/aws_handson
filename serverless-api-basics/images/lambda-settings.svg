@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">Lambda 関数の主な設定</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">03 章で 1 つずつ変えて、動きのちがいを確かめる</text>
+  <rect x="470" y="230" width="260" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="600.0" y="291.7" font-size="22" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda 関数</text>
+  <text x="600.0" y="312.7" font-size="14" text-anchor="middle" fill="#374151">sorairo-hello</text>
+  <text x="600.0" y="333.7" font-size="14" text-anchor="middle" fill="#374151">lambda_function.py</text>
+  <rect x="40" y="120" width="310" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="195.0" y="160.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">ランタイム</text>
+  <text x="195.0" y="180.9" font-size="13" text-anchor="middle" fill="#374151">Python 3.13（3.12 以降）</text>
+  <text x="195.0" y="200.9" font-size="13" text-anchor="middle" fill="#374151">x86_64 または arm64</text>
+  <rect x="40" y="260" width="310" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="195.0" y="300.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">ハンドラ</text>
+  <text x="195.0" y="320.9" font-size="13" text-anchor="middle" fill="#374151">lambda_function</text>
+  <text x="195.0" y="340.9" font-size="13" text-anchor="middle" fill="#374151">.lambda_handler（ファイル名.関数名）</text>
+  <rect x="40" y="400" width="310" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="195.0" y="440.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">メモリ</text>
+  <text x="195.0" y="460.9" font-size="13" text-anchor="middle" fill="#374151">128〜10,240 MB</text>
+  <text x="195.0" y="480.9" font-size="13" text-anchor="middle" fill="#374151">CPU もメモリに比例して増える</text>
+  <rect x="850" y="120" width="310" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1005.0" y="160.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">タイムアウト</text>
+  <text x="1005.0" y="180.9" font-size="13" text-anchor="middle" fill="#374151">既定 3 秒</text>
+  <text x="1005.0" y="200.9" font-size="13" text-anchor="middle" fill="#374151">最大 30 分（執筆時点）</text>
+  <rect x="850" y="260" width="310" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1005.0" y="300.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">環境変数</text>
+  <text x="1005.0" y="320.9" font-size="13" text-anchor="middle" fill="#374151">CLUB_NAME など</text>
+  <text x="1005.0" y="340.9" font-size="13" text-anchor="middle" fill="#374151">コードを変えずに設定を変える</text>
+  <rect x="850" y="400" width="310" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1005.0" y="440.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">実行ロール</text>
+  <text x="1005.0" y="460.9" font-size="13" text-anchor="middle" fill="#374151">関数が AWS を使う権限</text>
+  <text x="1005.0" y="480.9" font-size="13" text-anchor="middle" fill="#374151">ログを書く・DB を読む</text>
+  <line x1="350" y1="175" x2="468" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="350" y1="315" x2="468" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="350" y1="455" x2="468" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="850" y1="175" x2="732" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="850" y1="315" x2="732" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="850" y1="455" x2="732" y2="305" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="470" y="440" width="260" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="600.0" y="480.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">ログ</text>
+  <text x="600.0" y="500.9" font-size="13" text-anchor="middle" fill="#374151">print の内容と REPORT 行が</text>
+  <text x="600.0" y="521.0" font-size="13" text-anchor="middle" fill="#374151">CloudWatch Logs に出る</text>
+  <line x1="600" y1="380" x2="600" y2="438" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="470" y="110" width="260" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="600.0" y="150.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">トリガー</text>
+  <text x="600.0" y="170.9" font-size="13" text-anchor="middle" fill="#374151">API Gateway など（05 章）</text>
+  <line x1="600" y1="200" x2="600" y2="228" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+</svg>

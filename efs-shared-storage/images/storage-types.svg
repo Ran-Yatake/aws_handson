@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ブロック・ファイル・オブジェクトの違い</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">データをどんな単位で、どうやって読み書きするか</text>
+  <rect x="40" y="110" width="390" height="460" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="235" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#B45309">ブロックストレージ</text>
+  <text x="235" y="172" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">Amazon EBS</text>
+  <text x="70" y="470" font-size="14" text-anchor="start" fill="#374151">・空のディスク（ブロックの集まり）</text>
+  <text x="70" y="494" font-size="14" text-anchor="start" fill="#374151">・OS がフォーマットして初めて</text>
+  <text x="70" y="518" font-size="14" text-anchor="start" fill="#374151">・ファイルになる</text>
+  <text x="70" y="542" font-size="14" text-anchor="start" fill="#374151">・1 台のサーバーにアタッチ</text>
+  <rect x="450" y="110" width="390" height="460" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="645" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#059669">ファイルストレージ</text>
+  <text x="645" y="172" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">Amazon EFS・FSx</text>
+  <text x="480" y="470" font-size="14" text-anchor="start" fill="#374151">・フォルダとファイル（階層）</text>
+  <text x="480" y="494" font-size="14" text-anchor="start" fill="#374151">・NFS（2049）でマウント</text>
+  <text x="480" y="518" font-size="14" text-anchor="start" fill="#374151">・フォーマットは不要</text>
+  <text x="480" y="542" font-size="14" text-anchor="start" fill="#374151">・複数台から同時に使える</text>
+  <rect x="860" y="110" width="390" height="460" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1055" y="145" font-size="20" font-weight="bold" text-anchor="middle" fill="#2563EB">オブジェクトストレージ</text>
+  <text x="1055" y="172" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">Amazon S3</text>
+  <text x="890" y="470" font-size="14" text-anchor="start" fill="#374151">・キー ＋ データ ＋ メタデータ</text>
+  <text x="890" y="494" font-size="14" text-anchor="start" fill="#374151">・HTTPS の API で</text>
+  <text x="890" y="518" font-size="14" text-anchor="start" fill="#374151">・まるごと PUT・GET</text>
+  <text x="890" y="542" font-size="14" text-anchor="start" fill="#374151">・ふつうはマウントしない</text>
+  <rect x="75" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="115" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="155" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="195" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="235" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="275" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="315" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="355" y="200" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="75" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="115" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="155" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="195" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="235" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="275" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="315" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="355" y="230" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="75" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="115" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="155" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="195" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="235" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="275" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="315" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="355" y="260" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="75" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="115" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="155" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="195" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="235" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="275" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="315" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <rect x="355" y="290" width="34" height="24" rx="3" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="235" y="340" font-size="13" font-weight="bold" text-anchor="middle" fill="#B45309">ブロック番号で読み書き</text>
+  <rect x="110" y="360" width="250" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="235.0" y="389.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">サーバー（OS）</text>
+  <text x="235.0" y="412.5" font-size="12" text-anchor="middle" fill="#374151">XFS でフォーマット → /data</text>
+  <rect x="490" y="200" width="160" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="570.0" y="229.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">/（EFS）</text>
+  <rect x="670" y="200" width="160" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="750.0" y="229.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">drafts/</text>
+  <rect x="670" y="265" width="160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="750.0" y="291.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">記事 A.txt</text>
+  <rect x="670" y="320" width="160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="750.0" y="346.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#1F2937">記事 B.txt</text>
+  <line x1="650" y1="225" x2="668" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M 750 250 L 750 263" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="490" y="290" width="160" height="70" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="570.0" y="319.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#4F46E5">サーバー a</text>
+  <text x="570.0" y="342.5" font-size="12" text-anchor="middle" fill="#374151">mount</text>
+  <rect x="490" y="375" width="160" height="70" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="570.0" y="404.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#4F46E5">サーバー c</text>
+  <text x="570.0" y="427.5" font-size="12" text-anchor="middle" fill="#374151">mount</text>
+  <line x1="650" y1="325" x2="668" y2="290" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <line x1="650" y1="410" x2="668" y2="345" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <rect x="900" y="200" width="350" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1075.0" y="234.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">オブジェクト</text>
+  <text x="1075.0" y="258.5" font-size="13" text-anchor="middle" fill="#374151">キー：drafts/記事A.txt</text>
+  <text x="1075.0" y="278.5" font-size="13" text-anchor="middle" fill="#374151">データ：本文のバイト列</text>
+  <text x="1075.0" y="298.5" font-size="13" text-anchor="middle" fill="#374151">メタデータ：大きさ・種類・日時</text>
+  <rect x="900" y="360" width="160" height="70" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="980.0" y="389.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#4F46E5">サーバー</text>
+  <text x="980.0" y="412.5" font-size="12" text-anchor="middle" fill="#374151">aws s3 cp</text>
+  <rect x="1090" y="360" width="160" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1170.0" y="389.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">バケット</text>
+  <text x="1170.0" y="412.5" font-size="12" text-anchor="middle" fill="#374151">kamome-drafts</text>
+  <line x1="1060" y1="385" x2="1088" y2="385" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <line x1="1088" y1="405" x2="1062" y2="405" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="1075" y="348" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">PUT・GET（HTTPS）</text>
+</svg>

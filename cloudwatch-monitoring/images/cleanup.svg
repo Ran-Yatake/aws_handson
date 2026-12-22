@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">依存しているものから順に消す。費用が続くもの（★）は必ず消す</text>
+  <rect x="40" y="130" width="185" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="132.5" y="175.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">cdk destroy</text>
+  <text x="132.5" y="197.6" font-size="13" text-anchor="middle" fill="#374151">CDK 版を</text>
+  <text x="132.5" y="217.6" font-size="13" text-anchor="middle" fill="#374151">まとめて削除</text>
+  <circle cx="58" cy="148" r="15" fill="#1F2937"/>
+  <text x="58" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="225" y1="190" x2="243" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="245" y="130" width="185" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="337.5" y="175.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">canary</text>
+  <text x="337.5" y="197.6" font-size="13" text-anchor="middle" fill="#374151">停止→削除</text>
+  <text x="337.5" y="217.6" font-size="13" text-anchor="middle" fill="#374151">S3・ロール・ログ</text>
+  <circle cx="263" cy="148" r="15" fill="#1F2937"/>
+  <text x="263" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="430" y1="190" x2="448" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="450" y="130" width="185" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="542.5" y="175.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">アラーム</text>
+  <text x="542.5" y="197.6" font-size="13" text-anchor="middle" fill="#374151">複合アラーム</text>
+  <text x="542.5" y="217.6" font-size="13" text-anchor="middle" fill="#374151">から先に</text>
+  <circle cx="468" cy="148" r="15" fill="#1F2937"/>
+  <text x="468" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="635" y1="190" x2="653" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="655" y="130" width="185" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="747.5" y="185.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">ダッシュボード</text>
+  <text x="747.5" y="207.6" font-size="13" text-anchor="middle" fill="#374151">yunoka-ops</text>
+  <circle cx="673" cy="148" r="15" fill="#1F2937"/>
+  <text x="673" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="840" y1="190" x2="858" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="860" y="130" width="185" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="952.5" y="185.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">EventBridge</text>
+  <text x="952.5" y="207.6" font-size="13" text-anchor="middle" fill="#374151">ルール</text>
+  <circle cx="878" cy="148" r="15" fill="#1F2937"/>
+  <text x="878" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1045" y1="190" x2="1063" y2="190" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1065" y="130" width="185" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1157.5" y="175.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">SNS</text>
+  <text x="1157.5" y="197.6" font-size="13" text-anchor="middle" fill="#374151">トピック・</text>
+  <text x="1157.5" y="217.6" font-size="13" text-anchor="middle" fill="#374151">サブスクリプション</text>
+  <circle cx="1083" cy="148" r="15" fill="#1F2937"/>
+  <text x="1083" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="320" width="225" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="152.5" y="370.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">メトリクスフィルター</text>
+  <text x="152.5" y="392.6" font-size="13" text-anchor="middle" fill="#374151">ロググループの中</text>
+  <circle cx="58" cy="338" r="15" fill="#1F2937"/>
+  <text x="58" y="343.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">7</text>
+  <line x1="265" y1="375" x2="283" y2="375" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="285" y="320" width="225" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="397.5" y="370.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">ロググループ</text>
+  <text x="397.5" y="392.6" font-size="13" text-anchor="middle" fill="#374151">/yunoka/web/*</text>
+  <circle cx="303" cy="338" r="15" fill="#1F2937"/>
+  <text x="303" y="343.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">8</text>
+  <line x1="510" y1="375" x2="528" y2="375" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="530" y="320" width="225" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="642.5" y="370.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">インスタンス</text>
+  <text x="642.5" y="392.6" font-size="13" text-anchor="middle" fill="#374151">終了（EBS も）</text>
+  <circle cx="548" cy="338" r="15" fill="#1F2937"/>
+  <text x="548" y="343.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">9</text>
+  <line x1="755" y1="375" x2="773" y2="375" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="775" y="320" width="225" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="887.5" y="370.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">SSM パラメータ</text>
+  <text x="887.5" y="392.6" font-size="13" text-anchor="middle" fill="#374151">エージェント設定</text>
+  <circle cx="793" cy="338" r="15" fill="#1F2937"/>
+  <text x="793" y="343.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">10</text>
+  <line x1="1000" y1="375" x2="1018" y2="375" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1020" y="320" width="225" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1132.5" y="370.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">SG・IAM ロール</text>
+  <text x="1132.5" y="392.6" font-size="13" text-anchor="middle" fill="#374151">名前の衝突を防ぐ</text>
+  <circle cx="1038" cy="338" r="15" fill="#1F2937"/>
+  <text x="1038" y="343.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">11</text>
+  <path d="M 1170 252 C 1170 300, 160 270, 152 318" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <rect x="40" y="470" width="1220" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="506.45" font-size="15" text-anchor="start" fill="#374151">★ 費用が続くもの: インスタンス・詳細モニタリング・アラーム・canary・ログの保存・ダッシュボード（4 枚目から）。翌日に Cost Explorer で確認</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#EFF6FF"/>
+  <rect x="0" y="550" width="1200" height="80" fill="#DBEAFE"/>
+  <text x="600" y="95" font-size="40" font-weight="bold" text-anchor="middle" fill="#1F2937">EC2 と RDS で 2 層構成の Web アプリを作ろう</text>
+  <text x="600" y="140" font-size="20" text-anchor="middle" fill="#1D4ED8">プライベートサブネットの DB とバックアップ（架空のカフェ「ほしぞら珈琲」の予約アプリ）</text>
+  <rect x="60" y="210" width="200" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="160.0" y="264.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さま</text>
+  <text x="160.0" y="294.0" font-size="15" text-anchor="middle" fill="#374151">ブラウザで予約</text>
+  <circle cx="78" cy="228" r="15" fill="#1F2937"/>
+  <text x="78" y="233.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="330" y="200" width="250" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="455.0" y="255.0" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">Web 層</text>
+  <text x="455.0" y="289.0" font-size="15" text-anchor="middle" fill="#374151">EC2（パブリック）</text>
+  <text x="455.0" y="311.0" font-size="15" text-anchor="middle" fill="#374151">Flask アプリ</text>
+  <circle cx="348" cy="218" r="15" fill="#1F2937"/>
+  <text x="348" y="223.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="650" y="200" width="250" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="775.0" y="255.0" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">DB 層</text>
+  <text x="775.0" y="289.0" font-size="15" text-anchor="middle" fill="#374151">RDS for MySQL</text>
+  <text x="775.0" y="311.0" font-size="15" text-anchor="middle" fill="#374151">（プライベート）</text>
+  <circle cx="668" cy="218" r="15" fill="#1F2937"/>
+  <text x="668" y="223.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="960" y="200" width="190" height="140" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1055.0" y="253.0" font-size="22" font-weight="bold" text-anchor="middle" fill="#B45309">バックアップ</text>
+  <text x="1055.0" y="283.0" font-size="15" text-anchor="middle" fill="#374151">スナップショット</text>
+  <text x="1055.0" y="305.0" font-size="15" text-anchor="middle" fill="#374151">PITR</text>
+  <circle cx="978" cy="218" r="15" fill="#1F2937"/>
+  <text x="978" y="223.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="260" y1="270" x2="328" y2="270" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="270" x2="648" y2="270" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="900" y1="270" x2="958" y2="270" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="593.9" y="241" width="40.2" height="21" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="614" y="255" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">3306</text>
+  <rect x="470" y="390" width="290" height="60" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="615.0" y="423.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">Secrets Manager</text>
+  <path d="M 455 342 C 455 380, 470 400, 472 410" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <text x="330" y="430" font-size="14" text-anchor="middle" fill="#7E22CE">パスワードはここから取る</text>
+  <text x="600" y="495" font-size="20" text-anchor="middle" fill="#1F2937">Web はパブリック、DB はプライベート。DB には Web の SG からだけ入れる。</text>
+  <text x="600" y="527" font-size="20" font-weight="bold" text-anchor="middle" fill="#1F2937">壊れても・消しても戻せるように、スナップショットとポイントインタイムリカバリを体験する</text>
+  <text x="600" y="597" font-size="15" text-anchor="middle" fill="#374151">Amazon VPC ・ Amazon EC2 ・ Amazon RDS for MySQL ・ AWS Secrets Manager ・ Session Manager ・ CloudWatch ・ AWS CDK</text>
+</svg>

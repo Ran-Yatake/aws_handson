@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EC2 とサーバーレス（Lambda）のちがい</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「サーバーを借りて動かし続ける」か、「呼ばれたときだけコードを動かす」か</text>
+  <rect x="240" y="110" width="450" height="56" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="465.0" y="144.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2（ec2-web-hosting）</text>
+  <rect x="710" y="110" width="450" height="56" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="935.0" y="144.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda（この教材）</text>
+  <rect x="40" y="180" width="180" height="44" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="130" y="208" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">動き方</text>
+  <rect x="240" y="180" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="208" font-size="14" text-anchor="middle" fill="#1F2937">サーバーがずっと起動して待つ</text>
+  <rect x="710" y="180" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="935" y="208" font-size="14" text-anchor="middle" fill="#1F2937">呼ばれたときだけ実行環境が動く</text>
+  <rect x="40" y="232" width="180" height="44" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="130" y="260" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">課金</text>
+  <rect x="240" y="232" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="260" font-size="14" text-anchor="middle" fill="#1F2937">起動している時間（アクセスがなくても）</text>
+  <rect x="710" y="232" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="935" y="260" font-size="14" text-anchor="middle" fill="#1F2937">リクエスト数 ＋ 実行時間 × メモリ</text>
+  <rect x="40" y="284" width="180" height="44" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="130" y="312" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">OS の更新</text>
+  <rect x="240" y="284" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="312" font-size="14" text-anchor="middle" fill="#1F2937">自分（dnf update など）</text>
+  <rect x="710" y="284" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="935" y="312" font-size="14" text-anchor="middle" fill="#1F2937">AWS（ランタイムも自動で更新）</text>
+  <rect x="40" y="336" width="180" height="44" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="130" y="364" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">増やし方</text>
+  <rect x="240" y="336" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="364" font-size="14" text-anchor="middle" fill="#1F2937">自分で台数を増やす（Auto Scaling）</text>
+  <rect x="710" y="336" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="935" y="364" font-size="14" text-anchor="middle" fill="#1F2937">同時に呼ばれた数だけ自動で増える</text>
+  <rect x="40" y="388" width="180" height="44" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="130" y="416" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">向いている</text>
+  <rect x="240" y="388" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="465" y="416" font-size="14" text-anchor="middle" fill="#1F2937">長時間の処理・常駐・細かい OS の設定</text>
+  <rect x="710" y="388" width="450" height="44" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="935" y="416" font-size="14" text-anchor="middle" fill="#1F2937">短い処理・アクセスの波が大きい API</text>
+  <text x="40" y="470" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">1 日の課金のイメージ（0 時 → 24 時）</text>
+  <text x="40" y="515" font-size="15" font-weight="bold" text-anchor="start" fill="#2563EB">EC2</text>
+  <rect x="130" y="495" width="1030" height="28" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="645" y="515" font-size="14" text-anchor="middle" fill="#1F2937">ずっと課金（夜中にアクセスがなくても）</text>
+  <text x="40" y="570" font-size="15" font-weight="bold" text-anchor="start" fill="#EA580C">Lambda</text>
+  <line x1="130" y1="565" x2="1160" y2="565" stroke="#6B7280" stroke-width="1"/>
+  <rect x="330" y="553" width="10" height="12" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="345" y="547" width="10" height="18" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="360" y="555" width="10" height="10" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="560" y="543" width="10" height="22" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="575" y="535" width="10" height="30" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="590" y="539" width="10" height="26" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="605" y="551" width="10" height="14" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="800" y="549" width="10" height="16" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="815" y="531" width="10" height="34" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="830" y="545" width="10" height="20" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <rect x="980" y="553" width="10" height="12" rx="2" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+  <text x="645" y="605" font-size="14" text-anchor="middle" fill="#1F2937">呼ばれた分だけ課金（朝・お迎えの時間に集中）。呼ばれなければ、ほぼ 0</text>
+</svg>

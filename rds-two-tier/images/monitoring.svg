@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">RDS を見守る 3 つの道具</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「数字の変化」はメトリクス、「何が DB を忙しくしているか」は Database Insights、「何が起きたか」はイベントとログ</text>
+  <rect x="40" y="120" width="360" height="250" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="220.0" y="188.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F766E">CloudWatch メトリクス</text>
+  <text x="220.0" y="214.0" font-size="13" text-anchor="middle" fill="#374151">CPUUtilization（CPU 使用率）</text>
+  <text x="220.0" y="234.0" font-size="13" text-anchor="middle" fill="#374151">DatabaseConnections（接続数）</text>
+  <text x="220.0" y="254.0" font-size="13" text-anchor="middle" fill="#374151">FreeStorageSpace（空き容量）</text>
+  <text x="220.0" y="274.0" font-size="13" text-anchor="middle" fill="#374151">FreeableMemory（空きメモリ）</text>
+  <text x="220.0" y="294.0" font-size="13" text-anchor="middle" fill="#374151">CPUCreditBalance（t 系のクレジット）</text>
+  <text x="220.0" y="314.0" font-size="13" text-anchor="middle" fill="#374151">1 分ごと・無料の範囲で見られる</text>
+  <circle cx="58" cy="138" r="15" fill="#1F2937"/>
+  <text x="58" y="143.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="420" y="120" width="360" height="250" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600.0" y="188.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">Database Insights</text>
+  <text x="600.0" y="214.0" font-size="13" text-anchor="middle" fill="#374151">（旧 Performance Insights）</text>
+  <text x="600.0" y="234.0" font-size="13" text-anchor="middle" fill="#374151">DB 負荷（平均アクティブセッション）</text>
+  <text x="600.0" y="254.0" font-size="13" text-anchor="middle" fill="#374151">待機イベント・上位の SQL</text>
+  <text x="600.0" y="274.0" font-size="13" text-anchor="middle" fill="#374151">スタンダード：7 日分・追加料金なし</text>
+  <text x="600.0" y="294.0" font-size="13" text-anchor="middle" fill="#374151">アドバンスト：長期保存など（有料）</text>
+  <text x="600.0" y="314.0" font-size="13" text-anchor="middle" fill="#374151">名前と画面は変わりやすい（執筆時点）</text>
+  <circle cx="438" cy="138" r="15" fill="#1F2937"/>
+  <text x="438" y="143.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="800" y="120" width="360" height="250" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="980.0" y="198.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">イベントとログ</text>
+  <text x="980.0" y="224.0" font-size="13" text-anchor="middle" fill="#374151">RDS イベント（再起動・バックアップ・</text>
+  <text x="980.0" y="244.0" font-size="13" text-anchor="middle" fill="#374151">フェイルオーバー・パラメータ変更）</text>
+  <text x="980.0" y="264.0" font-size="13" text-anchor="middle" fill="#374151">エラーログ・スロークエリログ</text>
+  <text x="980.0" y="284.0" font-size="13" text-anchor="middle" fill="#374151">（CloudWatch Logs に送ることもできる）</text>
+  <text x="980.0" y="304.0" font-size="13" text-anchor="middle" fill="#374151">拡張モニタリング（OS の値・有料）</text>
+  <circle cx="818" cy="138" r="15" fill="#1F2937"/>
+  <text x="818" y="143.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="40" y="400" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="430.5" font-size="15" fill="#374151">まずは「アラーム」：CPU 80% 超・空き容量 2 GB 未満などで通知する（09 章の発展課題）</text>
+  <rect x="40" y="465" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="495.5" font-size="15" fill="#374151">メトリクスの画面：RDS コンソール → データベース → hoshizora-db → 「モニタリング」タブ</text>
+</svg>

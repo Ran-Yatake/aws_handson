@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#DCFCE7"/>
+  <rect y="190" width="320" height="50" fill="#86EFAC"/>
+  <ellipse cx="160" cy="165" rx="60" ry="40" fill="#F59E0B"/>
+  <circle cx="160" cy="110" r="38" fill="#F59E0B"/>
+  <path d="M128 86 L134 56 L152 78 Z" fill="#F59E0B"/><path d="M192 86 L186 56 L168 78 Z" fill="#F59E0B"/>
+  <circle cx="146" cy="108" r="5" fill="#1F2937"/><circle cx="174" cy="108" r="5" fill="#1F2937"/>
+  <path d="M154 124 Q160 130 166 124" fill="none" stroke="#1F2937" stroke-width="2"/>
+  <text x="300" y="228" font-size="12" text-anchor="end" fill="#14532D" font-family="sans-serif">DUMMY</text>
+</svg>

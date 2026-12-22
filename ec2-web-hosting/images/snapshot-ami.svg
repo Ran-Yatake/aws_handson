@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">スナップショットと AMI で「同じサーバー」を複製する</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">スナップショット＝EBS のある時点の写し。AMI＝スナップショット＋起動の設定（ひな形）</text>
+  <rect x="40" y="150" width="220" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="150.0" y="200.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">komugido-web-2</text>
+  <text x="150.0" y="223.0" font-size="14" text-anchor="middle" fill="#374151">Apache と</text>
+  <text x="150.0" y="244.0" font-size="14" text-anchor="middle" fill="#374151">こむぎ堂のページ</text>
+  <circle cx="40" cy="150" r="15" fill="#1F2937"/>
+  <text x="40" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="310" y="150" width="200" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="410.0" y="201.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">EBS ボリューム</text>
+  <text x="410.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">gp3 8 GiB</text>
+  <text x="410.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">（AZ の中にある）</text>
+  <rect x="560" y="150" width="240" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="680.0" y="201.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">スナップショット</text>
+  <text x="680.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">増分で保存</text>
+  <text x="680.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">裏側は S3（リージョン内）</text>
+  <circle cx="560" cy="150" r="15" fill="#1F2937"/>
+  <text x="560" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="850" y="150" width="300" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1000.0" y="201.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">AMI：komugido-web-ami</text>
+  <text x="1000.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">スナップショット</text>
+  <text x="1000.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">＋ アーキテクチャ・デバイス名</text>
+  <circle cx="850" cy="150" r="15" fill="#1F2937"/>
+  <text x="850" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="260" y1="215" x2="308" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="510" y1="215" x2="558" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="800" y1="215" x2="848" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="700" y="360" width="220" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="810.0" y="410.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">komugido-web-copy</text>
+  <text x="810.0" y="433.5" font-size="14" text-anchor="middle" fill="#374151">同じページが出る</text>
+  <circle cx="700" cy="360" r="15" fill="#1F2937"/>
+  <text x="700" y="365.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="950" y="360" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1050.0" y="399.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">別の AZ・別の</text>
+  <text x="1050.0" y="422.5" font-size="14" text-anchor="middle" fill="#374151">リージョン（コピー）</text>
+  <text x="1050.0" y="443.5" font-size="14" text-anchor="middle" fill="#374151">にも起動できる</text>
+  <line x1="1000" y1="282" x2="812" y2="358" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="1050" y1="282" x2="1050" y2="358" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <rect x="40" y="330" width="620" height="140" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="60" y="360" font-size="16" font-weight="bold" text-anchor="start" fill="#B45309">ここに注目</text>
+  <text x="60" y="390" font-size="14" text-anchor="start" fill="#374151">・EBS は 1 つの AZ の中にある。別の AZ へはスナップショット経由で</text>
+  <text x="60" y="418" font-size="14" text-anchor="start" fill="#374151">・複製したサーバーのページの「返したサーバー」は元の ID のまま</text>
+  <text x="60" y="446" font-size="14" text-anchor="start" fill="#374151">　（ページはディスクの中身。AMI 作成の時点の写しだから）</text>
+  <rect x="40" y="490" width="1110" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="521.5" font-size="15" text-anchor="start" fill="#374151">AMI を「登録解除」しても、スナップショットは残る（別に削除が必要）。どちらも保存している間は課金</text>
+</svg>

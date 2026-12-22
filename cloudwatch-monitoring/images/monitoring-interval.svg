@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">基本モニタリングと詳細モニタリング・標準で取れないもの</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">EC2 の標準メトリクスは「ハイパーバイザーから見える」ものだけ</text>
+  <rect x="40" y="110" width="540" height="220" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">基本モニタリング（無料）：5 分ごと</text>
+  <circle cx="90" cy="230" r="10" fill="#2563EB"/>
+  <text x="90" y="265" font-size="13" text-anchor="middle" fill="#374151">0 分</text>
+  <circle cx="190" cy="230" r="10" fill="#2563EB"/>
+  <text x="190" y="265" font-size="13" text-anchor="middle" fill="#374151">5 分</text>
+  <circle cx="290" cy="230" r="10" fill="#2563EB"/>
+  <text x="290" y="265" font-size="13" text-anchor="middle" fill="#374151">10 分</text>
+  <circle cx="390" cy="230" r="10" fill="#2563EB"/>
+  <text x="390" y="265" font-size="13" text-anchor="middle" fill="#374151">15 分</text>
+  <circle cx="490" cy="230" r="10" fill="#2563EB"/>
+  <text x="490" y="265" font-size="13" text-anchor="middle" fill="#374151">20 分</text>
+  <line x1="70" y1="230" x2="545" y2="230" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="70" y="305" font-size="14" text-anchor="start" fill="#374151">短いスパイク（数十秒の 100%）は平均に埋もれやすい</text>
+  <rect x="620" y="110" width="540" height="220" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="636" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#EA580C">詳細モニタリング（有料）：1 分ごと</text>
+  <circle cx="660" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="683" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="706" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="729" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="752" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="775" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="798" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="821" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="844" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="867" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="890" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="913" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="936" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="959" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="982" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1005" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1028" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1051" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1074" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1097" cy="230" r="6" fill="#EA580C"/>
+  <circle cx="1120" cy="230" r="6" fill="#EA580C"/>
+  <line x1="650" y1="230" x2="1135" y2="230" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="660" y="265" font-size="13" text-anchor="middle" fill="#374151">0 分</text>
+  <text x="775" y="265" font-size="13" text-anchor="middle" fill="#374151">5 分</text>
+  <text x="890" y="265" font-size="13" text-anchor="middle" fill="#374151">10 分</text>
+  <text x="1005" y="265" font-size="13" text-anchor="middle" fill="#374151">15 分</text>
+  <text x="1120" y="265" font-size="13" text-anchor="middle" fill="#374151">20 分</text>
+  <text x="650" y="305" font-size="14" text-anchor="start" fill="#374151">アラームが早く反応する・Auto Scaling が速く動く</text>
+  <rect x="40" y="360" width="540" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="310.0" y="409.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">標準で取れる（AWS/EC2）</text>
+  <text x="310.0" y="432.4" font-size="14" text-anchor="middle" fill="#374151">CPUUtilization・NetworkIn/Out</text>
+  <text x="310.0" y="453.4" font-size="14" text-anchor="middle" fill="#374151">EBS の読み書き（EBSReadOps など）</text>
+  <text x="310.0" y="474.4" font-size="14" text-anchor="middle" fill="#374151">StatusCheckFailed（_System・_Instance）</text>
+  <rect x="620" y="360" width="540" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="890.0" y="409.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">標準では取れない（OS の中の情報）</text>
+  <text x="890.0" y="432.4" font-size="14" text-anchor="middle" fill="#374151">メモリ使用率・ディスク（ファイルシステム）使用率</text>
+  <text x="890.0" y="453.4" font-size="14" text-anchor="middle" fill="#374151">プロセスの数・アプリのログ</text>
+  <text x="890.0" y="474.4" font-size="14" text-anchor="middle" fill="#374151">→ CloudWatch エージェントで送る（04 章）</text>
+  <rect x="40" y="530" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="561.45" font-size="15" text-anchor="start" fill="#374151">ハイパーバイザー（仮想化の土台）からは、OS が「メモリをどれだけ使っているか」は見えない</text>
+</svg>

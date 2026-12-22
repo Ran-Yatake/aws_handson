@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">Elastic Load Balancing の 3 種類（+ 旧世代）</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">SAA でよく問われる。「何を見て振り分けるか（レイヤー）」で選ぶ</text>
+  <rect x="40" y="110" width="360" height="320" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="220.0" y="275.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309"></text>
+  <text x="220" y="150" font-size="26" font-weight="bold" text-anchor="middle" fill="#B45309">ALB</text>
+  <text x="220" y="178" font-size="14" text-anchor="middle" fill="#374151">Application Load Balancer</text>
+  <text x="220" y="222" font-size="15" text-anchor="middle" fill="#1F2937">レイヤー 7（HTTP/HTTPS）</text>
+  <text x="220" y="260" font-size="15" text-anchor="middle" fill="#1F2937">パス・ホスト名で振り分け</text>
+  <text x="220" y="298" font-size="15" text-anchor="middle" fill="#1F2937">WAF・Cognito 認証と連携</text>
+  <text x="220" y="336" font-size="15" text-anchor="middle" fill="#1F2937">SG を付けられる</text>
+  <text x="220" y="374" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">★ この教材</text>
+  <rect x="420" y="110" width="360" height="320" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600.0" y="275.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB"></text>
+  <text x="600" y="150" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">NLB</text>
+  <text x="600" y="178" font-size="14" text-anchor="middle" fill="#374151">Network Load Balancer</text>
+  <text x="600" y="222" font-size="15" text-anchor="middle" fill="#1F2937">レイヤー 4（TCP/UDP/TLS）</text>
+  <text x="600" y="260" font-size="15" text-anchor="middle" fill="#1F2937">超低遅延・大量の接続</text>
+  <text x="600" y="298" font-size="15" text-anchor="middle" fill="#1F2937">AZ ごとに固定 IP / EIP</text>
+  <text x="600" y="336" font-size="15" text-anchor="middle" fill="#1F2937">SG を付けられる（作成時）</text>
+  <text x="600" y="374" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">ゲーム・IoT・PrivateLink</text>
+  <rect x="800" y="110" width="360" height="320" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="980.0" y="275.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE"></text>
+  <text x="980" y="150" font-size="26" font-weight="bold" text-anchor="middle" fill="#7E22CE">GWLB</text>
+  <text x="980" y="178" font-size="14" text-anchor="middle" fill="#374151">Gateway Load Balancer</text>
+  <text x="980" y="222" font-size="15" text-anchor="middle" fill="#1F2937">レイヤー 3（IP パケット）</text>
+  <text x="980" y="260" font-size="15" text-anchor="middle" fill="#1F2937">GENEVE で包んで転送</text>
+  <text x="980" y="298" font-size="15" text-anchor="middle" fill="#1F2937">ファイアウォールなどの</text>
+  <text x="980" y="336" font-size="15" text-anchor="middle" fill="#1F2937">仮想アプライアンスを並べる</text>
+  <text x="980" y="374" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">セキュリティ製品の導入</text>
+  <rect x="40" y="455" width="1120" height="55" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="487.75" font-size="15" fill="#374151">CLB（Classic Load Balancer）は旧世代。新しく作るなら ALB か NLB。固定 IP が必要な HTTP は「NLB → ALB」の組み合わせもある</text>
+</svg>

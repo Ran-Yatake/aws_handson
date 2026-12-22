@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="620" viewBox="0 0 1240 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">メッセージングのサービスを比べる</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">どれも「間をつなぐ」サービス。受け取り方と、何回・何人に届くかが違う</text>
+  <rect x="40" y="120" width="275" height="400" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="177" y="160" font-size="19" font-weight="bold" text-anchor="middle" fill="#B45309">Amazon SQS</text>
+  <text x="177" y="188" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">キュー（受付箱）</text>
+  <text x="60" y="235" font-size="14" text-anchor="start" fill="#374151">・受け取る側が取りに行く（プル）</text>
+  <text x="60" y="269" font-size="14" text-anchor="start" fill="#374151">・1 つのメッセージは 1 人が処理</text>
+  <text x="60" y="303" font-size="14" text-anchor="start" fill="#374151">・最大 14 日ためておける</text>
+  <text x="60" y="337" font-size="14" text-anchor="start" fill="#374151">・処理したら削除する</text>
+  <text x="60" y="371" font-size="14" text-anchor="start" fill="#374151">・例：注文を順番に処理</text>
+  <rect x="335" y="120" width="275" height="400" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="472" y="160" font-size="19" font-weight="bold" text-anchor="middle" fill="#7E22CE">Amazon SNS</text>
+  <text x="472" y="188" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">トピック（一斉放送）</text>
+  <text x="355" y="235" font-size="14" text-anchor="start" fill="#374151">・SNS が配りに行く（プッシュ）</text>
+  <text x="355" y="269" font-size="14" text-anchor="start" fill="#374151">・購読している全員に届く</text>
+  <text x="355" y="303" font-size="14" text-anchor="start" fill="#374151">・ためておかない</text>
+  <text x="355" y="337" font-size="14" text-anchor="start" fill="#374151">・メール・SMS・SQS・Lambda</text>
+  <text x="355" y="371" font-size="14" text-anchor="start" fill="#374151">・例：1 つの注文を 3 つの係へ</text>
+  <rect x="630" y="120" width="275" height="400" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="767" y="160" font-size="19" font-weight="bold" text-anchor="middle" fill="#2563EB">Amazon EventBridge</text>
+  <text x="767" y="188" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">イベントバス（仕分け）</text>
+  <text x="650" y="235" font-size="14" text-anchor="start" fill="#374151">・ルールで細かく振り分ける</text>
+  <text x="650" y="269" font-size="14" text-anchor="start" fill="#374151">・AWS サービスや SaaS の</text>
+  <text x="650" y="303" font-size="14" text-anchor="start" fill="#374151">　イベントを受けられる</text>
+  <text x="650" y="337" font-size="14" text-anchor="start" fill="#374151">・スケジュール実行もできる</text>
+  <text x="650" y="371" font-size="14" text-anchor="start" fill="#374151">・例：S3 にファイルが来たら</text>
+  <rect x="925" y="120" width="275" height="400" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1062" y="160" font-size="19" font-weight="bold" text-anchor="middle" fill="#0F766E">Amazon Kinesis</text>
+  <text x="1062" y="188" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">データストリーム（記録）</text>
+  <text x="945" y="235" font-size="14" text-anchor="start" fill="#374151">・大量のデータを順番に流す</text>
+  <text x="945" y="269" font-size="14" text-anchor="start" fill="#374151">・複数の読み手が同じデータを</text>
+  <text x="945" y="303" font-size="14" text-anchor="start" fill="#374151">　何度でも読める</text>
+  <text x="945" y="337" font-size="14" text-anchor="start" fill="#374151">・シャード単位で順序を保つ</text>
+  <text x="945" y="371" font-size="14" text-anchor="start" fill="#374151">・例：アクセスログの集計</text>
+  <rect x="40" y="545" width="1160" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="576.0" font-size="15" text-anchor="start" fill="#374151">この教材で作るのは SQS と SNS。EventBridge と Kinesis は「違い」を言えれば OK（09 章・応用編で使う）</text>
+</svg>

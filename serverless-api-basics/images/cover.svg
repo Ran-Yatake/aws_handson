@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" rx="0" fill="#F0F9FF" stroke="#F0F9FF" stroke-width="0"/>
+  <rect x="0" y="550" width="1200" height="80" rx="0" fill="#E0F2FE" stroke="#E0F2FE" stroke-width="0"/>
+  <text x="600" y="95" font-size="40" font-weight="bold" text-anchor="middle" fill="#1F2937">Lambda と API Gateway ではじめるサーバーレス API</text>
+  <text x="600" y="145" font-size="20" text-anchor="middle" fill="#0369A1">サーバーを持たない Web API と DynamoDB（学童クラブ「そらいろクラブ」のお知らせ掲示板）</text>
+  <rect x="70" y="220" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="190.0" y="277.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">ブラウザ・curl</text>
+  <text x="190.0" y="300.6" font-size="16" text-anchor="middle" fill="#374151">GET / POST / DELETE</text>
+  <circle cx="90" cy="240" r="15" fill="#1F2937"/>
+  <text x="90" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="310" y1="280" x2="338" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="340" y="220" width="240" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="460.0" y="277.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#7E22CE">API Gateway</text>
+  <text x="460.0" y="300.6" font-size="16" text-anchor="middle" fill="#374151">HTTP API・CORS</text>
+  <circle cx="360" cy="240" r="15" fill="#1F2937"/>
+  <text x="360" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="580" y1="280" x2="608" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="220" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="730.0" y="277.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda</text>
+  <text x="730.0" y="300.6" font-size="16" text-anchor="middle" fill="#374151">Python・ログ</text>
+  <circle cx="630" cy="240" r="15" fill="#1F2937"/>
+  <text x="630" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="850" y1="280" x2="878" y2="280" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="880" y="220" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1000.0" y="277.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#0F766E">DynamoDB</text>
+  <text x="1000.0" y="300.6" font-size="16" text-anchor="middle" fill="#374151">オンデマンド</text>
+  <circle cx="900" cy="240" r="15" fill="#1F2937"/>
+  <text x="900" y="245.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <path d="M 1000 345 C 1000 420, 190 420, 190 352" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="600" y="440" font-size="16" text-anchor="middle" fill="#059669">CDK（コード）で同じ構成を作って答え合わせ</text>
+  <text x="600" y="495" font-size="20" text-anchor="middle" fill="#1F2937">「サーバーを 1 台も持たずに Web API を作る」を、コンソールで 1 つずつ体験。</text>
+  <text x="600" y="527" font-size="20" font-weight="bold" text-anchor="middle" fill="#1F2937">コールドスタート・実行ロール・CORS・スロットリングまで、SAA の基本がつながる</text>
+  <text x="600" y="597" font-size="15" text-anchor="middle" fill="#374151">AWS Lambda ・ Amazon API Gateway ・ Amazon DynamoDB ・ Amazon CloudWatch ・ AWS IAM ・ AWS CDK</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="560" viewBox="0 0 1150 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ブロックパブリックアクセス（BPA）と公開の危険</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">「公開する」にはバケットポリシーで許可し、かつ BPA を外す必要がある。外すのは 03 章の確認の間だけ</text>
+  <rect x="40" y="120" width="330" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="205.0" y="157.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">アカウントの BPA</text>
+  <text x="205.0" y="182.9" font-size="13" text-anchor="middle" fill="#374151">アカウント全体のバケットに効く</text>
+  <text x="205.0" y="201.9" font-size="13" text-anchor="middle" fill="#374151">→ この教材では変更しない</text>
+  <rect x="40" y="260" width="330" height="190" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="205.0" y="318.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">バケットの BPA（4 つ）</text>
+  <text x="205.0" y="343.9" font-size="13" text-anchor="middle" fill="#374151">新しい ACL をブロック</text>
+  <text x="205.0" y="362.9" font-size="13" text-anchor="middle" fill="#374151">任意の ACL をブロック</text>
+  <text x="205.0" y="381.9" font-size="13" text-anchor="middle" fill="#374151">新しいパブリックポリシーをブロック</text>
+  <text x="205.0" y="400.9" font-size="13" text-anchor="middle" fill="#374151">任意のパブリックポリシーをブロック</text>
+  <text x="205" y="480" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">どちらかで ON なら、公開はブロックされる</text>
+  <line x1="370" y1="175" x2="448" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="370" y1="355" x2="448" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="450" y="250" width="230" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="565.0" y="297.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">バケットポリシー</text>
+  <text x="565.0" y="322.9" font-size="13" text-anchor="middle" fill="#374151">"Principal": "*"</text>
+  <text x="565.0" y="341.9" font-size="13" text-anchor="middle" fill="#374151">s3:GetObject を許可</text>
+  <line x1="680" y1="315" x2="748" y2="315" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="750" y="120" width="360" height="170" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="930.0" y="178.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">世界中から読める</text>
+  <text x="930.0" y="203.4" font-size="13" text-anchor="middle" fill="#374151">URL を知っていればだれでも</text>
+  <text x="930.0" y="222.4" font-size="13" text-anchor="middle" fill="#374151">検索エンジンに載ることもある</text>
+  <text x="930.0" y="241.4" font-size="13" text-anchor="middle" fill="#374151">まちがって置いた個人情報も見える</text>
+  <rect x="750" y="320" width="360" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="930.0" y="378.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">この教材の方針</text>
+  <text x="930.0" y="403.4" font-size="13" text-anchor="middle" fill="#374151">03 章：確認したらすぐ BPA を戻す</text>
+  <text x="930.0" y="422.4" font-size="13" text-anchor="middle" fill="#374151">04 章以降：バケットは非公開のまま</text>
+  <text x="930.0" y="441.4" font-size="13" text-anchor="middle" fill="#374151">CloudFront（OAC）からだけ読ませる</text>
+</svg>

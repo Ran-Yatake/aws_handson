@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">更新を反映させる 2 つの方法：無効化とファイル名のバージョニング</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">同じ名前で上書きするか、新しい名前で置くか</text>
+  <rect x="30" y="110" width="555" height="380" rx="12" fill="#FFFFFF" stroke="#9333EA" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="46" y="136" font-size="16" font-weight="bold" fill="#9333EA">方法 A：無効化（Invalidation）</text>
+  <rect x="55" y="150" width="505" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="307.5" y="182.6" font-size="14" text-anchor="middle" fill="#374151">index.html を上書き → 「/index.html」を無効化</text>
+  <text x="307.5" y="202.6" font-size="14" text-anchor="middle" fill="#374151">→ 全エッジのキャッシュから消える（数十秒〜数分）</text>
+  <text x="55" y="275" font-size="14" fill="#059669">○ ファイル名を変えなくてよい・すぐできる</text>
+  <text x="55" y="315" font-size="14" fill="#059669">○ /* なら全部まとめて消せる（1 パスとして数える）</text>
+  <text x="55" y="355" font-size="14" fill="#B91C1C">× 毎月 1,000 パスまでは無料、超えると有料（執筆時点）</text>
+  <text x="55" y="395" font-size="14" fill="#B91C1C">× ブラウザ側のキャッシュは消えない</text>
+  <text x="55" y="435" font-size="14" fill="#B91C1C">× 消した直後はオリジンへのアクセスが増える</text>
+  <rect x="615" y="110" width="555" height="380" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="631" y="136" font-size="16" font-weight="bold" fill="#059669">方法 B：ファイル名にバージョンを入れる</text>
+  <rect x="640" y="150" width="505" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="892.5" y="182.6" font-size="14" text-anchor="middle" fill="#374151">style.css → style.v2.css（または style.3f9a1c.css）</text>
+  <text x="892.5" y="202.6" font-size="14" text-anchor="middle" fill="#374151">HTML の参照先を書きかえて、HTML だけ更新</text>
+  <text x="640" y="275" font-size="14" fill="#059669">○ 無効化いらず・費用なし</text>
+  <text x="640" y="315" font-size="14" fill="#059669">○ CSS・画像を 1 年など長くキャッシュできる</text>
+  <text x="640" y="355" font-size="14" fill="#059669">○ 古い HTML と新しい CSS が混ざらない</text>
+  <text x="640" y="395" font-size="14" fill="#B91C1C">× HTML は短い TTL か無効化が必要</text>
+  <text x="640" y="435" font-size="14" fill="#B91C1C">× ファイル名を変える仕組み（ビルド）が要る</text>
+  <rect x="30" y="515" width="1140" height="65" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <text x="600" y="556" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">よく使う組み合わせ：HTML は短い TTL（＋必要なら無効化）、CSS・画像はファイル名にバージョン＋長い TTL</text>
+</svg>

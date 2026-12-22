@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EC2 インスタンスを作る部品</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">起動の画面で選ぶものは、ほぼこの 5 つ。たとえると「パソコンを 1 台借りる」ときの注文票</text>
+  <rect x="40" y="120" width="210" height="170" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="145.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">AMI</text>
+  <text x="145.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">OS とソフトの入った</text>
+  <text x="145.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">ディスクのひな形</text>
+  <text x="145.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">例: Amazon Linux 2023</text>
+  <text x="145" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">たとえると「設計図」</text>
+  <line x1="145" y1="330" x2="480" y2="420" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)"/>
+  <rect x="268" y="120" width="210" height="170" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="373.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">インスタンスタイプ</text>
+  <text x="373.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">CPU とメモリの大きさ</text>
+  <text x="373.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">例: t3.micro</text>
+  <text x="373.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">（2 vCPU・1 GiB）</text>
+  <text x="373" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">たとえると「体格」</text>
+  <line x1="373" y1="330" x2="540" y2="420" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="496" y="120" width="210" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="601.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">EBS ボリューム</text>
+  <text x="601.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">ネットワークでつながる</text>
+  <text x="601.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">ディスク（gp3 8 GiB）</text>
+  <text x="601.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">止めても中身が残る</text>
+  <text x="601" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">たとえると「ディスク」</text>
+  <line x1="601" y1="330" x2="600" y2="420" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <rect x="724" y="120" width="210" height="170" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="829.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">セキュリティグループ</text>
+  <text x="829.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">通してよい通信の一覧</text>
+  <text x="829.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">HTTP 80 番だけ許可</text>
+  <text x="829.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">（SSH 22 番は閉じる）</text>
+  <text x="829" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">たとえると「門番」</text>
+  <line x1="829" y1="330" x2="660" y2="420" stroke="#DC2626" stroke-width="2" marker-end="url(#arrR)"/>
+  <rect x="952" y="120" width="210" height="170" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1057.0" y="181.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">IAM ロール</text>
+  <text x="1057.0" y="203.0" font-size="13" text-anchor="middle" fill="#374151">サーバーに渡す権限</text>
+  <text x="1057.0" y="223.0" font-size="13" text-anchor="middle" fill="#374151">Session Manager で</text>
+  <text x="1057.0" y="243.0" font-size="13" text-anchor="middle" fill="#374151">接続するために使う</text>
+  <text x="1057" y="320" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">たとえると「身分証」</text>
+  <line x1="1057" y1="330" x2="720" y2="420" stroke="#9333EA" stroke-width="2" marker-end="url(#arrP)"/>
+  <rect x="380" y="425" width="440" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="600.0" y="466.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2 インスタンス（komugido-web）</text>
+  <text x="600.0" y="489.0" font-size="14" text-anchor="middle" fill="#374151">パブリックサブネットに置き、パブリック IP を付ける</text>
+  <text x="600.0" y="510.0" font-size="14" text-anchor="middle" fill="#374151">起動時に user data（05 章）を 1 回だけ実行</text>
+  <rect x="40" y="555" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="586.5" font-size="15" text-anchor="start" fill="#374151">キーペア（SSH の鍵）は使わない：接続は Session Manager。鍵の管理・22 番の公開が不要になる</text>
+</svg>

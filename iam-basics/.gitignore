@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# policies/ に実際のアカウント ID を入れたもの（render_policies.py の出力）
+policies/out/
+
+# 認証情報レポートなど
+*.csv.local
+credential-report*.csv
+
+.env

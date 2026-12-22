@@ -1,0 +1,3 @@
+# check_headers.py は標準ライブラリだけで動きます。
+# s3_versions.py は boto3 を使います。
+boto3>=1.40.0

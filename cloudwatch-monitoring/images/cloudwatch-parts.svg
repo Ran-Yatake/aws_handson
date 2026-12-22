@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">CloudWatch の 4 つの道具</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「数字」と「文字」を集め、異常を知らせ、1 枚にまとめる</text>
+  <rect x="40" y="130" width="230" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="155.0" y="180.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2 などの AWS</text>
+  <text x="155.0" y="202.6" font-size="13" text-anchor="middle" fill="#374151">サービス</text>
+  <rect x="40" y="290" width="230" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="155.0" y="340.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">サーバーの中</text>
+  <text x="155.0" y="362.6" font-size="13" text-anchor="middle" fill="#374151">CloudWatch エージェント</text>
+  <rect x="340" y="120" width="360" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="520.0" y="170.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">① メトリクス（数字）</text>
+  <text x="520.0" y="193.3" font-size="14" text-anchor="middle" fill="#374151">CPU 使用率 35%、5xx が 3 回…</text>
+  <text x="520.0" y="214.3" font-size="14" text-anchor="middle" fill="#374151">時刻と値の組（時系列）</text>
+  <rect x="340" y="280" width="360" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="520.0" y="330.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">② ログ（文字）</text>
+  <text x="520.0" y="353.3" font-size="14" text-anchor="middle" fill="#374151">"GET /spa/kawara.html 404"…</text>
+  <text x="520.0" y="374.3" font-size="14" text-anchor="middle" fill="#374151">1 行ずつのできごと</text>
+  <line x1="272" y1="185" x2="338" y2="185" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <line x1="272" y1="330" x2="338" y2="205" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <line x1="272" y1="350" x2="338" y2="345" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="520" y1="282" x2="520" y2="252" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+  <text x="530" y="271" font-size="13" font-weight="bold" text-anchor="start" fill="#EA580C">メトリクスフィルターでログ→数字</text>
+  <rect x="780" y="120" width="380" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="970.0" y="170.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">③ アラーム（知らせる）</text>
+  <text x="970.0" y="193.3" font-size="14" text-anchor="middle" fill="#374151">しきい値を超えたら ALARM</text>
+  <text x="970.0" y="214.3" font-size="14" text-anchor="middle" fill="#374151">SNS で通知・EC2 を復旧</text>
+  <rect x="780" y="280" width="380" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="970.0" y="330.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F766E">④ ダッシュボード（まとめる）</text>
+  <text x="970.0" y="353.3" font-size="14" text-anchor="middle" fill="#374151">グラフ・ログの集計・アラームを</text>
+  <text x="970.0" y="374.3" font-size="14" text-anchor="middle" fill="#374151">1 枚の画面に</text>
+  <line x1="702" y1="185" x2="778" y2="185" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="702" y1="345" x2="778" y2="345" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="702" y1="200" x2="778" y2="330" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <rect x="40" y="450" width="1120" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="491.88" font-size="16" text-anchor="start" fill="#374151">※ 「だれが操作したか」の記録は CloudTrail、「設定がどう変わったか」は Config の仕事（06 章）</text>
+</svg>

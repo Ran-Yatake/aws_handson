@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+  <rect width="320" height="240" fill="#0F172A"/>
+  <g fill="#FFFFFF"><circle cx="40" cy="30" r="2"/><circle cx="90" cy="60" r="1.5"/><circle cx="150" cy="25" r="2.5"/><circle cx="200" cy="70" r="1.5"/><circle cx="260" cy="40" r="2"/><circle cx="290" cy="90" r="1.5"/><circle cx="60" cy="100" r="1.5"/><circle cx="120" cy="120" r="2"/><circle cx="230" cy="120" r="1.5"/></g>
+  <path d="M30 140 Q160 40 300 140" fill="none" stroke="#C4B5FD" stroke-width="18" opacity="0.25"/>
+  <path d="M0 240 L70 170 L120 205 L190 150 L250 200 L320 165 L320 240 Z" fill="#1E293B"/>
+  <text x="300" y="228" font-size="12" text-anchor="end" fill="#94A3B8" font-family="sans-serif">DUMMY</text>
+</svg>

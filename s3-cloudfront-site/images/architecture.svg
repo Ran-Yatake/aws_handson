@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="780" viewBox="0 0 1300 780" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">丸数字は CDK のコード（07 章）の ①〜⑫ に対応。04〜06 章では同じものをコンソールで作る</text>
+  <rect x="40" y="330" width="210" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="145.0" y="372.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">閲覧者</text>
+  <text x="145.0" y="397.9" font-size="13" text-anchor="middle" fill="#374151">ブラウザ（世界中）</text>
+  <text x="145.0" y="416.9" font-size="13" text-anchor="middle" fill="#374151">https://…cloudfront.net</text>
+  <rect x="40" y="530" width="210" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="145.0" y="567.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">ACM（任意）</text>
+  <text x="145.0" y="592.0" font-size="14" text-anchor="middle" fill="#374151">us-east-1 の証明書</text>
+  <text x="145.0" y="612.0" font-size="14" text-anchor="middle" fill="#374151">独自ドメイン用</text>
+  <circle cx="40" cy="530" r="15" fill="#1F2937"/>
+  <text x="40" y="535.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑩</text>
+  <rect x="290" y="110" width="580" height="540" rx="12" fill="#FFFFFF" stroke="#9333EA" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="306" y="136" font-size="16" font-weight="bold" fill="#9333EA">Amazon CloudFront（グローバル・エッジロケーション）</text>
+  <rect x="320" y="150" width="520" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="580.0" y="181.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront Functions（viewer request）</text>
+  <text x="580.0" y="206.9" font-size="14" text-anchor="middle" fill="#374151">古い URL のリダイレクト・index.html の補完</text>
+  <circle cx="320" cy="150" r="15" fill="#1F2937"/>
+  <text x="320" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑤</text>
+  <rect x="320" y="250" width="250" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="445.0" y="286.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">キャッシュ</text>
+  <text x="445.0" y="311.9" font-size="14" text-anchor="middle" fill="#374151">HTML：短め（既定 5 分）</text>
+  <text x="445.0" y="331.9" font-size="14" text-anchor="middle" fill="#374151">/assets/*：長め</text>
+  <circle cx="320" cy="250" r="15" fill="#1F2937"/>
+  <text x="320" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑦</text>
+  <rect x="590" y="250" width="250" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="715.0" y="286.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">レスポンスヘッダー</text>
+  <text x="715.0" y="311.9" font-size="14" text-anchor="middle" fill="#374151">ポリシー</text>
+  <text x="715.0" y="331.9" font-size="14" text-anchor="middle" fill="#374151">HSTS・nosniff など</text>
+  <circle cx="590" cy="250" r="15" fill="#1F2937"/>
+  <text x="590" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑥</text>
+  <rect x="320" y="380" width="250" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="445.0" y="416.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">カスタムエラー</text>
+  <text x="445.0" y="441.9" font-size="14" text-anchor="middle" fill="#374151">403・404 → 404.html</text>
+  <text x="445.0" y="461.9" font-size="14" text-anchor="middle" fill="#374151">（404 で返す）</text>
+  <circle cx="320" cy="380" r="15" fill="#1F2937"/>
+  <text x="320" y="385.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑨</text>
+  <rect x="590" y="380" width="250" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="715.0" y="416.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">OAC</text>
+  <text x="715.0" y="441.9" font-size="14" text-anchor="middle" fill="#374151">署名付きで</text>
+  <text x="715.0" y="461.9" font-size="14" text-anchor="middle" fill="#374151">S3 から取得</text>
+  <text x="320" y="530" font-size="16" font-weight="bold" fill="#7E22CE">⑧ ディストリビューション</text>
+  <text x="320" y="557" font-size="14" fill="#374151">・HTTP は HTTPS へリダイレクト</text>
+  <text x="320" y="581" font-size="14" fill="#374151">・デフォルトルートオブジェクト：index.html</text>
+  <text x="320" y="605" font-size="14" fill="#374151">・価格クラス：PriceClass_200（日本を含む）</text>
+  <rect x="910" y="110" width="360" height="540" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="926" y="136" font-size="16" font-weight="bold" fill="#EA580C">東京リージョン（ap-northeast-1）</text>
+  <rect x="940" y="150" width="300" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1090.0" y="196.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">S3 バケット（非公開）</text>
+  <text x="1090.0" y="221.9" font-size="14" text-anchor="middle" fill="#374151">パブリックアクセスを</text>
+  <text x="1090.0" y="241.9" font-size="14" text-anchor="middle" fill="#374151">すべてブロック</text>
+  <text x="1090.0" y="261.9" font-size="14" text-anchor="middle" fill="#374151">OAC からの読み取りだけ許可</text>
+  <circle cx="940" cy="150" r="15" fill="#1F2937"/>
+  <text x="940" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">②</text>
+  <rect x="940" y="320" width="300" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1090.0" y="352.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">バージョニング</text>
+  <text x="1090.0" y="377.4" font-size="13" text-anchor="middle" fill="#374151">上書き・削除しても前の版に戻せる</text>
+  <circle cx="940" cy="320" r="15" fill="#1F2937"/>
+  <text x="940" y="325.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">③</text>
+  <rect x="940" y="420" width="300" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1090.0" y="452.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">ライフサイクルルール</text>
+  <text x="1090.0" y="477.4" font-size="13" text-anchor="middle" fill="#374151">古い版の削除・標準-IA へ移動</text>
+  <circle cx="940" cy="420" r="15" fill="#1F2937"/>
+  <text x="940" y="425.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">④</text>
+  <rect x="940" y="530" width="300" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1090.0" y="567.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">BucketDeployment</text>
+  <text x="1090.0" y="592.5" font-size="13" text-anchor="middle" fill="#374151">site/ をアップロード（CDK）</text>
+  <circle cx="940" cy="530" r="15" fill="#1F2937"/>
+  <text x="940" y="535.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑪</text>
+  <line x1="250" y1="390" x2="318" y2="260" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="840" y1="435" x2="938" y2="240" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="250" y1="585" x2="288" y2="585" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+  <path d="M 1240 575 L 1256 575 L 1256 225 L 1244 225" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <path d="M 250 430 L 270 430 L 270 710 L 1090 710 L 1090 652" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <circle cx="620" cy="710" r="18" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <path d="M613.0 703.0 L627.0 717.0 M627.0 703.0 L613.0 717.0" stroke="#DC2626" stroke-width="4" stroke-linecap="round"/>
+  <text x="660" y="745" font-size="15" text-anchor="middle" fill="#B91C1C">バケットへの直接アクセスは 403（パブリックアクセスのブロック＋バケットポリシー）</text>
+</svg>

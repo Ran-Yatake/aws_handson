@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">S3 のストレージクラスの選び方</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">アクセスの頻度と、取り出しにかかる時間・料金で選ぶ（詳細と最新の情報は公式の料金ページで確認）</text>
+  <rect x="30" y="150" width="156" height="160" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="108.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">S3 標準</text>
+  <text x="108.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">よく使うデータ</text>
+  <text x="108.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">取り出し：すぐ</text>
+  <text x="108.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">3 つ以上の AZ</text>
+  <rect x="194" y="150" width="156" height="160" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="272.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">Intelligent</text>
+  <text x="272.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">-Tiering</text>
+  <text x="272.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">頻度がわからない</text>
+  <text x="272.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">自動で層を移動</text>
+  <rect x="358" y="150" width="156" height="160" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="436.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">標準-IA</text>
+  <text x="436.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">たまに使う</text>
+  <text x="436.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">取り出し：すぐ</text>
+  <text x="436.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">取り出しに料金</text>
+  <rect x="522" y="150" width="156" height="160" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">1 ゾーン-IA</text>
+  <text x="600.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">作り直せるデータ</text>
+  <text x="600.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">1 つの AZ だけ</text>
+  <text x="600.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">取り出しに料金</text>
+  <rect x="686" y="150" width="156" height="160" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="764.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">Glacier</text>
+  <text x="764.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">Instant Retrieval</text>
+  <text x="764.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">四半期に 1 回程度</text>
+  <text x="764.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">取り出し：すぐ</text>
+  <rect x="850" y="150" width="156" height="160" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="928.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">Glacier</text>
+  <text x="928.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">Flexible Retrieval</text>
+  <text x="928.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">年に 1〜2 回</text>
+  <text x="928.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">数分〜数時間</text>
+  <rect x="1014" y="150" width="156" height="160" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1092.0" y="204.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">Glacier</text>
+  <text x="1092.0" y="228.6" font-size="12" text-anchor="middle" fill="#374151">Deep Archive</text>
+  <text x="1092.0" y="246.6" font-size="12" text-anchor="middle" fill="#374151">長期保管</text>
+  <text x="1092.0" y="264.6" font-size="12" text-anchor="middle" fill="#374151">最大 12〜48 時間</text>
+  <line x1="60" y1="345" x2="1140" y2="345" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <text x="60" y="375" font-size="15" font-weight="bold" fill="#C2410C">アクセスが多い</text>
+  <text x="1140" y="375" font-size="15" font-weight="bold" text-anchor="end" fill="#374151">アクセスが少ない</text>
+  <text x="600" y="375" font-size="14" text-anchor="middle" fill="#4B5563">← 保存の料金は右ほど安い・取り出しの料金と時間は右ほどかかる →</text>
+  <rect x="30" y="410" width="560" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="46" y="443.4" font-size="17" font-weight="bold" fill="#B45309">注意（SAA でよく問われる）</text>
+  <text x="46" y="468.4" font-size="13" fill="#374151">IA・Glacier には最小保存期間・最小サイズの課金がある</text>
+  <text x="46" y="487.4" font-size="13" fill="#374151">取り出しの料金がかかる（標準・Intelligent-Tiering 以外）</text>
+  <text x="46" y="506.4" font-size="13" fill="#374151">Web サイトのファイルは基本「S3 標準」</text>
+  <rect x="610" y="410" width="560" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="626" y="443.4" font-size="17" font-weight="bold" fill="#059669">ライフサイクルルールで自動で移せる</text>
+  <text x="626" y="468.4" font-size="13" fill="#374151">例：archive/ は 30 日後に標準-IA へ（06 章）</text>
+  <text x="626" y="487.4" font-size="13" fill="#374151">例：古い版は 30 日後に削除</text>
+  <text x="626" y="506.4" font-size="13" fill="#374151">頻度が読めないなら Intelligent-Tiering</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" rx="0" fill="#FFF7ED" stroke="#FFF7ED" stroke-width="0"/>
+  <rect x="0" y="550" width="1200" height="80" rx="0" fill="#FEF3C7" stroke="#FEF3C7" stroke-width="0"/>
+  <text x="600" y="92" font-size="40" font-weight="bold" text-anchor="middle" fill="#1F2937">ALB と Auto Scaling で落ちない Web サイトにしよう</text>
+  <text x="600" y="140" font-size="19" text-anchor="middle" fill="#B45309">マルチ AZ・負荷分散・自動復旧・自動拡張（架空の地域イベント「ひかり台フェス」のチケット案内サイト）</text>
+  <rect x="70" y="220" width="240" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="190.0" y="279.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#2563EB">マルチ AZ</text>
+  <text x="190.0" y="311.1" font-size="16" text-anchor="middle" fill="#374151">2 つの AZ に分けて置く</text>
+  <circle cx="70" cy="220" r="15" fill="#1F2937"/>
+  <text x="70" y="225.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="340" y="220" width="240" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="460.0" y="279.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#B45309">負荷分散</text>
+  <text x="460.0" y="311.1" font-size="16" text-anchor="middle" fill="#374151">ALB が振り分ける</text>
+  <circle cx="340" cy="220" r="15" fill="#1F2937"/>
+  <text x="340" y="225.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="610" y="220" width="240" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="730.0" y="279.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">自動復旧</text>
+  <text x="730.0" y="311.1" font-size="16" text-anchor="middle" fill="#374151">壊れたら入れ替える</text>
+  <circle cx="610" cy="220" r="15" fill="#1F2937"/>
+  <text x="610" y="225.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="880" y="220" width="240" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1000.0" y="279.1" font-size="26" font-weight="bold" text-anchor="middle" fill="#7E22CE">自動拡張</text>
+  <text x="1000.0" y="311.1" font-size="16" text-anchor="middle" fill="#374151">混んだら増やす</text>
+  <circle cx="880" cy="220" r="15" fill="#1F2937"/>
+  <text x="880" y="225.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="310" y1="285" x2="338" y2="285" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="580" y1="285" x2="608" y2="285" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="850" y1="285" x2="878" y2="285" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="600" y="420" font-size="20" text-anchor="middle" fill="#1F2937">チケット発売日の 10:00、アクセスが急に増えても、サーバーが 1 台壊れても、</text>
+  <text x="600" y="455" font-size="20" font-weight="bold" text-anchor="middle" fill="#1F2937">サイトを止めない。コンソールで 1 つずつ作り、最後に CDK で答え合わせ</text>
+  <text x="600" y="597" font-size="15" text-anchor="middle" fill="#374151">Amazon EC2 ・ 起動テンプレート ・ Application Load Balancer ・ EC2 Auto Scaling ・ Amazon CloudWatch ・ AWS CDK</text>
+</svg>

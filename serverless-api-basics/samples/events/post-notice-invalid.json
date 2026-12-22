@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /notices",
+  "rawPath": "/notices",
+  "headers": {
+    "content-type": "application/json"
+  },
+  "requestContext": {
+    "http": {
+      "method": "POST",
+      "path": "/notices"
+    }
+  },
+  "body": "{\"title\": \"\", \"body\": \"タイトルがない投稿\", \"author\": \"テスト\"}",
+  "isBase64Encoded": false
+}

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">CORS：ちがうオリジンの API をブラウザから呼ぶしくみ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">オリジン ＝ スキーム（http/https）＋ ホスト ＋ ポート。ちがうと、ブラウザが確認する</text>
+  <rect x="40" y="130" width="330" height="200" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="205.0" y="184.2" font-size="19" font-weight="bold" text-anchor="middle" fill="#0369A1">ブラウザ</text>
+  <text x="205.0" y="205.2" font-size="14" text-anchor="middle" fill="#374151">画面のオリジン：</text>
+  <text x="205.0" y="226.2" font-size="14" text-anchor="middle" fill="#374151">http://localhost:8000</text>
+  <text x="205.0" y="247.2" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="205.0" y="268.1" font-size="14" text-anchor="middle" fill="#374151">web/index.html の JavaScript</text>
+  <text x="205.0" y="289.1" font-size="14" text-anchor="middle" fill="#374151">（fetch で API を呼ぶ）</text>
+  <rect x="830" y="130" width="330" height="200" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="995.0" y="184.2" font-size="19" font-weight="bold" text-anchor="middle" fill="#7E22CE">API Gateway</text>
+  <text x="995.0" y="205.2" font-size="14" text-anchor="middle" fill="#374151">API のオリジン：</text>
+  <text x="995.0" y="226.2" font-size="14" text-anchor="middle" fill="#374151">https://xxxx.execute-api</text>
+  <text x="995.0" y="247.2" font-size="14" text-anchor="middle" fill="#374151">.ap-northeast-1.amazonaws.com</text>
+  <text x="995.0" y="268.1" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="995.0" y="289.1" font-size="14" text-anchor="middle" fill="#374151">CORS の設定を持っている</text>
+  <line x1="372" y1="170" x2="828" y2="170" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrS)"/>
+  <text x="600" y="160" font-size="14" font-weight="bold" text-anchor="middle" fill="#0369A1">① プリフライト：OPTIONS /notices</text>
+  <text x="600" y="190" font-size="12" text-anchor="middle" fill="#374151">Origin: http://localhost:8000 ／ Access-Control-Request-Method: POST</text>
+  <line x1="828" y1="230" x2="372" y2="230" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="600" y="220" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">② 許可の返事</text>
+  <text x="600" y="250" font-size="12" text-anchor="middle" fill="#374151">Allow-Origin: http://localhost:8000 ／ Allow-Methods: GET, POST, DELETE</text>
+  <line x1="372" y1="290" x2="828" y2="290" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="600" y="282" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">③ 本番のリクエスト：POST /notices（許可されたときだけ）</text>
+  <rect x="40" y="380" width="540" height="210" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="310.0" y="438.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">許可されていないと…</text>
+  <text x="310.0" y="459.4" font-size="14" text-anchor="middle" fill="#374151">ブラウザが応答を JavaScript に渡さない</text>
+  <text x="310.0" y="480.4" font-size="14" text-anchor="middle" fill="#374151">（開発者ツールのコンソールに CORS のエラー）</text>
+  <text x="310.0" y="501.4" font-size="14" text-anchor="middle" fill="#374151">サーバーには届いていることもある</text>
+  <text x="310.0" y="522.5" font-size="14" text-anchor="middle" fill="#374151">→ CORS は「ブラウザの決まり」で、</text>
+  <text x="310.0" y="543.5" font-size="14" text-anchor="middle" fill="#374151">　API を守るしくみではない</text>
+  <rect x="620" y="380" width="540" height="210" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890.0" y="438.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">curl・Invoke-RestMethod は？</text>
+  <text x="890.0" y="459.4" font-size="14" text-anchor="middle" fill="#374151">ブラウザではないので CORS は関係ない</text>
+  <text x="890.0" y="480.4" font-size="14" text-anchor="middle" fill="#374151">（だから 05 章は CORS なしで動いた）</text>
+  <text x="890.0" y="501.4" font-size="14" text-anchor="middle" fill="#374151"></text>
+  <text x="890.0" y="522.5" font-size="14" text-anchor="middle" fill="#374151">API を守るのは認証・スロットリング・WAF</text>
+  <text x="890.0" y="543.5" font-size="14" text-anchor="middle" fill="#374151">→ 応用編 serverless-auth-app</text>
+</svg>

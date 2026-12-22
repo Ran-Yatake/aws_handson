@@ -1,0 +1,16 @@
+{
+  "version": "2.0",
+  "routeKey": "POST /notices",
+  "rawPath": "/notices",
+  "headers": {
+    "content-type": "application/json"
+  },
+  "requestContext": {
+    "http": {
+      "method": "POST",
+      "path": "/notices"
+    }
+  },
+  "body": "{\"title\": \"12 月の工作の日\", \"body\": \"12 月 24 日（木）は牛乳パックで工作をします。空の牛乳パックを 1 本持ってきてください。\", \"author\": \"そらいろクラブ 先生\", \"category\": \"持ち物\"}",
+  "isBase64Encoded": false
+}

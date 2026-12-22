@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">コンソール編と CDK 版のちがい</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">サーバーの部分は同じ。ネットワークだけ「デフォルト VPC」の代わりに「教材用の最小 VPC」を作る</text>
+  <rect x="40" y="110" width="540" height="400" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#6B7280">コンソール編（03〜06 章）</text>
+  <rect x="70" y="160" width="480" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="310.0" y="196.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">デフォルト VPC（172.31.0.0/16）</text>
+  <text x="310.0" y="218.0" font-size="13" text-anchor="middle" fill="#374151">AWS が最初から用意。全 AZ にパブリックサブネット</text>
+  <text x="310.0" y="238.0" font-size="13" text-anchor="middle" fill="#374151">→ CDK では探しに行かない（fromLookup 禁止）</text>
+  <rect x="70" y="285" width="480" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="310.0" y="326.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2 × 3 台（手作業・user data・AMI）</text>
+  <text x="310.0" y="348.0" font-size="13" text-anchor="middle" fill="#374151">SG / IAM ロール / EIP をコンソールで作る</text>
+  <rect x="70" y="400" width="480" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="310.0" y="441.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">後片付けは、作った順の逆に手で消す</text>
+  <text x="310.0" y="463.0" font-size="13" text-anchor="middle" fill="#374151">消し忘れが起きやすい</text>
+  <rect x="620" y="110" width="540" height="400" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="636" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#4F46E5">CDK 版（07 章）：Ec2WebHostingStack</text>
+  <rect x="650" y="160" width="480" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890.0" y="196.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">最小の VPC（10.0.0.0/16）</text>
+  <text x="890.0" y="218.0" font-size="13" text-anchor="middle" fill="#374151">パブリックサブネット 1 つ（10.0.0.0/24）＋ IGW</text>
+  <text x="890.0" y="238.0" font-size="13" text-anchor="middle" fill="#374151">NAT ゲートウェイなし（時間課金を避ける）</text>
+  <circle cx="650" cy="160" r="15" fill="#1F2937"/>
+  <text x="650" y="165.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">②</text>
+  <rect x="650" y="285" width="480" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="890.0" y="326.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">EC2 × 1 台（user data 付き）</text>
+  <text x="890.0" y="348.0" font-size="13" text-anchor="middle" fill="#374151">SG ③ / IAM ロール ④ / EIP ⑦ はコードで</text>
+  <circle cx="650" cy="285" r="15" fill="#1F2937"/>
+  <text x="650" y="290.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑥</text>
+  <rect x="650" y="400" width="480" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890.0" y="441.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">npx cdk destroy で、まとめて消える</text>
+  <text x="890.0" y="463.0" font-size="13" text-anchor="middle" fill="#374151">作ったもの＝コードに書いたもの</text>
+  <line x1="552" y1="330" x2="648" y2="330" stroke="#2563EB" stroke-width="2" marker-end="url(#arrB)" marker-start="url(#arrB)"/>
+  <rect x="40" y="535" width="1120" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="571.5" font-size="15" text-anchor="start" fill="#374151">同じ web/user-data.sh を使うので、ブラウザに出るページも同じ。「返したサーバー」の ID だけが違う</text>
+</svg>

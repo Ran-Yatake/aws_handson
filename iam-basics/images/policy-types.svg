@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ポリシーの種類と重なり</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">実際に使える権限 ＝ 許可（ID ベース）と、上限（バウンダリ・SCP）の重なったところ</text>
+  <circle cx="380" cy="400" r="190" fill="#DBEAFE" fill-opacity="0.75" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="580" cy="400" r="190" fill="#FEF3C7" fill-opacity="0.6" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="480" cy="280" r="150" fill="#F3E8FF" fill-opacity="0.55" stroke="#9333EA" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="300" y="470" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">ID ベースのポリシー</text>
+  <text x="300" y="495" font-size="14" text-anchor="middle" fill="#374151">（許可を与える）</text>
+  <text x="680" y="470" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">パーミッション</text>
+  <text x="680" y="495" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">バウンダリ（上限）</text>
+  <text x="480" y="175" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">SCP（組織の上限）</text>
+  <rect x="405" y="335" width="150" height="70" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="480" y="365" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">実際に</text>
+  <text x="480" y="390" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">使える権限</text>
+  <rect x="820" y="120" width="350" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="995.0" y="170.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">ID ベースのポリシー</text>
+  <text x="995.0" y="192.9" font-size="13" text-anchor="middle" fill="#374151">ユーザー・グループ・ロールに付ける</text>
+  <text x="995.0" y="212.9" font-size="13" text-anchor="middle" fill="#374151">これだけが「許可」を与える</text>
+  <rect x="820" y="265" width="350" height="105" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="995.0" y="303.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">パーミッションバウンダリ</text>
+  <text x="995.0" y="325.4" font-size="13" text-anchor="middle" fill="#374151">ユーザー・ロールごとの上限</text>
+  <text x="995.0" y="345.4" font-size="13" text-anchor="middle" fill="#374151">権限の委任に使う</text>
+  <rect x="820" y="385" width="350" height="105" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="995.0" y="423.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">SCP（Organizations）</text>
+  <text x="995.0" y="445.4" font-size="13" text-anchor="middle" fill="#374151">アカウント・OU の上限</text>
+  <text x="995.0" y="465.4" font-size="13" text-anchor="middle" fill="#374151">メンバーのルートユーザーにも効く</text>
+  <rect x="820" y="505" width="350" height="95" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="995.0" y="538.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">リソースベースのポリシー</text>
+  <text x="995.0" y="560.5" font-size="13" text-anchor="middle" fill="#374151">バケットポリシー・信頼ポリシー</text>
+  <text x="995.0" y="580.5" font-size="13" text-anchor="middle" fill="#374151">Principal を書く・クロスアカウント</text>
+  <text x="40" y="650" font-size="16" font-weight="bold" fill="#B91C1C">どの種類のポリシーでも、当てはまる明示的な Deny があれば拒否</text>
+</svg>

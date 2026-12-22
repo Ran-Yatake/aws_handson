@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ルートテーブル：パブリックとプライベートの違い</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">パケットの宛先を見て「どこへ渡すか」を決める表。もっとも細かく一致する（長いプレフィックスの）ルートが選ばれる</text>
+  <rect x="40" y="110" width="520" height="242" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <rect x="40" y="110" width="520" height="50" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="60" y="143" font-size="18" font-weight="bold" fill="#059669">midorino-public-rt</text>
+  <text x="60" y="195" font-size="14" font-weight="bold" fill="#4B5563">送信先（宛先）</text>
+  <text x="270" y="195" font-size="14" font-weight="bold" fill="#4B5563">ターゲット（渡す先）</text>
+  <text x="60" y="239" font-size="16" fill="#1F2937">10.0.0.0/16</text>
+  <text x="270" y="239" font-size="16" fill="#1F2937">local（VPC の中）</text>
+  <text x="60" y="283" font-size="16" font-weight="bold" fill="#1F2937">0.0.0.0/0</text>
+  <text x="270" y="283" font-size="16" font-weight="bold" fill="#1F2937">igw-…（IGW）</text>
+  <text x="60" y="332" font-size="13" fill="#374151">関連付け：public-a, public-c</text>
+  <rect x="640" y="110" width="520" height="330" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="640" y="110" width="520" height="50" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="660" y="143" font-size="18" font-weight="bold" fill="#2563EB">midorino-private-rt</text>
+  <text x="660" y="195" font-size="14" font-weight="bold" fill="#4B5563">送信先（宛先）</text>
+  <text x="870" y="195" font-size="14" font-weight="bold" fill="#4B5563">ターゲット（渡す先）</text>
+  <text x="660" y="239" font-size="16" fill="#1F2937">10.0.0.0/16</text>
+  <text x="870" y="239" font-size="16" fill="#1F2937">local（VPC の中）</text>
+  <text x="660" y="283" font-size="16" font-weight="bold" fill="#0F766E">pl-…（S3 のプレフィックスリスト）</text>
+  <text x="870" y="283" font-size="16" font-weight="bold" fill="#0F766E"></text>
+  <text x="660" y="327" font-size="16" font-weight="bold" fill="#0F766E"></text>
+  <text x="870" y="327" font-size="16" font-weight="bold" fill="#0F766E">vpce-…（05 章：S3 ゲートウェイ）</text>
+  <text x="660" y="371" font-size="16" font-weight="bold" fill="#EA580C">0.0.0.0/0</text>
+  <text x="870" y="371" font-size="16" font-weight="bold" fill="#EA580C">nat-…（05 章：短時間だけ）</text>
+  <text x="660" y="420" font-size="13" fill="#374151">関連付け：private-a, private-c</text>
+  <text x="600" y="470" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">local のルートは消せない（VPC の中どうしは、いつでも直接届く）</text>
+  <text x="600" y="505" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">「0.0.0.0/0 → IGW」があるサブネット = パブリックサブネット。ないサブネット = プライベートサブネット</text>
+  <text x="600" y="545" font-size="14" text-anchor="middle" fill="#4B5563">※ 03 章ではプライベート用にもルートテーブルを作って関連付ける（メインルートテーブルはさわらない）</text>
+</svg>

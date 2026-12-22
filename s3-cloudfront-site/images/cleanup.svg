@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="560" viewBox="0 0 1250 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">CloudFront は「無効化（Disable）→ デプロイ完了を待つ → 削除」。S3 は「空にする（古い版も）→ 削除」</text>
+  <rect x="40" y="140" width="180" height="140" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="130.0" y="201.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">CDK 版</text>
+  <text x="130.0" y="226.9" font-size="14" text-anchor="middle" fill="#374151">npx cdk destroy</text>
+  <circle cx="58" cy="158" r="15" fill="#1F2937"/>
+  <text x="58" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="220" y1="210" x2="238" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="240" y="140" width="180" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="330.0" y="191.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="330.0" y="216.9" font-size="14" text-anchor="middle" fill="#374151">無効化 → 待つ</text>
+  <text x="330.0" y="236.9" font-size="14" text-anchor="middle" fill="#374151">→ 削除</text>
+  <circle cx="258" cy="158" r="15" fill="#1F2937"/>
+  <text x="258" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="420" y1="210" x2="438" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="440" y="140" width="180" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="530.0" y="191.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">関数・ポリシー</text>
+  <text x="530.0" y="216.9" font-size="14" text-anchor="middle" fill="#374151">関数・OAC・</text>
+  <text x="530.0" y="236.9" font-size="14" text-anchor="middle" fill="#374151">独自ポリシーを削除</text>
+  <circle cx="458" cy="158" r="15" fill="#1F2937"/>
+  <text x="458" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="620" y1="210" x2="638" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="640" y="140" width="180" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="730.0" y="191.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">S3 バケット</text>
+  <text x="730.0" y="216.9" font-size="14" text-anchor="middle" fill="#374151">空にする（全版）</text>
+  <text x="730.0" y="236.9" font-size="14" text-anchor="middle" fill="#374151">→ 削除</text>
+  <circle cx="658" cy="158" r="15" fill="#1F2937"/>
+  <text x="658" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="820" y1="210" x2="838" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="840" y="140" width="180" height="140" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="930.0" y="191.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">任意のもの</text>
+  <text x="930.0" y="216.9" font-size="14" text-anchor="middle" fill="#374151">ACM・Route 53</text>
+  <text x="930.0" y="236.9" font-size="14" text-anchor="middle" fill="#374151">のレコード</text>
+  <circle cx="858" cy="158" r="15" fill="#1F2937"/>
+  <text x="858" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1020" y1="210" x2="1038" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1040" y="140" width="180" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1130.0" y="191.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">確認</text>
+  <text x="1130.0" y="216.9" font-size="14" text-anchor="middle" fill="#374151">ロググループ</text>
+  <text x="1130.0" y="236.9" font-size="14" text-anchor="middle" fill="#374151">翌日の費用</text>
+  <circle cx="1058" cy="158" r="15" fill="#1F2937"/>
+  <text x="1058" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="320" width="570" height="200" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="56" y="383.9" font-size="17" font-weight="bold" fill="#B91C1C">つまずきやすいところ</text>
+  <text x="56" y="408.9" font-size="13" fill="#374151">CloudFront は「無効」にしてからでないと削除できない</text>
+  <text x="56" y="427.9" font-size="13" fill="#374151">料金プラン（定額）を付けた場合は、先にプランを解約</text>
+  <text x="56" y="446.9" font-size="13" fill="#374151">関数・OAC は、ディストリビューションから外れるまで消せない</text>
+  <text x="56" y="465.9" font-size="13" fill="#374151">バケットは古い版・削除マーカーも残っていると消せない</text>
+  <rect x="640" y="320" width="570" height="200" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="656" y="383.9" font-size="17" font-weight="bold" fill="#059669">残しておいてよいもの</text>
+  <text x="656" y="408.9" font-size="13" fill="#374151">予算アラート（AWS Budgets）</text>
+  <text x="656" y="427.9" font-size="13" fill="#374151">IAM Identity Center のユーザー・MFA</text>
+  <text x="656" y="446.9" font-size="13" fill="#374151">CDK のブートストラップ（CDKToolkit スタック）</text>
+  <text x="656" y="465.9" font-size="13" fill="#374151">→ 他の教材でも使う。不要なら講師に確認して削除</text>
+</svg>

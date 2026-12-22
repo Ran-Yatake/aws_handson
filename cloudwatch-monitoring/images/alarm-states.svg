@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="600" viewBox="0 0 1250 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">アラームの 3 つの状態と評価のしかた</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「期間」ごとに 1 つの値を作り、直近 N 個のうち M 個がしきい値を超えたら ALARM</text>
+  <rect x="60" y="130" width="280" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="200.0" y="183.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#059669">OK</text>
+  <text x="200.0" y="206.6" font-size="14" text-anchor="middle" fill="#374151">しきい値の内側</text>
+  <rect x="480" y="130" width="280" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="620.0" y="183.6" font-size="26" font-weight="bold" text-anchor="middle" fill="#B91C1C">ALARM</text>
+  <text x="620.0" y="206.6" font-size="14" text-anchor="middle" fill="#374151">しきい値を超えた</text>
+  <rect x="900" y="130" width="300" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1050.0" y="172.0" font-size="20" font-weight="bold" text-anchor="middle" fill="#374151">INSUFFICIENT_DATA</text>
+  <text x="1050.0" y="194.0" font-size="13" text-anchor="middle" fill="#374151">判断に使えるデータが足りない</text>
+  <text x="1050.0" y="214.0" font-size="13" text-anchor="middle" fill="#374151">（作った直後・止まっている）</text>
+  <line x1="342" y1="170" x2="478" y2="170" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="478" y1="205" x2="342" y2="205" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <line x1="898" y1="185" x2="762" y2="185" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <path d="M 1050 242 C 1050 275, 200 275, 200 244" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="410" y="160" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">超えた</text>
+  <text x="410" y="225" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">戻った</text>
+  <rect x="60" y="280" width="820" height="230" rx="12" fill="#F9FAFB" stroke="#9CA3AF" stroke-width="1.5"/>
+  <text x="80" y="308" font-size="15" font-weight="bold" text-anchor="start" fill="#1F2937">CPU 使用率（1 分平均）・しきい値 70%・「3 個のうち 3 個」で ALARM</text>
+  <line x1="90" y1="392" x2="860" y2="392" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="865" y="397" font-size="13" font-weight="bold" text-anchor="start" fill="#DC2626">70%</text>
+  <rect x="120" y="448.0" width="40" height="42.0" fill="#93C5FD"/>
+  <text x="140" y="505" font-size="12" text-anchor="middle" fill="#374151">1</text>
+  <rect x="192" y="441.0" width="40" height="49.0" fill="#93C5FD"/>
+  <text x="212" y="505" font-size="12" text-anchor="middle" fill="#374151">2</text>
+  <rect x="264" y="378.0" width="40" height="112.0" fill="#FCA5A5"/>
+  <text x="284" y="505" font-size="12" text-anchor="middle" fill="#374151">3</text>
+  <rect x="336" y="434.0" width="40" height="56.0" fill="#93C5FD"/>
+  <text x="356" y="505" font-size="12" text-anchor="middle" fill="#374151">4</text>
+  <rect x="408" y="385.0" width="40" height="105.0" fill="#FCA5A5"/>
+  <text x="428" y="505" font-size="12" text-anchor="middle" fill="#374151">5</text>
+  <rect x="480" y="375.2" width="40" height="114.8" fill="#FCA5A5"/>
+  <text x="500" y="505" font-size="12" text-anchor="middle" fill="#374151">6</text>
+  <rect x="552" y="364.0" width="40" height="125.99999999999999" fill="#FCA5A5"/>
+  <text x="572" y="505" font-size="12" text-anchor="middle" fill="#374151">7</text>
+  <rect x="624" y="366.8" width="40" height="123.19999999999999" fill="#FCA5A5"/>
+  <text x="644" y="505" font-size="12" text-anchor="middle" fill="#374151">8</text>
+  <rect x="696" y="420.0" width="40" height="70.0" fill="#93C5FD"/>
+  <text x="716" y="505" font-size="12" text-anchor="middle" fill="#374151">9</text>
+  <rect x="768" y="441.0" width="40" height="49.0" fill="#93C5FD"/>
+  <text x="788" y="505" font-size="12" text-anchor="middle" fill="#374151">10</text>
+  <text x="110" y="345" font-size="13" text-anchor="start" fill="#374151">3 分目だけ超えても ALARM にならない</text>
+  <rect x="402" y="330" width="230" height="168" fill="none" stroke="#DC2626" stroke-width="2.5" rx="6"/>
+  <text x="640" y="345" font-size="13" font-weight="bold" text-anchor="start" fill="#DC2626">5〜7 分目で 3 個連続 → ALARM</text>
+  <rect x="910" y="280" width="290" height="230" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1055.0" y="350.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">欠落データの扱い</text>
+  <text x="1055.0" y="372.6" font-size="13" text-anchor="middle" fill="#374151">missing（既定）</text>
+  <text x="1055.0" y="392.6" font-size="13" text-anchor="middle" fill="#374151">notBreaching（問題なし扱い）</text>
+  <text x="1055.0" y="412.6" font-size="13" text-anchor="middle" fill="#374151">breaching（問題あり扱い）</text>
+  <text x="1055.0" y="432.6" font-size="13" text-anchor="middle" fill="#374151">ignore（今の状態のまま）</text>
+  <text x="1055.0" y="452.6" font-size="13" text-anchor="middle" fill="#374151">5xx は notBreaching が自然</text>
+  <rect x="60" y="530" width="1140" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="80" y="561.45" font-size="15" text-anchor="start" fill="#374151">アクションは「状態が変わったとき」に動く：ALARM になった時・OK に戻った時・データ不足になった時、それぞれに設定できる</text>
+</svg>

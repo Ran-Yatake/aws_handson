@@ -1,0 +1,13 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/app.ts",
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "**/*.d.ts", "**/*.js", "tsconfig.json", "package*.json", "node_modules"]
+  },
+  "context": {
+    "region": "ap-northeast-1",
+    "availabilityZones": ["ap-northeast-1a", "ap-northeast-1c"],
+    "allowedCidr": "0.0.0.0/0",
+    "snapshotOnDelete": false
+  }
+}

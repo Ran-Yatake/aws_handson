@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 自分の値を書き込んだ user data のコピー（エンドポイントや ARN を含むので配らない）
+my-user-data*.sh
+
+.env

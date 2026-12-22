@@ -1,0 +1,18 @@
+[Unit]
+Description=Hoshizora Coffee reservation app (gunicorn)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=hoshizora
+Group=hoshizora
+EnvironmentFile=/etc/hoshizora/app.env
+WorkingDirectory=/opt/hoshizora
+ExecStart=/opt/hoshizora/venv/bin/gunicorn --workers 2 --bind 0.0.0.0:80 --access-logfile - app:app
+# root ではないユーザーのまま 80 番ポートを使えるようにする
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

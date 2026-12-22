@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">自動バックアップ と 手動スナップショット</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">自動バックアップは「保持期間の中なら、好きな時刻に戻せる」。手動スナップショットは「消すまで残る」</text>
+  <text x="40" y="135" font-size="15" font-weight="bold" fill="#374151">時間 →</text>
+  <line x1="110" y1="130" x2="1150" y2="130" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="200" y1="120" x2="200" y2="140" stroke="#374151" stroke-width="2"/>
+  <text x="200" y="112" font-size="12" text-anchor="middle" fill="#374151">1 日目 3:00</text>
+  <line x1="560" y1="120" x2="560" y2="140" stroke="#374151" stroke-width="2"/>
+  <text x="560" y="112" font-size="12" text-anchor="middle" fill="#374151">2 日目 3:00</text>
+  <line x1="920" y1="120" x2="920" y2="140" stroke="#374151" stroke-width="2"/>
+  <text x="920" y="112" font-size="12" text-anchor="middle" fill="#374151">3 日目 3:00</text>
+  <rect x="40" y="160" width="1120" height="190" rx="14" fill="#D1FAE5" fill-opacity="0.45" stroke="#059669" stroke-width="2"/>
+  <text x="54" y="182" font-size="15" font-weight="bold" fill="#059669">自動バックアップ（保持期間：この教材は 1 日）</text>
+  <rect x="145" y="200" width="110" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="200.0" y="225.5" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">日次スナップ</text>
+  <rect x="505" y="200" width="110" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="560.0" y="225.5" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">日次スナップ</text>
+  <rect x="865" y="200" width="110" height="50" rx="8" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="920.0" y="225.5" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">日次スナップ</text>
+  <rect x="140" y="270" width="1000" height="22" rx="6" fill="#059669" fill-opacity="0.25"/>
+  <text x="640" y="286" font-size="13" font-weight="bold" text-anchor="middle" fill="#065F46">トランザクションログ（約 5 分ごとに保存） → この範囲のどの時刻にも戻せる（PITR）</text>
+  <text x="60" y="330" font-size="13" fill="#374151">インスタンスを削除すると、既定で一緒に消える（残す設定も可）・保持期間 0 で無効・最大 35 日</text>
+  <rect x="40" y="380" width="1120" height="120" rx="14" fill="#FEF3C7" fill-opacity="0.45" stroke="#F59E0B" stroke-width="2"/>
+  <text x="54" y="402" font-size="15" font-weight="bold" fill="#B45309">手動スナップショット（自分で作る）</text>
+  <rect x="440" y="420" width="220" height="56" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="550.0" y="439.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">hoshizora-snap-1</text>
+  <text x="550.0" y="461.5" font-size="12" text-anchor="middle" fill="#374151">授業の途中で作成</text>
+  <text x="700" y="455" font-size="13" fill="#B45309">→ インスタンスを削除しても残る。自分で消すまで保存料金がかかる</text>
+  <rect x="40" y="525" width="1120" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="565.5" font-size="15" fill="#374151">どちらも「新しい DB インスタンス」として復元する（今の DB を上書きはしない）。保存先は AWS が管理する S3 で、バケットは見えない</text>
+</svg>

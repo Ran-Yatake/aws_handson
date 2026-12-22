@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">マルチ AZ と リードレプリカ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">マルチ AZ は「止まらないため（可用性）」、リードレプリカは「読み取りをさばくため（性能）」</text>
+  <rect x="40" y="110" width="540" height="360" rx="14" fill="#DBEAFE" fill-opacity="0.45" stroke="#2563EB" stroke-width="2"/>
+  <text x="54" y="132" font-size="16" font-weight="bold" fill="#2563EB">マルチ AZ（DB インスタンス）</text>
+  <rect x="70" y="160" width="220" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="180.0" y="197.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">プライマリ</text>
+  <text x="180.0" y="222.5" font-size="13" text-anchor="middle" fill="#374151">AZ-a</text>
+  <text x="180.0" y="242.5" font-size="13" text-anchor="middle" fill="#374151">読み書きする</text>
+  <rect x="330" y="160" width="220" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="440.0" y="197.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">スタンバイ</text>
+  <text x="440.0" y="222.5" font-size="13" text-anchor="middle" fill="#374151">AZ-c</text>
+  <text x="440.0" y="242.5" font-size="13" text-anchor="middle" fill="#374151">読めない・待機だけ</text>
+  <line x1="292" y1="215" x2="328" y2="215" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <rect x="240.0" y="286" width="140.0" height="21" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="310" y="300" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">同期レプリケーション</text>
+  <text x="70" y="340" font-size="13" fill="#374151">・プライマリが壊れたら自動でフェイルオーバー（1〜2 分程度）</text>
+  <text x="70" y="365" font-size="13" fill="#374151">・エンドポイント（DNS 名）は同じまま → アプリの変更なし</text>
+  <text x="70" y="390" font-size="13" fill="#374151">・費用はおよそ 2 倍。バックアップはスタンバイから取る</text>
+  <text x="70" y="415" font-size="13" fill="#374151">・「マルチ AZ DB クラスター」（読めるスタンバイ 2 台）もある</text>
+  <rect x="620" y="110" width="540" height="360" rx="14" fill="#F3E8FF" fill-opacity="0.45" stroke="#9333EA" stroke-width="2"/>
+  <text x="634" y="132" font-size="16" font-weight="bold" fill="#7E22CE">リードレプリカ</text>
+  <rect x="650" y="160" width="200" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="750.0" y="207.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">ソース</text>
+  <text x="750.0" y="232.5" font-size="13" text-anchor="middle" fill="#374151">読み書きする</text>
+  <rect x="910" y="150" width="220" height="60" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1020.0" y="171.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">レプリカ 1</text>
+  <text x="1020.0" y="193.5" font-size="12" text-anchor="middle" fill="#374151">読み取り専用</text>
+  <rect x="910" y="225" width="220" height="60" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1020.0" y="246.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">レプリカ 2</text>
+  <text x="1020.0" y="268.5" font-size="12" text-anchor="middle" fill="#374151">別リージョンも可</text>
+  <line x1="852" y1="200" x2="908" y2="182" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="852" y1="230" x2="908" y2="255" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <rect x="803.5" y="286" width="153.0" height="21" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <text x="880" y="300" font-size="13" font-weight="bold" text-anchor="middle" fill="#EA580C">非同期レプリケーション</text>
+  <text x="650" y="340" font-size="13" fill="#374151">・レプリカごとに別のエンドポイント → アプリが読み先を選ぶ</text>
+  <text x="650" y="365" font-size="13" fill="#374151">・少し遅れることがある（レプリカラグ）</text>
+  <text x="650" y="390" font-size="13" fill="#374151">・昇格（プロモート）すると独立した DB になる</text>
+  <text x="650" y="415" font-size="13" fill="#374151">・ソースの自動バックアップを有効にしておく必要がある</text>
+  <rect x="40" y="495" width="1120" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="540.5" font-size="15" fill="#374151">試験の決まり文句：「障害時も自動で切り替えたい」→ マルチ AZ ／「読み取りが多くて遅い」→ リードレプリカ（や ElastiCache）</text>
+</svg>

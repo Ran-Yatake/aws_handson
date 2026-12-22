@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">NAT ゲートウェイ：内から外へは出られる、外から内へは入れない</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">プライベートの EC2 の送信元 IP を、NAT の Elastic IP に付け替えてインターネットに出す</text>
+  <rect x="40" y="110" width="820" height="330" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="136" font-size="16" font-weight="bold" fill="#4F46E5">VPC（10.0.0.0/16）</text>
+  <rect x="70" y="150" width="360" height="270" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="82" y="174" font-size="15" font-weight="bold" fill="#2563EB">private-a</text>
+  <rect x="470" y="150" width="370" height="270" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="482" y="174" font-size="15" font-weight="bold" fill="#059669">public-a</text>
+  <rect x="100" y="220" width="300" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="250.0" y="261.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">社内用 EC2</text>
+  <text x="250.0" y="289.9" font-size="14" text-anchor="middle" fill="#374151">10.0.2.x</text>
+  <text x="250.0" y="309.9" font-size="14" text-anchor="middle" fill="#374151">sudo dnf -y update</text>
+  <rect x="500" y="220" width="310" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="655.0" y="262.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">NAT ゲートウェイ</text>
+  <text x="655.0" y="289.9" font-size="13" text-anchor="middle" fill="#374151">Elastic IP：203.0.113.10（例）</text>
+  <text x="655.0" y="308.9" font-size="13" text-anchor="middle" fill="#374151">時間課金 ＋ 処理量の課金</text>
+  <rect x="900" y="220" width="120" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="960.0" y="285.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">IGW</text>
+  <rect x="1060" y="210" width="120" height="140" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1120.0" y="253.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">インター</text>
+  <text x="1120.0" y="280.1" font-size="13" text-anchor="middle" fill="#374151">ネット</text>
+  <text x="1120.0" y="299.1" font-size="13" text-anchor="middle" fill="#374151">（リポジトリ</text>
+  <text x="1120.0" y="318.1" font-size="13" text-anchor="middle" fill="#374151">など）</text>
+  <line x1="400" y1="280" x2="498" y2="280" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="810" y1="280" x2="898" y2="280" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="1020" y1="280" x2="1058" y2="280" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="450" y="375" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">private-rt：0.0.0.0/0 → nat-…</text>
+  <text x="880" y="375" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">public-rt：0.0.0.0/0 → igw-…</text>
+  <path d="M 1110 352 C 1110 480, 250 480, 250 342" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <text x="680" y="500" font-size="16" font-weight="bold" text-anchor="middle" fill="#DC2626">外から始まる通信（例：インターネットから 10.0.2.x へ）は、NAT を通れない</text>
+  <text x="680" y="530" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">★ 試したら、すぐに NAT ゲートウェイと Elastic IP を削除する（05 章）</text>
+</svg>

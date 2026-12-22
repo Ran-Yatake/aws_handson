@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker><marker id="arrS" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker><marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B45309"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">API Gateway の中でリクエストがたどる道</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">ステージ → ルート → 統合 → Lambda。応答は逆の道を通って返る</text>
+  <rect x="40" y="160" width="200" height="120" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <text x="140.0" y="205.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#0369A1">クライアント</text>
+  <text x="140.0" y="225.9" font-size="13" text-anchor="middle" fill="#374151">POST /notices</text>
+  <text x="140.0" y="245.9" font-size="13" text-anchor="middle" fill="#374151">本文: JSON</text>
+  <rect x="280" y="120" width="640" height="260" rx="12" fill="#FAF5FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="300" y="148" font-size="16" font-weight="bold" text-anchor="start" fill="#7E22CE">API Gateway（HTTP API）sorairo-notices-http-api</text>
+  <rect x="300" y="175" width="180" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="390.0" y="215.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">ステージ</text>
+  <text x="390.0" y="235.6" font-size="13" text-anchor="middle" fill="#374151">$default</text>
+  <text x="390.0" y="255.6" font-size="13" text-anchor="middle" fill="#374151">スロットリング</text>
+  <circle cx="320" cy="195" r="15" fill="#1F2937"/>
+  <text x="320" y="200.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="510" y="175" width="180" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="600.0" y="215.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">ルート</text>
+  <text x="600.0" y="235.6" font-size="13" text-anchor="middle" fill="#374151">POST /notices</text>
+  <text x="600.0" y="255.6" font-size="13" text-anchor="middle" fill="#374151">を探す</text>
+  <circle cx="530" cy="195" r="15" fill="#1F2937"/>
+  <text x="530" y="200.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="720" y="175" width="180" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="810.0" y="215.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">統合</text>
+  <text x="810.0" y="235.6" font-size="13" text-anchor="middle" fill="#374151">Lambda</text>
+  <text x="810.0" y="255.6" font-size="13" text-anchor="middle" fill="#374151">ペイロード 2.0</text>
+  <circle cx="740" cy="195" r="15" fill="#1F2937"/>
+  <text x="740" y="200.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="240" y1="220" x2="298" y2="220" stroke="#0284C7" stroke-width="2.5" marker-end="url(#arrS)"/>
+  <line x1="480" y1="230" x2="508" y2="230" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <line x1="690" y1="230" x2="718" y2="230" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="970" y="160" width="200" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1070.0" y="205.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda</text>
+  <text x="1070.0" y="225.9" font-size="13" text-anchor="middle" fill="#374151">event の routeKey</text>
+  <text x="1070.0" y="245.9" font-size="13" text-anchor="middle" fill="#374151">"POST /notices"</text>
+  <text x="1070.0" y="265.9" font-size="13" text-anchor="middle" fill="#374151">で処理を分ける</text>
+  <circle cx="990" cy="180" r="15" fill="#1F2937"/>
+  <text x="990" y="185.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="900" y1="230" x2="968" y2="230" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <path d="M 1070 302 C 1070 350, 1000 350, 920 350" fill="none" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrO)"/>
+  <text x="1060" y="370" font-size="13" font-weight="bold" text-anchor="middle" fill="#C2410C">{ statusCode: 201, body }</text>
+  <path d="M 280 350 C 200 350, 140 330, 140 284" fill="none" stroke="#0284C7" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrS)"/>
+  <text x="600" y="340" font-size="14" text-anchor="middle" fill="#374151">応答（ステータスコード・ヘッダー・本文）</text>
+  <rect x="40" y="420" width="360" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="220.0" y="470.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">ステージで止まる</text>
+  <text x="220.0" y="490.6" font-size="13" text-anchor="middle" fill="#374151">決めた回数を超えた → 429</text>
+  <text x="220.0" y="510.6" font-size="13" text-anchor="middle" fill="#374151">Too Many Requests</text>
+  <text x="220.0" y="530.6" font-size="13" text-anchor="middle" fill="#374151">（Lambda は呼ばれない）</text>
+  <rect x="420" y="420" width="360" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="600.0" y="470.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">ルートが見つからない</text>
+  <text x="600.0" y="490.6" font-size="13" text-anchor="middle" fill="#374151">PUT /notices など → 404</text>
+  <text x="600.0" y="510.6" font-size="13" text-anchor="middle" fill="#374151">{"message":"Not Found"}</text>
+  <text x="600.0" y="530.6" font-size="13" text-anchor="middle" fill="#374151">（Lambda は呼ばれない）</text>
+  <rect x="800" y="420" width="360" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="980.0" y="470.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">Lambda がエラー</text>
+  <text x="980.0" y="490.6" font-size="13" text-anchor="middle" fill="#374151">例外・タイムアウト → 500</text>
+  <text x="980.0" y="510.6" font-size="13" text-anchor="middle" fill="#374151">Internal Server Error</text>
+  <text x="980.0" y="530.6" font-size="13" text-anchor="middle" fill="#374151">（理由は CloudWatch Logs）</text>
+</svg>

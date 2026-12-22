@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="860" viewBox="0 0 1300 860" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">東京リージョン（ap-northeast-1）。丸数字は CDK のコード（07 章）の ①〜⑫ に対応</text>
+  <rect x="560" y="105" width="180" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="650.0" y="132.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">利用者のブラウザ</text>
+  <text x="650.0" y="161.1" font-size="13" text-anchor="middle" fill="#374151">インターネット</text>
+  <rect x="40" y="200" width="1220" height="600" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="226" font-size="16" font-weight="bold" fill="#6B7280">VPC 10.0.0.0/16（パブリックサブネットだけ・NAT ゲートウェイなし）</text>
+  <circle cx="40" cy="200" r="15" fill="#1F2937"/>
+  <text x="40" y="205.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">①</text>
+  <rect x="440" y="250" width="420" height="85" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="650.0" y="284.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">Application Load Balancer（HTTP:80）</text>
+  <text x="650.0" y="313.9" font-size="13" text-anchor="middle" fill="#374151">2 つの AZ にまたがる・SG: インターネットから 80 番</text>
+  <circle cx="440" cy="250" r="15" fill="#1F2937"/>
+  <text x="440" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑧</text>
+  <circle cx="860" cy="250" r="15" fill="#1F2937"/>
+  <text x="860" y="255.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">②</text>
+  <line x1="650" y1="175" x2="650" y2="248" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="80" y="360" width="300" height="64" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="230.0" y="383.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">リスナーのルール</text>
+  <text x="230.0" y="412.8" font-size="13" text-anchor="middle" fill="#374151">/info/* → info 用 TG（任意）</text>
+  <circle cx="80" cy="360" r="15" fill="#1F2937"/>
+  <text x="80" y="365.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑩</text>
+  <rect x="920" y="360" width="300" height="64" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1070.0" y="383.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">ターゲットグループ</text>
+  <text x="1070.0" y="412.8" font-size="13" text-anchor="middle" fill="#374151">ヘルスチェック /health.html</text>
+  <circle cx="920" cy="360" r="15" fill="#1F2937"/>
+  <text x="920" y="365.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑦</text>
+  <line x1="440" y1="305" x2="382" y2="380" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="860" y1="305" x2="918" y2="380" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="80" y="450" width="540" height="320" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="96" y="476" font-size="16" font-weight="bold" fill="#2563EB">AZ: ap-northeast-1a（パブリックサブネット）</text>
+  <rect x="680" y="450" width="540" height="320" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="696" y="476" font-size="16" font-weight="bold" fill="#EA580C">AZ: ap-northeast-1c（パブリックサブネット）</text>
+  <rect x="100" y="500" width="1100" height="192" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.5" stroke-dasharray="4 4"/>
+  <text x="650" y="525" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">Auto Scaling グループ（最小 2・希望 2・最大 4）</text>
+  <circle cx="100" cy="500" r="15" fill="#1F2937"/>
+  <text x="100" y="505.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">⑥</text>
+  <rect x="130" y="548" width="200" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="230.0" y="579.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2（Web）</text>
+  <text x="230.0" y="608.8" font-size="13" text-anchor="middle" fill="#374151">t3.micro・AL2023</text>
+  <rect x="370" y="548" width="200" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="470.0" y="579.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">（増えたとき）</text>
+  <text x="470.0" y="608.8" font-size="13" text-anchor="middle" fill="#374151">EC2 3 台目</text>
+  <rect x="730" y="548" width="200" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="830.0" y="579.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#C2410C">EC2（Web）</text>
+  <text x="830.0" y="608.8" font-size="13" text-anchor="middle" fill="#374151">t3.micro・AL2023</text>
+  <rect x="970" y="548" width="200" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1070.0" y="579.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">（増えたとき）</text>
+  <text x="1070.0" y="608.8" font-size="13" text-anchor="middle" fill="#374151">EC2 4 台目</text>
+  <text x="650" y="668" font-size="14" text-anchor="middle" fill="#374151">SG: ALB の SG からだけ 80 番を許可（③）・22 番は開けない・IMDSv2・ロールは SSM 用（④）</text>
+  <line x1="560" y1="335" x2="230" y2="546" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <line x1="740" y1="335" x2="830" y2="546" stroke="#EA580C" stroke-width="2" marker-end="url(#arrO)"/>
+  <rect x="100" y="705" width="330" height="55" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="265.0" y="737.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">起動テンプレート ⑤</text>
+  <rect x="470" y="705" width="330" height="55" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="635.0" y="737.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ターゲット追跡 CPU 50% ⑨</text>
+  <rect x="840" y="705" width="360" height="55" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1020.0" y="737.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">CloudWatch（メトリクス・アラーム）</text>
+  <text x="1260" y="845" font-size="13" text-anchor="end" fill="#6B7280">（任意）⑪ アクセスログ → S3</text>
+</svg>

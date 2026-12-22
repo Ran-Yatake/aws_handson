@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="600" viewBox="0 0 1150 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">S3 のバージョニング：上書き・削除から戻す</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">同じキーに置くたびに新しい「版」ができ、古い版は消えずに残る</text>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#1F2937">index.html の版（新しい順）</text>
+  <rect x="60" y="160" width="420" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="270.0" y="196.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">版 C：ID …7xQ（最新）</text>
+  <text x="270.0" y="221.9" font-size="14" text-anchor="middle" fill="#374151">戻した内容（版 A のコピー）</text>
+  <rect x="60" y="270" width="420" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="270.0" y="306.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">版 B：ID …k2P</text>
+  <text x="270.0" y="331.9" font-size="14" text-anchor="middle" fill="#374151">まちがえた上書き「てすと」</text>
+  <rect x="60" y="380" width="420" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="270.0" y="416.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">版 A：ID …a9F</text>
+  <text x="270.0" y="441.9" font-size="14" text-anchor="middle" fill="#374151">正しいトップページ</text>
+  <path d="M 480 425 C 560 425, 560 205, 484 205" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <text x="570" y="320" font-size="14" font-weight="bold" fill="#059669">コピーして</text>
+  <text x="570" y="342" font-size="14" font-weight="bold" fill="#059669">最新に戻す</text>
+  <rect x="680" y="140" width="430" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="895.0" y="178.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">「削除」すると？</text>
+  <text x="895.0" y="203.4" font-size="13" text-anchor="middle" fill="#374151">バージョニング有効なら、削除マーカーが</text>
+  <text x="895.0" y="222.4" font-size="13" text-anchor="middle" fill="#374151">最新版として置かれるだけ</text>
+  <text x="895.0" y="241.4" font-size="13" text-anchor="middle" fill="#374151">→ 削除マーカーを消せば元に戻る</text>
+  <rect x="680" y="290" width="430" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="895.0" y="328.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">戻し方は 2 通り</text>
+  <text x="895.0" y="353.4" font-size="13" text-anchor="middle" fill="#374151">① 戻したい版をコピーして最新にする（教材）</text>
+  <text x="895.0" y="372.4" font-size="13" text-anchor="middle" fill="#374151">② 新しい版を「完全に削除」する</text>
+  <text x="895.0" y="391.4" font-size="13" text-anchor="middle" fill="#374151">　（② は元に戻せないので注意）</text>
+  <rect x="680" y="440" width="430" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="895.0" y="478.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">注意</text>
+  <text x="895.0" y="503.4" font-size="13" text-anchor="middle" fill="#374151">一度有効にすると「無効」には戻せない（停止のみ）</text>
+  <text x="895.0" y="522.5" font-size="13" text-anchor="middle" fill="#374151">古い版にも保存料金がかかる</text>
+  <text x="895.0" y="541.5" font-size="13" text-anchor="middle" fill="#374151">→ ライフサイクルで古い版を削除する</text>
+</svg>

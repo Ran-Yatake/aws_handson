@@ -1,0 +1,48 @@
+/* ひだまり写真部 ギャラリー：v2 のスタイル（冬らしい青系） */
+:root {
+  --main: #2563EB;
+  --main-light: #DBEAFE;
+  --text: #1F2937;
+  --sub: #6B7280;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+  color: var(--text);
+  background: #F8FAFC;
+  line-height: 1.7;
+}
+.site-header {
+  background: var(--main);
+  color: #FFFFFF;
+  padding: 24px 32px 16px;
+}
+.site-header h1 { margin: 0 0 8px; font-size: 1.8rem; }
+.school { margin: 0; font-size: 0.9rem; opacity: 0.9; }
+nav a { color: #FFFFFF; margin-right: 16px; font-weight: bold; }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 32px; }
+.notice {
+  background: var(--main-light);
+  border-left: 6px solid var(--main);
+  padding: 12px 20px;
+  border-radius: 8px;
+}
+.version { color: var(--sub); font-size: 0.85rem; margin: 0; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+figure {
+  margin: 0;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+figure img { width: 100%; height: auto; border-radius: 8px; display: block; }
+figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--sub); }
+.more { text-align: right; }
+.more a { color: var(--main); font-weight: bold; }
+footer { text-align: center; color: var(--sub); font-size: 0.8rem; padding: 24px; }
