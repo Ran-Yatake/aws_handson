@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EC2 に入るための道：どれがいちばん安いか</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">VPC が 3 つのとき、Session Manager を使えるようにするための費用（1 時間・概算）</text>
+<rect x="40" y="120" width="350" height="170" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="215.0" y="178.84" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">パブリック IP + IGW</text>
+<text x="215.0" y="201.84" font-size="15" text-anchor="middle" fill="#374151">EC2 にパブリック IP を付け、</text>
+<text x="215.0" y="223.84" font-size="15" text-anchor="middle" fill="#374151">自分から外へ出るだけ。</text>
+<text x="215.0" y="245.84" font-size="15" text-anchor="middle" fill="#374151">受信は SG で全部閉じる</text>
+<rect x="40" y="310" width="350" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="215" y="355" font-size="24" font-weight="bold" text-anchor="middle" fill="#059669">約 2 円 / 時</text>
+<text x="215" y="392" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">この教材で使う</text>
+<rect x="425" y="120" width="350" height="170" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="600.0" y="178.84" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">インターフェイスエンドポイント</text>
+<text x="600.0" y="201.84" font-size="15" text-anchor="middle" fill="#374151">ssm・ssmmessages・</text>
+<text x="600.0" y="223.84" font-size="15" text-anchor="middle" fill="#374151">ec2messages の 3 つを</text>
+<text x="600.0" y="245.84" font-size="15" text-anchor="middle" fill="#374151">VPC ごとに作る</text>
+<rect x="425" y="310" width="350" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="600" y="355" font-size="24" font-weight="bold" text-anchor="middle" fill="#7E22CE">約 19 円 / 時</text>
+<text x="600" y="392" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">本番でよく使う</text>
+<rect x="810" y="120" width="350" height="170" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="985.0" y="178.84" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">NAT ゲートウェイ</text>
+<text x="985.0" y="201.84" font-size="15" text-anchor="middle" fill="#374151">プライベートサブネットから</text>
+<text x="985.0" y="223.84" font-size="15" text-anchor="middle" fill="#374151">NAT 経由で外へ出る。</text>
+<text x="985.0" y="245.84" font-size="15" text-anchor="middle" fill="#374151">VPC ごとに 1 つ</text>
+<rect x="810" y="310" width="350" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="985" y="355" font-size="24" font-weight="bold" text-anchor="middle" fill="#B91C1C">約 30 円〜 / 時</text>
+<text x="985" y="392" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">この教材では使わない</text>
+<rect x="40" y="450" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="483.5" font-size="15" text-anchor="start" fill="#374151">パブリック IP があっても、SG の受信ルールが 0 件なら、インターネットから EC2 へ接続を始めることはできない</text>
+</svg>

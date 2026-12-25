@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">イベントバス・ルール・ターゲット</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">イベントの中身とイベントパターンを比べ、合ったものだけをターゲットに送る</text>
+  <rect x="40" y="130" width="330" height="300" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="60" y="160" font-size="16" font-weight="bold" text-anchor="start" fill="#1F2937">イベント（JSON）</text>
+  <text x="60" y="198" font-size="15" text-anchor="start" fill="#374151">source: komorebi.reception</text>
+  <text x="60" y="234" font-size="15" text-anchor="start" fill="#374151">detail-type: WorkRequested</text>
+  <text x="60" y="270" font-size="15" text-anchor="start" fill="#374151">detail:</text>
+  <text x="60" y="306" font-size="15" text-anchor="start" fill="#374151">　　request_id: KR-1002</text>
+  <text x="60" y="342" font-size="15" text-anchor="start" fill="#374151">　　service: window</text>
+  <text x="60" y="378" font-size="15" text-anchor="start" fill="#374151">　　amount: 48000</text>
+  <rect x="430" y="220" width="160" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="510.0" y="270.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">イベントバス</text>
+  <text x="510.0" y="292.0" font-size="13" text-anchor="middle" fill="#374151">komorebi-bus</text>
+  <line x1="370" y1="275" x2="428" y2="275" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="660" y="130" width="260" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="790.0" y="164.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ルール：すべて記録</text>
+  <text x="790.0" y="186.0" font-size="13" text-anchor="middle" fill="#374151">source が komorebi. で始まる</text>
+  <line x1="590" y1="275" x2="658" y2="170" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="1000" y="140" width="160" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1080.0" y="174.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ロググループ</text>
+  <line x1="920" y1="170" x2="998" y2="170" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="959.0" y="160" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">合う</text>
+  <rect x="660" y="240" width="260" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="790.0" y="274.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ルール：高額の窓清掃</text>
+  <text x="790.0" y="296.0" font-size="13" text-anchor="middle" fill="#374151">window かつ 3 万円以上</text>
+  <line x1="590" y1="275" x2="658" y2="280" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="1000" y="250" width="160" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1080.0" y="284.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">（テストだけ）</text>
+  <line x1="920" y1="280" x2="998" y2="280" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="959.0" y="270" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">合う</text>
+  <rect x="660" y="350" width="260" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="790.0" y="384.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">ルール：別の部署</text>
+  <text x="790.0" y="406.0" font-size="13" text-anchor="middle" fill="#374151">source が other.system</text>
+  <line x1="590" y1="275" x2="658" y2="390" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="1000" y="360" width="160" height="60" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1080.0" y="394.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">届かない</text>
+  <line x1="920" y1="390" x2="998" y2="390" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="959.0" y="380" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">合わない</text>
+  <rect x="40" y="470" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="498.5" font-size="15" text-anchor="start" fill="#374151">1 つのイベントが複数のルールに合えば、それぞれに届く。どのルールにも合わなければ、エラーにならずに捨てられる</text>
+  <rect x="40" y="530" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="558.5" font-size="15" text-anchor="start" fill="#374151">配信は「少なくとも 1 回」。まれに 2 回届くことがあるので、受け取る側で二重処理を防ぐ（06 章）</text>
+</svg>

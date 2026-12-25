@@ -1,0 +1,91 @@
+{
+  "Comment": "こもれび清掃サービス：依頼の受付（04 章・最初の形）",
+  "QueryLanguage": "JSONata",
+  "StartAt": "SaveRequest",
+  "States": {
+    "SaveRequest": {
+      "Type": "Task",
+      "Comment": "依頼を DynamoDB に記録する（Lambda なし）",
+      "Resource": "arn:aws:states:::dynamodb:putItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Item": {
+          "request_id": {
+            "S": "{% $states.input.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          },
+          "status": {
+            "S": "RECEIVED"
+          },
+          "customer": {
+            "S": "{% $states.input.customer %}"
+          },
+          "area": {
+            "S": "{% $states.input.area %}"
+          },
+          "service": {
+            "S": "{% $states.input.service %}"
+          },
+          "visit_date": {
+            "S": "{% $states.input.visit_date %}"
+          },
+          "amount": {
+            "N": "{% $string($states.input.amount) %}"
+          },
+          "received_at": {
+            "S": "{% $states.context.State.EnteredTime %}"
+          }
+        }
+      },
+      "Assign": {
+        "req": "{% $states.input %}"
+      },
+      "Next": "CheckAmount"
+    },
+    "CheckAmount": {
+      "Type": "Choice",
+      "Comment": "3 万円以上かどうかで分ける",
+      "Choices": [
+        {
+          "Condition": "{% $req.amount >= 30000 %}",
+          "Next": "HoldForReview"
+        }
+      ],
+      "Default": "ConfirmRequest"
+    },
+    "HoldForReview": {
+      "Type": "Wait",
+      "Comment": "高額の依頼は、いったん待つ（06 章で「人の承認待ち」に置きかえる）",
+      "Seconds": 10,
+      "Next": "ConfirmRequest"
+    },
+    "ConfirmRequest": {
+      "Type": "Task",
+      "Comment": "依頼を「確定」にする",
+      "Resource": "arn:aws:states:::dynamodb:updateItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Key": {
+          "request_id": {
+            "S": "{% $req.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          }
+        },
+        "UpdateExpression": "SET #s = :s",
+        "ExpressionAttributeNames": {
+          "#s": "status"
+        },
+        "ExpressionAttributeValues": {
+          ":s": {
+            "S": "CONFIRMED"
+          }
+        }
+      },
+      "End": true
+    }
+  }
+}

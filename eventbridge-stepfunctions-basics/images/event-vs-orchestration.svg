@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">イベント駆動とオーケストレーション</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「知らせるだけ」か、「進行役が順番を決める」か</text>
+  <rect x="40" y="120" width="540" height="400" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="310" y="155" font-size="19" font-weight="bold" text-anchor="middle" fill="#7E22CE">イベント駆動（EventBridge）</text>
+  <rect x="70" y="260" width="120" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="130.0" y="295.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">受付</text>
+  <text x="130.0" y="316.0" font-size="12" text-anchor="middle" fill="#374151">依頼が来た！</text>
+  <rect x="240" y="260" width="130" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="305.0" y="304.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">イベントバス</text>
+  <line x1="190" y1="300" x2="238" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="430" y="190" width="130" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="495.0" y="223.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">割り当ての係</text>
+  <line x1="370" y1="300" x2="428" y2="220" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="430" y="275" width="130" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="495.0" y="308.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">記録の係</text>
+  <line x1="370" y1="300" x2="428" y2="305" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="430" y="360" width="130" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="495.0" y="393.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">集計の係</text>
+  <line x1="370" y1="300" x2="428" y2="390" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="310" y="460" font-size="15" text-anchor="middle" fill="#374151">受付は、だれが受け取るかを知らない</text>
+  <text x="310" y="488" font-size="15" text-anchor="middle" fill="#374151">係を足しても、受付は変えなくてよい</text>
+  <rect x="620" y="120" width="540" height="400" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <text x="890" y="155" font-size="19" font-weight="bold" text-anchor="middle" fill="#C2410C">オーケストレーション（Step Functions）</text>
+  <rect x="790" y="180" width="200" height="70" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="890.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">進行役</text>
+  <text x="890.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">ステートマシン</text>
+  <rect x="640" y="330" width="110" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="695.0" y="363.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">1. 記録</text>
+  <line x1="830" y1="250" x2="695" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="750" y1="360" x2="768" y2="360" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <rect x="770" y="330" width="110" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="825.0" y="363.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">2. 割り当て</text>
+  <line x1="870" y1="250" x2="825" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="880" y1="360" x2="898" y2="360" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <rect x="900" y="330" width="110" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="955.0" y="363.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">3. 承認</text>
+  <line x1="910" y1="250" x2="955" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1010" y1="360" x2="1028" y2="360" stroke="#059669" stroke-width="2" marker-end="url(#arrG)"/>
+  <rect x="1030" y="330" width="110" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1085.0" y="363.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">4. 確定</text>
+  <line x1="950" y1="250" x2="1085" y2="328" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="890" y="460" font-size="15" text-anchor="middle" fill="#374151">順番・分岐・やり直し・待ち時間を、進行役が管理</text>
+  <text x="890" y="488" font-size="15" text-anchor="middle" fill="#374151">いまどこまで進んだかが、1 つの画面でわかる</text>
+  <rect x="40" y="545" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="576.0" font-size="15" text-anchor="start" fill="#374151">この教材では組み合わせる：入り口は EventBridge（イベント）、中の手順は Step Functions（進行役）</text>
+</svg>

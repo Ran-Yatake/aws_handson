@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# CloudShell に送るためにまとめたファイル
+mamezo.tar.gz
+
+.env

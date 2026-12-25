@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">S3 バケットキーで KMS へのリクエストを減らす</text>
+  <text x="40" y="115" font-size="18" font-weight="bold" text-anchor="start" fill="#B91C1C">バケットキーなし</text>
+  <rect x="60" y="145" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="115.0" y="178.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 1</text>
+  <rect x="190" y="145" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="245.0" y="178.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 2</text>
+  <rect x="320" y="145" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="375.0" y="178.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 3</text>
+  <rect x="960" y="135" width="200" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1060.0" y="181.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#B45309">KMS</text>
+  <line x1="450" y1="155" x2="958" y2="155" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="450" y1="175" x2="958" y2="175" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <line x1="450" y1="195" x2="958" y2="195" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="700" y="135" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ファイルごとに KMS を呼ぶ</text>
+  <text x="40" y="295" font-size="18" font-weight="bold" text-anchor="start" fill="#059669">バケットキーあり</text>
+  <rect x="60" y="325" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="115.0" y="358.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 1</text>
+  <rect x="190" y="325" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="245.0" y="358.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 2</text>
+  <rect x="320" y="325" width="110" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="375.0" y="358.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#059669">ファイル 3</text>
+  <rect x="960" y="315" width="200" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1060.0" y="361.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#B45309">KMS</text>
+  <rect x="560" y="315" width="200" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="660.0" y="350.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">バケットキー</text>
+  <text x="660.0" y="372.0" font-size="13" text-anchor="middle" fill="#374151">S3 の中で短時間使う</text>
+  <line x1="450" y1="355" x2="558" y2="355" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="760" y1="355" x2="958" y2="355" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="859.0" y="347.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ときどき 1 回</text>
+  <rect x="40" y="405" width="1120" height="46" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="434.0" font-size="15" text-anchor="start" fill="#374151">KMS のリクエスト料金を最大 99% 減らせる。CloudTrail の記録は減り、コンテキストはバケットの ARN になる</text>
+</svg>

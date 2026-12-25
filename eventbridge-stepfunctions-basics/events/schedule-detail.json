@@ -1,0 +1,14 @@
+{
+  "request_id": "KR-REG-<aws.scheduler.scheduled-time>",
+  "customer": "こもれび第一ビル（架空・定期清掃）",
+  "area": "north",
+  "service": "daily",
+  "visit_date": "<aws.scheduler.scheduled-time>",
+  "amount": 8000,
+  "rooms": [
+    {
+      "name": "共用部",
+      "minutes": 60
+    }
+  ]
+}

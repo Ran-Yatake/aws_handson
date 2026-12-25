@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="440" viewBox="0 0 1300 440" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">高いものから先に消す。VPC は、中のものが全部なくなってから</text>
+<rect x="40" y="140" width="158" height="140" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="119.0" y="196.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">cdk destroy</text>
+<text x="119.0" y="217.08" font-size="13" text-anchor="middle" fill="#374151">CDK 版を</text>
+<text x="119.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">まとめて削除</text>
+<circle cx="58" cy="158" r="15" fill="#1F2937"/>
+<text x="58" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+<line x1="198" y1="210" x2="216" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="217" y="140" width="158" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="296.0" y="196.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">TGW</text>
+<text x="296.0" y="217.08" font-size="13" text-anchor="middle" fill="#374151">アタッチメント</text>
+<text x="296.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">→ 本体</text>
+<circle cx="235" cy="158" r="15" fill="#1F2937"/>
+<text x="235" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+<line x1="375" y1="210" x2="393" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="394" y="140" width="158" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="473.0" y="196.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">PrivateLink</text>
+<text x="473.0" y="217.08" font-size="13" text-anchor="middle" fill="#374151">エンドポイント</text>
+<text x="473.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">→ サービス → NLB</text>
+<circle cx="412" cy="158" r="15" fill="#1F2937"/>
+<text x="412" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+<line x1="552" y1="210" x2="570" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="571" y="140" width="158" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="650.0" y="206.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2</text>
+<text x="650.0" y="227.08" font-size="13" text-anchor="middle" fill="#374151">すべて終了</text>
+<circle cx="589" cy="158" r="15" fill="#1F2937"/>
+<text x="589" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+<line x1="729" y1="210" x2="747" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="748" y="140" width="158" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="827.0" y="206.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">ピアリング</text>
+<text x="827.0" y="227.08" font-size="13" text-anchor="middle" fill="#374151">接続を削除</text>
+<circle cx="766" cy="158" r="15" fill="#1F2937"/>
+<text x="766" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+<line x1="906" y1="210" x2="924" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="925" y="140" width="158" height="140" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="1004.0" y="206.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">VPC・IAM</text>
+<text x="1004.0" y="227.08" font-size="13" text-anchor="middle" fill="#374151">VPC → ロール</text>
+<circle cx="943" cy="158" r="15" fill="#1F2937"/>
+<text x="943" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+<line x1="1083" y1="210" x2="1101" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1102" y="140" width="158" height="140" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<text x="1181.0" y="196.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">確認</text>
+<text x="1181.0" y="217.08" font-size="13" text-anchor="middle" fill="#374151">leftovers.py</text>
+<text x="1181.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">翌日の請求</text>
+<circle cx="1120" cy="158" r="15" fill="#1F2937"/>
+<text x="1120" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">7</text>
+<rect x="40" y="310" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="340.5" font-size="15" text-anchor="start" fill="#374151">日をまたぐとき: 2 と 3 は必ず消す。EC2 は「停止」でよい（EBS だけの料金）。VPC・ピアリング・SG は残しても無料</text>
+<rect x="40" y="370" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="400.5" font-size="15" text-anchor="start" fill="#374151">ルートユーザーの MFA・作業用のユーザー・予算アラート・CDK のブートストラップは残してよい</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">TTL：答えを覚えておく時間</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">TTL 60 秒のレコードを、途中で書き換えたときに起きること</text>
+  <line x1="80" y1="260" x2="1130" y2="260" stroke="#374151" stroke-width="3" marker-end="url(#arr)"/>
+  <circle cx="120" cy="260" r="8" fill="#1F2937"/>
+  <text x="120" y="292" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">0 秒</text>
+  <circle cx="420" cy="260" r="8" fill="#1F2937"/>
+  <text x="420" y="292" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">20 秒</text>
+  <circle cx="700" cy="260" r="8" fill="#1F2937"/>
+  <text x="700" y="292" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">40 秒</text>
+  <circle cx="980" cy="260" r="8" fill="#1F2937"/>
+  <text x="980" y="292" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">60 秒</text>
+  <rect x="40" y="130" width="180" height="95" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="130.0" y="162.4" font-size="14" font-weight="bold" text-anchor="middle" fill="#7E22CE">1 回目の問い合わせ</text>
+  <text x="130.0" y="183.4" font-size="13" text-anchor="middle" fill="#374151">Route 53 に聞く</text>
+  <text x="130.0" y="204.4" font-size="13" text-anchor="middle" fill="#374151">答え：10.20.9.1</text>
+  <rect x="330" y="130" width="180" height="95" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="420.0" y="162.4" font-size="14" font-weight="bold" text-anchor="middle" fill="#C2410C">レコードを変更</text>
+  <text x="420.0" y="183.4" font-size="13" text-anchor="middle" fill="#374151">10.20.9.1</text>
+  <text x="420.0" y="204.4" font-size="13" text-anchor="middle" fill="#374151">→ 10.20.9.2</text>
+  <rect x="610" y="130" width="180" height="95" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="700.0" y="162.4" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">2 回目</text>
+  <text x="700.0" y="183.4" font-size="13" text-anchor="middle" fill="#374151">キャッシュから</text>
+  <text x="700.0" y="204.4" font-size="13" text-anchor="middle" fill="#374151">まだ 10.20.9.1</text>
+  <rect x="890" y="130" width="180" height="95" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="980.0" y="162.4" font-size="14" font-weight="bold" text-anchor="middle" fill="#047857">3 回目</text>
+  <text x="980.0" y="183.4" font-size="13" text-anchor="middle" fill="#374151">もう一度聞きに行く</text>
+  <text x="980.0" y="204.4" font-size="13" text-anchor="middle" fill="#374151">新しい 10.20.9.2</text>
+  <rect x="120" y="320" width="860" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="550.0" y="355.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">リゾルバーが答えを覚えている間（残りの TTL が 60 → 0 に減っていく）</text>
+  <rect x="40" y="420" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="450.0" font-size="15" text-anchor="start" fill="#374151">切り替えの前に TTL を短くしておき、落ち着いたら長く戻す。TTL が長いほど問い合わせ（料金）は減り、変更は遅れて届く</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="480" viewBox="0 0 1320 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">コンソールで 1 つずつ作り（03〜06）、最後に同じ構成をコードで作って答え合わせ（07）</text>
+  <rect x="30" y="140" width="126" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="93.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">全体像</text>
+  <text x="93.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">鍵の種類</text>
+  <circle cx="48" cy="158" r="15" fill="#1F2937"/>
+  <text x="48" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="157" y1="200" x2="170" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="171" y="140" width="126" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="234.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">事前準備</text>
+  <text x="234.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">MFA・予算</text>
+  <circle cx="189" cy="158" r="15" fill="#1F2937"/>
+  <text x="189" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="298" y1="200" x2="311" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="312" y="140" width="126" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="375.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">KMS の基本</text>
+  <text x="375.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">エンベロープ</text>
+  <circle cx="330" cy="158" r="15" fill="#1F2937"/>
+  <text x="330" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <line x1="439" y1="200" x2="452" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="453" y="140" width="126" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="516.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">S3 の暗号化</text>
+  <text x="516.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">権限の実験</text>
+  <circle cx="471" cy="158" r="15" fill="#1F2937"/>
+  <text x="471" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="580" y1="200" x2="593" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="594" y="140" width="126" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="657.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">キーの運用</text>
+  <text x="657.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">履歴・削除</text>
+  <circle cx="612" cy="158" r="15" fill="#1F2937"/>
+  <text x="612" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <line x1="721" y1="200" x2="734" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="735" y="140" width="126" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="798.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">シークレット</text>
+  <text x="798.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">ローテーション</text>
+  <circle cx="753" cy="158" r="15" fill="#1F2937"/>
+  <text x="753" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <line x1="862" y1="200" x2="875" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="876" y="140" width="126" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="939.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">答え合わせ</text>
+  <text x="939.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">CDK</text>
+  <circle cx="894" cy="158" r="15" fill="#1F2937"/>
+  <text x="894" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+  <line x1="1003" y1="200" x2="1016" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1017" y="140" width="126" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1080.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">後片付け</text>
+  <text x="1080.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">必ず実施</text>
+  <circle cx="1035" cy="158" r="15" fill="#1F2937"/>
+  <text x="1035" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">08</text>
+  <line x1="1144" y1="200" x2="1157" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1158" y="140" width="126" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1221.0" y="194.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">発展課題</text>
+  <text x="1221.0" y="215.5" font-size="12" text-anchor="middle" fill="#374151">困ったとき</text>
+  <circle cx="1176" cy="158" r="15" fill="#1F2937"/>
+  <text x="1176" y="163.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <path d="M 948 262 C 948 330, 376 330, 376 268" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <text x="662" y="345" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">07 章: 03〜06 章をコードで再現</text>
+  <rect x="30" y="385" width="1260" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="50" y="421.0" font-size="15" text-anchor="start" fill="#374151">目安: 全体で 4〜5 時間 ／ KMS キーは 1 個につき月 1 USD ほど。終わったら必ず「削除のスケジュール」をする</text>
+</svg>

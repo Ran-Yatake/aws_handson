@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">独自ドメインで HTTPS：お客さんの通信の流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">東京の S3 のファイルを、CloudFront が HTTPS で届ける</text>
+  <rect x="40" y="240" width="200" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="140.0" y="290.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">ブラウザ</text>
+  <text x="140.0" y="311.9" font-size="13" text-anchor="middle" fill="#374151">camp.example.com</text>
+  <rect x="360" y="110" width="260" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="490.0" y="155.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">Route 53</text>
+  <text x="490.0" y="176.9" font-size="13" text-anchor="middle" fill="#374151">エイリアス → CloudFront</text>
+  <rect x="360" y="270" width="260" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="490.0" y="315.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="490.0" y="336.9" font-size="13" text-anchor="middle" fill="#374151">代替ドメイン名：camp.example.com</text>
+  <text x="490.0" y="357.9" font-size="13" text-anchor="middle" fill="#374151">証明書：us-east-1 の ACM</text>
+  <text x="490.0" y="378.9" font-size="13" text-anchor="middle" fill="#374151">HTTP → HTTPS へ 301</text>
+  <rect x="760" y="280" width="180" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="850.0" y="330.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">S3（東京）</text>
+  <text x="850.0" y="351.9" font-size="13" text-anchor="middle" fill="#374151">非公開・OAC</text>
+  <rect x="760" y="110" width="180" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="850.0" y="155.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">ACM</text>
+  <text x="850.0" y="176.9" font-size="13" text-anchor="middle" fill="#374151">us-east-1</text>
+  <line x1="200" y1="238" x2="358" y2="165" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="240" y="185" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">① 名前は？</text>
+  <line x1="240" y1="290" x2="358" y2="310" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="298" y="285" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">② http</text>
+  <line x1="358" y1="350" x2="242" y2="330" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="300" y="362" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">③ 301</text>
+  <line x1="180" y1="352" x2="358" y2="398" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="240" y="395" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">④ https</text>
+  <line x1="620" y1="340" x2="758" y2="340" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="689.0" y="330.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">⑤</text>
+  <line x1="758" y1="180" x2="622" y2="280" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <rect x="980" y="110" width="190" height="280" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1075.0" y="195.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">ALB の場合</text>
+  <text x="1075.0" y="216.6" font-size="13" text-anchor="middle" fill="#374151">証明書は ALB と</text>
+  <text x="1075.0" y="237.6" font-size="13" text-anchor="middle" fill="#374151">同じリージョンの ACM</text>
+  <text x="1075.0" y="258.6" font-size="13" text-anchor="middle" fill="#374151"></text>
+  <text x="1075.0" y="279.6" font-size="13" text-anchor="middle" fill="#374151">リスナー 443：転送</text>
+  <text x="1075.0" y="300.6" font-size="13" text-anchor="middle" fill="#374151">リスナー 80：</text>
+  <text x="1075.0" y="321.6" font-size="13" text-anchor="middle" fill="#374151">443 へリダイレクト</text>
+  <rect x="40" y="450" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="480.0" font-size="15" text-anchor="start" fill="#374151">CloudFront の証明書は必ず us-east-1。ALB の証明書は ALB のあるリージョン（東京の ALB なら東京）</text>
+  <text x="60" y="540" font-size="15" text-anchor="start" fill="#374151">エイリアスのレコードは A（IPv4）と AAAA（IPv6）の 2 つを作る。CloudFront へのエイリアスは公開ホストゾーンでだけ使える</text>
+</svg>

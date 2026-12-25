@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">キーのローテーション: 変わるのは中身だけ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">キー ID・ARN・別名・キーポリシーは変わらない。アプリも直さなくてよい</text>
+  <rect x="40" y="120" width="720" height="220" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="56" y="146" font-size="18" font-weight="bold" text-anchor="start" fill="#B45309">aoba-dental-key（同じキー ID のまま）</text>
+  <rect x="80" y="190" width="280" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="220.0" y="239.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">古いキーマテリアル</text>
+  <text x="220.0" y="263.5" font-size="15" text-anchor="middle" fill="#374151">復号のために残る</text>
+  <rect x="440" y="190" width="280" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="580.0" y="239.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">新しいキーマテリアル</text>
+  <text x="580.0" y="263.5" font-size="15" text-anchor="middle" fill="#374151">これからの暗号化に使う</text>
+  <line x1="360" y1="245" x2="438" y2="245" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="399.0" y="235" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">回転</text>
+  <rect x="850" y="120" width="310" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1005.0" y="159.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">昔の暗号文</text>
+  <text x="1005.0" y="182.5" font-size="14" text-anchor="middle" fill="#374151">古いほうで復号（自動で選ぶ）</text>
+  <rect x="850" y="250" width="310" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1005.0" y="289.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">これからの暗号文</text>
+  <text x="1005.0" y="312.5" font-size="14" text-anchor="middle" fill="#374151">新しいほうで暗号化</text>
+  <line x1="720" y1="290" x2="848" y2="295" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <path d="M 220 188 C 220 150, 700 165, 848 165" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <rect x="40" y="375" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="406.0" font-size="15" text-anchor="start" fill="#374151">保存済みのデータは暗号化し直されない。漏れたデータキーの被害は、ローテーションでは防げない</text>
+</svg>

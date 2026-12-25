@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">CDK → B コース → A コースの順。ホストゾーンは、レコードを消してからでないと消せない</text>
+  <rect x="40" y="120" width="220" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="150.0" y="160.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">① cdk destroy</text>
+  <text x="150.0" y="181.6" font-size="13" text-anchor="middle" fill="#374151">CDK を試した人</text>
+  <text x="40" y="250" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">B コースを行った人</text>
+  <rect x="40" y="265" width="235" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="157.5" y="305.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">② レコード</text>
+  <text x="157.5" y="326.6" font-size="13" text-anchor="middle" fill="#374151">camp の A・AAAA</text>
+  <line x1="275" y1="310" x2="323" y2="310" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="325" y="265" width="235" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="442.5" y="305.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">③ CloudFront</text>
+  <text x="442.5" y="326.6" font-size="13" text-anchor="middle" fill="#374151">無効化 → 削除</text>
+  <line x1="560" y1="310" x2="608" y2="310" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="265" width="235" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="727.5" y="305.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">④ S3・ACM</text>
+  <text x="727.5" y="326.6" font-size="13" text-anchor="middle" fill="#374151">空にして削除</text>
+  <line x1="845" y1="310" x2="893" y2="310" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="895" y="265" width="235" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1012.5" y="305.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">⑤ 公開ゾーン</text>
+  <text x="1012.5" y="326.6" font-size="13" text-anchor="middle" fill="#374151">今後使わないなら</text>
+  <text x="40" y="395" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">A コース（全員）</text>
+  <rect x="40" y="410" width="235" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="157.5" y="450.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#047857">⑥ レコード全部</text>
+  <text x="157.5" y="471.6" font-size="13" text-anchor="middle" fill="#374151">NS・SOA は残す</text>
+  <line x1="275" y1="455" x2="323" y2="455" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="325" y="410" width="235" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="442.5" y="450.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#047857">⑦ ゾーン</text>
+  <text x="442.5" y="471.6" font-size="13" text-anchor="middle" fill="#374151">→ ヘルスチェック</text>
+  <line x1="560" y1="455" x2="608" y2="455" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="410" width="235" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="727.5" y="450.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#047857">⑧ アラーム・EC2</text>
+  <text x="727.5" y="471.6" font-size="13" text-anchor="middle" fill="#374151">終了（terminate）</text>
+  <line x1="845" y1="455" x2="893" y2="455" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="895" y="410" width="235" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1012.5" y="450.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#047857">⑨ SG・VPC・ロール</text>
+  <text x="1012.5" y="471.6" font-size="13" text-anchor="middle" fill="#374151">最後に確認</text>
+  <rect x="610" y="120" width="550" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="885.0" y="161.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">時間・月で課金されるもの</text>
+  <text x="885.0" y="181.1" font-size="12" text-anchor="middle" fill="#374151">EC2・パブリック IPv4（時間）／ ホストゾーン（月額。作成から 12 時間以内なら 0 円）</text>
+  <rect x="40" y="530" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="563.0" font-size="15" text-anchor="start" fill="#374151">登録したドメインは消えない。使い続けないなら「自動更新をオフ」にする（登録料は返金されない）</text>
+</svg>

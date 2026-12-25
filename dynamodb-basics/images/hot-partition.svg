@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ホットパーティション</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">1 つのパーティションには上限がある：1 秒に読み 3,000・書き 1,000 ユニット</text>
+  <rect x="40" y="120" width="540" height="360" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="620" y="120" width="540" height="360" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="310" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">かたよるキー：注文日</text>
+  <text x="890" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">散らばるキー：お客さん ID</text>
+  <line x1="80" y1="400" x2="540" y2="400" stroke="#374151" stroke-width="2"/>
+  <line x1="80" y1="260" x2="540" y2="260" stroke="#DC2626" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="85" y="250" font-size="13" text-anchor="start" fill="#DC2626">パーティションの上限</text>
+  <rect x="110" y="394" width="70" height="6" rx="4" fill="#60A5FA"/>
+  <text x="145" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">12/23</text>
+  <rect x="220" y="390" width="70" height="10" rx="4" fill="#60A5FA"/>
+  <text x="255" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">12/24</text>
+  <rect x="330" y="210" width="70" height="190" rx="4" fill="#DC2626"/>
+  <text x="365" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">12/25</text>
+  <rect x="440" y="396" width="70" height="4" rx="4" fill="#60A5FA"/>
+  <text x="475" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">12/26</text>
+  <line x1="660" y1="400" x2="1120" y2="400" stroke="#374151" stroke-width="2"/>
+  <line x1="660" y1="260" x2="1120" y2="260" stroke="#DC2626" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="665" y="250" font-size="13" text-anchor="start" fill="#DC2626">パーティションの上限</text>
+  <rect x="690" y="348" width="70" height="52" rx="4" fill="#60A5FA"/>
+  <text x="725" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">C-001</text>
+  <rect x="800" y="352" width="70" height="48" rx="4" fill="#60A5FA"/>
+  <text x="835" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">C-002</text>
+  <rect x="910" y="345" width="70" height="55" rx="4" fill="#60A5FA"/>
+  <text x="945" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">C-003</text>
+  <rect x="1020" y="350" width="70" height="50" rx="4" fill="#60A5FA"/>
+  <text x="1055" y="422" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">…</text>
+  <text x="310" y="458" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">今日の注文が全部同じ棚に集まる</text>
+  <text x="890" y="458" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">どの棚も少しずつ</text>
+  <rect x="40" y="500" width="1120" height="40" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="525.6" font-size="14" text-anchor="start" fill="#374151">対策：種類の多い値をキーにする ／ 末尾に番号を付けて分ける（12/25#1〜#10）／ 読み込みならキャッシュ（DAX）</text>
+  <rect x="40" y="548" width="1120" height="40" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="573.6" font-size="14" text-anchor="start" fill="#374151">DynamoDB も自動で調整する（アダプティブキャパシティー）が、1 つのパーティションの上限は超えられない</text>
+</svg>

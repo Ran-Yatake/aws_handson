@@ -1,0 +1,8 @@
+body { margin: 0; font-family: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; color: #1f2937; background: #f8fafc; line-height: 1.8; }
+header { padding: 48px 24px; color: #fff; background: #047857; text-align: center; }
+header p { margin: 0; }
+h1 { margin: 8px 0 0; font-size: 2rem; }
+main { max-width: 720px; margin: 24px auto; padding: 0 16px; }
+section { margin-bottom: 16px; padding: 16px 24px; background: #fff; border-radius: 12px; }
+h2 { color: #047857; font-size: 1.2rem; }
+footer { padding: 16px; text-align: center; color: #4b5563; font-size: 0.85rem; }

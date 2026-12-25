@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">オンデマンドとプロビジョンド</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">使った分だけ払うか、1 秒あたりの量を先に予約するか</text>
+  <rect x="40" y="120" width="540" height="310" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="310" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">オンデマンド</text>
+  <line x1="80" y1="340" x2="540" y2="340" stroke="#374151" stroke-width="2"/>
+  <rect x="92" y="320" width="32" height="20" fill="#60A5FA"/>
+  <rect x="136" y="305" width="32" height="35" fill="#60A5FA"/>
+  <rect x="180" y="312" width="32" height="28" fill="#60A5FA"/>
+  <rect x="224" y="280" width="32" height="60" fill="#60A5FA"/>
+  <rect x="268" y="210" width="32" height="130" fill="#60A5FA"/>
+  <rect x="312" y="190" width="32" height="150" fill="#60A5FA"/>
+  <rect x="356" y="270" width="32" height="70" fill="#60A5FA"/>
+  <rect x="400" y="310" width="32" height="30" fill="#60A5FA"/>
+  <rect x="444" y="318" width="32" height="22" fill="#60A5FA"/>
+  <rect x="488" y="300" width="32" height="40" fill="#60A5FA"/>
+  <rect x="620" y="120" width="540" height="310" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="890" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">プロビジョンド</text>
+  <line x1="660" y1="340" x2="1120" y2="340" stroke="#374151" stroke-width="2"/>
+  <rect x="672" y="320" width="32" height="20" fill="#60A5FA"/>
+  <rect x="716" y="305" width="32" height="35" fill="#60A5FA"/>
+  <rect x="760" y="312" width="32" height="28" fill="#60A5FA"/>
+  <rect x="804" y="280" width="32" height="60" fill="#60A5FA"/>
+  <rect x="848" y="210" width="32" height="130" fill="#60A5FA"/>
+  <rect x="848" y="210" width="32" height="40" fill="#DC2626"/>
+  <rect x="892" y="190" width="32" height="150" fill="#60A5FA"/>
+  <rect x="892" y="190" width="32" height="60" fill="#DC2626"/>
+  <rect x="936" y="270" width="32" height="70" fill="#60A5FA"/>
+  <rect x="980" y="310" width="32" height="30" fill="#60A5FA"/>
+  <rect x="1024" y="318" width="32" height="22" fill="#60A5FA"/>
+  <rect x="1068" y="300" width="32" height="40" fill="#60A5FA"/>
+  <line x1="660" y1="250" x2="1120" y2="250" stroke="#B45309" stroke-width="3" stroke-dasharray="8 5"/>
+  <text x="670" y="240" font-size="14" font-weight="bold" text-anchor="start" fill="#B45309">予約した量</text>
+  <text x="985" y="190" font-size="14" font-weight="bold" text-anchor="start" fill="#DC2626">断られる</text>
+  <text x="310" y="375" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">青い部分（使った回数）だけ課金</text>
+  <text x="310" y="403" font-size="14" text-anchor="middle" fill="#374151">見積もり不要。予測できない・波がある・新しいアプリに</text>
+  <text x="890" y="375" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">点線の高さ × 時間で課金（使わなくても）</text>
+  <text x="890" y="403" font-size="14" text-anchor="middle" fill="#374151">量が安定していて予測できるなら安くなりやすい</text>
+  <rect x="40" y="455" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="485.6" font-size="14" text-anchor="start" fill="#374151">プロビジョンドは Auto Scaling で点線を上下できる（数分かかる）。短い急増は、ためておいたバースト容量で吸収</text>
+  <rect x="40" y="520" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="550.6" font-size="14" text-anchor="start" fill="#374151">オンデマンド → プロビジョンドはいつでも、プロビジョンド → オンデマンドは 24 時間に 4 回まで切り替えられる</text>
+</svg>

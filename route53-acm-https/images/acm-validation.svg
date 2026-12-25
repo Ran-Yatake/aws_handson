@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ACM の DNS 検証と自動更新</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">ドメインの DNS を書き換えられる ＝ 持ち主だと認められる</text>
+  <rect x="40" y="140" width="230" height="110" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="155.0" y="180.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">あなた</text>
+  <text x="155.0" y="201.6" font-size="13" text-anchor="middle" fill="#374151">証明書をリクエスト</text>
+  <text x="155.0" y="222.6" font-size="13" text-anchor="middle" fill="#374151">camp.example.com</text>
+  <rect x="400" y="130" width="300" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="550.0" y="180.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">ACM（us-east-1）</text>
+  <text x="550.0" y="201.9" font-size="13" text-anchor="middle" fill="#374151">検証用の CNAME を渡す</text>
+  <text x="550.0" y="222.9" font-size="13" text-anchor="middle" fill="#374151">状態：検証保留中 → 発行済み</text>
+  <rect x="840" y="130" width="320" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1000.0" y="181.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">公開ホストゾーン</text>
+  <text x="1000.0" y="201.6" font-size="12" text-anchor="middle" fill="#374151">_xxxx.camp.example.com</text>
+  <text x="1000.0" y="221.6" font-size="12" text-anchor="middle" fill="#374151">CNAME → _yyyy.acm-validations.aws</text>
+  <line x1="270" y1="195" x2="398" y2="195" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="334.0" y="185.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">①</text>
+  <line x1="700" y1="170" x2="838" y2="170" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="769.0" y="160.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#EA580C">② 登録</text>
+  <line x1="838" y1="225" x2="702" y2="225" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="770" y="248" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">③ 確認</text>
+  <rect x="400" y="340" width="300" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="550.0" y="385.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="550.0" y="406.9" font-size="13" text-anchor="middle" fill="#374151">証明書を使う</text>
+  <line x1="550" y1="262" x2="550" y2="338" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="575" y="305" font-size="13" font-weight="bold" text-anchor="middle" fill="#EA580C">④</text>
+  <rect x="840" y="320" width="320" height="140" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1000.0" y="365.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#047857">自動更新</text>
+  <text x="1000.0" y="386.9" font-size="13" text-anchor="middle" fill="#374151">有効期間 198 日・期限の 45 日前から</text>
+  <text x="1000.0" y="407.9" font-size="13" text-anchor="middle" fill="#374151">条件 1：AWS のサービスで使用中</text>
+  <text x="1000.0" y="428.9" font-size="13" text-anchor="middle" fill="#374151">条件 2：検証用の CNAME が残っている</text>
+  <line x1="838" y1="390" x2="702" y2="390" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="40" y="340" width="230" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="155.0" y="375.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">やりがちな失敗</text>
+  <text x="155.0" y="396.2" font-size="13" text-anchor="middle" fill="#374151">発行後に CNAME を消す</text>
+  <text x="155.0" y="417.2" font-size="13" text-anchor="middle" fill="#374151">→ 更新できず期限切れ</text>
+  <rect x="40" y="500" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="533.0" font-size="15" text-anchor="start" fill="#374151">プライベートホストゾーンの名前は検証できない（ACM はインターネット側の DNS を見る）。だから A コースでは証明書を作らない</text>
+</svg>

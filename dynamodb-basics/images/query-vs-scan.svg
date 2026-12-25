@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">Query と Scan</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「返ってきた量」ではなく「読んだ量」で課金される</text>
+  <rect x="40" y="120" width="540" height="340" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="310" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">Query：目当ての棚だけ開ける</text>
+  <text x="310" y="182" font-size="14" text-anchor="middle" fill="#374151">customerId = C-001</text>
+  <rect x="82" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="120" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="158" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="196" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="234" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="272" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="310" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="348" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="386" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="424" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="462" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="500" y="205" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="82" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="120" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="158" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="196" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="234" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="272" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="310" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="348" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="386" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="424" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="462" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="500" y="241" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="82" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="120" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="158" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="196" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="234" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="272" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="310" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="348" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="386" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="424" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="462" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="500" y="277" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="82" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="120" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="158" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="196" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="234" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="272" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="310" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="348" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="386" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="424" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="462" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="500" y="313" width="30" height="26" rx="4" fill="#E5E7EB"/>
+  <rect x="620" y="120" width="540" height="340" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="890" y="155" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">Scan：全部の棚を開けてから選ぶ</text>
+  <text x="890" y="182" font-size="14" text-anchor="middle" fill="#374151">フィルター：customerId = C-001</text>
+  <rect x="662" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="700" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="738" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="776" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="814" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="852" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="890" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="928" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="966" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1004" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1042" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1080" y="205" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="662" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="700" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="738" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="776" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="814" y="241" width="30" height="26" rx="4" fill="#059669"/>
+  <rect x="852" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="890" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="928" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="966" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1004" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1042" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1080" y="241" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="662" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="700" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="738" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="776" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="814" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="852" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="890" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="928" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="966" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1004" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1042" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1080" y="277" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="662" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="700" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="738" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="776" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="814" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="852" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="890" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="928" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="966" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1004" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1042" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <rect x="1080" y="313" width="30" height="26" rx="4" fill="#FCA5A5"/>
+  <text x="310" y="390" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">読んだ 65 件 → 返った 65 件</text>
+  <text x="310" y="425" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">消費の計算上の目安：約 4</text>
+  <text x="890" y="390" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">読んだ 3,000 件 → 返った 65 件</text>
+  <text x="890" y="425" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">消費の計算上の目安：約 174</text>
+  <rect x="40" y="480" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="508.1" font-size="14" text-anchor="start" fill="#374151">緑＝返ってきた項目、赤＝読んだのに捨てた項目、灰色＝読んでいない項目。フィルターは「読んだあと」に働く</text>
+  <rect x="40" y="535" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="563.1" font-size="14" text-anchor="start" fill="#374151">テーブルが 10 倍になると、Scan の消費も約 10 倍。Query は C-001 さんの注文の量だけで決まる</text>
+</svg>

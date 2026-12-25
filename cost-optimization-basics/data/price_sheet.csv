@@ -1,0 +1,28 @@
+key,price,unit,description
+m7i.large,0.13,USD/時,EC2 オンデマンド（x86・2 vCPU・8 GiB）
+m7g.large,0.105,USD/時,EC2 オンデマンド（Graviton・2 vCPU・8 GiB）
+c7i.xlarge,0.22,USD/時,EC2 オンデマンド（夜間バッチ用）
+db.practice,0.25,USD/時,RDS（練習用の DB インスタンス）
+ebs.gp2,0.12,USD/GB 月,EBS gp2
+ebs.gp3,0.096,USD/GB 月,EBS gp3（3000 IOPS・125 MiB/s を含む）
+ebs.snapshot,0.05,USD/GB 月,EBS スナップショット（標準）
+ipv4,0.005,USD/時,パブリック IPv4 アドレス（使用中も未使用も同じ）
+nat.hour,0.062,USD/時,NAT ゲートウェイ（1 つ・1 AZ）
+nat.gb,0.062,USD/GB,NAT ゲートウェイのデータ処理
+vpce.hour,0.014,USD/時,インターフェイスエンドポイント（1 つ・1 AZ）
+vpce.gb,0.01,USD/GB,インターフェイスエンドポイントのデータ処理
+transfer.out,0.114,USD/GB,インターネットへのデータ転送（アウト）
+transfer.az,0.01,USD/GB,AZ をまたぐデータ転送（片方向あたり）
+alb.hour,0.0243,USD/時,ALB（LCU は別）
+logs.ingest,0.76,USD/GB,CloudWatch Logs の取り込み（標準）
+logs.store,0.033,USD/GB 月,CloudWatch Logs の保存
+s3.standard,0.025,USD/GB 月,S3 Standard
+s3.standard_ia,0.0138,USD/GB 月,S3 Standard-IA
+s3.glacier_ir,0.005,USD/GB 月,S3 Glacier Instant Retrieval
+s3.standard_ia.get,0.01,USD/GB,S3 Standard-IA の取り出し
+s3.glacier_ir.get,0.03,USD/GB,S3 Glacier Instant Retrieval の取り出し
+discount.compute_sp_1y,0.25,割引率,練習用：Compute Savings Plans（1 年）
+discount.ec2_sp_1y,0.30,割引率,練習用：EC2 Instance Savings Plans（1 年）
+discount.ri_std_1y,0.30,割引率,練習用：スタンダード RI（1 年）
+discount.ri_std_3y,0.45,割引率,練習用：スタンダード RI（3 年）
+discount.spot,0.65,割引率,練習用：スポット（実際は時間・AZ で変わる）

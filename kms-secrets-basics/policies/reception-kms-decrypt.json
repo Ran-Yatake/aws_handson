@@ -1,0 +1,16 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DecryptRecordsViaS3Only",
+      "Effect": "Allow",
+      "Action": "kms:Decrypt",
+      "Resource": "KEY_ARN",
+      "Condition": {
+        "StringEquals": {
+          "kms:ViaService": "s3.ap-northeast-1.amazonaws.com"
+        }
+      }
+    }
+  ]
+}

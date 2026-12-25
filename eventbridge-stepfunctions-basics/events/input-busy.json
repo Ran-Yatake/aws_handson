@@ -1,0 +1,19 @@
+{
+  "request_id": "KR-1003",
+  "customer": "みなも書店（架空）",
+  "area": "north",
+  "service": "daily",
+  "visit_date": "2027-02-10",
+  "amount": 12000,
+  "rooms": [
+    {
+      "name": "売り場",
+      "minutes": 50
+    },
+    {
+      "name": "事務室",
+      "minutes": 30
+    }
+  ],
+  "simulate": "busy"
+}

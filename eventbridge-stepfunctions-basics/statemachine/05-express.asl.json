@@ -1,0 +1,21 @@
+{
+  "Comment": "Express ワークフローの体験用：見積もりの計算だけをする（05 章）",
+  "QueryLanguage": "JSONata",
+  "StartAt": "Estimate",
+  "States": {
+    "Estimate": {
+      "Type": "Pass",
+      "Output": {
+        "request_id": "{% $states.input.request_id %}",
+        "total_minutes": "{% $sum($states.input.rooms.minutes) %}",
+        "estimate": "{% $sum($states.input.rooms.minutes) * 150 %}"
+      },
+      "Next": "ShortWait"
+    },
+    "ShortWait": {
+      "Type": "Wait",
+      "Seconds": 1,
+      "End": true
+    }
+  }
+}

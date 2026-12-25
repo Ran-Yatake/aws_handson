@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "FindInstances",
+      "Effect": "Allow",
+      "Action": "ec2:DescribeInstances",
+      "Resource": "*"
+    },
+    {
+      "Sid": "StopStartTaggedOnly",
+      "Effect": "Allow",
+      "Action": ["ec2:StopInstances", "ec2:StartInstances"],
+      "Resource": "arn:aws:ec2:ap-northeast-1:*:instance/*",
+      "Condition": {
+        "StringEquals": { "aws:ResourceTag/AutoStop": "true" }
+      }
+    }
+  ]
+}

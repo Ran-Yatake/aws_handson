@@ -1,0 +1,22 @@
+{
+  "request_id": "KR-1002",
+  "customer": "あさぎり会館（架空）",
+  "area": "south",
+  "service": "window",
+  "visit_date": "2027-02-10",
+  "amount": 48000,
+  "rooms": [
+    {
+      "name": "玄関ホール",
+      "minutes": 90
+    },
+    {
+      "name": "大会議室",
+      "minutes": 60
+    },
+    {
+      "name": "階段",
+      "minutes": 40
+    }
+  ]
+}

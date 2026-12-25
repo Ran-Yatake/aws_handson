@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="520" viewBox="0 0 1300 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">上から順に。スケジュールを先に消すと、朝にインスタンスが勝手に動き出すのを防げる</text>
+  <rect x="40" y="150" width="180" height="150" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="130.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">cdk destroy</text>
+  <text x="130.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">CDK 版を</text>
+  <text x="130.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">まとめて削除</text>
+  <circle cx="40" cy="150" r="15" fill="#1F2937"/>
+  <text x="40" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="220" y1="225" x2="243" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="245" y="150" width="180" height="150" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="335.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">スケジュール</text>
+  <text x="335.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">Scheduler の</text>
+  <text x="335.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">停止・開始・試し</text>
+  <circle cx="245" cy="150" r="15" fill="#1F2937"/>
+  <text x="245" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="425" y1="225" x2="448" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="450" y="150" width="180" height="150" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="540.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">EC2 と Lambda</text>
+  <text x="540.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">終了（EBS も消える）</text>
+  <text x="540.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">関数・ログ・ロール</text>
+  <circle cx="450" cy="150" r="15" fill="#1F2937"/>
+  <text x="450" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="630" y1="225" x2="653" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="655" y="150" width="180" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="745.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">わざとの無駄</text>
+  <text x="745.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">EIP・EBS・</text>
+  <text x="745.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">スナップショット・ログ</text>
+  <circle cx="655" cy="150" r="15" fill="#1F2937"/>
+  <text x="655" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="835" y1="225" x2="858" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="860" y="150" width="180" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="950.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">SG</text>
+  <text x="950.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">セキュリティ</text>
+  <text x="950.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">グループ</text>
+  <circle cx="860" cy="150" r="15" fill="#1F2937"/>
+  <text x="860" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1040" y1="225" x2="1063" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1065" y="150" width="180" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1155.0" y="210.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">確認</text>
+  <text x="1155.0" y="232.0" font-size="13" text-anchor="middle" fill="#374151">leftovers.py</text>
+  <text x="1155.0" y="252.0" font-size="13" text-anchor="middle" fill="#374151">翌日の請求</text>
+  <circle cx="1065" cy="150" r="15" fill="#1F2937"/>
+  <text x="1065" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="340" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="371.0" font-size="15" text-anchor="start" fill="#374151">Elastic IP・EBS・スナップショットは、インスタンスを消しても残る。ひとつずつ「一覧が空」を確かめる</text>
+  <rect x="40" y="405" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="436.0" font-size="15" text-anchor="start" fill="#374151">残してよいもの: 予算アラート・Cost Explorer・コスト異常検出・コスト配分タグ・CDK のブートストラップ</text>
+</svg>

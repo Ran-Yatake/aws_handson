@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">公開ホストゾーンとプライベートホストゾーン</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ名前でも、聞く場所によって答えを変えられる（スプリットビュー DNS）</text>
+  <rect x="40" y="120" width="540" height="300" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="146" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">インターネット</text>
+  <rect x="620" y="120" width="540" height="300" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="636" y="146" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">関連付けた VPC の中</text>
+  <rect x="70" y="190" width="200" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="170.0" y="230.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <text x="170.0" y="251.6" font-size="13" text-anchor="middle" fill="#374151">www.example.com ?</text>
+  <rect x="330" y="180" width="220" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="440.0" y="220.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">公開ホストゾーン</text>
+  <text x="440.0" y="241.6" font-size="13" text-anchor="middle" fill="#374151">CloudFront や ALB の</text>
+  <text x="440.0" y="262.6" font-size="13" text-anchor="middle" fill="#374151">パブリックな行き先</text>
+  <rect x="650" y="190" width="200" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="750.0" y="230.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">EC2</text>
+  <text x="750.0" y="251.6" font-size="13" text-anchor="middle" fill="#374151">www.example.com ?</text>
+  <rect x="910" y="180" width="220" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1020.0" y="220.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">プライベート</text>
+  <text x="1020.0" y="241.6" font-size="13" text-anchor="middle" fill="#374151">ホストゾーン</text>
+  <text x="1020.0" y="262.6" font-size="13" text-anchor="middle" fill="#374151">10.0.1.10（社内用）</text>
+  <line x1="270" y1="235" x2="328" y2="235" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="850" y1="235" x2="908" y2="235" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="310" y="345" font-size="15" text-anchor="middle" fill="#374151">だれでも引ける。ドメインの登録と委任が必要</text>
+  <text x="890" y="345" font-size="15" text-anchor="middle" fill="#374151">VPC の中からだけ引ける。ドメインの登録は不要</text>
+  <text x="890" y="372" font-size="15" text-anchor="middle" fill="#374151">DNS 解決・DNS ホスト名の両方を有効にする</text>
+  <rect x="40" y="450" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="480.0" font-size="15" text-anchor="start" fill="#374151">VPC の中では、プライベートホストゾーンが優先。ゾーンに無い名前は、既定では「存在しない（NXDOMAIN）」になる</text>
+</svg>

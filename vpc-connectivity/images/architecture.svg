@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="760" viewBox="0 0 1300 760" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">全体構成図（同じ 3 つの VPC を、3 つの方法でつなぎ直す）</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">東京リージョン・1 つの AZ。丸数字は章の番号。つなぎ方は章ごとに作って消す</text>
+<rect x="50" y="130" width="270" height="170" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="66" y="155" font-size="15" font-weight="bold" text-anchor="start" fill="#2563EB">本社 VPC</text>
+<text x="66" y="178" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<rect x="70" y="195" width="230" height="88" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="185.0" y="225.32" font-size="14" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2（t3.micro）</text>
+<text x="185.0" y="245.32" font-size="12" text-anchor="middle" fill="#374151">10.10.0.10</text>
+<text x="185.0" y="264.32" font-size="12" text-anchor="middle" fill="#374151">確認用ページ 8080</text>
+<rect x="50" y="340" width="270" height="170" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="66" y="365" font-size="15" font-weight="bold" text-anchor="start" fill="#0F766E">店舗 1 号店 VPC</text>
+<text x="66" y="388" font-size="13" text-anchor="start" fill="#374151">10.20.0.0/16</text>
+<rect x="70" y="405" width="230" height="88" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<text x="185.0" y="435.32" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">EC2（t3.micro）</text>
+<text x="185.0" y="455.32" font-size="12" text-anchor="middle" fill="#374151">10.20.0.10</text>
+<text x="185.0" y="474.32" font-size="12" text-anchor="middle" fill="#374151">確認用ページ 8080</text>
+<rect x="50" y="550" width="270" height="170" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="66" y="575" font-size="15" font-weight="bold" text-anchor="start" fill="#374151">店舗 2 号店 VPC（05 章だけ）</text>
+<text x="66" y="598" font-size="13" text-anchor="start" fill="#374151">10.21.0.0/16</text>
+<rect x="70" y="615" width="230" height="88" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="185.0" y="645.32" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">EC2（t3.micro）</text>
+<text x="185.0" y="665.32" font-size="12" text-anchor="middle" fill="#374151">10.21.0.10</text>
+<text x="185.0" y="684.32" font-size="12" text-anchor="middle" fill="#374151">確認用ページ 8080</text>
+<rect x="980" y="340" width="270" height="170" rx="12" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="996" y="365" font-size="15" font-weight="bold" text-anchor="start" fill="#B45309">共有サービス VPC</text>
+<text x="996" y="388" font-size="13" text-anchor="start" fill="#374151">10.30.0.0/16</text>
+<rect x="1000" y="405" width="230" height="88" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="1115.0" y="435.32" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">EC2（t3.micro）</text>
+<text x="1115.0" y="455.32" font-size="12" text-anchor="middle" fill="#374151">10.30.0.10</text>
+<text x="1115.0" y="474.32" font-size="12" text-anchor="middle" fill="#374151">在庫照会 8080 ・ 管理 9090</text>
+<circle cx="50" cy="130" r="15" fill="#1F2937"/>
+<text x="50" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+<rect x="420" y="140" width="460" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="650.0" y="181.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">VPC ピアリング</text>
+<text x="650.0" y="202.08" font-size="13" text-anchor="middle" fill="#374151">本社 ⇔ 共有、店舗 1 ⇔ 共有。1 対 1 の接続</text>
+<text x="650.0" y="222.08" font-size="13" text-anchor="middle" fill="#374151">接続は無料。推移的には通れない</text>
+<circle cx="420" cy="140" r="15" fill="#1F2937"/>
+<text x="420" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+<rect x="420" y="330" width="460" height="140" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="650.0" y="376.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">Transit Gateway</text>
+<text x="650.0" y="397.08" font-size="13" text-anchor="middle" fill="#374151">ハブ 1 つに 4 つの VPC をつなぐ</text>
+<text x="650.0" y="417.08" font-size="13" text-anchor="middle" fill="#374151">ルートテーブル 2 枚で、店舗どうしを分離</text>
+<text x="650.0" y="437.08" font-size="13" text-anchor="middle" fill="#374151">アタッチメントごとに時間課金</text>
+<circle cx="420" cy="330" r="15" fill="#1F2937"/>
+<text x="420" y="335.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+<rect x="420" y="550" width="460" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="650.0" y="596.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">PrivateLink</text>
+<text x="650.0" y="617.08" font-size="13" text-anchor="middle" fill="#374151">店舗のエンドポイント → NLB → 在庫照会 8080 だけ</text>
+<text x="650.0" y="637.08" font-size="13" text-anchor="middle" fill="#374151">VPC どうしはつながない（ルートも足さない）</text>
+<circle cx="420" cy="550" r="15" fill="#1F2937"/>
+<text x="420" y="555.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+<line x1="322" y1="215" x2="418" y2="190" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)" marker-start="url(#arrG)"/>
+<line x1="882" y1="190" x2="978" y2="370" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)" marker-start="url(#arrG)"/>
+<line x1="322" y1="400" x2="418" y2="400" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)" marker-start="url(#arrO)"/>
+<line x1="882" y1="400" x2="978" y2="425" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)" marker-start="url(#arrO)"/>
+<line x1="322" y1="470" x2="418" y2="610" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+<line x1="882" y1="610" x2="978" y2="480" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+<line x1="322" y1="625" x2="418" y2="455" stroke="#EA580C" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrO)"/>
+<line x1="322" y1="240" x2="418" y2="350" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+<line x1="322" y1="380" x2="418" y2="235" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="1115" y="560" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">NAT ゲートウェイは使わない</text>
+<text x="1115" y="585" font-size="14" text-anchor="middle" fill="#374151">EC2 には Session Manager で入る</text>
+<text x="1115" y="610" font-size="14" text-anchor="middle" fill="#374151">（受信はインターネットに開けない）</text>
+</svg>

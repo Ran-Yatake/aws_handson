@@ -1,0 +1,21 @@
+{
+  "source": [
+    "komorebi.reception"
+  ],
+  "detail-type": [
+    "WorkRequested"
+  ],
+  "detail": {
+    "service": [
+      "window"
+    ],
+    "amount": [
+      {
+        "numeric": [
+          ">=",
+          30000
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="640" viewBox="0 0 1300 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">Transit Gateway のルートテーブル 2 枚で、店舗どうしを分離</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">関連付け =「どの表を見るか」（1 枚だけ）。伝播 =「どの表に自分の住所を載せるか」（何枚でも）</text>
+<rect x="290" y="115" width="720" height="410" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="306" y="140" font-size="15" font-weight="bold" text-anchor="start" fill="#C2410C">Transit Gateway（akatsuki-tgw）</text>
+<rect x="40" y="170" width="200" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="140.0" y="206.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">本社</text>
+<text x="140.0" y="227.08" font-size="13" text-anchor="middle" fill="#374151">10.10.0.0/16</text>
+<rect x="40" y="380" width="200" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="140.0" y="416.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">共有サービス</text>
+<text x="140.0" y="437.08" font-size="13" text-anchor="middle" fill="#374151">10.30.0.0/16</text>
+<rect x="1060" y="170" width="200" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<text x="1160.0" y="206.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">店舗 1 号店</text>
+<text x="1160.0" y="227.08" font-size="13" text-anchor="middle" fill="#374151">10.20.0.0/16</text>
+<rect x="1060" y="380" width="200" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="1160.0" y="416.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">店舗 2 号店</text>
+<text x="1160.0" y="437.08" font-size="13" text-anchor="middle" fill="#374151">10.21.0.0/16</text>
+<text x="470" y="190" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">common-rt</text>
+<rect x="320" y="205" width="300" height="34" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+<text x="330" y="226.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">CIDR</text>
+<text x="480" y="226.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">アタッチメント</text>
+<rect x="320" y="239" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="330" y="260.68" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<text x="480" y="260.68" font-size="13" text-anchor="start" fill="#374151">本社</text>
+<rect x="320" y="273" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="330" y="294.68" font-size="13" text-anchor="start" fill="#374151">10.30.0.0/16</text>
+<text x="480" y="294.68" font-size="13" text-anchor="start" fill="#374151">共有サービス</text>
+<rect x="320" y="307" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="330" y="328.68" font-size="13" text-anchor="start" fill="#374151">10.20.0.0/16</text>
+<text x="480" y="328.68" font-size="13" text-anchor="start" fill="#374151">店舗 1 号店</text>
+<rect x="320" y="341" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="330" y="362.68" font-size="13" text-anchor="start" fill="#374151">10.21.0.0/16</text>
+<text x="480" y="362.68" font-size="13" text-anchor="start" fill="#374151">店舗 2 号店</text>
+<text x="830" y="190" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">store-rt</text>
+<rect x="680" y="205" width="300" height="34" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+<text x="690" y="226.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">CIDR</text>
+<text x="840" y="226.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">アタッチメント</text>
+<rect x="680" y="239" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="690" y="260.68" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<text x="840" y="260.68" font-size="13" text-anchor="start" fill="#374151">本社</text>
+<rect x="680" y="273" width="300" height="34" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="690" y="294.68" font-size="13" text-anchor="start" fill="#374151">10.30.0.0/16</text>
+<text x="840" y="294.68" font-size="13" text-anchor="start" fill="#374151">共有サービス</text>
+<rect x="680" y="330" width="300" height="70" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="830" y="360" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">店舗の CIDR は載っていない</text>
+<text x="830" y="382" font-size="14" text-anchor="middle" fill="#374151">→ 店舗 1 ⇔ 店舗 2 は届かない</text>
+<line x1="242" y1="210" x2="318" y2="240" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="242" y1="420" x2="318" y2="350" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="1058" y1="210" x2="982" y2="240" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="1058" y1="420" x2="982" y2="300" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="650" y="440" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">矢印 = 関連付け（その VPC から来た通信が見る表）</text>
+<text x="650" y="470" font-size="14" text-anchor="middle" fill="#374151">本社・共有サービスは全部の拠点へ、店舗は本社・共有サービスへだけ行ける</text>
+<rect x="40" y="550" width="1220" height="54" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="582.5" font-size="15" text-anchor="start" fill="#374151">SG ではなく「道」で分けるので、店舗の担当者が SG を広げても、店舗どうしはつながらない</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ピアリングは「また貸し」できない（推移的に通信できない）</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">本社 → 共有サービス → 店舗、のように、間の VPC を通り抜けることはできない</text>
+<rect x="60" y="170" width="240" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="180.0" y="216.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">本社</text>
+<text x="180.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">10.10.0.0/16</text>
+<rect x="480" y="330" width="240" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="600.0" y="376.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">共有サービス</text>
+<text x="600.0" y="397.08" font-size="13" text-anchor="middle" fill="#374151">10.30.0.0/16</text>
+<rect x="900" y="170" width="240" height="100" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<text x="1020.0" y="216.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">店舗 1 号店</text>
+<text x="1020.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">10.20.0.0/16</text>
+<line x1="270" y1="272" x2="478" y2="360" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)" marker-start="url(#arrG)"/>
+<line x1="930" y1="272" x2="722" y2="360" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)" marker-start="url(#arrG)"/>
+<text x="310" y="345" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ピアリング ○</text>
+<text x="890" y="345" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">ピアリング ○</text>
+<line x1="302" y1="220" x2="898" y2="220" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+<path d="M586,206 L614,234 M614,206 L586,234" stroke="#DC2626" stroke-width="6" stroke-linecap="round" fill="none"/>
+<text x="600" y="180" font-size="18" font-weight="bold" text-anchor="middle" fill="#DC2626">本社 → 店舗は届かない</text>
+<text x="600" y="262" font-size="14" text-anchor="middle" fill="#374151">ルートを pcx に向けて足しても、共有サービスで捨てられる</text>
+<rect x="40" y="465" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="498.5" font-size="15" text-anchor="start" fill="#374151">届けたいなら: 本社 ⇔ 店舗にも 3 本目のピアリングを作る（フルメッシュ）か、Transit Gateway を使う</text>
+</svg>

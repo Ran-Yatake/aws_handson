@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">EC2 の購入オプションの選び方</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">上から順に質問に答える（割引は「最大」の値。執筆時点）</text>
+  <rect x="40" y="120" width="520" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="300.0" y="165.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">途中で止められても平気？（2 分前の通知）</text>
+  <circle cx="40" cy="120" r="15" fill="#1F2937"/>
+  <text x="40" y="125.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="720" y="120" width="430" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="935.0" y="155.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">スポット</text>
+  <text x="935.0" y="178.0" font-size="14" text-anchor="middle" fill="#374151">最大 90% 引き・バッチや CI 向け</text>
+  <line x1="560" y1="160" x2="718" y2="160" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="639.0" y="150" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <line x1="300" y1="200" x2="300" y2="233" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="345" y="223" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="40" y="235" width="520" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="300.0" y="280.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">物理サーバーを専有する決まりやライセンスがある？</text>
+  <circle cx="40" cy="235" r="15" fill="#1F2937"/>
+  <text x="40" y="240.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="720" y="235" width="430" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="935.0" y="270.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">Dedicated Hosts</text>
+  <text x="935.0" y="293.0" font-size="14" text-anchor="middle" fill="#374151">ソケット・コア単位のライセンス持ち込み</text>
+  <line x1="560" y1="275" x2="718" y2="275" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="639.0" y="265" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <line x1="300" y1="315" x2="300" y2="348" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="345" y="338" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="40" y="350" width="520" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="300.0" y="395.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">1 年以上、同じくらい使い続ける？</text>
+  <circle cx="40" cy="350" r="15" fill="#1F2937"/>
+  <text x="40" y="355.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="720" y="350" width="430" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="935.0" y="385.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">Savings Plans / リザーブド</text>
+  <text x="935.0" y="408.0" font-size="14" text-anchor="middle" fill="#374151">最大 72% 引き・途中でやめられない</text>
+  <line x1="560" y1="390" x2="718" y2="390" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="639.0" y="380" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <line x1="300" y1="430" x2="300" y2="463" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="345" y="453" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="40" y="465" width="520" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="300.0" y="510.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">どれでもない・まだ分からない</text>
+  <circle cx="40" cy="465" r="15" fill="#1F2937"/>
+  <text x="40" y="470.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="720" y="465" width="430" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="935.0" y="500.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">オンデマンド</text>
+  <text x="935.0" y="523.0" font-size="14" text-anchor="middle" fill="#374151">約束なし・いつでも止められる</text>
+  <line x1="560" y1="505" x2="718" y2="505" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="565" width="1110" height="42" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="592.0" font-size="15" text-anchor="start" fill="#374151">組み合わせて使う: 土台は Savings Plans、増減する分はオンデマンド、止まってもよい処理はスポット</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">エンドポイントの種類を間違えない</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">ゲートウェイ型は「道」、インターフェイス型は「窓口」</text>
+<rect x="40" y="115" width="540" height="310" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="56" y="140" font-size="15" font-weight="bold" text-anchor="start" fill="#059669">ゲートウェイ型（S3・DynamoDB だけ）</text>
+<rect x="70" y="180" width="150" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="145.0" y="226.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2</text>
+<rect x="400" y="180" width="150" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="475.0" y="226.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">S3</text>
+<line x1="222" y1="220" x2="398" y2="220" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="310" y="205" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">ルートテーブル</text>
+<text x="65" y="310" font-size="15" text-anchor="start" fill="#374151">・ルートテーブルに行き先（プレフィックスリスト）が増える</text>
+<text x="65" y="342" font-size="15" text-anchor="start" fill="#374151">・無料。その VPC の中からだけ使える</text>
+<text x="65" y="374" font-size="15" text-anchor="start" fill="#374151">・ピアリングや Transit Gateway の先からは使えない</text>
+<rect x="620" y="115" width="540" height="310" rx="12" fill="#FFFFFF" stroke="#9333EA" stroke-width="2" stroke-dasharray="8 6"/>
+<text x="636" y="140" font-size="15" font-weight="bold" text-anchor="start" fill="#7E22CE">インターフェイス型（PrivateLink）</text>
+<rect x="650" y="180" width="130" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="715.0" y="226.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">EC2</text>
+<rect x="830" y="180" width="130" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="895.0" y="216.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">ENI</text>
+<text x="895.0" y="237.08" font-size="13" text-anchor="middle" fill="#374151">プライベート IP</text>
+<rect x="1010" y="180" width="130" height="80" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="1075.0" y="226.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">サービス</text>
+<line x1="782" y1="220" x2="828" y2="220" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+<line x1="962" y1="220" x2="1008" y2="220" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+<text x="645" y="310" font-size="15" text-anchor="start" fill="#374151">・サブネットの中に IP アドレス（窓口）が増える</text>
+<text x="645" y="342" font-size="15" text-anchor="start" fill="#374151">・時間課金（AZ ごと）+ データ量。SG を付けられる</text>
+<text x="645" y="374" font-size="15" text-anchor="start" fill="#374151">・AWS のサービスにも、自分で作ったサービスにも使える</text>
+<rect x="40" y="445" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="475.5" font-size="15" text-anchor="start" fill="#374151">「S3 へプライベートサブネットから、いちばん安く」→ ゲートウェイ型。「オンプレミスからも使いたい」→ インターフェイス型</text>
+</svg>

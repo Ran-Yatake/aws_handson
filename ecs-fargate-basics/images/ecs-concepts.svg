@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="640" viewBox="0 0 1240 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">クラスター・タスク定義・タスク・サービス</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「設計図」から「実体」を作り、「見張り役」が数を保つ</text>
+  <rect x="40" y="170" width="300" height="260" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="190" y="202" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">タスク定義（設計図）</text>
+  <text x="190" y="226" font-size="14" text-anchor="middle" fill="#374151">mamezo-web:1, :2, :3 …</text>
+  <text x="70" y="262" font-size="14" text-anchor="start" fill="#374151">・どのイメージを使うか</text>
+  <text x="70" y="294" font-size="14" text-anchor="start" fill="#374151">・CPU・メモリ</text>
+  <text x="70" y="326" font-size="14" text-anchor="start" fill="#374151">・ポート・環境変数</text>
+  <text x="70" y="358" font-size="14" text-anchor="start" fill="#374151">・2 つの IAM ロール</text>
+  <text x="70" y="390" font-size="14" text-anchor="start" fill="#374151">・ログの送り先</text>
+  <rect x="440" y="120" width="760" height="400" rx="12" fill="#FFFFFF" stroke="#C2410C" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="456" y="146" font-size="15" font-weight="bold" text-anchor="start" fill="#C2410C">クラスター（まとまりの名前） mamezo-cluster</text>
+  <rect x="470" y="170" width="700" height="230" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="820" y="200" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">サービス（見張り役） mamezo-web-service：希望するタスクの数 = 2</text>
+  <rect x="520" y="225" width="270" height="150" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="655" y="252" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">タスク（動いている実体）</text>
+  <rect x="550" y="268" width="210" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="655.0" y="302.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">コンテナ web</text>
+  <text x="655" y="358" font-size="13" text-anchor="middle" fill="#374151">ap-northeast-1a・IP を 1 つ持つ</text>
+  <rect x="850" y="225" width="270" height="150" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="985" y="252" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">タスク（動いている実体）</text>
+  <rect x="880" y="268" width="210" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="985.0" y="302.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">コンテナ web</text>
+  <text x="985" y="358" font-size="13" text-anchor="middle" fill="#374151">ap-northeast-1c・IP を 1 つ持つ</text>
+  <line x1="340" y1="290" x2="468" y2="290" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="404.0" y="278" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">指定する</text>
+  <rect x="470" y="425" width="700" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="820.0" y="454.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">単発のタスク（サービスなし）</text>
+  <text x="820.0" y="476.0" font-size="13" text-anchor="middle" fill="#374151">終わったら終わり。止まっても、だれも起動し直さない（バッチ処理向き）</text>
+  <rect x="40" y="550" width="1160" height="55" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="583.5" font-size="15" text-anchor="start" fill="#374151">タスク定義は書き換えられない。変えたいときは新しいリビジョン（:2, :3 …）を作って、サービスに指定し直す</text>
+</svg>

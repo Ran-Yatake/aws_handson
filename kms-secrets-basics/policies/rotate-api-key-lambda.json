@@ -1,0 +1,45 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "RotateThisSecretOnly",
+      "Effect": "Allow",
+      "Action": [
+        "secretsmanager:DescribeSecret",
+        "secretsmanager:GetSecretValue",
+        "secretsmanager:PutSecretValue",
+        "secretsmanager:UpdateSecretVersionStage"
+      ],
+      "Resource": "SECRET_ARN"
+    },
+    {
+      "Sid": "GenerateRandomValue",
+      "Effect": "Allow",
+      "Action": "secretsmanager:GetRandomPassword",
+      "Resource": "*"
+    },
+    {
+      "Sid": "UpdateFictionalVendorRegister",
+      "Effect": "Allow",
+      "Action": [
+        "ssm:GetParameter",
+        "ssm:PutParameter"
+      ],
+      "Resource": "arn:aws:ssm:ap-northeast-1:ACCOUNT_ID:parameter/aoba-dental/vendor/accepted-key-hashes"
+    },
+    {
+      "Sid": "UseKeyForThisSecretOnly",
+      "Effect": "Allow",
+      "Action": [
+        "kms:Decrypt",
+        "kms:GenerateDataKey"
+      ],
+      "Resource": "KEY_ARN",
+      "Condition": {
+        "StringEquals": {
+          "kms:EncryptionContext:SecretARN": "SECRET_ARN"
+        }
+      }
+    }
+  ]
+}

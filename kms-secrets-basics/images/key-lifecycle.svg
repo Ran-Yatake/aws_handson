@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">キーの状態と、削除の待機期間</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">消したキーで暗号化したデータは、だれにも戻せない。だから待機期間がある</text>
+  <rect x="50" y="190" width="220" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="160.0" y="229.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#059669">有効</text>
+  <text x="160.0" y="253.5" font-size="15" text-anchor="middle" fill="#374151">使える</text>
+  <text x="160.0" y="275.5" font-size="15" text-anchor="middle" fill="#374151">月額あり</text>
+  <rect x="380" y="190" width="220" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="490.0" y="229.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#374151">無効</text>
+  <text x="490.0" y="253.5" font-size="15" text-anchor="middle" fill="#374151">使えない</text>
+  <text x="490.0" y="275.5" font-size="15" text-anchor="middle" fill="#374151">月額あり</text>
+  <rect x="710" y="190" width="220" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="820.0" y="229.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#B45309">削除待機中</text>
+  <text x="820.0" y="253.5" font-size="15" text-anchor="middle" fill="#374151">使えない・7〜30 日</text>
+  <text x="820.0" y="275.5" font-size="15" text-anchor="middle" fill="#374151">月額なし</text>
+  <rect x="1010" y="190" width="150" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1085.0" y="240.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#B91C1C">削除済み</text>
+  <text x="1085.0" y="264.5" font-size="15" text-anchor="middle" fill="#374151">戻せない</text>
+  <line x1="270" y1="225" x2="378" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="324.0" y="215" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">無効化</text>
+  <line x1="380" y1="270" x2="272" y2="270" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="326.0" y="292" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">有効化</text>
+  <line x1="600" y1="225" x2="708" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="654.0" y="215" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">予約</text>
+  <line x1="710" y1="270" x2="602" y2="270" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="656.0" y="292" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">取り消し</text>
+  <line x1="930" y1="245" x2="1008" y2="245" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="969.0" y="235" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">期限</text>
+  <path d="M 160 188 C 160 120, 820 120, 820 186" fill="none" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="490" y="128" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">有効のままでも予約できる</text>
+  <rect x="50" y="350" width="1110" height="46" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="70" y="379.0" font-size="15" text-anchor="start" fill="#374151">取り消すと「無効」に戻る（自分で有効化する）。取り消した場合は、待機していた間の月額もかかる</text>
+  <rect x="50" y="410" width="1110" height="46" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="70" y="439.0" font-size="15" text-anchor="start" fill="#374151">実際に消えるまで、指定した日数より最大 24 時間長くかかることがある</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">オンプレミス（会社の建物）と AWS をつなぐ</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">この教材では作らず、違いだけを学ぶ。どちらも Transit Gateway につなぐと、複数の VPC から使える</text>
+<rect x="40" y="240" width="210" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="145.0" y="291.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">会社の建物</text>
+<text x="145.0" y="312.08" font-size="13" text-anchor="middle" fill="#374151">ルーター</text>
+<text x="145.0" y="332.08" font-size="13" text-anchor="middle" fill="#374151">192.168.0.0/16</text>
+<rect x="930" y="240" width="230" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="1045.0" y="291.08" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">AWS</text>
+<text x="1045.0" y="312.08" font-size="13" text-anchor="middle" fill="#374151">Transit Gateway</text>
+<text x="1045.0" y="332.08" font-size="13" text-anchor="middle" fill="#374151">または 仮想プライベートGW</text>
+<rect x="350" y="130" width="480" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="590.0" y="170.34" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">Site-to-Site VPN</text>
+<text x="590.0" y="192.34" font-size="14" text-anchor="middle" fill="#374151">インターネットの上に、暗号化したトンネルを 2 本</text>
+<text x="590.0" y="213.34" font-size="14" text-anchor="middle" fill="#374151">機器の設定ができれば、すぐに始められる</text>
+<text x="590.0" y="234.34" font-size="14" text-anchor="middle" fill="#374151">速さと遅れは、インターネットの混み具合しだい</text>
+<rect x="350" y="320" width="480" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="590.0" y="360.34" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">Direct Connect</text>
+<text x="590.0" y="382.34" font-size="14" text-anchor="middle" fill="#374151">通信会社などを通した専用の回線</text>
+<text x="590.0" y="403.34" font-size="14" text-anchor="middle" fill="#374151">速さと遅れが安定。工事が必要で、始めるまで長い</text>
+<text x="590.0" y="424.34" font-size="14" text-anchor="middle" fill="#374151">そのままでは暗号化されない（MACsec か VPN を足す）</text>
+<line x1="252" y1="280" x2="348" y2="200" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)" marker-start="url(#arrB)"/>
+<line x1="832" y1="200" x2="928" y2="280" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)" marker-start="url(#arrB)"/>
+<line x1="252" y1="330" x2="348" y2="385" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)" marker-start="url(#arrP)"/>
+<line x1="832" y1="385" x2="928" y2="330" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)" marker-start="url(#arrP)"/>
+<rect x="40" y="475" width="1120" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="505.5" font-size="15" text-anchor="start" fill="#374151">よくある組み合わせ: ふだんは Direct Connect、切れたときの予備に Site-to-Site VPN</text>
+</svg>

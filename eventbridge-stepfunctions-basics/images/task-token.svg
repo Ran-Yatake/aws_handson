@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">タスクトークンで、人の承認を待つ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">トークンは「どの実行の、どの手順への返事か」を示す引換券</text>
+  <rect x="60" y="140" width="260" height="330" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="190" y="172" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">Step Functions</text>
+  <rect x="85" y="195" width="210" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="190.0" y="220.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">AskManager</text>
+  <text x="190.0" y="241.0" font-size="12" text-anchor="middle" fill="#374151">トークンを発行して送る</text>
+  <rect x="85" y="285" width="210" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="190.0" y="314.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">待っている間</text>
+  <text x="190.0" y="335.5" font-size="12" text-anchor="middle" fill="#374151">止まっている（最大 1 年）</text>
+  <rect x="85" y="385" width="210" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="190.0" y="419.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">返事が来たら続きへ</text>
+  <line x1="190" y1="255" x2="190" y2="283" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="190" y1="355" x2="190" y2="383" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="180" width="190" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="595.0" y="219.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">SNS トピック</text>
+  <text x="595.0" y="241.5" font-size="13" text-anchor="middle" fill="#374151">komorebi-approval</text>
+  <line x1="320" y1="225" x2="498" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="409.0" y="217.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">1. 依頼とトークン</text>
+  <rect x="870" y="180" width="270" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1005.0" y="219.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">責任者のメール</text>
+  <text x="1005.0" y="241.5" font-size="13" text-anchor="middle" fill="#374151">依頼番号・金額・トークン</text>
+  <line x1="690" y1="225" x2="868" y2="225" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="779.0" y="217.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">2. メール</text>
+  <rect x="870" y="380" width="270" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1005.0" y="420.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">approve.py</text>
+  <text x="1005.0" y="442.0" font-size="13" text-anchor="middle" fill="#374151">IAM の権限で API を呼ぶ</text>
+  <line x1="1005" y1="270" x2="1005" y2="378" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1065" y="330" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">3. 判断する</text>
+  <line x1="870" y1="410" x2="322" y2="410" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="596.0" y="400" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">4. 承認：SendTaskSuccess</text>
+  <line x1="870" y1="445" x2="322" y2="445" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="596.0" y="467" font-size="13" font-weight="bold" text-anchor="middle" fill="#DC2626">4. 却下：SendTaskFailure</text>
+  <rect x="40" y="500" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="528.5" font-size="15" text-anchor="start" fill="#374151">公開の「承認ボタン」（URL）は作らない。返事を送れるのは、このアカウントで IAM の権限がある人だけ</text>
+  <rect x="40" y="558" width="1120" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="586.5" font-size="15" text-anchor="start" fill="#374151">期限（TimeoutSeconds）を必ず決める。返事がなければ States.Timeout になり、「期限切れ」の道へ進む</text>
+</svg>

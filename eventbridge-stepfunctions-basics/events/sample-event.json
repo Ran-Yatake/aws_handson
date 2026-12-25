@@ -1,0 +1,32 @@
+{
+  "version": "0",
+  "id": "11111111-2222-3333-4444-eeeeeeeeeeee",
+  "detail-type": "WorkRequested",
+  "source": "komorebi.reception",
+  "account": "123456789012",
+  "time": "2027-02-01T00:00:00Z",
+  "region": "ap-northeast-1",
+  "resources": [],
+  "detail": {
+    "request_id": "KR-1002",
+    "customer": "あさぎり会館（架空）",
+    "area": "south",
+    "service": "window",
+    "visit_date": "2027-02-10",
+    "amount": 48000,
+    "rooms": [
+      {
+        "name": "玄関ホール",
+        "minutes": 90
+      },
+      {
+        "name": "大会議室",
+        "minutes": 60
+      },
+      {
+        "name": "階段",
+        "minutes": 40
+      }
+    ]
+  }
+}

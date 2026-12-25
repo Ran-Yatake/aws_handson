@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="620" viewBox="0 0 1300 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ストレージクラスの選び方</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">上から順に質問に答える</text>
+  <rect x="40" y="120" width="380" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="230.0" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">使われ方が読めない？</text>
+  <line x1="420" y1="150" x2="518" y2="150" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="469.0" y="142.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <rect x="520" y="120" width="300" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="670.0" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">S3 Intelligent-Tiering</text>
+  <line x1="230" y1="180" x2="230" y2="218" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="270" y="205" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="40" y="220" width="380" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="230.0" y="254.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">月に何度も使う？</text>
+  <line x1="420" y1="250" x2="518" y2="250" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="469.0" y="242.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <rect x="520" y="220" width="300" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="670.0" y="254.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">S3 Standard</text>
+  <line x1="230" y1="280" x2="230" y2="318" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="270" y="305" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ</text>
+  <rect x="40" y="320" width="380" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="230.0" y="354.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">必要なとき、すぐに見たい？</text>
+  <line x1="420" y1="350" x2="518" y2="350" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="469.0" y="342.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <rect x="520" y="320" width="300" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="670.0" y="354.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">どのくらい使う？</text>
+  <line x1="820" y1="335" x2="918" y2="310" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="869.0" y="305" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">月 1 回</text>
+  <line x1="820" y1="365" x2="918" y2="390" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="869.0" y="405" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">年に数回</text>
+  <rect x="920" y="275" width="340" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1090.0" y="299.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">S3 Standard-IA</text>
+  <text x="1090.0" y="321.5" font-size="13" text-anchor="middle" fill="#374151">作り直せるなら One Zone-IA</text>
+  <rect x="920" y="360" width="340" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1090.0" y="394.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">Glacier Instant Retrieval</text>
+  <line x1="230" y1="380" x2="230" y2="438" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="305" y="415" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">いいえ（待てる）</text>
+  <rect x="40" y="440" width="380" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="230.0" y="474.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">半日〜2 日、待てる？</text>
+  <line x1="420" y1="460" x2="518" y2="460" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="469.0" y="452" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">はい</text>
+  <rect x="520" y="435" width="380" height="50" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="710.0" y="464.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">Glacier Deep Archive</text>
+  <path d="M 230 500 C 230 525, 300 525, 516 525" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="370" y="517" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">数分〜半日なら</text>
+  <rect x="520" y="500" width="380" height="50" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="710.0" y="529.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">Glacier Flexible Retrieval</text>
+  <text x="40" y="595" font-size="15" font-weight="bold" text-anchor="start" fill="#374151">決める前に、最低保存期間（すぐ消すなら Standard）と、1 個の大きさ（128 KB より小さいなら Standard）を確かめる</text>
+</svg>

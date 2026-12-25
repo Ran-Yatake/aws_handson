@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">コミットメントは「いつも動いている分」に合わせる</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">停止スケジュールを入れた後の、平日 1 日の台数（7 台分のコミットメント）</text>
+  <line x1="90.0" y1="460.0" x2="858.0" y2="460.0" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="465" font-size="14" text-anchor="end" fill="#374151">0 台</text>
+  <line x1="90.0" y1="292.0" x2="858.0" y2="292.0" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="297" font-size="14" text-anchor="end" fill="#374151">7 台</text>
+  <line x1="90.0" y1="172.0" x2="858.0" y2="172.0" stroke="#D1D5DB" stroke-width="1"/>
+  <text x="80" y="177" font-size="14" text-anchor="end" fill="#374151">12 台</text>
+  <rect x="91.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <text x="106.0" y="482" font-size="13" text-anchor="middle" fill="#374151">0 時</text>
+  <rect x="123.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="155.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="187.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="219.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <text x="234.0" y="482" font-size="13" text-anchor="middle" fill="#374151">4 時</text>
+  <rect x="251.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="283.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="315.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="347.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="347.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <text x="362.0" y="482" font-size="13" text-anchor="middle" fill="#374151">8 時</text>
+  <rect x="379.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="379.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="411.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="411.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="443.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="443.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="475.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="475.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <text x="490.0" y="482" font-size="13" text-anchor="middle" fill="#374151">12 時</text>
+  <rect x="507.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="507.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="539.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="539.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="571.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="571.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="603.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="603.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <text x="618.0" y="482" font-size="13" text-anchor="middle" fill="#374151">16 時</text>
+  <rect x="635.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="635.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="667.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="667.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="699.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="699.0" y="172.0" width="30.0" height="120.0" rx="0" fill="#93C5FD" stroke="none" />
+  <rect x="731.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <text x="746.0" y="482" font-size="13" text-anchor="middle" fill="#374151">20 時</text>
+  <rect x="763.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="795.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <rect x="827.0" y="292.0" width="30.0" height="168.0" rx="0" fill="#C4B5FD" stroke="none" />
+  <line x1="90.0" y1="292.0" x2="858.0" y2="292.0" stroke="#7E22CE" stroke-width="3"/>
+  <line x1="90.0" y1="172.0" x2="858.0" y2="172.0" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="474" y="388" font-size="17" font-weight="bold" text-anchor="middle" fill="#5B21B6">Savings Plans（割引・使わなくても払う）</text>
+  <text x="538" y="236.79999999999998" font-size="16" font-weight="bold" text-anchor="middle" fill="#1D4ED8">オンデマンド（日中だけ）</text>
+  <text x="218" y="224.79999999999998" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">12 台分を約束すると</text>
+  <text x="218" y="246.39999999999998" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">ここが無駄になる</text>
+  <rect x="900" y="150" width="270" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1035.0" y="198.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">7 台分を約束</text>
+  <text x="1035.0" y="222.5" font-size="15" text-anchor="middle" fill="#374151">使用率 100%</text>
+  <text x="1035.0" y="244.5" font-size="15" text-anchor="middle" fill="#374151">オンデマンドより -23.9%</text>
+  <rect x="900" y="310" width="270" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1035.0" y="358.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#B91C1C">12 台分を約束</text>
+  <text x="1035.0" y="382.5" font-size="15" text-anchor="middle" fill="#374151">使用率 73.2%</text>
+  <text x="1035.0" y="404.5" font-size="15" text-anchor="middle" fill="#374151">オンデマンドより -4.4%</text>
+  <rect x="40" y="520" width="1130" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="551.0" font-size="15" text-anchor="start" fill="#374151">先に無駄を減らしてから、残った「いつも動いている分」だけを約束する（割引率 30% は練習用の値）</text>
+</svg>

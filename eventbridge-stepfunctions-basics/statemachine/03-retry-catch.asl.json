@@ -1,0 +1,323 @@
+{
+  "Comment": "こもれび清掃サービス：Retry と Catch を足した形（05 章）",
+  "QueryLanguage": "JSONata",
+  "StartAt": "SaveRequest",
+  "States": {
+    "SaveRequest": {
+      "Type": "Task",
+      "Comment": "依頼を DynamoDB に記録する（Lambda なし）",
+      "Resource": "arn:aws:states:::dynamodb:putItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Item": {
+          "request_id": {
+            "S": "{% $states.input.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          },
+          "status": {
+            "S": "RECEIVED"
+          },
+          "customer": {
+            "S": "{% $states.input.customer %}"
+          },
+          "area": {
+            "S": "{% $states.input.area %}"
+          },
+          "service": {
+            "S": "{% $states.input.service %}"
+          },
+          "visit_date": {
+            "S": "{% $states.input.visit_date %}"
+          },
+          "amount": {
+            "N": "{% $string($states.input.amount) %}"
+          },
+          "received_at": {
+            "S": "{% $states.context.State.EnteredTime %}"
+          }
+        }
+      },
+      "Assign": {
+        "req": "{% $states.input %}"
+      },
+      "Next": "MakeRoomSheets"
+    },
+    "MakeRoomSheets": {
+      "Type": "Map",
+      "Comment": "部屋の数だけ、同じ処理（作業票の作成）をくり返す",
+      "Items": "{% $req.rooms %}",
+      "MaxConcurrency": 3,
+      "ItemSelector": {
+        "number": "{% $states.context.Map.Item.Index + 1 %}",
+        "room": "{% $states.context.Map.Item.Value %}"
+      },
+      "ItemProcessor": {
+        "ProcessorConfig": {
+          "Mode": "INLINE"
+        },
+        "StartAt": "SaveRoomSheet",
+        "States": {
+          "SaveRoomSheet": {
+            "Type": "Task",
+            "Resource": "arn:aws:states:::dynamodb:putItem",
+            "Arguments": {
+              "TableName": "komorebi-requests",
+              "Item": {
+                "request_id": {
+                  "S": "{% $req.request_id %}"
+                },
+                "record": {
+                  "S": "{% 'ROOM#' & $string($states.input.number) %}"
+                },
+                "room_name": {
+                  "S": "{% $states.input.room.name %}"
+                },
+                "minutes": {
+                  "N": "{% $string($states.input.room.minutes) %}"
+                }
+              }
+            },
+            "Output": {
+              "minutes": "{% $states.input.room.minutes %}"
+            },
+            "End": true
+          }
+        }
+      },
+      "Assign": {
+        "total_minutes": "{% $sum($states.result.minutes) %}"
+      },
+      "Next": "ArrangeVisit"
+    },
+    "ArrangeVisit": {
+      "Type": "Parallel",
+      "Comment": "班の割り当てと道具の予約を、同時に進める",
+      "Branches": [
+        {
+          "StartAt": "FindStaff",
+          "States": {
+            "FindStaff": {
+              "Type": "Task",
+              "Comment": "作業の班を決める（Lambda）",
+              "Resource": "arn:aws:states:::lambda:invoke",
+              "Arguments": {
+                "FunctionName": "komorebi-assign-staff",
+                "Payload": {
+                  "request_id": "{% $req.request_id %}",
+                  "area": "{% $req.area %}",
+                  "visit_date": "{% $req.visit_date %}",
+                  "minutes": "{% $total_minutes %}",
+                  "simulate": "{% $exists($req.simulate) ? $req.simulate : 'none' %}",
+                  "attempt": "{% $exists($states.context.State.RetryCount) ? $states.context.State.RetryCount : 0 %}"
+                }
+              },
+              "Output": "{% $states.result.Payload %}",
+              "Retry": [
+                {
+                  "ErrorEquals": [
+                    "ScheduleSystemBusy"
+                  ],
+                  "IntervalSeconds": 2,
+                  "BackoffRate": 2,
+                  "MaxAttempts": 3
+                },
+                {
+                  "ErrorEquals": [
+                    "Lambda.ServiceException",
+                    "Lambda.AWSLambdaException",
+                    "Lambda.SdkClientException",
+                    "Lambda.TooManyRequestsException"
+                  ],
+                  "IntervalSeconds": 1,
+                  "BackoffRate": 2,
+                  "MaxAttempts": 3,
+                  "JitterStrategy": "FULL"
+                }
+              ],
+              "Catch": [
+                {
+                  "ErrorEquals": [
+                    "NoStaffError"
+                  ],
+                  "Next": "NoStaff"
+                }
+              ],
+              "End": true
+            },
+            "NoStaff": {
+              "Type": "Pass",
+              "Comment": "行ける班がなかった（業務上のエラー）",
+              "Output": {
+                "found": false,
+                "reason": "{% $states.input.Cause %}"
+              },
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "ReserveSupplies",
+          "States": {
+            "ReserveSupplies": {
+              "Type": "Task",
+              "Comment": "道具を予約する（AWS SDK 統合で DynamoDB に書く）",
+              "Resource": "arn:aws:states:::aws-sdk:dynamodb:putItem",
+              "Arguments": {
+                "TableName": "komorebi-requests",
+                "Item": {
+                  "request_id": {
+                    "S": "{% $req.request_id %}"
+                  },
+                  "record": {
+                    "S": "SUPPLIES"
+                  },
+                  "items": {
+                    "S": "{% $req.service = 'window' ? 'スクイジー・脚立' : 'モップ・洗剤' %}"
+                  }
+                }
+              },
+              "Output": {
+                "reserved": true
+              },
+              "End": true
+            }
+          }
+        }
+      ],
+      "Assign": {
+        "staff": "{% $states.result[0] %}"
+      },
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "Assign": {
+            "error_info": "{% $states.errorOutput %}"
+          },
+          "Next": "MarkFailed"
+        }
+      ],
+      "Next": "HasStaff"
+    },
+    "HasStaff": {
+      "Type": "Choice",
+      "Comment": "行ける班が見つかったか",
+      "Choices": [
+        {
+          "Condition": "{% $staff.found = false %}",
+          "Next": "MarkNoStaff"
+        }
+      ],
+      "Default": "CheckAmount"
+    },
+    "CheckAmount": {
+      "Type": "Choice",
+      "Comment": "3 万円以上かどうかで分ける",
+      "Choices": [
+        {
+          "Condition": "{% $req.amount >= 30000 %}",
+          "Next": "HoldForReview"
+        }
+      ],
+      "Default": "ConfirmRequest"
+    },
+    "HoldForReview": {
+      "Type": "Wait",
+      "Comment": "高額の依頼は、いったん待つ（06 章で「人の承認待ち」に置きかえる）",
+      "Seconds": 10,
+      "Next": "ConfirmRequest"
+    },
+    "ConfirmRequest": {
+      "Type": "Task",
+      "Comment": "班の名前を書いて「確定」にする",
+      "Resource": "arn:aws:states:::dynamodb:updateItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Key": {
+          "request_id": {
+            "S": "{% $req.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          }
+        },
+        "UpdateExpression": "SET #s = :s, team = :team",
+        "ExpressionAttributeNames": {
+          "#s": "status"
+        },
+        "ExpressionAttributeValues": {
+          ":s": {
+            "S": "CONFIRMED"
+          },
+          ":team": {
+            "S": "{% $staff.team %}"
+          }
+        }
+      },
+      "End": true
+    },
+    "MarkNoStaff": {
+      "Type": "Task",
+      "Comment": "担当者が手で割り当てるために「班なし」にする",
+      "Resource": "arn:aws:states:::dynamodb:updateItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Key": {
+          "request_id": {
+            "S": "{% $req.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          }
+        },
+        "UpdateExpression": "SET #s = :s",
+        "ExpressionAttributeNames": {
+          "#s": "status"
+        },
+        "ExpressionAttributeValues": {
+          ":s": {
+            "S": "NO_STAFF"
+          }
+        }
+      },
+      "End": true
+    },
+    "MarkFailed": {
+      "Type": "Task",
+      "Comment": "記録を「失敗」にする（後始末）",
+      "Resource": "arn:aws:states:::dynamodb:updateItem",
+      "Arguments": {
+        "TableName": "komorebi-requests",
+        "Key": {
+          "request_id": {
+            "S": "{% $req.request_id %}"
+          },
+          "record": {
+            "S": "REQUEST"
+          }
+        },
+        "UpdateExpression": "SET #s = :s, reason = :reason",
+        "ExpressionAttributeNames": {
+          "#s": "status"
+        },
+        "ExpressionAttributeValues": {
+          ":s": {
+            "S": "FAILED"
+          },
+          ":reason": {
+            "S": "{% $error_info.Error %}"
+          }
+        }
+      },
+      "Next": "RequestFailed"
+    },
+    "RequestFailed": {
+      "Type": "Fail",
+      "Error": "RequestFailed",
+      "Cause": "{% '手配に失敗しました: ' & $error_info.Error %}"
+    }
+  }
+}

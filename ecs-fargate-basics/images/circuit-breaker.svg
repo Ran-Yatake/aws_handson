@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="520" viewBox="0 0 1240 520" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">デプロイサーキットブレーカー</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">新しいタスクが失敗し続けたら、デプロイをやめて、前の版に自動で戻す</text>
+  <rect x="40" y="140" width="200" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="140.0" y="184.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">新しい版を指定</text>
+  <text x="140.0" y="206.5" font-size="13" text-anchor="middle" fill="#374151">タグの打ち間違い</text>
+  <text x="140.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">v9（存在しない）</text>
+  <rect x="310" y="140" width="260" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="440.0" y="184.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">起動に失敗</text>
+  <text x="440.0" y="206.5" font-size="13" text-anchor="middle" fill="#374151">1 回目 ✕ 2 回目 ✕ 3 回目 ✕</text>
+  <text x="440.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">イメージが見つからない</text>
+  <rect x="640" y="140" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="760.0" y="184.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">しきい値に到達</text>
+  <text x="760.0" y="206.5" font-size="13" text-anchor="middle" fill="#374151">希望数の 50%</text>
+  <text x="760.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">（最小 3・最大 200）</text>
+  <rect x="950" y="140" width="250" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1075.0" y="184.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">ロールバック</text>
+  <text x="1075.0" y="206.5" font-size="13" text-anchor="middle" fill="#374151">最後に成功した版に戻す</text>
+  <text x="1075.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">デプロイは FAILED</text>
+  <line x1="240" y1="200" x2="308" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="570" y1="200" x2="638" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="880" y1="200" x2="948" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="300" width="1160" height="70" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="620.0" y="340.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">その間も、古い版のタスク 2 個は動き続ける（最小 100%）→ お客さんは気づかない</text>
+  <rect x="40" y="400" width="1160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="428.5" font-size="15" text-anchor="start" fill="#374151">オフのままだと：いつまでも起動をやり直し、デプロイが「進行中」のまま終わらない</text>
+  <rect x="40" y="455" width="1160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="483.5" font-size="15" text-anchor="start" fill="#374151">起動はするが中身が悪い（エラーが増えた など）は、CloudWatch アラームによる失敗の検出と組み合わせる</text>
+</svg>

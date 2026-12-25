@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+<text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">止めずに引っ越す：ルートは「細かいほう」が勝つ</text>
+<text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">本社のルートテーブルの変化。/16 のピアリングが残っている間は、/8 の Transit Gateway は使われない</text>
+<circle cx="54" cy="148" r="15" fill="#1F2937"/>
+<text x="54" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+<text x="76" y="154" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">いまの状態</text>
+<rect x="40" y="175" width="340" height="38" fill="#D1FAE5" stroke="#059669" stroke-width="1.5"/>
+<text x="50" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#059669">送信先</text>
+<text x="215" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#059669">ターゲット</text>
+<rect x="40" y="213" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="50" y="236.68" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<text x="215" y="236.68" font-size="13" text-anchor="start" fill="#374151">local</text>
+<rect x="40" y="251" width="340" height="38" fill="#D1FAE5" stroke="#9CA3AF" stroke-width="1"/>
+<text x="50" y="274.68" font-size="13" text-anchor="start" fill="#374151">10.30.0.0/16</text>
+<text x="215" y="274.68" font-size="13" text-anchor="start" fill="#374151">pcx（使われる）</text>
+<rect x="40" y="289" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="50" y="312.68" font-size="13" text-anchor="start" fill="#374151">0.0.0.0/0</text>
+<text x="215" y="312.68" font-size="13" text-anchor="start" fill="#374151">igw</text>
+<circle cx="444" cy="148" r="15" fill="#1F2937"/>
+<text x="444" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+<text x="466" y="154" font-size="16" font-weight="bold" text-anchor="start" fill="#B45309">/8 のルートを足す</text>
+<rect x="430" y="175" width="340" height="38" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+<text x="440" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#B45309">送信先</text>
+<text x="605" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#B45309">ターゲット</text>
+<rect x="430" y="213" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="440" y="236.68" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<text x="605" y="236.68" font-size="13" text-anchor="start" fill="#374151">local</text>
+<rect x="430" y="251" width="340" height="38" fill="#D1FAE5" stroke="#9CA3AF" stroke-width="1"/>
+<text x="440" y="274.68" font-size="13" text-anchor="start" fill="#374151">10.30.0.0/16</text>
+<text x="605" y="274.68" font-size="13" text-anchor="start" fill="#374151">pcx（使われる）</text>
+<rect x="430" y="289" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="440" y="312.68" font-size="13" text-anchor="start" fill="#374151">10.0.0.0/8</text>
+<text x="605" y="312.68" font-size="13" text-anchor="start" fill="#374151">tgw（待機）</text>
+<rect x="430" y="327" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="440" y="350.68" font-size="13" text-anchor="start" fill="#374151">0.0.0.0/0</text>
+<text x="605" y="350.68" font-size="13" text-anchor="start" fill="#374151">igw</text>
+<circle cx="834" cy="148" r="15" fill="#1F2937"/>
+<text x="834" y="153.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+<text x="856" y="154" font-size="16" font-weight="bold" text-anchor="start" fill="#C2410C">/16 のルートを消す</text>
+<rect x="820" y="175" width="340" height="38" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.5"/>
+<text x="830" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">送信先</text>
+<text x="995" y="198.68" font-size="13" font-weight="bold" text-anchor="start" fill="#C2410C">ターゲット</text>
+<rect x="820" y="213" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="830" y="236.68" font-size="13" text-anchor="start" fill="#374151">10.10.0.0/16</text>
+<text x="995" y="236.68" font-size="13" text-anchor="start" fill="#374151">local</text>
+<rect x="820" y="251" width="340" height="38" fill="#FFEDD5" stroke="#9CA3AF" stroke-width="1"/>
+<text x="830" y="274.68" font-size="13" text-anchor="start" fill="#374151">10.0.0.0/8</text>
+<text x="995" y="274.68" font-size="13" text-anchor="start" fill="#374151">tgw（使われる）</text>
+<rect x="820" y="289" width="340" height="38" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+<text x="830" y="312.68" font-size="13" text-anchor="start" fill="#374151">0.0.0.0/0</text>
+<text x="995" y="312.68" font-size="13" text-anchor="start" fill="#374151">igw</text>
+<line x1="384" y1="250" x2="426" y2="250" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="774" y1="250" x2="816" y2="250" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="600" y="410" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">宛先 10.30.0.10 は /16 にも /8 にも当てはまる → 一致が長い /16 が選ばれる（ロンゲストプレフィックスマッチ）</text>
+<rect x="40" y="450" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+<text x="60" y="483.5" font-size="15" text-anchor="start" fill="#374151">うまくいかなければ、/16 のルートを足し直すだけで元に戻せる。全部の VPC で切り替わったら、ピアリング接続を削除する</text>
+</svg>

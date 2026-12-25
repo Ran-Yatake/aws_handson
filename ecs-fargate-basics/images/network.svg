@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="640" viewBox="0 0 1240 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ネットワークとセキュリティグループ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">NAT ゲートウェイを使わず、パブリックサブネットに置く。入口は ALB だけにしぼる</text>
+  <rect x="40" y="250" width="140" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="110.0" y="294.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <rect x="260" y="220" width="270" height="140" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="395" y="250" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">ALB（mamezo-alb-sg）</text>
+  <text x="395" y="280" font-size="14" text-anchor="middle" fill="#374151">80 番 ← 0.0.0.0/0</text>
+  <text x="395" y="310" font-size="14" text-anchor="middle" fill="#374151">ターゲットグループへ転送</text>
+  <line x1="180" y1="290" x2="258" y2="290" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="219.0" y="280" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">80</text>
+  <rect x="690" y="130" width="270" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="825" y="160" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">タスク（mamezo-task-sg）</text>
+  <text x="825" y="190" font-size="14" text-anchor="middle" fill="#374151">8000 番 ← ALB の SG だけ</text>
+  <text x="825" y="220" font-size="14" text-anchor="middle" fill="#374151">10.0.x.x ＋ パブリック IP</text>
+  <rect x="690" y="320" width="270" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="825" y="350" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">タスク（mamezo-task-sg）</text>
+  <text x="825" y="380" font-size="14" text-anchor="middle" fill="#374151">8000 番 ← ALB の SG だけ</text>
+  <text x="825" y="410" font-size="14" text-anchor="middle" fill="#374151">10.0.x.x ＋ パブリック IP</text>
+  <line x1="530" y1="270" x2="688" y2="205" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="600" y="222" font-size="13" font-weight="bold" text-anchor="middle" fill="#9333EA">8000</text>
+  <line x1="530" y1="310" x2="688" y2="375" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="600" y="362" font-size="13" font-weight="bold" text-anchor="middle" fill="#9333EA">8000</text>
+  <rect x="1050" y="220" width="160" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1130.0" y="264.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">AWS の API</text>
+  <text x="1130.0" y="286.0" font-size="13" text-anchor="middle" fill="#374151">ECR</text>
+  <text x="1130.0" y="306.0" font-size="13" text-anchor="middle" fill="#374151">CloudWatch Logs</text>
+  <text x="1130.0" y="326.0" font-size="13" text-anchor="middle" fill="#374151">Parameter Store</text>
+  <line x1="960" y1="210" x2="1048" y2="265" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <line x1="960" y1="370" x2="1048" y2="315" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <path d="M 110 332 C 110 475, 500 500, 700 440" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrR)"/>
+  <text x="330" y="490" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">直接のアクセスは、SG が止める ✕</text>
+  <rect x="40" y="515" width="1160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="543.1" font-size="14" text-anchor="start" fill="#374151">ターゲットタイプは ip：Fargate のタスクは EC2 ではなく「IP アドレス」として登録される（インスタンス ID がない）</text>
+  <rect x="40" y="575" width="1160" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="603.1" font-size="14" text-anchor="start" fill="#374151">本番では：タスクはプライベートサブネットに置き、NAT ゲートウェイか VPC エンドポイント経由で AWS の API に出る</text>
+</svg>

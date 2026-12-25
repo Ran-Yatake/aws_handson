@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#9333EA"/>
+  <rect x="60" y="45" width="120" height="40" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="120.0" y="70.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F46E5">入門編</text>
+  <text x="60" y="145" font-size="40" font-weight="bold" text-anchor="start" fill="#1F2937">EventBridge と Step Functions で業務を自動化しよう</text>
+  <text x="60" y="195" font-size="28" font-weight="bold" text-anchor="start" fill="#9333EA">〜スケジュール・分岐・リトライ・承認待ち〜</text>
+  <text x="60" y="235" font-size="17" text-anchor="start" fill="#4B5563">架空の「こもれび清掃サービス」の、作業依頼の受付から割り当てまでを自動でつなぐ</text>
+  <rect x="60" y="290" width="170" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="145.0" y="325.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">作業依頼</text>
+  <text x="145.0" y="347.5" font-size="13" text-anchor="middle" fill="#374151">受付から</text>
+  <rect x="60" y="420" width="170" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="145.0" y="455.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F766E">Scheduler</text>
+  <text x="145.0" y="477.5" font-size="13" text-anchor="middle" fill="#374151">平日 9:00</text>
+  <rect x="310" y="350" width="190" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="405.0" y="395.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">EventBridge</text>
+  <text x="405.0" y="417.5" font-size="13" text-anchor="middle" fill="#374151">イベントバスとルール</text>
+  <line x1="230" y1="330" x2="308" y2="380" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="230" y1="460" x2="308" y2="420" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="580" y="275" width="560" height="265" rx="12" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="600" y="303" font-size="17" font-weight="bold" text-anchor="start" fill="#C2410C">Step Functions のステートマシン</text>
+  <line x1="500" y1="400" x2="578" y2="400" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="600" y="365" width="110" height="70" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="655.0" y="395.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">記録</text>
+  <text x="655.0" y="416.0" font-size="12" text-anchor="middle" fill="#374151">DynamoDB</text>
+  <rect x="740" y="365" width="110" height="70" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="795.0" y="395.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">割り当て</text>
+  <text x="795.0" y="416.0" font-size="12" text-anchor="middle" fill="#374151">Retry / Catch</text>
+  <rect x="880" y="320" width="110" height="60" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="935.0" y="353.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#374151">3 万円未満</text>
+  <rect x="880" y="430" width="110" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="935.0" y="460.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">承認待ち</text>
+  <text x="935.0" y="481.0" font-size="12" text-anchor="middle" fill="#374151">責任者の返事</text>
+  <rect x="1020" y="365" width="100" height="70" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1070.0" y="405.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">確定</text>
+  <line x1="710" y1="400" x2="738" y2="400" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="850" y1="390" x2="878" y2="355" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="850" y1="410" x2="878" y2="460" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="990" y1="355" x2="1018" y2="385" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="990" y1="460" x2="1018" y2="415" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="60" y="600" font-size="16" text-anchor="start" fill="#4B5563">Amazon EventBridge ・ EventBridge Scheduler ・ AWS Step Functions ・ AWS CDK（答え合わせ）</text>
+</svg>

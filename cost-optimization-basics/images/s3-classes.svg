@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">S3 のストレージクラス：置く料金と、取り出す料金</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">右に行くほど「置く」のは安いが、「取り出す」料金や最低保存期間が付く</text>
+  <rect x="40" y="130" width="205" height="190" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="142.5" y="188.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">Standard</text>
+  <text x="142.5" y="211.0" font-size="14" text-anchor="middle" fill="#374151">よく使う</text>
+  <text x="142.5" y="232.0" font-size="14" text-anchor="middle" fill="#374151">取り出し料金なし</text>
+  <text x="142.5" y="253.0" font-size="14" text-anchor="middle" fill="#374151">最低期間なし</text>
+  <text x="142.5" y="274.0" font-size="14" text-anchor="middle" fill="#374151">すぐ読める</text>
+  <line x1="245" y1="225" x2="266" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="268" y="130" width="205" height="190" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="370.5" y="188.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">Standard-IA</text>
+  <text x="370.5" y="211.0" font-size="14" text-anchor="middle" fill="#374151">月に 1 回くらい</text>
+  <text x="370.5" y="232.0" font-size="14" text-anchor="middle" fill="#374151">取り出し料金あり</text>
+  <text x="370.5" y="253.0" font-size="14" text-anchor="middle" fill="#374151">最低 30 日</text>
+  <text x="370.5" y="274.0" font-size="14" text-anchor="middle" fill="#374151">すぐ読める</text>
+  <line x1="473" y1="225" x2="494" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="496" y="130" width="205" height="190" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="598.5" y="188.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">Glacier Instant</text>
+  <text x="598.5" y="211.0" font-size="14" text-anchor="middle" fill="#374151">3 か月に 1 回</text>
+  <text x="598.5" y="232.0" font-size="14" text-anchor="middle" fill="#374151">取り出し料金あり</text>
+  <text x="598.5" y="253.0" font-size="14" text-anchor="middle" fill="#374151">最低 90 日</text>
+  <text x="598.5" y="274.0" font-size="14" text-anchor="middle" fill="#374151">すぐ読める</text>
+  <line x1="701" y1="225" x2="722" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="724" y="130" width="205" height="190" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="826.5" y="188.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">Glacier Flexible</text>
+  <text x="826.5" y="211.0" font-size="14" text-anchor="middle" fill="#374151">年に 1 回</text>
+  <text x="826.5" y="232.0" font-size="14" text-anchor="middle" fill="#374151">取り出し料金あり</text>
+  <text x="826.5" y="253.0" font-size="14" text-anchor="middle" fill="#374151">最低 90 日</text>
+  <text x="826.5" y="274.0" font-size="14" text-anchor="middle" fill="#374151">数分〜数時間待つ</text>
+  <line x1="929" y1="225" x2="950" y2="225" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="952" y="130" width="205" height="190" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1054.5" y="188.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">Deep Archive</text>
+  <text x="1054.5" y="211.0" font-size="14" text-anchor="middle" fill="#374151">年に 1 回未満</text>
+  <text x="1054.5" y="232.0" font-size="14" text-anchor="middle" fill="#374151">取り出し料金あり</text>
+  <text x="1054.5" y="253.0" font-size="14" text-anchor="middle" fill="#374151">最低 180 日</text>
+  <text x="1054.5" y="274.0" font-size="14" text-anchor="middle" fill="#374151">数時間待つ</text>
+  <rect x="40" y="360" width="540" height="100" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="310.0" y="394.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Intelligent-Tiering</text>
+  <text x="310.0" y="417.0" font-size="14" text-anchor="middle" fill="#374151">使われ方が分からないとき。自動で移動・取り出し料金なし</text>
+  <text x="310.0" y="438.0" font-size="14" text-anchor="middle" fill="#374151">（オブジェクトごとの監視料金がある）</text>
+  <rect x="612" y="360" width="545" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="884.5" y="394.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">One Zone-IA</text>
+  <text x="884.5" y="417.0" font-size="14" text-anchor="middle" fill="#374151">1 つの AZ だけに置く。作り直せるデータ向け</text>
+  <text x="884.5" y="438.0" font-size="14" text-anchor="middle" fill="#374151">（AZ の障害に弱い）</text>
+  <rect x="40" y="490" width="1118" height="45" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="518.5" font-size="15" text-anchor="start" fill="#374151">ライフサイクルルールで「30 日たったら IA、90 日たったら Glacier Instant」のように自動で移せる</text>
+</svg>

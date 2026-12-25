@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="760" viewBox="0 0 1300 760" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker></defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">全体構成図</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">左：A コース（全員）／ 右：B コース（自分のドメインがある人だけ）。丸数字は章の番号</text>
+  <rect x="40" y="120" width="620" height="560" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="56" y="146" font-size="16" font-weight="bold" text-anchor="start" fill="#059669">A コース：東京リージョン（ap-northeast-1）</text>
+  <rect x="70" y="170" width="240" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="190.0" y="210.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">プライベートホストゾーン</text>
+  <text x="190.0" y="231.2" font-size="13" text-anchor="middle" fill="#374151">yamabiko.example.com</text>
+  <circle cx="70" cy="170" r="15" fill="#1F2937"/>
+  <text x="70" y="175.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="390" y="170" width="240" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="510.0" y="210.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">ヘルスチェック</text>
+  <text x="510.0" y="231.2" font-size="13" text-anchor="middle" fill="#374151">CloudWatch アラームを見る</text>
+  <circle cx="390" cy="170" r="15" fill="#1F2937"/>
+  <text x="390" y="175.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="388" y1="215" x2="312" y2="215" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="70" y="310" width="560" height="230" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="86" y="336" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">VPC  10.20.0.0/16</text>
+  <rect x="100" y="370" width="230" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="215.0" y="420.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#C2410C">EC2（yamabiko-client）</text>
+  <text x="215.0" y="441.2" font-size="13" text-anchor="middle" fill="#374151">dig で名前を調べる</text>
+  <text x="215.0" y="462.2" font-size="13" text-anchor="middle" fill="#374151">小さな Web サーバー</text>
+  <circle cx="100" cy="370" r="15" fill="#1F2937"/>
+  <text x="100" y="375.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="400" y="370" width="200" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="500.0" y="420.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">VPC の DNS</text>
+  <text x="500.0" y="441.2" font-size="13" text-anchor="middle" fill="#374151">Route 53 Resolver</text>
+  <text x="500.0" y="462.2" font-size="13" text-anchor="middle" fill="#374151">169.254.169.253</text>
+  <line x1="330" y1="435" x2="398" y2="435" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="364.0" y="425.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">dig</text>
+  <line x1="500" y1="368" x2="250" y2="262" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <rect x="70" y="570" width="240" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="190.0" y="605.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">あなた</text>
+  <text x="190.0" y="626.2" font-size="13" text-anchor="middle" fill="#374151">Session Manager でつなぐ</text>
+  <line x1="190" y1="568" x2="205" y2="502" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="390" y="570" width="240" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="510.0" y="605.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">CloudWatch アラーム</text>
+  <text x="510.0" y="626.2" font-size="13" text-anchor="middle" fill="#374151">yamabiko-desk-alarm</text>
+  <circle cx="390" cy="570" r="15" fill="#1F2937"/>
+  <text x="390" y="575.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <path d="M 632 610 C 652 610, 652 215, 632 215" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="690" y="120" width="570" height="560" rx="12" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="706" y="146" font-size="16" font-weight="bold" text-anchor="start" fill="#4F46E5">B コース：インターネットに公開</text>
+  <rect x="720" y="170" width="200" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="820.0" y="210.8" font-size="15" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <text x="820.0" y="230.8" font-size="12" text-anchor="middle" fill="#374151">https://camp.example.com</text>
+  <rect x="1010" y="170" width="220" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1120.0" y="210.2" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">公開ホストゾーン</text>
+  <text x="1120.0" y="231.2" font-size="13" text-anchor="middle" fill="#374151">エイリアス A・AAAA</text>
+  <circle cx="1010" cy="170" r="15" fill="#1F2937"/>
+  <text x="1010" y="175.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="920" y1="215" x2="1008" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="964.0" y="205.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">名前は？</text>
+  <rect x="720" y="370" width="200" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="820.0" y="410.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="820.0" y="431.6" font-size="13" text-anchor="middle" fill="#374151">代替ドメイン名</text>
+  <text x="820.0" y="452.6" font-size="13" text-anchor="middle" fill="#374151">HTTP → HTTPS</text>
+  <circle cx="720" cy="370" r="15" fill="#1F2937"/>
+  <text x="720" y="375.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <line x1="820" y1="262" x2="820" y2="368" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="855" y="320" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">HTTPS</text>
+  <rect x="1010" y="340" width="220" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1120.0" y="390.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">ACM（us-east-1）</text>
+  <text x="1120.0" y="411.6" font-size="13" text-anchor="middle" fill="#374151">DNS 検証の証明書</text>
+  <circle cx="1010" cy="340" r="15" fill="#1F2937"/>
+  <text x="1010" y="345.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1008" y1="410" x2="922" y2="420" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <line x1="1120" y1="338" x2="1120" y2="262" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="1180" y="305" font-size="13" font-weight="bold" text-anchor="middle" fill="#EA580C">検証用 CNAME</text>
+  <rect x="720" y="560" width="200" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="820.0" y="600.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">S3 バケット</text>
+  <text x="820.0" y="621.6" font-size="13" text-anchor="middle" fill="#374151">非公開・OAC</text>
+  <circle cx="720" cy="560" r="15" fill="#1F2937"/>
+  <text x="720" y="565.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <line x1="820" y1="482" x2="820" y2="558" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="970" y="520" font-size="13" text-anchor="start" fill="#4B5563">※ example.com は例。</text>
+  <text x="970" y="542" font-size="13" text-anchor="start" fill="#4B5563">自分のドメインに読み替える</text>
+  <rect x="40" y="695" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="725.0" font-size="15" text-anchor="start" fill="#374151">A だけで教材は完結します。B は自分のドメインと、ホストゾーンの月額が必要です</text>
+</svg>

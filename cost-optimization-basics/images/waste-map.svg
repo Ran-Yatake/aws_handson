@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">無駄は、こうして生まれる</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">この章で「わざと」作り、見つけて、その日のうちに消すもの</text>
+  <rect x="40" y="130" width="260" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="170.0" y="178.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">EBS ボリューム</text>
+  <text x="170.0" y="202.5" font-size="15" text-anchor="middle" fill="#374151">インスタンスを消したのに、</text>
+  <text x="170.0" y="224.5" font-size="15" text-anchor="middle" fill="#374151">ディスクだけ残った</text>
+  <circle cx="40" cy="130" r="15" fill="#1F2937"/>
+  <text x="40" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="170" y1="260" x2="170" y2="308" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="310" width="260" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="170.0" y="342.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">見つける目印</text>
+  <text x="170.0" y="367.0" font-size="16" text-anchor="middle" fill="#374151">状態が「使用可能」</text>
+  <line x1="170" y1="390" x2="170" y2="438" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="328" y="130" width="260" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="458.0" y="178.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#2563EB">Elastic IP</text>
+  <text x="458.0" y="202.5" font-size="15" text-anchor="middle" fill="#374151">確保したまま、</text>
+  <text x="458.0" y="224.5" font-size="15" text-anchor="middle" fill="#374151">どこにも付けていない</text>
+  <circle cx="328" cy="130" r="15" fill="#1F2937"/>
+  <text x="328" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="458" y1="260" x2="458" y2="308" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="328" y="310" width="260" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="458.0" y="342.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">見つける目印</text>
+  <text x="458.0" y="367.0" font-size="16" text-anchor="middle" fill="#374151">関連付けがない</text>
+  <line x1="458" y1="390" x2="458" y2="438" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="616" y="130" width="260" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="746.0" y="178.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#B45309">スナップショット</text>
+  <text x="746.0" y="202.5" font-size="15" text-anchor="middle" fill="#374151">作業の前に取って、</text>
+  <text x="746.0" y="224.5" font-size="15" text-anchor="middle" fill="#374151">そのまま忘れた</text>
+  <circle cx="616" cy="130" r="15" fill="#1F2937"/>
+  <text x="616" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="746" y1="260" x2="746" y2="308" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="616" y="310" width="260" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="746.0" y="342.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">見つける目印</text>
+  <text x="746.0" y="367.0" font-size="16" text-anchor="middle" fill="#374151">作成日が古い</text>
+  <line x1="746" y1="390" x2="746" y2="438" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="904" y="130" width="260" height="130" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1034.0" y="178.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#0F766E">ロググループ</text>
+  <text x="1034.0" y="202.5" font-size="15" text-anchor="middle" fill="#374151">保持期間が</text>
+  <text x="1034.0" y="224.5" font-size="15" text-anchor="middle" fill="#374151">「失効しない」のまま</text>
+  <circle cx="904" cy="130" r="15" fill="#1F2937"/>
+  <text x="904" y="135.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="1034" y1="260" x2="1034" y2="308" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="904" y="310" width="260" height="80" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="1034.0" y="342.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#1F2937">見つける目印</text>
+  <text x="1034.0" y="367.0" font-size="16" text-anchor="middle" fill="#374151">保持期間が空</text>
+  <line x1="1034" y1="390" x2="1034" y2="438" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="440" width="1124" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="602.0" y="484.5" font-size="19" font-weight="bold" text-anchor="middle" fill="#B91C1C">人が確かめてから消す</text>
+  <text x="602.0" y="509.5" font-size="16" text-anchor="middle" fill="#374151">だれのもの？ 本当に使っていない？ 消したら戻せる？（ツールは見つけるだけで、消さない）</text>
+</svg>

@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 実習で作るファイル（暗号化したファイル・元に戻したファイル）
+tools/*.enc.json
+tools/restored*
+tools/out/
+
+.env

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="590" viewBox="0 0 1200 590" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">タスク実行ロールとタスクロール</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">「だれが使う権限か」がちがう。SAA でもよく問われる</text>
+  <rect x="40" y="130" width="540" height="330" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="310" y="164" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">タスク実行ロール（task execution role）</text>
+  <rect x="70" y="200" width="200" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="170.0" y="239.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">ECS・Fargate</text>
+  <text x="170.0" y="261.5" font-size="13" text-anchor="middle" fill="#374151">コンテナを動かす側</text>
+  <rect x="360" y="190" width="190" height="50" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="455.0" y="218.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B45309">ECR から取得</text>
+  <rect x="360" y="250" width="190" height="50" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="455.0" y="278.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#0F766E">ログを送る</text>
+  <rect x="360" y="310" width="190" height="50" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="455.0" y="338.5" font-size="14" font-weight="bold" text-anchor="middle" fill="#B91C1C">シークレットの注入</text>
+  <line x1="270" y1="235" x2="358" y2="215" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="270" y1="250" x2="358" y2="275" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="270" y1="270" x2="358" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="70" y="395" font-size="15" font-weight="bold" text-anchor="start" fill="#B91C1C">ないと → イメージが取れず、タスクが起動しない</text>
+  <text x="70" y="428" font-size="14" text-anchor="start" fill="#374151">コンテナの中のアプリからは、この権限は使えない</text>
+  <rect x="620" y="130" width="540" height="330" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890" y="164" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">タスクロール（task role）</text>
+  <rect x="650" y="200" width="200" height="90" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="750.0" y="239.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">アプリ（server.py）</text>
+  <text x="750.0" y="261.5" font-size="13" text-anchor="middle" fill="#374151">コンテナの中のコード</text>
+  <rect x="940" y="200" width="190" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="1035.0" y="239.0" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">Parameter Store</text>
+  <text x="1035.0" y="261.0" font-size="13" text-anchor="middle" fill="#374151">/mamezo/today</text>
+  <line x1="850" y1="245" x2="938" y2="245" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="650" y="330" font-size="14" text-anchor="start" fill="#374151">EC2 のインスタンスプロファイル、</text>
+  <text x="650" y="354" font-size="14" text-anchor="start" fill="#374151">Lambda の実行ロールにあたるもの</text>
+  <text x="650" y="395" font-size="15" font-weight="bold" text-anchor="start" fill="#B91C1C">ないと → 起動はするが、API が失敗する</text>
+  <text x="650" y="428" font-size="14" text-anchor="start" fill="#374151">S3・DynamoDB などを使うなら、ここに足す</text>
+  <rect x="40" y="490" width="1120" height="55" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="523.5" font-size="15" text-anchor="start" fill="#374151">覚え方：起動の「前」に要る権限は実行ロール、起動した「あと」にアプリが使う権限はタスクロール</text>
+</svg>
