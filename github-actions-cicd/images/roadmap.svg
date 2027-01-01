@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">01 から順番に進めよう</text>
+  <rect x="40" y="105" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="60" y="145" font-size="24" font-weight="bold" fill="#0D9488">01</text>
+  <text x="60" y="181" font-size="19" font-weight="bold" fill="#1F2937">全体像</text>
+  <text x="60" y="207" font-size="14" fill="#4B5563">CI/CD と作るもの</text>
+  <rect x="310" y="105" width="240" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="330" y="145" font-size="24" font-weight="bold" fill="#6B7280">02</text>
+  <text x="330" y="181" font-size="19" font-weight="bold" fill="#1F2937">事前準備</text>
+  <text x="330" y="207" font-size="14" fill="#4B5563">公開リポジトリを作る</text>
+  <rect x="580" y="105" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600" y="145" font-size="24" font-weight="bold" fill="#2563EB">03</text>
+  <text x="600" y="181" font-size="19" font-weight="bold" fill="#1F2937">最初のワークフロー</text>
+  <text x="600" y="207" font-size="14" fill="#4B5563">テストと main の保護</text>
+  <rect x="850" y="105" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="870" y="145" font-size="24" font-weight="bold" fill="#EA580C">04</text>
+  <text x="870" y="181" font-size="19" font-weight="bold" fill="#1F2937">OIDC でつなぐ</text>
+  <text x="870" y="207" font-size="14" fill="#4B5563">信頼ポリシーと最小権限</text>
+  <rect x="1120" y="105" width="240" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1140" y="145" font-size="24" font-weight="bold" fill="#4F46E5">05</text>
+  <text x="1140" y="181" font-size="19" font-weight="bold" fill="#1F2937">検証・承認・本番</text>
+  <text x="1140" y="207" font-size="14" fill="#4B5563">同じ成果物を出す</text>
+  <rect x="1120" y="275" width="240" height="120" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="1140" y="315" font-size="24" font-weight="bold" fill="#DB2777">06</text>
+  <text x="1140" y="351" font-size="19" font-weight="bold" fill="#1F2937">CI/CD を守る</text>
+  <text x="1140" y="377" font-size="14" fill="#4B5563">SHA・フォーク・埋め込み</text>
+  <rect x="850" y="275" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="870" y="315" font-size="24" font-weight="bold" fill="#B45309">07</text>
+  <text x="870" y="351" font-size="19" font-weight="bold" fill="#1F2937">調べ方と戻し方</text>
+  <text x="870" y="377" font-size="14" fill="#4B5563">3 つの訓練</text>
+  <rect x="580" y="275" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="600" y="315" font-size="24" font-weight="bold" fill="#DC2626">08</text>
+  <text x="600" y="351" font-size="19" font-weight="bold" fill="#1F2937">後片付け</text>
+  <text x="600" y="377" font-size="14" fill="#4B5563">入口を閉じる</text>
+  <rect x="698" y="293" width="76" height="27" rx="13.5" fill="#DC2626"/>
+  <text x="736.0" y="310" font-size="13" font-weight="bold" text-anchor="middle" fill="#FFFFFF">必ず実施</text>
+  <rect x="310" y="275" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="330" y="315" font-size="24" font-weight="bold" fill="#059669">09</text>
+  <text x="330" y="351" font-size="19" font-weight="bold" fill="#1F2937">発展課題</text>
+  <text x="330" y="377" font-size="14" fill="#4B5563">CodePipeline と比較</text>
+  <polyline points="282,165 308,165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="552,165 578,165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="822,165 848,165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1092,165 1118,165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1240,227 1240,273" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1118,335 1092,335" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="848,335 822,335" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="578,335 552,335" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="308,335 262,335" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="150" y1="290" x2="150" y2="380" stroke="#374151" stroke-width="4"/><path d="M152,292 L250,315 L152,338 z" fill="#059669"/>
+  <text x="60" y="330" font-size="20" font-weight="bold" fill="#059669">ゴール</text>
+</svg>

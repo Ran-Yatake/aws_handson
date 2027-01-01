@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="IAM Identity Center：サインインは 1 回、入口は 1 つ">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">IAM Identity Center：サインインは 1 回、入口は 1 つ</text>
+  <rect x="40" y="120" width="150" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="115.0" y="151.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">aoi</text>
+  <text x="115.0" y="170.3" font-size="12.5" fill="#4B5563" text-anchor="middle">開発者</text>
+  <rect x="40" y="340" width="150" height="70" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="115.0" y="371.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">sora</text>
+  <text x="115.0" y="390.3" font-size="12.5" fill="#4B5563" text-anchor="middle">監査</text>
+  <rect x="240" y="80" width="560" height="390" rx="15" fill="#F8FBFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="256" y="106" font-size="15" fill="#2563EB" font-weight="bold">IAM Identity Center（管理アカウント・東京）</text>
+  <rect x="265" y="125" width="200" height="70" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="365.0" y="156.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">developers</text>
+  <text x="365.0" y="175.3" font-size="12.5" fill="#4B5563" text-anchor="middle">グループ</text>
+  <rect x="265" y="345" width="200" height="70" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="365.0" y="376.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">auditors</text>
+  <text x="365.0" y="395.3" font-size="12.5" fill="#4B5563" text-anchor="middle">グループ</text>
+  <rect x="560" y="125" width="215" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="667.5" y="162.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">Developer</text>
+  <text x="667.5" y="180.8" font-size="12.5" fill="#4B5563" text-anchor="middle">許可セット</text>
+  <text x="667.5" y="199.8" font-size="12.5" fill="#4B5563" text-anchor="middle">PowerUserAccess ＋ Deny</text>
+  <rect x="560" y="330" width="215" height="100" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="667.5" y="367.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">Auditor</text>
+  <text x="667.5" y="385.8" font-size="12.5" fill="#4B5563" text-anchor="middle">許可セット</text>
+  <text x="667.5" y="404.8" font-size="12.5" fill="#4B5563" text-anchor="middle">設定を見るだけ</text>
+  <path d="M192,155 L263,155" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M192,380 L263,380" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M467,160 L558,160" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M467,380 L558,380" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="860" y="90" width="300" height="170" rx="15" fill="#F9FFFC" stroke="#059669" stroke-width="2"/>
+  <text x="876" y="116" font-size="15" fill="#059669" font-weight="bold">開発アカウント</text>
+  <rect x="885" y="130" width="250" height="48" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1010.0" y="159.2" font-size="13" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">AWSReservedSSO_Developer_…</text>
+  <rect x="885" y="195" width="250" height="48" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1010.0" y="224.2" font-size="13" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">AWSReservedSSO_Auditor_…</text>
+  <rect x="860" y="300" width="300" height="130" rx="15" fill="#FFFCF8" stroke="#EA580C" stroke-width="2"/>
+  <text x="876" y="326" font-size="15" fill="#EA580C" font-weight="bold">本番・ログアカウント</text>
+  <rect x="885" y="350" width="250" height="48" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1010.0" y="379.2" font-size="13" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">AWSReservedSSO_Auditor_…</text>
+  <path d="M777,154 L883,154" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M777,374 L883,374" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M777,350 L830,350 L830,219 L883,219" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="500" width="540" height="70" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="310.0" y="541.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">割り当て ＝ だれが × どのアカウントに × どの許可セットで</text>
+  <rect x="620" y="500" width="540" height="70" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="890.0" y="541.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">渡されるのは、時間がたつと切れる認証情報だけ</text>
+</svg>

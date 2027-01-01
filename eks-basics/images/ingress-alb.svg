@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="620" viewBox="0 0 1250 620" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">Ingress を 1 つ書くと、ALB ができる</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">Kubernetes の「お願い」が、AWS の本物のリソースになる</text>
+  <rect x="40" y="130" width="260" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="170.0" y="180.0" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F46E5">Ingress（お願い）</text>
+  <text x="170.0" y="203.0" font-size="14" text-anchor="middle" fill="#374151">「/ は mamezo-web へ」</text>
+  <rect x="430" y="130" width="320" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="590.0" y="169.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#059669">Auto Mode の係</text>
+  <text x="590.0" y="192.5" font-size="14" text-anchor="middle" fill="#374151">Ingress を見つけて</text>
+  <text x="590.0" y="213.5" font-size="14" text-anchor="middle" fill="#374151">AWS に ALB を作る</text>
+  <line x1="300" y1="185" x2="428" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="364.0" y="173" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">見つける</text>
+  <rect x="40" y="370" width="200" height="120" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="140.0" y="425.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <text x="140.0" y="447.5" font-size="13" text-anchor="middle" fill="#374151">ブラウザ</text>
+  <rect x="430" y="370" width="320" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="590.0" y="415.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#7E22CE">ALB</text>
+  <text x="590.0" y="438.5" font-size="14" text-anchor="middle" fill="#374151">パブリックサブネット</text>
+  <text x="590.0" y="459.5" font-size="14" text-anchor="middle" fill="#374151">ヘルスチェック：/readyz</text>
+  <line x1="590" y1="242" x2="590" y2="368" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="685" y="310" font-size="13" font-weight="bold" text-anchor="middle" fill="#059669">作る・設定を合わせる</text>
+  <line x1="240" y1="430" x2="428" y2="430" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="334.0" y="418" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">HTTP 80</text>
+  <rect x="940" y="330" width="260" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1070.0" y="365.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">Pod</text>
+  <text x="1070.0" y="387.5" font-size="13" text-anchor="middle" fill="#374151">10.20.x.x:8000</text>
+  <rect x="940" y="450" width="260" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1070.0" y="485.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">Pod</text>
+  <text x="1070.0" y="507.5" font-size="13" text-anchor="middle" fill="#374151">10.20.x.x:8000</text>
+  <line x1="750" y1="410" x2="938" y2="370" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <line x1="750" y1="450" x2="938" y2="490" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="845" y="350" font-size="14" font-weight="bold" text-anchor="middle" fill="#9333EA">Pod の IP へ</text>
+  <text x="845" y="520" font-size="14" font-weight="bold" text-anchor="middle" fill="#9333EA">じかに送る</text>
+  <rect x="940" y="130" width="260" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1070.0" y="169.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">Service</text>
+  <text x="1070.0" y="192.5" font-size="14" text-anchor="middle" fill="#374151">どの Pod が行き先かを</text>
+  <text x="1070.0" y="213.5" font-size="14" text-anchor="middle" fill="#374151">係に教える名簿</text>
+  <line x1="940" y1="185" x2="752" y2="185" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="846.0" y="173" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">名簿を読む</text>
+  <text x="40" y="585" font-size="16" font-weight="bold" text-anchor="start" fill="#B91C1C">Ingress を消すと、係が ALB も消す。係（クラスター）を先に消すと、消す人がいなくなる。</text>
+</svg>

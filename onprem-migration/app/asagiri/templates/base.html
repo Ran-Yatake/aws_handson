@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>注文台帳｜あさぎり木工</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1><a href="{{ url_for('index') }}">あさぎり木工 注文台帳</a></h1>
+    <p class="server">このページを出したサーバー：<strong>{{ server_label }}</strong></p>
+  </header>
+  {% if readonly %}<p class="notice" role="status">ただいま引っ越しの作業中です。見ることはできますが、登録や変更はできません。</p>{% endif %}
+  <main>{% block main %}{% endblock %}</main>
+  <footer>学習用の架空の会社です。本物の注文や個人の情報を入れないでください。</footer>
+</body>
+</html>

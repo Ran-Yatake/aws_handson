@@ -1,0 +1,82 @@
+# Deployment：「この Pod を、いつも 2 つ動かしておいて」というお願い
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mamezo-web
+  namespace: mamezo
+spec:
+  replicas: 2 # ① Pod の数
+  selector:
+    matchLabels:
+      app: mamezo-web # ② このラベルの Pod を、自分のものとして数える
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1 # ③ 更新のとき、1 つまで多く作ってよい
+      maxUnavailable: 0 #    動いている数を減らしてはいけない
+  template: # ④ ここから下が、Pod のひな形
+    metadata:
+      labels:
+        app: mamezo-web
+    spec:
+      serviceAccountName: mamezo-web # ⑤ Pod の身分証（15-serviceaccount.yaml）
+      terminationGracePeriodSeconds: 45
+      securityContext: # ⑥ root では動かさない
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: web
+          image: 123456789012.dkr.ecr.ap-northeast-1.amazonaws.com/eks-basics-web:v1
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom: # ⑦ 設定は ConfigMap と Secret から、環境変数として受け取る
+            - configMapRef:
+                name: mamezo-config
+            - secretRef:
+                name: mamezo-secret
+          env: # ⑧ 自分の名前と居場所を、Kubernetes に教えてもらう（Downward API）
+            - name: POD_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: metadata.name
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+            - name: AWS_EC2_METADATA_DISABLED # ノードのロールを探しに行かない
+              value: "true"
+          resources: # ⑨ 予約する量（requests）と、上限（limits）
+            requests:
+              cpu: 100m
+              memory: 128Mi
+            limits:
+              memory: 256Mi
+          startupProbe: # ⑩ プローブ（06 章）：起動が終わったか
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 2
+            failureThreshold: 30
+          readinessProbe: #    お客さんを受けられるか
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 5
+            failureThreshold: 2
+          livenessProbe: #    生きているか（だめなら作り直す）
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 10
+            failureThreshold: 3
+          lifecycle:
+            preStop: # ⑪ 止まる前に 15 秒待つ（ALB が行き先から外すまでの時間）
+              sleep:
+                seconds: 15
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]

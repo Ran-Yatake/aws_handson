@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>あおぞら体操クラブ 体験教室</title>
+<style>
+body{font-family:sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#1f2937}
+h1{color:#2563eb}button{font-size:16px;padding:8px 20px}label{display:block;margin:10px 0}
+#result{margin-top:16px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>あおぞら体操クラブ</h1>
+<p>体験教室を選んで、申し込んでください。</p>
+<form id="form">
+  <div id="lessons">読み込み中…</div>
+  <button type="submit">申し込む</button>
+</form>
+<p id="result" role="status"></p>
+<p><small>このクラブは架空です（学習用）。申し込みは保存されません。</small></p>
+<script>
+const API = '__API_URL__';
+const lessons = document.getElementById('lessons');
+const result = document.getElementById('result');
+
+async function load() {
+  try {
+    const res = await fetch(`${API}/lessons`);
+    const data = await res.json();
+    lessons.textContent = '';
+    for (const x of data.lessons) {
+      const label = document.createElement('label');
+      const radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'lesson';
+      radio.value = x.id;
+      radio.required = true;
+      label.append(radio, ` ${x.title}（${x.day}）`);
+      lessons.append(label);
+    }
+  } catch (e) {
+    lessons.textContent = '教室の一覧を表示できませんでした。';
+  }
+}
+
+document.getElementById('form').addEventListener('submit', async (ev) => {
+  ev.preventDefault();
+  const lessonId = new FormData(ev.target).get('lesson');
+  result.textContent = '送信中…';
+  try {
+    const res = await fetch(`${API}/entries`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ lessonId }),
+    });
+    result.textContent = (await res.json()).message;
+  } catch (e) {
+    result.textContent = '申し込めませんでした。時間をおいて、もう一度お試しください。';
+  }
+});
+load();
+</script>
+</body>
+</html>

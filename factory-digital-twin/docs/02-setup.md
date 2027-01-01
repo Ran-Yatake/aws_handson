@@ -171,7 +171,7 @@ pip install -r device/requirements.txt -r tools/requirements.txt
 ## 💡 考えてみよう
 
 - クラウドに「クォータ（上限）」があるのは、利用者にとってどんな良いことがあるでしょうか？
-- `device/requirements.txt` で `boto3>=1.40.0` のように **下限のバージョン** を書いているのはなぜでしょうか？
+- `device/requirements.txt` で `boto3[crt]>=1.42.21` のように **下限のバージョン** を書いているのはなぜでしょうか？
 
 <details>
 <summary>解答例</summary>

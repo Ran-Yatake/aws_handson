@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="320" rx="8" fill="#FEF3C7"/>
+  <rect x="12" y="12" width="216" height="296" rx="6" fill="none" stroke="#92400E" stroke-width="2"/>
+  <text x="120" y="66" font-size="26" font-weight="700" fill="#92400E" text-anchor="middle">冬の</text>
+  <text x="120" y="102" font-size="26" font-weight="700" fill="#92400E" text-anchor="middle">お茶会</text>
+  <path d="M70 165 h85 v35 a30 30 0 0 1 -30 30 h-25 a30 30 0 0 1 -30 -30 z" fill="#B45309"/><path d="M155 175 a18 18 0 0 1 0 36" fill="none" stroke="#B45309" stroke-width="8"/><path d="M95 150 q-8 -12 0 -24 M125 150 q-8 -12 0 -24" fill="none" stroke="#92400E" stroke-width="4"/>
+  <text x="120" y="288" font-size="13" fill="#92400E" text-anchor="middle">ひなた台市民センター（架空）</text>
+</svg>

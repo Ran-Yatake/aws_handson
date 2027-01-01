@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "eventId": "EV-SPRING", "title": "ほたる市民吹奏楽団 春の演奏会", "venue": "大ホール",
+      "startsAt": "2027-04-18T14:00:00+09:00", "saleStartsAt": "2026-01-01T10:00:00+09:00",
+      "price": 1500, "rows": "ABCDEFGH", "seatsPerRow": 15
+    },
+    {
+      "eventId": "EV-RAKUGO", "title": "ほたる寄席 夕涼みの会", "venue": "小ホール",
+      "startsAt": "2027-07-24T18:30:00+09:00", "saleStartsAt": "2026-01-01T10:00:00+09:00",
+      "price": 1000, "rows": "ABCDE", "seatsPerRow": 10
+    },
+    {
+      "eventId": "TEST-A", "title": "【テスト用】いつでも発売中の公演", "venue": "リハーサル室",
+      "startsAt": "2099-01-01T10:00:00+09:00", "saleStartsAt": "2026-01-01T10:00:00+09:00",
+      "price": 0, "rows": "AB", "seatsPerRow": 10
+    },
+    {
+      "eventId": "TEST-MINI", "title": "【テスト用】4 席だけの公演", "venue": "リハーサル室",
+      "startsAt": "2099-01-01T10:00:00+09:00", "saleStartsAt": "2026-01-01T10:00:00+09:00",
+      "price": 0, "rows": "A", "seatsPerRow": 4
+    },
+    {
+      "eventId": "TEST-SOON", "title": "【テスト用】まだ発売前の公演", "venue": "リハーサル室",
+      "startsAt": "2099-12-31T10:00:00+09:00", "saleStartsAt": "2099-12-01T10:00:00+09:00",
+      "price": 0, "rows": "A", "seatsPerRow": 4
+    }
+  ]
+}

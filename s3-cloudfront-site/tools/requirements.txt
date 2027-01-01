@@ -1,3 +1,4 @@
-# check_headers.py は標準ライブラリだけで動きます。
-# s3_versions.py は boto3 を使います。
-boto3>=1.40.0
+# check_headers.py needs only the standard library
+# s3_versions.py uses boto3
+# [crt] is required to read credentials from "aws login"
+boto3[crt]>=1.42.21

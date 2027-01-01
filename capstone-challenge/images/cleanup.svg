@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの順番（どの設計でも）</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">動き続けるもの・時間課金のものから止めて、最後に残りを確かめる</text>
+  <rect x="40" y="140" width="180" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="130.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">自動で動くもの</text>
+  <text x="130.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">スケジュール</text>
+  <text x="130.0" y="231.5" font-size="13" text-anchor="middle" fill="#374151">トリガー</text>
+  <circle cx="40" cy="140" r="15" fill="#1F2937"/>
+  <text x="40" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="220" y1="205" x2="243" y2="205" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="245" y="140" width="180" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="335.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">時間課金のもの</text>
+  <text x="335.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">ALB・Fargate・EC2</text>
+  <text x="335.0" y="231.5" font-size="13" text-anchor="middle" fill="#374151">RDS・NAT</text>
+  <circle cx="245" cy="140" r="15" fill="#1F2937"/>
+  <text x="245" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="425" y1="205" x2="448" y2="205" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="450" y="140" width="180" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="540.0" y="199.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">入口</text>
+  <text x="540.0" y="221.5" font-size="13" text-anchor="middle" fill="#374151">CloudFront・API</text>
+  <circle cx="450" cy="140" r="15" fill="#1F2937"/>
+  <text x="450" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="630" y1="205" x2="653" y2="205" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="655" y="140" width="180" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="745.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">データ</text>
+  <text x="745.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">テーブル・バケット</text>
+  <text x="745.0" y="231.5" font-size="13" text-anchor="middle" fill="#374151">スナップショット</text>
+  <circle cx="655" cy="140" r="15" fill="#1F2937"/>
+  <text x="655" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="835" y1="205" x2="858" y2="205" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="860" y="140" width="180" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="950.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">まわりのもの</text>
+  <text x="950.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">ログ・シークレット</text>
+  <text x="950.0" y="231.5" font-size="13" text-anchor="middle" fill="#374151">IAM・アラーム</text>
+  <circle cx="860" cy="140" r="15" fill="#1F2937"/>
+  <text x="860" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="1040" y1="205" x2="1063" y2="205" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1065" y="140" width="180" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1155.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">確認</text>
+  <text x="1155.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">leftovers.py</text>
+  <text x="1155.0" y="231.5" font-size="13" text-anchor="middle" fill="#374151">翌日の請求</text>
+  <circle cx="1065" cy="140" r="15" fill="#1F2937"/>
+  <text x="1065" y="145.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <rect x="40" y="310" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="341.0" font-size="15" text-anchor="start" fill="#374151">CDK や CloudFormation で作ったものは、個別に消さずに、スタックごと削除する（手で消すと、削除に失敗することがある）</text>
+  <rect x="40" y="375" width="1220" height="50" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="406.0" font-size="15" text-anchor="start" fill="#374151">残してよいもの：作業用のユーザー・MFA・予算アラート・CDK のブートストラップ</text>
+</svg>

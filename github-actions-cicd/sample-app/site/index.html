@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>くじら坂ジェラート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <p id="env-banner" class="banner" hidden>検証環境です。お客さまには見せないでください。</p>
+  <header>
+    <h1>くじら坂ジェラート</h1>
+    <p>坂の上の、小さなジェラート屋です。</p>
+  </header>
+  <main>
+    <section aria-labelledby="today-title">
+      <h2 id="today-title">本日のおすすめ</h2>
+      <p id="today" aria-live="polite">読み込み中です…</p>
+    </section>
+    <section aria-labelledby="menu-title">
+      <h2 id="menu-title">メニュー</h2>
+      <ul id="menu"></ul>
+    </section>
+  </main>
+  <footer>
+    <p>架空のお店です。<span id="version"></span></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

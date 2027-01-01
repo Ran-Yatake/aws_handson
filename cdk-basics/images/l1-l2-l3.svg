@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="L1、L2、L3 の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">部品の 3 つのレベル</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">上のレベルほど、少ない行数で、たくさんのものを作ります</text>
+<rect x="40" y="120" width="250" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="165.0" y="187" font-size="20" fill="#7E22CE" font-weight="700" text-anchor="middle">L3：パターン</text>
+<rect x="310" y="120" width="850" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="332" y="154" font-size="17" fill="#1F2937" font-weight="700" font-family="Consolas,Menlo,monospace">new ApplicationLoadBalancedFargateService(…)</text>
+<text x="332" y="188" font-size="16" fill="#374151">よくある組み合わせを、まるごと作る</text>
+<text x="332" y="218" font-size="16" fill="#374151">1 行で 37 個のリソース（VPC・ロードバランサー・コンテナなど）</text>
+<rect x="40" y="270" width="250" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="165.0" y="337" font-size="20" fill="#1D4ED8" font-weight="700" text-anchor="middle">L2：ふだん使うもの</text>
+<rect x="310" y="270" width="850" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="332" y="304" font-size="17" fill="#1F2937" font-weight="700" font-family="Consolas,Menlo,monospace">new s3.Bucket(this, 'Covers', { … })</text>
+<text x="332" y="338" font-size="16" fill="#374151">安全な初期値と、便利な道具（grants など）が付いている</text>
+<text x="332" y="368" font-size="16" fill="#374151">必要な IAM ロールやポリシーも、自動で足してくれる</text>
+<rect x="40" y="420" width="250" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="165.0" y="487" font-size="20" fill="#374151" font-weight="700" text-anchor="middle">L1：そのまま</text>
+<rect x="310" y="420" width="850" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="332" y="454" font-size="17" fill="#1F2937" font-weight="700" font-family="Consolas,Menlo,monospace">new s3.CfnBucket(this, 'RawBucket', { … })</text>
+<text x="332" y="488" font-size="16" fill="#374151">CloudFormation のリソースと 1 対 1。名前が Cfn で始まる</text>
+<text x="332" y="518" font-size="16" fill="#374151">L2 にまだない設定を使うとき、細かく決めたいときに使う</text>
+</svg>

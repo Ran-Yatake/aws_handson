@@ -1,0 +1,39 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "444455556666",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::444455556666:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "444455556666",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T01:51:40Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "ListUsers",
+      "awsRegion": "us-east-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User: arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi is not authorized to perform: iam:ListUsers because no identity-based policy allows the iam:ListUsers action",
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "sample-0008",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "444455556666",
+      "eventCategory": "Management"
+    }
+  ]
+}

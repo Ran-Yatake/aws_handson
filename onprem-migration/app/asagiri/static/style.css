@@ -1,0 +1,15 @@
+body { margin: 0; font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; color: #292524; background: #faf7f2; }
+header { background: #5b3a1e; color: #fff; padding: 12px 24px; }
+header h1 { margin: 0; font-size: 22px; }
+header a { color: #fff; text-decoration: none; }
+.server { margin: 4px 0 0; }
+.notice { margin: 0; padding: 12px 24px; background: #fde68a; color: #422006; font-weight: bold; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+section { background: #fff; border: 1px solid #e7e0d6; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e7e0d6; }
+.num { text-align: right; }
+label { display: block; margin: 8px 0; }
+button { padding: 8px 16px; margin-top: 8px; }
+button.danger { color: #b91c1c; }
+footer { text-align: center; color: #57534e; padding: 16px; font-size: 14px; }

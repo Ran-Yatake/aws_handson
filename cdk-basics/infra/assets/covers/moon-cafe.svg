@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="340" rx="6" fill="#312E81"/>
+  <rect x="12" y="12" width="216" height="316" rx="4" fill="none" stroke="#FDE68A" stroke-width="2"/>
+  <text x="120" y="78" font-size="26" font-weight="700" fill="#FDE68A" text-anchor="middle">月の裏側の</text>
+  <text x="120" y="116" font-size="26" font-weight="700" fill="#FDE68A" text-anchor="middle">喫茶店</text>
+  <circle cx="120" cy="215" r="48" fill="#FDE68A"/><circle cx="140" cy="203" r="42" fill="#312E81"/>
+  <text x="120" y="308" font-size="13" fill="#FDE68A" text-anchor="middle">みかづき書店（架空の本）</text>
+</svg>

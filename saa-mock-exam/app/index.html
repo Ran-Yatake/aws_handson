@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>SAA 模擬試験</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="top" id="top" hidden>
+  <div class="top-row">
+    <p class="top-title" id="run-title">本番モード</p>
+    <p class="clock" id="clock-box"><span class="clock-label">残り</span> <span id="clock" role="timer" aria-live="off">0:00:00</span></p>
+    <button type="button" class="quiet" id="clock-toggle" aria-pressed="false">時計を隠す</button>
+    <button type="button" class="quiet" id="leave">中断して保存</button>
+    <button type="button" class="strong" id="finish">終了して採点</button>
+  </div>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+</header>
+
+<main id="main" tabindex="-1">
+  <noscript><p class="box warn">このページは JavaScript で動きます。ブラウザーの設定で JavaScript を有効にするか、print フォルダの印刷用のページを使ってください。</p></noscript>
+  <p class="box warn" id="fatal" hidden></p>
+
+  <!-- 最初の画面 -->
+  <section id="home" aria-labelledby="home-title" hidden>
+    <h1 id="home-title" tabindex="-1">SAA 模擬試験</h1>
+    <p id="home-note"></p>
+    <p class="box warn" id="storage-warn" hidden>このブラウザーの設定では、途中の答えを保存できません。ページを閉じると答えが消えるので、最後まで続けて解いてください。</p>
+
+    <div class="box resume" id="resume" hidden>
+      <h2>途中の試験があります</h2>
+      <p id="resume-text"></p>
+      <p class="actions">
+        <button type="button" class="strong" id="resume-go">続きから始める</button>
+        <button type="button" class="quiet" id="resume-drop">途中の答えを捨てる</button>
+      </p>
+    </div>
+
+    <div class="cards">
+      <form class="card" id="exam-form" aria-labelledby="exam-h">
+        <h2 id="exam-h">本番モード</h2>
+        <p>時間を計って解き、最後にまとめて採点します。解説は、終わるまで出ません。</p>
+        <p><label for="exam-part">解く範囲</label>
+          <select id="exam-part"></select></p>
+        <p><label class="check"><input type="checkbox" id="exam-extra"> 時間を 30 分延ばす</label></p>
+        <p class="actions"><button type="submit" class="strong">本番モードを始める</button></p>
+      </form>
+
+      <form class="card" id="practice-form" aria-labelledby="practice-h">
+        <h2 id="practice-h">練習モード</h2>
+        <p>1 問ずつ答え合わせをして、すぐに解説を読みます。時間は計りません。</p>
+        <p><label for="practice-range">解く範囲</label>
+          <select id="practice-range"></select></p>
+        <p class="hint" id="wrong-hint"></p>
+        <p class="actions"><button type="submit" class="strong">練習モードを始める</button></p>
+      </form>
+    </div>
+
+    <section aria-labelledby="hist-h" id="history" hidden>
+      <h2 id="hist-h">これまでの結果</h2>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="hist-h"><table id="history-table"></table></div>
+      <p class="actions"><button type="button" class="quiet" id="history-clear">記録をすべて消す</button></p>
+    </section>
+
+    <section aria-labelledby="key-h">
+      <h2 id="key-h">キーボードでの操作</h2>
+      <p><label class="check"><input type="checkbox" id="keys-on"> 1 文字のショートカットキーを使う</label></p>
+      <div class="scroll" tabindex="0" role="region" aria-label="ショートカットキーの表">
+      <table>
+        <thead><tr><th scope="col">キー</th><th scope="col">動き</th></tr></thead>
+        <tbody>
+          <tr><td><kbd>1</kbd>〜<kbd>5</kbd>（または <kbd>A</kbd>〜<kbd>E</kbd>）</td><td>選択肢を選ぶ</td></tr>
+          <tr><td><kbd>N</kbd> ／ <kbd>P</kbd></td><td>次の問題 ／ 前の問題</td></tr>
+          <tr><td><kbd>M</kbd></td><td>見直しの印を付ける・外す</td></tr>
+          <tr><td><kbd>Tab</kbd>・<kbd>矢印</kbd>・<kbd>Space</kbd>・<kbd>Enter</kbd></td><td>ショートカットを使わなくても、これだけで全部操作できます</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="hint">画面読み上げソフトのキーと重なるときは、ショートカットを切ってください。</p>
+    </section>
+  </section>
+
+  <!-- 問題の画面 -->
+  <section id="run" aria-labelledby="q-title" hidden>
+    <div class="run-grid">
+      <div class="question">
+        <div class="q-head">
+          <h1 id="q-title" tabindex="-1">問 1</h1>
+          <button type="button" class="flag" id="flag" aria-pressed="false">見直しの印</button>
+        </div>
+        <p id="q-text"></p>
+        <form id="q-form">
+          <fieldset id="q-field">
+            <legend id="q-legend"></legend>
+            <div id="q-options"></div>
+          </fieldset>
+        </form>
+        <p class="message" id="q-message" role="alert"></p>
+        <div id="q-explain" hidden></div>
+        <div class="actions q-move">
+          <button type="button" class="quiet" id="prev">← 前の問題</button>
+          <button type="button" class="strong" id="check" hidden>答え合わせ</button>
+          <button type="button" class="strong" id="next">次の問題 →</button>
+        </div>
+      </div>
+      <nav class="list" aria-labelledby="list-h">
+        <h2 id="list-h">問題の一覧</h2>
+        <p class="hint" id="list-count"></p>
+        <ol id="q-list"></ol>
+        <p class="hint legend"><span class="key done">12</span> 答えた　<span class="key">12</span> まだ　<span class="key flagged">12</span> 印つき</p>
+      </nav>
+    </div>
+  </section>
+
+  <!-- 結果の画面 -->
+  <section id="result" aria-labelledby="result-title" hidden>
+    <h1 id="result-title" tabindex="-1">結果</h1>
+    <p class="box warn" id="result-timeup" hidden>時間になったので、そこまでの答えで採点しました。</p>
+    <p class="score"><strong id="score"></strong><span id="score-sub"></span></p>
+    <p class="box">これは正解した数です。<strong>本番の点数（100〜1,000 点）や合否には換算できません。</strong> 分野ごとの得意・苦手を見つけるために使ってください。</p>
+    <h2>分野ごとの結果</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="分野ごとの結果"><table id="domain-table"></table></div>
+    <h2>タスクごとの結果</h2>
+    <div class="scroll" tabindex="0" role="region" aria-label="タスクごとの結果"><table id="task-table"></table></div>
+    <p class="actions no-print">
+      <button type="button" class="strong" id="retry-wrong">間違えた問題を練習する</button>
+      <button type="button" class="quiet" id="save-text">結果をファイルに保存</button>
+      <button type="button" class="quiet" id="print">印刷する</button>
+      <button type="button" class="quiet" id="go-home">最初の画面へ</button>
+    </p>
+    <h2>問題ごとの解説</h2>
+    <p class="hint">「復習」のリンクは、同じフォルダにあるほかの教材を開きます。ブラウザーでは文字だけで表示されるので、読みにくいときは、書かれた場所のファイルをエディターのプレビューか GitHub で開いてください。</p>
+    <p class="no-print"><label for="review-filter">表示する問題</label>
+      <select id="review-filter">
+        <option value="miss">間違えた・答えていない問題</option>
+        <option value="flag">見直しの印を付けた問題</option>
+        <option value="all">すべての問題</option>
+      </select></p>
+    <p id="review-count" class="hint" role="status"></p>
+    <div id="review-list"></div>
+  </section>
+</main>
+
+<dialog id="dialog" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+  <h2 id="dialog-title"></h2>
+  <p id="dialog-text"></p>
+  <p class="actions">
+    <button type="button" class="quiet" id="dialog-no">戻る</button>
+    <button type="button" class="strong" id="dialog-yes"></button>
+  </p>
+</dialog>
+
+<p class="sr" id="live" role="status" aria-live="polite"></p>
+
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

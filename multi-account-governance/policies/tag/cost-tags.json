@@ -1,0 +1,16 @@
+{
+  "tags": {
+    "Project": {
+      "tag_key": {
+        "@@assign": "Project"
+      },
+      "tag_value": {
+        "@@assign": [
+          "online-shop",
+          "stock",
+          "internal"
+        ]
+      }
+    }
+  }
+}

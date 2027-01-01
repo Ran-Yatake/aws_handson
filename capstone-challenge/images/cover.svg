@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#2563EB"/>
+  <rect x="60" y="50" width="130" height="40" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="125.0" y="75.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#4F46E5">総合演習</text>
+  <text x="60" y="150" font-size="46" font-weight="bold" text-anchor="start" fill="#1F2937">総合演習：要件から設計して作ろう</text>
+  <text x="60" y="200" font-size="28" font-weight="bold" text-anchor="start" fill="#2563EB">〜市民ホールのチケット予約サイト〜</text>
+  <text x="60" y="240" font-size="17" text-anchor="start" fill="#4B5563">手順書はありません。要件を読み、選び、作り、確かめ、直すところまでを自分で</text>
+  <rect x="60" y="290" width="560" height="40" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="340.0" y="314.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">ステージ</text>
+  <rect x="60" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="81.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-1</text>
+  <rect x="107" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="128.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-2</text>
+  <rect x="154" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="175.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-3</text>
+  <rect x="201" y="350" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="222.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">A-4</text>
+  <rect x="248" y="350" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="269.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">A-5</text>
+  <rect x="295" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="316.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-6</text>
+  <rect x="342" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="363.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-7</text>
+  <rect x="389" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="410.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-8</text>
+  <rect x="436" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="457.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-9</text>
+  <rect x="483" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="504.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-10</text>
+  <rect x="530" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="551.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-11</text>
+  <rect x="577" y="350" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="598.0" y="371.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">A-12</text>
+  <rect x="60" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="81.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-1</text>
+  <rect x="107" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="128.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-2</text>
+  <rect x="154" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="175.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-3</text>
+  <rect x="201" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="222.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-4</text>
+  <rect x="248" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="269.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-5</text>
+  <rect x="295" y="395" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="316.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">B-6</text>
+  <rect x="342" y="395" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="363.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">B-7</text>
+  <rect x="389" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="410.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-8</text>
+  <rect x="436" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="457.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-9</text>
+  <rect x="483" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="504.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-10</text>
+  <rect x="530" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="551.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-11</text>
+  <rect x="577" y="395" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="598.0" y="416.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">B-12</text>
+  <rect x="60" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="81.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-1</text>
+  <rect x="107" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="128.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-2</text>
+  <rect x="154" y="440" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="175.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">C-3</text>
+  <rect x="201" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="222.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-4</text>
+  <rect x="248" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="269.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-5</text>
+  <rect x="295" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="316.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-6</text>
+  <rect x="342" y="440" width="42" height="34" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="363.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">C-7</text>
+  <rect x="389" y="440" width="42" height="34" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <text x="410.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB">C-8</text>
+  <rect x="436" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="457.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-9</text>
+  <rect x="483" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="504.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-10</text>
+  <rect x="530" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="551.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-11</text>
+  <rect x="577" y="440" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="598.0" y="461.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">C-12</text>
+  <rect x="60" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="81.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-1</text>
+  <rect x="107" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="128.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-2</text>
+  <rect x="154" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="175.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-3</text>
+  <rect x="201" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="222.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-4</text>
+  <rect x="248" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="269.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-5</text>
+  <rect x="295" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="316.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-6</text>
+  <rect x="342" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="363.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-7</text>
+  <rect x="389" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="410.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-8</text>
+  <rect x="436" y="485" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="457.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">D-9</text>
+  <rect x="483" y="485" width="42" height="34" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="2"/>
+  <text x="504.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#374151">D-10</text>
+  <rect x="530" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="551.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-11</text>
+  <rect x="577" y="485" width="42" height="34" rx="6" fill="#D1FAE5" stroke="#059669" stroke-width="2"/>
+  <text x="598.0" y="506.5" font-size="12" font-weight="bold" text-anchor="middle" fill="#059669">D-12</text>
+  <rect x="740" y="290" width="360" height="44" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="920.0" y="317.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">要件を読む</text>
+  <circle cx="740" cy="290" r="15" fill="#1F2937"/>
+  <text x="740" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <rect x="740" y="346" width="360" height="44" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="920.0" y="373.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">設計する</text>
+  <circle cx="740" cy="346" r="15" fill="#1F2937"/>
+  <text x="740" y="351.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <rect x="740" y="402" width="360" height="44" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="920.0" y="429.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">作る</text>
+  <circle cx="740" cy="402" r="15" fill="#1F2937"/>
+  <text x="740" y="407.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <rect x="740" y="458" width="360" height="44" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="920.0" y="485.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#059669">確かめる</text>
+  <circle cx="740" cy="458" r="15" fill="#1F2937"/>
+  <text x="740" y="463.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <rect x="740" y="514" width="360" height="44" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="920.0" y="541.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">直す・守る</text>
+  <circle cx="740" cy="514" r="15" fill="#1F2937"/>
+  <text x="740" y="519.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <text x="60" y="600" font-size="16" text-anchor="start" fill="#4B5563">入門編 18 本の卒業課題 ・ 答えは 1 つではありません</text>
+</svg>

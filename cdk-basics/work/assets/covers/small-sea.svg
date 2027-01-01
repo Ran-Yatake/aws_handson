@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="340" rx="6" fill="#1D4ED8"/>
+  <rect x="12" y="12" width="216" height="316" rx="4" fill="none" stroke="#DBEAFE" stroke-width="2"/>
+  <text x="120" y="78" font-size="26" font-weight="700" fill="#DBEAFE" text-anchor="middle">小さな海の</text>
+  <text x="120" y="116" font-size="26" font-weight="700" fill="#DBEAFE" text-anchor="middle">図鑑</text>
+  <path d="M40 235 q20 -18 40 0 t40 0 t40 0 t40 0" stroke="#DBEAFE" stroke-width="6" fill="none"/><ellipse cx="115" cy="195" rx="32" ry="16" fill="#DBEAFE"/><path d="M145 195 l22 -14 v28 Z" fill="#DBEAFE"/>
+  <text x="120" y="308" font-size="13" fill="#DBEAFE" text-anchor="middle">みかづき書店（架空の本）</text>
+</svg>

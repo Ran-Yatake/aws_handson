@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 500" width="1300" height="500" role="img" aria-label="後片付けの順番の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1300" height="500" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">後片付けの順番</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">state のバケットは、いちばん最後。先に消すと、ほかのものが消せなくなります</text>
+<rect x="40" y="150" width="180" height="150" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="130.0" y="221" font-size="19" fill="#4338CA" font-weight="700" text-anchor="middle">CDK 版</text>
+<text x="130.0" y="245" font-size="15" fill="#374151" text-anchor="middle">cdk destroy</text>
+<circle cx="58" cy="152" r="15" fill="#1F2937"/>
+<text x="58" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<path d="M220 225 L245 225" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="248" y="150" width="180" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="338.0" y="221" font-size="19" fill="#047857" font-weight="700" text-anchor="middle">練習用</text>
+<text x="338.0" y="245" font-size="15" fill="#374151" text-anchor="middle">work/ で destroy</text>
+<circle cx="266" cy="152" r="15" fill="#1F2937"/>
+<text x="266" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<path d="M428 225 L453 225" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="456" y="150" width="180" height="150" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="546.0" y="210" font-size="19" fill="#B91C1C" font-weight="700" text-anchor="middle">本番用</text>
+<text x="546.0" y="234" font-size="15" fill="#374151" text-anchor="middle">守りを外す</text>
+<text x="546.0" y="256" font-size="15" fill="#374151" text-anchor="middle">→ destroy</text>
+<circle cx="474" cy="152" r="15" fill="#1F2937"/>
+<text x="474" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<path d="M636 225 L661 225" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="664" y="150" width="180" height="150" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="754.0" y="221" font-size="19" fill="#374151" font-weight="700" text-anchor="middle">練習問題</text>
+<text x="754.0" y="245" font-size="15" fill="#374151" text-anchor="middle">labs/ の残り</text>
+<circle cx="682" cy="152" r="15" fill="#1F2937"/>
+<text x="682" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<path d="M844 225 L869 225" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="872" y="150" width="180" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="962.0" y="209" font-size="17" fill="#B45309" font-weight="700" text-anchor="middle">state のバケット</text>
+<text x="962.0" y="233" font-size="14" fill="#374151" text-anchor="middle">bootstrap で</text>
+<text x="962.0" y="255" font-size="14" fill="#374151" text-anchor="middle">destroy</text>
+<circle cx="890" cy="152" r="15" fill="#1F2937"/>
+<text x="890" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<path d="M1052 225 L1077 225" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1080" y="150" width="180" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="1170.0" y="221" font-size="19" fill="#1D4ED8" font-weight="700" text-anchor="middle">確かめる</text>
+<text x="1170.0" y="245" font-size="15" fill="#374151" text-anchor="middle">leftovers.py</text>
+<circle cx="1098" cy="152" r="15" fill="#1F2937"/>
+<text x="1098" y="157" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<rect x="40" y="345" width="1220" height="120" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="65" y="382" font-size="17" fill="#1F2937" font-weight="700">残るもの</text>
+<text x="65" y="412" font-size="15" fill="#374151">・CDKToolkit（CDK 版をデプロイした人だけ。ほかの教材でも使うので、残してよい）　・予算アラート</text>
+<text x="65" y="440" font-size="15" fill="#374151">・手元の .terraform/ と .tfstate（料金なし。全部消し終わった後なら、消してよい）</text>
+</svg>

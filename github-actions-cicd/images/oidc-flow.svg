@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="600" viewBox="0 0 1300 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">OIDC で認証情報をもらう流れ</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">AWS の鍵は、どこにも保存しない</text>
+  <rect x="60" y="110" width="260" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="190.0" y="145.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ジョブ</text>
+  <text x="190.0" y="168.8" font-size="14" text-anchor="middle" fill="#4B5563">GitHub のランナー</text>
+  <line x1="190" y1="192" x2="190" y2="560" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="520" y="110" width="260" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="650.0" y="145.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">GitHub の OIDC</text>
+  <text x="650.0" y="168.8" font-size="14" text-anchor="middle" fill="#4B5563">証明書を発行する</text>
+  <line x1="650" y1="192" x2="650" y2="560" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="980" y="110" width="260" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1110.0" y="145.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">AWS STS と IAM</text>
+  <text x="1110.0" y="168.8" font-size="14" text-anchor="middle" fill="#4B5563">信頼ポリシーを持つ</text>
+  <line x1="1110" y1="192" x2="1110" y2="560" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6 5"/>
+  <polyline points="194,245 646,245" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="326" y="207" width="188" height="30" fill="#FFFFFF"/>
+  <circle cx="342.0" cy="222" r="15" fill="#1F2937"/>
+  <text x="342.0" y="227" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <text x="364.0" y="228" font-size="16" fill="#1F2937">証明書をください</text>
+  <polyline points="646,310 194,310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="310" y="272" width="220" height="30" fill="#FFFFFF"/>
+  <circle cx="326.0" cy="287" r="15" fill="#1F2937"/>
+  <text x="326.0" y="292" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <text x="348.0" y="293" font-size="16" fill="#1F2937">トークン（署名つき）</text>
+  <polyline points="194,375 1106,375" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="460" y="337" width="380" height="30" fill="#FFFFFF"/>
+  <circle cx="476.0" cy="352" r="15" fill="#1F2937"/>
+  <text x="476.0" y="357" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <text x="498.0" y="358" font-size="16" fill="#1F2937">トークンを見せて「このロールを使いたい」</text>
+  <rect x="960" y="400" width="300" height="66" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <circle cx="985" cy="433" r="15" fill="#1F2937"/>
+  <text x="985" y="438" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <text x="1012" y="428" font-size="15" font-weight="bold" fill="#1F2937">署名・期限・aud・sub・ref を</text>
+  <text x="1012" y="450" font-size="15" font-weight="bold" fill="#1F2937">信頼ポリシーと比べる</text>
+  <polyline points="1106,525 194,525" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <rect x="475" y="487" width="350" height="30" fill="#FFFFFF"/>
+  <circle cx="491.03999999999996" cy="502" r="15" fill="#1F2937"/>
+  <text x="491.03999999999996" y="507" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <text x="513.04" y="508" font-size="16" fill="#1F2937">合っていれば、1 時間で切れる認証情報</text>
+</svg>

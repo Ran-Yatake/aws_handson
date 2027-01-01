@@ -1,0 +1,72 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::123456789012:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::123456789012:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "123456789012",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T05:58:37Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "DeleteTable",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "requestParameters": {
+        "tableName": "stock-items"
+      },
+      "responseElements": null,
+      "eventID": "sample-0011",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "eventCategory": "Management"
+    },
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::123456789012:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::123456789012:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "123456789012",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T06:01:02Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "ListTables",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "sample-0012",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "eventCategory": "Management"
+    }
+  ]
+}

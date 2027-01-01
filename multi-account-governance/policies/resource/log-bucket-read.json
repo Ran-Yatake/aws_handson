@@ -1,0 +1,14 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "AllowAuditorFromDevAccount",
+      "Effect": "Allow",
+      "Principal": {
+        "AWS": "arn:aws:iam::444455556666:role/Auditor"
+      },
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::suzukake-org-trail-example/*"
+    }
+  ]
+}

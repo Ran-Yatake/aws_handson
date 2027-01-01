@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+
+# 自分の解答用紙・間違いノート・復習計画（templates/ をコピーして書く場所）
+my-notes/
+
+# アプリの「結果をファイルに保存」で作ったファイル
+saa-mock-result-*.txt
+
+.env

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">1 回だけ作って、同じものを出す</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">確かめたものと、本番に出すものを同じにする</text>
+  <rect x="40" y="110" width="1220" height="190" rx="16" fill="#FFFBFB" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#DC2626">環境ごとに作る（よくない）</text>
+  <rect x="40" y="330" width="1220" height="190" rx="16" fill="#FAFFFC" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="360" font-size="17" font-weight="bold" fill="#059669">1 回だけ作る（この教材）</text>
+  <rect x="70" y="180" width="150" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="145.0" y="215.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">コミット</text>
+  <text x="145.0" y="238.4" font-size="14" text-anchor="middle" fill="#4B5563">1a2b3c4</text>
+  <rect x="300" y="155" width="180" height="55" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="390.0" y="188.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証用に作る</text>
+  <rect x="300" y="230" width="180" height="55" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="390.0" y="263.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">本番用に作る</text>
+  <rect x="560" y="155" width="180" height="55" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="650.0" y="188.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物 A</text>
+  <rect x="560" y="230" width="180" height="55" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="650.0" y="263.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物 B</text>
+  <rect x="820" y="155" width="180" height="55" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="910.0" y="188.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証環境</text>
+  <rect x="820" y="230" width="180" height="55" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="910.0" y="263.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">本番環境</text>
+  <polyline points="222,205 260,205 260,182 298,182" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="222,235 260,235 260,257 298,257" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="482,182 558,182" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="742,182 818,182" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="482,257 558,257" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="742,257 818,257" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1020" y="215" font-size="16" font-weight="bold" fill="#DC2626">確かめたのは A。</text>
+  <text x="1020" y="240" font-size="16" font-weight="bold" fill="#DC2626">出したのは B</text>
+  <rect x="70" y="395" width="150" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="145.0" y="430.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">コミット</text>
+  <text x="145.0" y="453.4" font-size="14" text-anchor="middle" fill="#4B5563">1a2b3c4</text>
+  <rect x="300" y="395" width="180" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="390.0" y="430.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">1 回だけ作る</text>
+  <text x="390.0" y="453.4" font-size="14" text-anchor="middle" fill="#4B5563">テストもここで</text>
+  <rect x="560" y="395" width="180" height="80" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="650.0" y="430.4" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物</text>
+  <text x="650.0" y="453.4" font-size="14" text-anchor="middle" fill="#4B5563">cdk.out</text>
+  <rect x="860" y="365" width="180" height="55" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="950.0" y="398.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証環境</text>
+  <rect x="860" y="450" width="180" height="55" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="950.0" y="483.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">本番環境</text>
+  <polyline points="222,435 298,435" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="482,435 558,435" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="742,420 800,420 800,392 858,392" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="742,450 800,450 800,477 858,477" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="950,422 950,448" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="965" y="441" font-size="14" font-weight="bold" fill="#B45309">承認</text>
+  <text x="1060" y="440" font-size="17" font-weight="bold" fill="#059669">同じものが出る</text>
+</svg>

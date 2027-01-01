@@ -1,0 +1,3754 @@
+{
+  "meta": {
+    "title": "SAA 模擬試験：65 問で実力を測ろう",
+    "exam": "AWS Certified Solutions Architect – Associate（SAA-C03）",
+    "note": "この教材のために作ったオリジナルの問題です。実際の試験問題ではありません。",
+    "minutes": 130,
+    "checked": "2026-12-31",
+    "domains": [
+      {
+        "id": 1,
+        "name": "セキュアなアーキテクチャの設計",
+        "short": "セキュア",
+        "weight": 30
+      },
+      {
+        "id": 2,
+        "name": "弾力性に優れたアーキテクチャの設計",
+        "short": "弾力性",
+        "weight": 26
+      },
+      {
+        "id": 3,
+        "name": "高パフォーマンスなアーキテクチャの設計",
+        "short": "高性能",
+        "weight": 24
+      },
+      {
+        "id": 4,
+        "name": "コストを最適化したアーキテクチャの設計",
+        "short": "コスト",
+        "weight": 20
+      }
+    ],
+    "tasks": {
+      "1.1": "AWS リソースへの安全なアクセスを設計する",
+      "1.2": "安全なワークロードとアプリケーションを設計する",
+      "1.3": "適切なデータ保護の方法を決める",
+      "2.1": "スケーラブルで疎結合なアーキテクチャを設計する",
+      "2.2": "高可用・耐障害のアーキテクチャを設計する",
+      "3.1": "高パフォーマンスでスケーラブルなストレージを決める",
+      "3.2": "高パフォーマンスで伸縮自在なコンピューティングを設計する",
+      "3.3": "高パフォーマンスなデータベースを決める",
+      "3.4": "高パフォーマンスでスケーラブルなネットワークを決める",
+      "3.5": "高パフォーマンスなデータの取り込みと変換を決める",
+      "4.1": "コストを最適化したストレージを設計する",
+      "4.2": "コストを最適化したコンピューティングを設計する",
+      "4.3": "コストを最適化したデータベースを設計する",
+      "4.4": "コストを最適化したネットワークを設計する"
+    },
+    "parts": [
+      {
+        "no": 1,
+        "from": 1,
+        "to": 22
+      },
+      {
+        "no": 2,
+        "from": 23,
+        "to": 44
+      },
+      {
+        "no": 3,
+        "from": 45,
+        "to": 65
+      }
+    ]
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "no": 1,
+      "part": 1,
+      "domain": 4,
+      "task": "4.3",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社は、テレビで紹介されるとアクセスが急に増える、キャンペーンのアプリを作っている。ふだんはほとんどアクセスがなく、いつ、どれだけ増えるかは分からない。応募のデータは Amazon DynamoDB に入れる。急に増えても書き込みを断られにくくし、使わない時間の費用も抑えたい。どの設定が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "プロビジョニングモードにし、1 年のリザーブドキャパシティを買って割引を受ける",
+          "why": "いつも一定の量を使うときの割引です。ふだんほとんど使わないアプリには向きません。"
+        },
+        {
+          "key": "B",
+          "text": "プロビジョニングモードにし、いちばん多いときの見込みの量をいつも確保しておく",
+          "why": "断られにくくなりますが、ふだんの使わない時間も、いちばん多いときの料金を払い続けます。見込みを超えることもあります。"
+        },
+        {
+          "key": "C",
+          "text": "プロビジョニングモードにし、Auto Scaling の最小の量をできるだけ小さくする",
+          "why": "増加に気づいて量を増やすまでに、数分かかります。その間、書き込みが断られることがあります。"
+        },
+        {
+          "key": "D",
+          "text": "テーブルをオンデマンドモードにする",
+          "why": "読み書きした回数の分だけ料金を払います。前もって量を決めなくても、急な増加に自動で合わせます。使わない時間は、ほぼ保存の料金だけです。ただし、30 分以内に、それまでの最大の 2 倍を超えて増えると、断られることがあります。大きな放送の前は、あらかじめ温めておく「ウォームスループット」の設定も使えます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「予測できない」「急に増える」「ふだんは少ない」はオンデマンドモード。「いつも一定」ならプロビジョニングモードのほうが安くなることがあります。",
+      "review": [
+        {
+          "path": "dynamodb-basics/docs/05-write-and-capacity.md",
+          "label": "DynamoDB 05：書き込みとキャパシティ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "オンデマンドモード",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/on-demand-capacity-mode.html"
+        },
+        {
+          "title": "DynamoDB Auto Scaling",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/AutoScaling.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q02",
+      "no": 2,
+      "part": 1,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある会社は、東京リージョンの S3 バケットに、2,000 万個のオブジェクトを保存している。災害対策として、今あるオブジェクトと、これから増えるオブジェクトの両方を、別のリージョンのバケットにも置きたい。両方のバケットで、バージョニングは有効になっている。最も運用の手間が少ない組み合わせはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "S3 バッチレプリケーションのジョブを実行し、今あるオブジェクトを複製する",
+          "why": "ふつうのレプリケーションは、ルールを作る前からあるオブジェクトを複製しません。バッチレプリケーションで、今ある分をまとめて複製します。"
+        },
+        {
+          "key": "B",
+          "text": "EC2 インスタンスを用意し、2 つのバケットを同期するコマンドを毎晩実行する",
+          "why": "動きますが、インスタンスの管理が必要です。2,000 万個を毎晩比べるので時間がかかり、最大で 1 日分遅れます。"
+        },
+        {
+          "key": "C",
+          "text": "S3 ライフサイクルルールを作り、オブジェクトを別のリージョンのバケットへ移す",
+          "why": "ライフサイクルでできるのは、ストレージクラスの変更と削除です。別のバケットへは移せません。"
+        },
+        {
+          "key": "D",
+          "text": "クロスリージョンレプリケーションのルールを作り、別のリージョンのバケットを複製先にする",
+          "why": "ルールを作った後に保存されたオブジェクトが、自動で複製されます。これから増える分は、これで足ります。"
+        },
+        {
+          "key": "E",
+          "text": "S3 Transfer Acceleration を有効にし、複製先のリージョンからの読み取りを速くする",
+          "why": "遠い場所からのアップロードやダウンロードを速くする機能です。別のリージョンにデータを置くものではありません。"
+        }
+      ],
+      "answer": [
+        "A",
+        "D"
+      ],
+      "point": "レプリケーションのルールは「これからの分」、バッチレプリケーションは「今ある分」。両方のバケットでバージョニングが必要です。",
+      "review": [
+        {
+          "path": "s3-storage-management/docs/05-replication.md",
+          "label": "S3 ストレージ管理 05：レプリケーション"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "オブジェクトのレプリケーション",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/replication.html"
+        },
+        {
+          "title": "S3 バッチレプリケーション",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-batch-replication-batch.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q03",
+      "no": 3,
+      "part": 1,
+      "domain": 3,
+      "task": "3.3",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある EC アプリは、Amazon DynamoDB の商品テーブルを読んでいる。セールのとき、少数の人気の商品に、1 秒あたり数十万回の読み取りが集まる。応答を、数ミリ秒からマイクロ秒の単位に縮めたい。少し古い値が返ってもよい。DynamoDB の API を使っているコードは、できるだけ変えたくない。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "商品テーブルをオンデマンドモードに変え、読み取りの急な増加に自動で合わせる",
+          "why": "増加には合わせやすくなりますが、応答の速さはミリ秒の単位のままです。1 つの商品に集中したときの、パーティションの上限も残ります。"
+        },
+        {
+          "key": "B",
+          "text": "DynamoDB Accelerator（DAX）のクラスターを作り、アプリの読み取りを DAX に向ける",
+          "why": "DAX は、DynamoDB と同じ API で使えるメモリの上のキャッシュです。クライアントを DAX 用に変えるだけで、結果整合性のある読み取りがマイクロ秒の単位になります。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon ElastiCache のクラスターを作り、アプリで商品を読み書きする処理を加える",
+          "why": "速くはなりますが、キャッシュを調べる、なければ DynamoDB を読む、古い値を消す、という処理を自分で書く必要があります。"
+        },
+        {
+          "key": "D",
+          "text": "商品テーブルの読み取りを、強い整合性のある読み取りに変える",
+          "why": "最新の値は返りますが、速くはなりません。使う読み取りキャパシティは 2 倍になります。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「DynamoDB」＋「マイクロ秒」＋「コードをあまり変えない」は DAX。強い整合性のある読み取りは、DAX のキャッシュを使わない点に注意します。",
+      "review": [
+        {
+          "path": "dynamodb-basics/docs/06-ttl-streams-pitr.md",
+          "label": "DynamoDB 06：TTL・ストリーム・PITR"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "DynamoDB Accelerator（DAX）",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/DAX.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q04",
+      "no": 4,
+      "part": 1,
+      "domain": 4,
+      "task": "4.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社は、毎晩、数千枚の画像を機械学習のために加工している。処理は 1 枚ずつ独立していて、途中で止まっても、その 1 枚からやり直せる。朝までに終わればよい。今は、オンデマンドの EC2 インスタンスを 6 時間ほど使っている。最も費用を下げられる方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "スポットインスタンスを使い、複数のインスタンスタイプと AZ を指定する",
+          "why": "スポットインスタンスは、AWS の空いている容量を大きな割引で使う方法です。途中で止められることがありますが、この処理ならやり直せます。種類と AZ を増やすと、止められにくくなります。"
+        },
+        {
+          "key": "B",
+          "text": "オンデマンドのまま、2 倍の大きさのインスタンスタイプを半分の台数で使う",
+          "why": "同じファミリーなら、料金はふつう大きさに比例します。合計の費用はほとんど変わりません。"
+        },
+        {
+          "key": "C",
+          "text": "専有ホスト（Dedicated Hosts）を 1 台借り、その上で毎晩の処理を動かす",
+          "why": "ライセンスや規則のために、物理サーバーを専有するときの方法です。費用は高くなります。"
+        },
+        {
+          "key": "D",
+          "text": "今と同じインスタンスタイプで、1 年の EC2 Instance Savings Plans を買う",
+          "why": "使うのは 1 日 6 時間だけですが、約束した金額は 24 時間分かかります。割引もスポットほど大きくありません。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「止まってもやり直せる」「時間に余裕がある」はスポット。止まると困る処理には使いません。",
+      "review": [
+        {
+          "path": "cost-optimization-basics/docs/04-pricing-options.md",
+          "label": "コスト最適化 04：料金の選択肢"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "スポットインスタンスのベストプラクティス",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/spot-best-practices.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q05",
+      "no": 5,
+      "part": 1,
+      "domain": 3,
+      "task": "3.4",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社は、12 個の VPC と、社内のデータセンターへの Site-to-Site VPN を使っている。VPC ピアリングを 1 組ずつ作っていて、管理が大変になってきた。すべての VPC どうしと社内を、互いに通信できるようにしたい。VPC は、これからも毎月増える。IP アドレスの範囲は重なっていない。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Transit Gateway を作り、すべての VPC と VPN をつなぐ",
+          "why": "Transit Gateway は、ネットワークの中心になる「ハブ」です。VPC が増えても、ハブに 1 本つなぐだけですみます。"
+        },
+        {
+          "key": "B",
+          "text": "残りのすべての組み合わせで VPC ピアリングを作り、VPN も VPC ごとに作る",
+          "why": "12 個の VPC では 66 組になります。VPC が増えるたびに、今あるすべての VPC との接続とルートを足すことになります。"
+        },
+        {
+          "key": "C",
+          "text": "1 つの VPC を中心に決め、ほかの VPC はその VPC とだけピアリングする",
+          "why": "VPC ピアリングは、間の VPC を通りぬけて通信できません。中心の VPC の先にある VPC には届きません。"
+        },
+        {
+          "key": "D",
+          "text": "AWS PrivateLink で、各 VPC のサーバーをエンドポイントサービスとして公開し合う",
+          "why": "PrivateLink は、決まったサービスだけを見せる仕組みです。すべての VPC を互いにつなぐと、数がとても多くなります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「多くの VPC」「社内とも」「これからも増える」は Transit Gateway。VPC が 2〜3 個なら、VPC ピアリングのほうが簡単で安くすみます。",
+      "review": [
+        {
+          "path": "vpc-connectivity/docs/05-transit-gateway.md",
+          "label": "VPC 接続 05：Transit Gateway"
+        },
+        {
+          "path": "vpc-connectivity/docs/04-peering.md",
+          "label": "VPC 接続 04：ピアリング"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Transit Gateway とは",
+          "url": "https://docs.aws.amazon.com/vpc/latest/tgw/what-is-transit-gateway.html"
+        },
+        {
+          "title": "VPC ピアリングの仕組み",
+          "url": "https://docs.aws.amazon.com/vpc/latest/peering/vpc-peering-basics.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q06",
+      "no": 6,
+      "part": 1,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社のサイトは、東京リージョンの ALB で動いている。東京のサイトが使えなくなったときだけ、別に用意した「お詫びページ」（Amazon CloudFront と S3 で配信）へ、利用者を自動で案内したい。ふだんは、全員を東京のサイトへ送る。最も簡単な方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon Route 53 のレイテンシールーティングで、ALB とお詫びページのレコードを登録する",
+          "why": "速く応答できるほうへ案内する仕組みです。「正常なら必ず東京」にはなりません。"
+        },
+        {
+          "key": "B",
+          "text": "Amazon Route 53 のフェイルオーバールーティングで、ALB をプライマリ、お詫びページをセカンダリにする",
+          "why": "プライマリが正常な間は全員を ALB へ送り、ヘルスチェックに失敗したときだけセカンダリの答えを返します。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon Route 53 のシンプルルーティングで、ALB のレコードの TTL を短くする",
+          "why": "TTL を短くしても、答えは ALB のままです。切り替えは、だれかが手でレコードを直すまで起きません。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon Route 53 の加重ルーティングで、ALB の重みを 90、お詫びページの重みを 10 にする",
+          "why": "正常なときも、およそ 1 割の問い合わせにお詫びページを返してしまいます。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「ふだんはこちら、だめなときだけあちら」はフェイルオーバールーティング＋ヘルスチェック。加重は割合、レイテンシーは速さで分けます。",
+      "review": [
+        {
+          "path": "route53-acm-https/docs/04-routing-policies.md",
+          "label": "Route 53 と ACM 04：ルーティングポリシー"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "フェイルオーバールーティング",
+          "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy-failover.html"
+        },
+        {
+          "title": "ルーティングポリシーの選択",
+          "url": "https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/routing-policy.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q07",
+      "no": 7,
+      "part": 1,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある保険会社は、AWS アカウントの見守りを強くしたい。要件は 2 つある。1 つ目は、S3 バケットに個人情報を含むファイルが置かれていないかを、自動で見つけること。2 つ目は、EC2 インスタンスが不審なドメインと通信するなどの脅威を、インスタンスに何も入れずに見つけること。最も運用の手間が少ない組み合わせはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Config を有効にし、S3 バケットと EC2 インスタンスの設定の変更を記録する",
+          "why": "Config が記録するのは「設定」です。オブジェクトの中身や、不審な通信は分かりません。"
+        },
+        {
+          "key": "B",
+          "text": "VPC フローログを S3 に保存し、担当者が毎日 Amazon Athena で不審な通信を探す",
+          "why": "手作業が毎日必要です。フローログには IP アドレスはありますが、ドメイン名はありません。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon Macie を有効にし、S3 バケットの機密データの検出を設定する",
+          "why": "Macie は、S3 のオブジェクトの中身を調べ、氏名やカード番号などの機密データを見つけます。1 つ目の要件に合います。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon Inspector を有効にし、EC2 インスタンスとコンテナイメージをスキャンする",
+          "why": "Inspector が見つけるのは、ソフトウェアの脆弱性や、意図しないネットワークの公開です。ファイルの中の個人情報や、起きている攻撃は見つけません。"
+        },
+        {
+          "key": "E",
+          "text": "Amazon GuardDuty を有効にし、検出結果を確認する",
+          "why": "GuardDuty は、CloudTrail の管理イベント、VPC フローログ、DNS のログなどを AWS 側で分析します。エージェントなしで、不審なドメインとの通信を見つけられます。2 つ目の要件に合います。"
+        }
+      ],
+      "answer": [
+        "C",
+        "E"
+      ],
+      "point": "Macie＝S3 の中の機密データ。GuardDuty＝起きている脅威。Inspector＝脆弱性。Config＝設定の記録とルール。4 つの役割の違いを言えるようにします。",
+      "review": [
+        {
+          "path": "security-auto-remediation/docs/06-detect-threats.md",
+          "label": "自動修復 06：脅威の検知"
+        },
+        {
+          "path": "security-auto-remediation/docs/01-overview.md",
+          "label": "自動修復 01：全体像"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "Amazon Macie とは",
+          "url": "https://docs.aws.amazon.com/macie/latest/user/what-is-macie.html"
+        },
+        {
+          "title": "GuardDuty の基礎データソース",
+          "url": "https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_data-sources.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q08",
+      "no": 8,
+      "part": 1,
+      "domain": 4,
+      "task": "4.4",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社は、社内のネットワークと VPC を、暗号化した通信でつなぎたい。送るデータは 1 日に 20 GB ほどで、速さが多少ばらついても問題はない。来週から使い始める必要がある。社内には、IPsec に対応したルーターとインターネットの回線がある。最も費用対効果が高い方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Direct Connect の 1 Gbps の専用接続を申し込む",
+          "why": "速さは安定しますが、回線の工事や手配に時間がかかり、来週には間に合いません。費用も高く、はじめの設定では通信が暗号化されません。"
+        },
+        {
+          "key": "B",
+          "text": "AWS Direct Connect の接続を申し込み、その上で VPN を使う",
+          "why": "速さと暗号化の両方がそろいますが、準備の時間と費用が、この要件には大きすぎます。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Site-to-Site VPN を作り、社内のルーターとつなぐ",
+          "why": "今の回線とルーターで、すぐに作れます。通信は IPsec で暗号化され、料金は時間と転送量の分だけです。"
+        },
+        {
+          "key": "D",
+          "text": "AWS Client VPN を作り、社内のすべての PC とサーバーに接続用のソフトを入れる",
+          "why": "外出先の社員など、1 台ずつの端末がつなぐための仕組みです。ネットワークどうしをつなぐには、手間も料金も大きくなります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "「早く」「安く」「暗号化」は Site-to-Site VPN。「速さの安定」「大量のデータ」は Direct Connect。両方の組み合わせで、予備の経路にすることもあります。",
+      "review": [
+        {
+          "path": "vpc-connectivity/docs/06-privatelink.md",
+          "label": "VPC 接続 06：VPN・Direct Connect の選び方"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ネットワークから VPC への接続の選択肢",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-vpc-connectivity-options/network-to-amazon-vpc-connectivity-options.html"
+        },
+        {
+          "title": "Direct Connect での転送中の暗号化",
+          "url": "https://docs.aws.amazon.com/directconnect/latest/UserGuide/encryption-in-transit.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q09",
+      "no": 9,
+      "part": 1,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある金融会社の VPC では、社内の規則により、インターネットゲートウェイも NAT ゲートウェイも作れない。この VPC のプライベートサブネットにある EC2 インスタンスのアプリが、AWS Secrets Manager からデータベースのパスワードを取り出す必要がある。アプリは標準のエンドポイント名を使っていて、コードは変えたくない。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Secrets Manager のゲートウェイ VPC エンドポイントを作り、プライベートサブネットのルートテーブルに関連付ける",
+          "why": "ゲートウェイ型のエンドポイントがあるのは、S3 と DynamoDB だけです。"
+        },
+        {
+          "key": "B",
+          "text": "EC2 のセキュリティグループとネットワーク ACL で、Secrets Manager への 443 番の送信を許可する",
+          "why": "許可しても、Secrets Manager までの経路がありません。セキュリティグループは道を作るものではなく、道を通すかどうかを決めるものです。"
+        },
+        {
+          "key": "C",
+          "text": "Secrets Manager のインターフェイス VPC エンドポイントを作り、プライベート DNS を有効にする",
+          "why": "サブネットの中に、Secrets Manager への入り口（ENI）ができます。プライベート DNS を有効にすると、標準のエンドポイント名がこの入り口を指すので、コードを変えずにすみます。EC2 からの 443 番を、エンドポイントのセキュリティグループで許可します。"
+        },
+        {
+          "key": "D",
+          "text": "NAT ゲートウェイのある別の VPC を作り、VPC ピアリングでつないで、その NAT ゲートウェイを通って接続する",
+          "why": "VPC ピアリングでは、相手の VPC の NAT ゲートウェイを通ってインターネットへ出ることはできません。社内の規則の考え方にも反します。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "インターネットなしで AWS のサービスを使うなら VPC エンドポイント。S3 と DynamoDB はゲートウェイ型（追加料金なし）、ほかの多くのサービスはインターフェイス型です。",
+      "review": [
+        {
+          "path": "vpc-network-basics/docs/05-endpoints-nat.md",
+          "label": "VPC 05：エンドポイントと NAT"
+        },
+        {
+          "path": "vpc-connectivity/docs/06-privatelink.md",
+          "label": "VPC 接続 06：PrivateLink"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Secrets Manager の VPC エンドポイント",
+          "url": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/vpc-endpoint-overview.html"
+        },
+        {
+          "title": "ゲートウェイエンドポイント",
+          "url": "https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q10",
+      "no": 10,
+      "part": 1,
+      "domain": 4,
+      "task": "4.4",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある会社の開発用の VPC には、3 つのアベイラビリティーゾーン（AZ）に 1 つずつ、合計 3 つの NAT ゲートウェイがある。インターネットへの通信は、OS の更新など 1 か月に 10 GB ほどで、料金のほとんどは NAT ゲートウェイの時間料金である。開発環境なので、1 つの AZ の障害で外に出られなくなってもよい。運用の手間を増やさずに、最も費用を下げる方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "NAT ゲートウェイを 1 つだけ残し、すべてのプライベートサブネットのルートをそこへ向ける",
+          "why": "時間料金が 3 分の 1 になります。AZ をまたぐ転送の料金がかかりますが、1 か月に 10 GB ならわずかです。"
+        },
+        {
+          "key": "B",
+          "text": "3 つの NAT ゲートウェイの代わりに、リージョナル NAT ゲートウェイを 1 つ作り、3 つの AZ で使う",
+          "why": "リソースは 1 つになりますが、時間料金は、使っている AZ の数だけかかります。3 つの AZ で使うと、今とほぼ同じです。"
+        },
+        {
+          "key": "C",
+          "text": "3 つの NAT ゲートウェイを残し、S3 のゲートウェイ VPC エンドポイントを作って通信を減らす",
+          "why": "減るのはデータ処理の料金だけです。料金のほとんどを占める時間料金は、3 つ分のままです。"
+        },
+        {
+          "key": "D",
+          "text": "3 つの NAT ゲートウェイをやめ、AZ ごとに EC2 の NAT インスタンスを 1 台ずつ作る",
+          "why": "小さいインスタンスなら料金は下がりますが、OS の更新や故障の対応を 3 台分、自分で行うことになります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "料金は「時間」と「量」に分けて見ます。時間料金が中心なら数を減らし、量が中心ならエンドポイントで通り道を変えます。本番では、AZ ごとに用意するのが基本です。",
+      "review": [
+        {
+          "path": "cost-optimization-basics/docs/06-redesign.md",
+          "label": "コスト最適化 06：作り直す"
+        },
+        {
+          "path": "vpc-network-basics/docs/05-endpoints-nat.md",
+          "label": "VPC 05：エンドポイントと NAT"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "NAT ゲートウェイの基本",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-basics.html"
+        },
+        {
+          "title": "リージョナル NAT ゲートウェイ",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateways-regional.html"
+        },
+        {
+          "title": "Amazon VPC の料金",
+          "url": "https://aws.amazon.com/vpc/pricing/"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q11",
+      "no": 11,
+      "part": 1,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある会社では、2 つの開発チームが 1 つの AWS アカウントを使っている。チーム A が、自分たちの Lambda 関数のための IAM ロールを、自分で作れるようにしたい。ただし、作ったロールが、会社の決めた範囲を超える権限を持てないようにする必要がある。チーム B の作業には影響を与えたくない。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "チーム A にロールの作成をすべて許可し、できたロールを IAM Access Analyzer で毎週調べて、強すぎる権限を取り除く",
+          "why": "後から見つける方法なので、見つけるまでの間、強すぎるロールが使われます。「超えられないようにする」という要件を満たしません。"
+        },
+        {
+          "key": "B",
+          "text": "チーム A のグループに、会社の範囲の操作と、ロールの作成とポリシーの追加だけを許可する IAM ポリシーを付ける",
+          "why": "チーム A 自身の権限は絞れていますが、もっと強い権限のロールを作って Lambda に渡せます。こうして自分の権限を超えることを「権限昇格」と呼びます。"
+        },
+        {
+          "key": "C",
+          "text": "会社の範囲を超える操作をすべて拒否する SCP を作り、2 つのチームが使っているこのアカウントに付ける",
+          "why": "SCP はアカウント全体に効くので、同じアカウントのチーム B も制限されます。"
+        },
+        {
+          "key": "D",
+          "text": "会社の範囲を書いた管理ポリシーを、アクセス許可の境界として付けたときだけ、チーム A にロールの作成を許可する",
+          "why": "アクセス許可の境界は、ロールやユーザーが持てる権限の上限です。`iam:PermissionsBoundary` の条件で「境界を付けたときだけ作れる」とすれば、作成を任せながら上限を守れます。抜け道をふさぐには、ポリシーの追加にも同じ条件を付け、境界を外す操作と、境界のポリシーを書きかえる操作も拒否します。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「ロールの作成を任せたい、でも上限は守りたい」はアクセス許可の境界。SCP はアカウント全体、境界は 1 つ 1 つのロールやユーザーに効きます。",
+      "review": [
+        {
+          "path": "iam-basics/docs/05-evaluation-logic.md",
+          "label": "IAM 05：評価のしくみ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "IAM エンティティのアクセス許可の境界",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q12",
+      "no": 12,
+      "part": 1,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "あるアプリは、AWS Lambda 関数から Amazon RDS for PostgreSQL（マルチ AZ 配置）に接続している。アクセスが急に増えると、同時に動く関数も増え、「接続数が多すぎる」というエラーが出る。データベースの CPU 使用率は低い。フェイルオーバーのときにエラーが続く時間も短くしたい。コードの変更はできるだけ少なくしたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RDS Proxy を作り、Lambda 関数の接続先を RDS Proxy のエンドポイントに変える",
+          "why": "RDS Proxy は、データベースへの接続をためて使い回します。関数が増えても、データベース側の接続は増えすぎません。フェイルオーバーのときも、新しい接続先へ速くつなぎ直します。"
+        },
+        {
+          "key": "B",
+          "text": "Lambda 関数のタイムアウトを延ばし、接続できるまで関数の中で待たせる",
+          "why": "待っている関数が増え、同時に動く数がもっと増えます。接続数の問題が悪くなります。"
+        },
+        {
+          "key": "C",
+          "text": "リードレプリカを作り、書き込みと読み取りの両方をプライマリとレプリカに分ける",
+          "why": "レプリカには書き込めません。接続を使い回す仕組みもないので、急な増加には弱いままです。"
+        },
+        {
+          "key": "D",
+          "text": "DB インスタンスクラスを大きくし、接続数の上限（max_connections）を増やす",
+          "why": "上限は増えますが、関数がもっと増えると同じことが起きます。CPU が余っているのに費用が増え、フェイルオーバーの時間も短くなりません。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "Lambda ＋ RDS で「接続が多すぎる」と来たら RDS Proxy。接続の使い回しと、フェイルオーバーの短縮の 2 つの効果があります。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/06-backup-restore.md",
+          "label": "RDS 06：バックアップと復元"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Amazon RDS Proxy",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/rds-proxy.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q13",
+      "no": 13,
+      "part": 1,
+      "domain": 1,
+      "task": "1.3",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、Amazon CloudFront で配信している Web サイトを、自社のドメイン（Amazon Route 53 で管理）の HTTPS で公開したい。オリジンは東京リージョンの ALB である。以前、証明書の更新を忘れてサイトが止まったので、更新の作業をなくしたい。利用者と CloudFront の間の HTTPS には、どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "外部の認証局で買った証明書を、バージニア北部リージョンの ACM にインポートして CloudFront に設定する",
+          "why": "使えますが、インポートした証明書は自動で更新されません。期限の前に、自分で入れかえる作業が残ります。"
+        },
+        {
+          "key": "B",
+          "text": "AWS Certificate Manager（ACM）で、オリジンと同じ東京リージョンに DNS 検証の証明書を作って CloudFront に設定する",
+          "why": "東京リージョンの証明書は、CloudFront では選べません。東京の証明書は、CloudFront と ALB の間の HTTPS のために ALB で使います。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Certificate Manager（ACM）で、バージニア北部リージョンに DNS 検証の証明書を作って CloudFront に設定する",
+          "why": "CloudFront で使う ACM の証明書は、バージニア北部（us-east-1）に置く必要があります。DNS 検証の証明書は、検証用のレコードを残しておけば、自動で更新されます。"
+        },
+        {
+          "key": "D",
+          "text": "AWS Certificate Manager（ACM）で、バージニア北部リージョンにメール検証の証明書を作って CloudFront に設定する",
+          "why": "メール検証の証明書は、更新のたびに、届いたメールで承認する作業が必要です。更新の作業がなくなりません。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "CloudFront の証明書は「バージニア北部」。更新を自動にするなら「ACM で発行＋DNS 検証」。この 2 つをセットで覚えます。",
+      "review": [
+        {
+          "path": "route53-acm-https/docs/05-domain-and-acm.md",
+          "label": "Route 53 と ACM 05：ドメインと証明書"
+        },
+        {
+          "path": "route53-acm-https/docs/06-https.md",
+          "label": "Route 53 と ACM 06：HTTPS"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "CloudFront で SSL/TLS 証明書を使う要件",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cnames-and-https-requirements.html"
+        },
+        {
+          "title": "ACM のマネージド証明書更新",
+          "url": "https://docs.aws.amazon.com/acm/latest/userguide/managed-renewal.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q14",
+      "no": 14,
+      "part": 1,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、地図のデータを返す API を取引先 20 社に公開する。取引先ごとに、1 秒あたりの回数と、1 か月の合計回数の上限を変えたい。上限を超えた呼び出しは、できるだけ、後ろの AWS Lambda 関数に届く前に断りたい。最も開発の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ALB の後ろに Lambda 関数を置き、取引先ごとの回数を DynamoDB に書いて、超えたら断る",
+          "why": "数える仕組みを自分で作ることになります。断るためにも Lambda 関数が動くので、「届く前に断る」を満たしません。"
+        },
+        {
+          "key": "B",
+          "text": "Lambda 関数の予約済み同時実行数を、取引先の数に合わせて 20 に設定する",
+          "why": "関数全体で同時に動く数を決めるだけです。取引先ごとに数えたり、1 か月の合計を決めたりはできません。"
+        },
+        {
+          "key": "C",
+          "text": "API Gateway の REST API を作り、取引先ごとの API キーを使用量プランに結び付ける",
+          "why": "使用量プランでは、API キーごとに、1 秒あたりの回数（スロットリング）と、期間の合計回数（クォータ）を決められます。超えた呼び出しは、API Gateway が断ります。ただし、この上限は厳密ではなく、少し超えて通ることがあります。費用の上限や、アクセスの遮断の代わりには使いません。"
+        },
+        {
+          "key": "D",
+          "text": "API Gateway の HTTP API を作り、取引先ごとの API キーを使用量プランに結び付ける",
+          "why": "API キーと使用量プランを使えるのは REST API だけです。HTTP API にはこの機能がありません。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "「取引先ごとの上限」は REST API の使用量プラン。API キーは認証の代わりにはならないので、本人確認には IAM や Cognito などを組み合わせます。",
+      "review": [
+        {
+          "path": "serverless-api-basics/docs/05-api-gateway.md",
+          "label": "Lambda と API 05：API Gateway"
+        },
+        {
+          "path": "serverless-api-basics/docs/06-cors-throttling.md",
+          "label": "Lambda と API 06：CORS とスロットリング"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "使用量プランと API キー",
+          "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-usage-plans.html"
+        },
+        {
+          "title": "REST API と HTTP API の違い",
+          "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q15",
+      "no": 15,
+      "part": 1,
+      "domain": 4,
+      "task": "4.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社の開発用のアカウントでは、EC2 インスタンス 15 台と、RDS の DB インスタンス 3 台が、1 日中動いている。開発者が使うのは、平日の 9 時から 19 時だけである。データと設定は、毎日そのまま残したい。最も運用の手間が少なく、費用を下げられる方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "今の台数に合わせて、3 年契約の Compute Savings Plans を全額前払いで買う",
+          "why": "使わない夜と週末の分まで、3 年間払い続けることになります。まず、使わない時間を止めるのが先です。"
+        },
+        {
+          "key": "B",
+          "text": "毎晩すべてのインスタンスを終了（Terminate）し、毎朝テンプレートから作り直す",
+          "why": "費用は下がりますが、データと設定が毎日消えます。元に戻す仕組みを作る手間もかかります。"
+        },
+        {
+          "key": "C",
+          "text": "毎日の終わりに、開発者が自分のインスタンスを画面から停止する決まりを作る",
+          "why": "忘れる人が出ます。毎日の手作業も増えます。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon EventBridge Scheduler で、平日の朝に起動し、夜に停止する予定を作る",
+          "why": "動かす時間が、1 週間の 168 時間から 50 時間になります。停止中は、EC2 と DB インスタンスの時間料金がかかりません（ストレージの料金は残ります）。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "割引を買う前に「止める」。平日の昼だけなら、約 7 割の時間を止められます。RDS は、停止して 7 日たつと自動で起動する点に注意します。",
+      "review": [
+        {
+          "path": "cost-optimization-basics/docs/06-redesign.md",
+          "label": "コスト最適化 06：作り直す"
+        },
+        {
+          "path": "eventbridge-stepfunctions-basics/docs/03-eventbridge.md",
+          "label": "EventBridge 03：Scheduler"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "EventBridge Scheduler のユニバーサルターゲット",
+          "url": "https://docs.aws.amazon.com/scheduler/latest/UserGuide/managing-targets-universal.html"
+        },
+        {
+          "title": "DB インスタンスの一時的な停止",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_StopInstance.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q16",
+      "no": 16,
+      "part": 1,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "応用",
+      "choose": 2,
+      "question": "ある会社は、Amazon SQS の標準キューに入った請求書のメッセージを、AWS Lambda 関数で 10 件ずつまとめて処理している。1 件でも失敗すると 10 件すべてがキューに戻り、成功した分まで処理し直している。また、形式のこわれたメッセージが、何度も処理され続けている。失敗した分だけをやり直し、何度も失敗するものは後で調べられるように分けたい。どの組み合わせが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "処理元のキューに、最大受信数（maxReceiveCount）とデッドレターキューを設定する",
+          "why": "決めた回数だけ受け取っても処理できなかったメッセージは、デッドレターキューへ移ります。本来の処理を止めずに、後から中身を調べられます。"
+        },
+        {
+          "key": "B",
+          "text": "バッチサイズを 10 件から 100 件に増やし、失敗するメッセージの割合を小さくする",
+          "why": "1 件の失敗で戻る件数が増え、やり直しがもっと多くなります。"
+        },
+        {
+          "key": "C",
+          "text": "イベントソースマッピングで `ReportBatchItemFailures` を有効にし、関数が失敗したメッセージの ID を返すようにする",
+          "why": "「部分的なバッチ応答」と呼ぶ仕組みです。返した ID のメッセージだけがキューに戻り、成功したメッセージは消えます。"
+        },
+        {
+          "key": "D",
+          "text": "キューの可視性タイムアウトを短くし、失敗したメッセージがすぐにキューへ戻るようにする",
+          "why": "処理の途中のメッセージまで見えるようになり、二重に処理されやすくなります。10 件すべてが戻る問題も直りません。"
+        },
+        {
+          "key": "E",
+          "text": "キューのメッセージの保持期間を 14 日に延ばし、こわれたメッセージを調べる時間を作る",
+          "why": "こわれたメッセージが長く残り、処理され続ける期間が延びるだけです。"
+        }
+      ],
+      "answer": [
+        "A",
+        "C"
+      ],
+      "point": "SQS と Lambda の組み合わせでは「部分的なバッチ応答」と「デッドレターキュー」が基本。二重に届くこともあるので、同じものを 2 回処理しても困らない作り（べき等）にします。",
+      "review": [
+        {
+          "path": "sqs-sns-decoupling/docs/05-lambda-consumer.md",
+          "label": "SQS と SNS 05：Lambda で受け取る"
+        },
+        {
+          "path": "sqs-sns-decoupling/docs/04-dlq-fifo.md",
+          "label": "SQS と SNS 04：DLQ と FIFO"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "SQS イベントソースのエラー処理",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-errorhandling.html"
+        },
+        {
+          "title": "デッドレターキュー",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q17",
+      "no": 17,
+      "part": 1,
+      "domain": 3,
+      "task": "3.3",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社の受注システムは、Amazon RDS for PostgreSQL をマルチ AZ の DB インスタンス配置（スタンバイ 1 台）で使っている。毎朝、営業部が重い集計の SQL を実行すると、受注の画面が遅くなる。集計は、数分前までのデータが見えればよい。受注のアプリは変えたくない。最も適切な方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RDS Proxy を作り、受注のアプリと営業部の集計の接続を 1 つにまとめる",
+          "why": "接続の数は減りますが、重い SQL を実行するのは同じデータベースです。負荷は変わりません。"
+        },
+        {
+          "key": "B",
+          "text": "毎朝、自動バックアップから新しい DB インスタンスを復元し、集計に使う",
+          "why": "復元に時間がかかり、毎朝の作業も増えます。復元した後に変わったデータは見えません。"
+        },
+        {
+          "key": "C",
+          "text": "営業部の集計の接続先を、マルチ AZ のスタンバイに変える",
+          "why": "DB インスタンス配置のスタンバイは、障害に備えるためのものです。読み取りには使えません。"
+        },
+        {
+          "key": "D",
+          "text": "リードレプリカを作り、営業部の集計の接続先をレプリカに変える",
+          "why": "集計の負荷が、受注のデータベースから離れます。レプリカへの複製は非同期で、少し遅れます。数分前までのデータでよいので、要件に合います。遅れは CloudWatch の `ReplicaLag` で見張ります。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「集計を分けたい」「読み取りが多い」はリードレプリカ。マルチ AZ の DB インスタンス配置のスタンバイは読めません（読めるのは「マルチ AZ DB クラスター」の配置です）。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/06-backup-restore.md",
+          "label": "RDS 06：バックアップと復元"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "DB インスタンスのリードレプリカ",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReadRepl.html"
+        },
+        {
+          "title": "マルチ AZ DB インスタンス配置",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZSingleStandby.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q18",
+      "no": 18,
+      "part": 1,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社の AWS Organizations には、70 個のメンバーアカウントがある。監査で「メンバーアカウントのルートユーザーのパスワードと MFA の管理が不十分」と指摘された。ルートユーザーの認証情報そのものをなくし、ルートの権限が必要な作業は、本社のセキュリティ担当だけが短い時間で実行できるようにしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ルートユーザーの操作をすべて拒否する SCP を付け、必要な作業があるときだけ担当者が SCP を外す",
+          "why": "操作は止められますが、パスワードなどの認証情報は残ります。SCP を外している間は、だれのルート操作も止められません。"
+        },
+        {
+          "key": "B",
+          "text": "70 個のルートユーザーすべてにハードウェアの MFA デバイスを登録し、パスワードを本社の金庫で保管する",
+          "why": "認証情報は残ったままです。70 個分のデバイスとパスワードの管理も、大きな手間になります。"
+        },
+        {
+          "key": "C",
+          "text": "ルートアクセスの一元管理で、認証情報の管理と特権ルートアクションを有効にし、ルートの認証情報を削除する",
+          "why": "ルートのパスワードやアクセスキーなどを、管理アカウントからまとめて削除できます。特権ルートアクションも有効にすると、ルートの権限が必要な一部の作業を、短い時間だけ有効な「特権セッション」で行えます。セキュリティ担当のアカウントは、委任管理者に登録します。どうしてもルートのサインインが必要な作業のときだけ、パスワードの回復を許可します。"
+        },
+        {
+          "key": "D",
+          "text": "70 個のルートユーザーのパスワードを同じ長い文字列に変え、AWS Secrets Manager に保存して担当者だけが読む",
+          "why": "認証情報が残るうえ、同じパスワードの使い回しになります。1 つ漏れると、すべてのアカウントが危険になります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "メンバーアカウントのルートの認証情報は「守る」より「なくす」。今の Organizations では、新しく作るメンバーアカウントは、はじめからルートの認証情報を持ちません。",
+      "review": [
+        {
+          "path": "multi-account-governance/README.md",
+          "label": "複数アカウント（応用編）"
+        },
+        {
+          "path": "iam-basics/docs/03-root-and-users.md",
+          "label": "IAM 03：ルートユーザーを守る"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "メンバーアカウントのルートアクセスを一元管理する",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-enable-root-access.html"
+        },
+        {
+          "title": "メンバーアカウントで特権タスクを実行する",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_root-user-privileged-task.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q19",
+      "no": 19,
+      "part": 1,
+      "domain": 3,
+      "task": "3.5",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある運送会社は、2 万台のトラックから、1 秒ごとに位置のデータを受け取る。「急ブレーキの検知」と「到着時刻の予測」の 2 つのアプリが、同じデータを別々の速さで読み、届いてから数秒以内に処理する。トラックごとの順番を守り、アプリに不具合があったときは、過去 3 日分を読み直せるようにしたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon SQS の標準キューに送り、2 つのアプリが同じキューからメッセージを受け取る",
+          "why": "順番は保証されません。1 つのアプリが処理して消したメッセージは、もう 1 つのアプリでは読めず、読み直しもできません。"
+        },
+        {
+          "key": "B",
+          "text": "Amazon Kinesis Data Streams にトラック ID をパーティションキーにして送り、保持期間を延ばす",
+          "why": "同じキーのデータは同じシャードに入り、順番が守られます。複数のアプリが、それぞれの位置から同じデータを読めます。保持期間は、はじめは 24 時間で、延ばせます。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon SNS の標準トピックに送り、2 つのアプリの HTTPS のエンドポイントへ配信する",
+          "why": "2 つのアプリに配れますが、順番は保証されません。過去 3 日分を読み直すこともできません。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon Data Firehose で S3 バケットに保存し、2 つのアプリが新しいファイルを読む",
+          "why": "Data Firehose は、データを S3 などへ運ぶサービスです。トラックごとの順番や、アプリごとに「どこまで読んだか」を覚えて読み直す仕組みは、自分で作ることになります。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「順番」「複数のアプリが同じデータを読む」「読み直し」は Kinesis Data Streams。「S3 などへ手軽に保存」は Data Firehose です。",
+      "review": [
+        {
+          "path": "market-dashboard/docs/04-ticker.md",
+          "label": "株価風ダッシュボード 04：Kinesis にデータを流す"
+        },
+        {
+          "path": "sqs-sns-decoupling/docs/09-next-steps.md",
+          "label": "SQS と SNS 09：次のステップ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Kinesis Data Streams の用語と概念",
+          "url": "https://docs.aws.amazon.com/streams/latest/dev/key-concepts.html"
+        },
+        {
+          "title": "データ保持期間の変更",
+          "url": "https://docs.aws.amazon.com/streams/latest/dev/kinesis-extended-retention.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q20",
+      "no": 20,
+      "part": 1,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、共通のデータを 1 つの S3 バケットに置き、自社の AWS Organizations の組織にある全アカウントの分析用ロールから読み取れるようにしたい。アカウントは今 60 個あり、毎月増える。組織の外のアカウントからは読み取れないようにする。分析用ロールには、すでに S3 の読み取りを許可する IAM ポリシーが付いている。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "バケットのパブリックアクセスを許可し、オブジェクトの名前を推測しにくい長い文字列にする",
+          "why": "名前が知られると、組織の外のだれでも読めます。名前を隠すことは、アクセス制御の代わりになりません。"
+        },
+        {
+          "key": "B",
+          "text": "バケットポリシーに全アカウントの ID を並べ、アカウントが増えるたびに Lambda 関数で書き足す",
+          "why": "動きますが、書き足す関数を作って保守する手間がかかります。バケットポリシーの大きさにも上限があります。"
+        },
+        {
+          "key": "C",
+          "text": "このバケットの読み取りを許可する SCP を作り、組織のルートに付けて、全アカウントに反映する",
+          "why": "SCP は許可を与えません。別のアカウントのバケットを読むには、バケットポリシー側の許可が必要です。"
+        },
+        {
+          "key": "D",
+          "text": "バケットポリシーで読み取りを許可し、条件に自社の組織 ID（`aws:PrincipalOrgID`）を指定する",
+          "why": "呼び出した人のアカウントが、指定した組織に入っているかを確かめる条件キーです。アカウントが増えても、バケットポリシーを直す必要がありません。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "アカウントをまたぐ S3 の読み取りは「呼び出す側の IAM ポリシー」と「バケットポリシー」の両方の許可が必要。組織の全員に許可するなら `aws:PrincipalOrgID` です。",
+      "review": [
+        {
+          "path": "iam-basics/docs/05-evaluation-logic.md",
+          "label": "IAM 05：評価のしくみ"
+        },
+        {
+          "path": "multi-account-governance/README.md",
+          "label": "複数アカウント（応用編）"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "AWS グローバル条件コンテキストキー",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q21",
+      "no": 21,
+      "part": 1,
+      "domain": 3,
+      "task": "3.3",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、社内の Oracle Database（3 TB）を、Amazon Aurora PostgreSQL に移したい。テーブルの定義やストアドプロシージャの書きかえも必要である。業務を止められるのは、切り替えの 30 分だけである。移行の作業の間に変わったデータも反映したい。どの方法が最も適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS DMS のスキーマ変換で定義を作り直し、フルロードと変更データキャプチャ（CDC）でデータを移す",
+          "why": "スキーマ変換が、定義やプロシージャの多くを自動で書きかえます。自動で変えられないものは一覧で示されるので、手で直します。CDC は、最初のコピーの後に変わった分も送り続けるので、最後の切り替えの間だけ止めればすみます。"
+        },
+        {
+          "key": "B",
+          "text": "Oracle のバックアップのファイルを S3 に置き、Aurora PostgreSQL のクラスターに直接復元する",
+          "why": "データベースの種類が違うので、Oracle のバックアップをそのまま復元することはできません。"
+        },
+        {
+          "key": "C",
+          "text": "AWS DataSync のタスクで、Oracle のデータファイルを Aurora のストレージへ毎時間コピーする",
+          "why": "DataSync は、ファイルやオブジェクトを運ぶサービスです。データベースの中身を、別の種類のデータベースへ移すことはできません。"
+        },
+        {
+          "key": "D",
+          "text": "業務を止めてから表を CSV に書き出し、Aurora PostgreSQL に取り込んだ後に業務を再開する",
+          "why": "3 TB の書き出しと取り込みは、30 分では終わりません。定義やプロシージャの書きかえも、すべて手作業になります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "種類の違うデータベースへの移行は「スキーマ変換」＋「DMS（フルロード＋CDC）」。止める時間を短くしたいなら、CDC が鍵です。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/09-next-steps.md",
+          "label": "RDS 09：Aurora の紹介"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "DMS スキーマ変換",
+          "url": "https://docs.aws.amazon.com/dms/latest/userguide/schema-conversion.html"
+        },
+        {
+          "title": "DMS の継続的なレプリケーション",
+          "url": "https://docs.aws.amazon.com/dms/latest/userguide/CHAP_Task.CDC.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q22",
+      "no": 22,
+      "part": 1,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、コンテナで作った動画の字幕づくりの処理を、社内のサーバーから AWS へ移す。処理は 1 回に 3 時間ほどかかり、1 日に 5〜20 回、動画のファイルが届いたときだけ動く。サーバーの OS の更新や、台数の管理はしたくない。コンテナの中身は変えずに使いたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon EKS のクラスターと自分で管理するノードを作り、ファイルが届くたびにジョブを動かす",
+          "why": "クラスターの更新とノードの管理が必要で、手間が大きくなります。クラスターの時間料金もかかります。"
+        },
+        {
+          "key": "B",
+          "text": "EC2 インスタンスを 1 台用意して Docker を入れ、コンテナを常に動かしてファイルを待つ",
+          "why": "OS の更新を自分で行うことになります。処理がない時間も、インスタンスの料金がかかります。"
+        },
+        {
+          "key": "C",
+          "text": "コンテナイメージから AWS Lambda 関数を作り、ファイルが届いたイベントで起動する",
+          "why": "Lambda もコンテナイメージを使えますが、1 回の実行時間に上限があり、3 時間の処理は終わりません。通常の関数の上限は 30 分です（2026 年 12 月の時点。以前は 15 分で、古い資料にはそう書かれています）。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon ECS のタスクを AWS Fargate で動かし、ファイルが届いたイベントで起動する",
+          "why": "Fargate は、サーバーを管理せずにコンテナを動かす仕組みです。処理が終わるとタスクも終わり、動いた分だけ料金がかかります。3 時間の処理も続けて動かせます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「コンテナ」＋「サーバー管理なし」＋「長い処理」は ECS on Fargate。Lambda は短い処理向けで、実行時間の上限を必ず確かめます。",
+      "review": [
+        {
+          "path": "ecs-fargate-basics/docs/01-overview.md",
+          "label": "ECS 01：全体像"
+        },
+        {
+          "path": "ecs-fargate-basics/docs/04-task.md",
+          "label": "ECS 04：タスク"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Amazon ECS のスタンドアロンタスク",
+          "url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/standalone-tasks.html"
+        },
+        {
+          "title": "Lambda のクォータ",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/gettingstarted-limits.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q23",
+      "no": 23,
+      "part": 2,
+      "domain": 4,
+      "task": "4.1",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある会社の S3 バケットは、バージョニングを有効にしている。見えているオブジェクトの合計は 2 TB だが、請求では 9 TB 分の保存料金がかかっている。調べると、上書きされた古いバージョンと、途中で失敗した大きいファイルのアップロードの残りが多かった。古いバージョンは 30 日分あれば足りる。バージョニングは続けたい。自動で費用を下げる組み合わせはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ライフサイクルルールで、完了していないマルチパートアップロードを 7 日後に中止する",
+          "why": "大きいファイルは、分けて送る「マルチパートアップロード」を使います。途中で止まると、送った分が見えないまま残って料金がかかります。このルールで自動で消えます。"
+        },
+        {
+          "key": "B",
+          "text": "ライフサイクルルールで、現行バージョンを 30 日後に期限切れにする",
+          "why": "今使っているオブジェクトが、30 日後に見えなくなってしまいます。"
+        },
+        {
+          "key": "C",
+          "text": "バケットのバージョニングを停止し、古いバージョンが増えないようにする",
+          "why": "バージョニングを続けるという要件に反します。停止しても、すでにある古いバージョンは消えません。"
+        },
+        {
+          "key": "D",
+          "text": "バケットでリクエスタ支払いを有効にし、読む人に料金を払ってもらう",
+          "why": "読む人が払うのは、リクエストと転送の料金です。保存の料金は、バケットの持ち主が払います。"
+        },
+        {
+          "key": "E",
+          "text": "ライフサイクルルールで、非現行バージョンを 30 日後に完全に削除する",
+          "why": "「非現行バージョン」は、上書きや削除で古くなったバージョンです。30 日を過ぎたものだけが自動で消え、今のオブジェクトは残ります。"
+        }
+      ],
+      "answer": [
+        "A",
+        "E"
+      ],
+      "point": "「見えている量より請求が多い」ときは、古いバージョンと、途中で止まったアップロードを疑います。どちらもライフサイクルルールで片付けられます。",
+      "review": [
+        {
+          "path": "s3-storage-management/docs/04-versioning-lifecycle.md",
+          "label": "S3 ストレージ管理 04：バージョニングとライフサイクル"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "不完全なマルチパートアップロードの中止",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpu-abort-incomplete-mpu-lifecycle-config.html"
+        },
+        {
+          "title": "ライフサイクル設定の要素",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intro-lifecycle-rules.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q24",
+      "no": 24,
+      "part": 2,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "あるゲーム会社は、日本、北米、欧州の 3 つのリージョンで、プレイヤーの設定を保存する。どの地域のプレイヤーも、近くのリージョンで読み書きできるようにしたい。1 つのリージョンが止まっても、ほかのリージョンで読み書きを続けたい。データは、プレイヤー ID で 1 件ずつ読み書きする。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon DynamoDB のグローバルテーブルを、3 つのリージョンに作る",
+          "why": "どのリージョンのテーブルにも読み書きでき、変更は自動でほかのリージョンに複製されます。1 つ止まっても、ほかで続けられます。"
+        },
+        {
+          "key": "B",
+          "text": "3 つのリージョンに別々の DynamoDB テーブルを作り、ストリームと Lambda 関数で互いに書き写す",
+          "why": "グローバルテーブルが自動で行うことを、自分で作ることになります。同時に書きかえたときの扱いも、自分で考えなければなりません。"
+        },
+        {
+          "key": "C",
+          "text": "日本のリージョンに DynamoDB テーブルを作り、日本の VPC に DynamoDB Accelerator（DAX）を置く",
+          "why": "北米と欧州からの読み書きは、日本まで届くのに時間がかかります。日本のリージョンが止まると、すべて使えなくなります。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon Aurora Global Database を作り、日本をプライマリ、ほかの 2 つをセカンダリにする",
+          "why": "書き込みを処理するのは、プライマリのリージョンだけです。北米と欧州の書き込みは遠くまで行くことになり、日本が止まると切り替えも必要です。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「複数のリージョンで書き込み」は DynamoDB グローバルテーブル。Aurora Global Database は「書き込みは 1 つ、読み取りと災害対策は複数」です。",
+      "review": [
+        {
+          "path": "dynamodb-basics/docs/06-ttl-streams-pitr.md",
+          "label": "DynamoDB 06：TTL・ストリーム・PITR"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "DynamoDB グローバルテーブル",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/GlobalTables.html"
+        },
+        {
+          "title": "Aurora Global Database",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q25",
+      "no": 25,
+      "part": 2,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、UDP の独自の通信を使う計測サービスを、パブリックサブネットの EC2 インスタンスで公開している。特定の 3 つの IP アドレス範囲から、不正なパケットが大量に届くようになった。ほかの利用者は世界中から接続するので、この 3 つの範囲だけをすぐに止めたい。最も簡単な方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "サブネットのルートテーブルに、3 つの範囲あての通信を NAT ゲートウェイへ送るルートを追加する",
+          "why": "ルートテーブルは、出ていく通信の行き先を決めるものです。届くパケットを止めることはできません。"
+        },
+        {
+          "key": "B",
+          "text": "サブネットのネットワーク ACL に、3 つの範囲を拒否するルールを、許可のルールより小さい番号で追加する",
+          "why": "ネットワーク ACL は拒否のルールを書けます。番号の小さい順に調べ、最初に合ったルールで決まるので、許可のルールより前に置きます。"
+        },
+        {
+          "key": "C",
+          "text": "EC2 インスタンスのセキュリティグループに、3 つの範囲からの受信を拒否するルールを追加する",
+          "why": "セキュリティグループに書けるのは許可だけです。「ここだけ拒否」は書けません。"
+        },
+        {
+          "key": "D",
+          "text": "AWS WAF の IP セットに 3 つの範囲を登録し、Web ACL を EC2 インスタンスに直接関連付ける",
+          "why": "WAF は HTTP と HTTPS の通信を調べるサービスで、UDP の独自の通信は対象外です。EC2 インスタンスに直接付けることもできません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「特定の IP アドレスだけ拒否」はネットワーク ACL。HTTP / HTTPS なら AWS WAF も候補になります。セキュリティグループは許可だけです。",
+      "review": [
+        {
+          "path": "vpc-network-basics/docs/06-sg-nacl-flowlogs.md",
+          "label": "VPC 06：セキュリティグループと NACL"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ネットワーク ACL",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/vpc-network-acls.html"
+        },
+        {
+          "title": "AWS WAF とは",
+          "url": "https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q26",
+      "no": 26,
+      "part": 2,
+      "domain": 3,
+      "task": "3.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある設計会社の社内のアプリは、SMB の共有フォルダに図面を保存している。社内のストレージの容量が足りなくなった。アプリは変えずに、図面を Amazon S3 に 1 ファイル 1 オブジェクトの形で保存し、AWS の分析サービスからも読みたい。最近使った図面は、社内で速く開けるようにしたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "社内に AWS Storage Gateway の S3 File Gateway を置き、SMB の共有として使う",
+          "why": "アプリからは、今までと同じ共有フォルダに見えます。ファイルは S3 のオブジェクトとして保存され、最近使ったものは社内のキャッシュから速く読めます。"
+        },
+        {
+          "key": "B",
+          "text": "AWS DataSync で毎晩 S3 に図面をコピーし、社内の古い図面を消していく",
+          "why": "消した図面は、アプリから開けなくなります。DataSync はデータを運ぶサービスで、共有フォルダの代わりにはなりません。"
+        },
+        {
+          "key": "C",
+          "text": "社内に AWS Storage Gateway のボリュームゲートウェイを置き、iSCSI のディスクとして使う",
+          "why": "ディスク（ブロック）として使う方式です。データは、1 ファイル 1 オブジェクトの形では S3 バケットに見えません。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon EFS のファイルシステムを作り、VPN を通して社内のサーバーからマウントする",
+          "why": "EFS は NFS の方式で、SMB には対応していません。S3 のオブジェクトにもならず、社内のキャッシュもありません。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "社内から S3 をファイルとして使うなら S3 File Gateway（NFS / SMB ＋ キャッシュ）。データを「移す」なら DataSync、「使い続ける」なら Storage Gateway です。",
+      "review": [
+        {
+          "path": "efs-shared-storage/docs/06-efs-options-s3.md",
+          "label": "EFS 06：選択肢と S3"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Amazon S3 File Gateway とは",
+          "url": "https://docs.aws.amazon.com/filegateway/latest/files3/what-is-file-s3.html"
+        },
+        {
+          "title": "ボリュームゲートウェイとは",
+          "url": "https://docs.aws.amazon.com/storagegateway/latest/vgw/WhatIsStorageGateway.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q27",
+      "no": 27,
+      "part": 2,
+      "domain": 4,
+      "task": "4.1",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある制作会社は、動画の素材（1 本が数 GB、合計 300 TB）を S3 標準に保存している。どの素材がいつ使われるかは、企画しだいで予測できない。数か月使われなかった素材が、急に毎日使われることもある。使うときは、いつでもすぐに開きたい。取り出しの料金が急に増えることは避けたい。最も費用対効果が高い方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 日後に S3 標準 – 低頻度アクセスへ移すライフサイクルルールを作る",
+          "why": "取り出した量に応じた料金がかかります。急に毎日使われると、料金が大きく増えます。"
+        },
+        {
+          "key": "B",
+          "text": "90 日後に S3 Glacier Instant Retrieval へ移すライフサイクルルールを作る",
+          "why": "すぐに開けますが、取り出しの料金が低頻度アクセスよりも高くなります。よく使われるようになっても、自動では戻りません。"
+        },
+        {
+          "key": "C",
+          "text": "すべての素材を S3 1 ゾーン – 低頻度アクセスに移し、保存の料金を下げる",
+          "why": "取り出しの料金がかかります。1 つの AZ にしか保存しないので、AZ の障害でデータを失うおそれもあります。"
+        },
+        {
+          "key": "D",
+          "text": "S3 Intelligent-Tiering に移し、任意のアーカイブ階層は有効にしない",
+          "why": "使われ方に合わせて、自動で安い階層へ移ります。階層を移っても取り出し料金はかかりません。任意のアーカイブ階層を使わなければ、いつでもすぐに開けます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「使われ方が予測できない」は Intelligent-Tiering。オブジェクトの数に応じた少しの監視料金がかかりますが、大きいファイルではほとんど気になりません。",
+      "review": [
+        {
+          "path": "s3-storage-management/docs/03-storage-classes.md",
+          "label": "S3 ストレージ管理 03：ストレージクラス"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "S3 Intelligent-Tiering",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/intelligent-tiering-overview.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q28",
+      "no": 28,
+      "part": 2,
+      "domain": 3,
+      "task": "3.4",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "あるオンラインゲームは、東京と米国の 2 つのリージョンで、Network Load Balancer（NLB）の後ろのサーバーが UDP で通信している。世界中の利用者を、近くの正常なリージョンへ自動でつなぎたい。利用者の会社のファイアウォールに登録できる固定の IP アドレスが必要である。リージョンの障害のときは、DNS のキャッシュが切れるのを待たずに切り替えたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon Route 53 のレイテンシールーティングを作り、2 つの NLB にヘルスチェックを付ける",
+          "why": "近いリージョンへ案内できますが、切り替えは DNS のキャッシュが切れるまで遅れます。全体で共通の固定の IP アドレスもありません。"
+        },
+        {
+          "key": "B",
+          "text": "Amazon CloudFront のディストリビューションを作り、2 つの NLB をオリジンにする",
+          "why": "CloudFront は、HTTP や HTTPS などの Web の通信を配信するサービスです。ゲームの独自の UDP の通信は通せません。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Global Accelerator を作り、2 つのリージョンの NLB をエンドポイントにする",
+          "why": "固定の IP アドレスが割り当てられ、UDP も使えます。利用者は近くのエッジから AWS のネットワークに入り、正常なリージョンへ送られます。IP アドレスが変わらないので、DNS のキャッシュは関係ありません。"
+        },
+        {
+          "key": "D",
+          "text": "2 つの NLB に Elastic IP アドレスを付け、アプリに入れて、利用者に選んでもらう",
+          "why": "固定の IP アドレスにはなりますが、近いリージョンの選択も、障害のときの切り替えも、利用者まかせになります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "「UDP / TCP」「固定の IP アドレス」「複数のリージョン」「すぐ切り替え」は Global Accelerator。「Web の内容をキャッシュ」は CloudFront です。",
+      "review": [
+        {
+          "path": "route53-acm-https/docs/09-next-steps.md",
+          "label": "Route 53 と ACM 09：次のステップ"
+        },
+        {
+          "path": "alb-autoscaling/docs/09-next-steps.md",
+          "label": "ALB 09：次のステップ"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "AWS Global Accelerator とは",
+          "url": "https://docs.aws.amazon.com/global-accelerator/latest/dg/what-is-global-accelerator.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q29",
+      "no": 29,
+      "part": 2,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある予約サイトは、ALB と EC2 の Auto Scaling グループで動いている。ログインの情報（セッション）は、各 EC2 インスタンスのメモリに置いている。夜に台数が減ると、一部の利用者がログアウトさせられる。台数が変わっても、利用者がログインし直さずにすむようにしたい。最も適切な方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ALB のスティッキーセッションを有効にし、同じ利用者を同じインスタンスへ送り続ける",
+          "why": "そのインスタンスが減らされると、メモリの中のセッションも消えます。"
+        },
+        {
+          "key": "B",
+          "text": "Auto Scaling グループの最大の台数を増やし、CPU 使用率の目標値を下げておく",
+          "why": "台数に余裕はできますが、夜に台数が減ることは変わりません。減ったインスタンスのセッションは消えます。"
+        },
+        {
+          "key": "C",
+          "text": "セッションを Amazon ElastiCache に置き、どのインスタンスからも読めるようにする",
+          "why": "セッションをインスタンスの外に出すと、どのインスタンスが消えても失われません。このように、サーバーの中に状態を持たない作りを「ステートレス」と呼びます。"
+        },
+        {
+          "key": "D",
+          "text": "セッションを各インスタンスの EBS ボリュームに書き、毎日スナップショットを取る",
+          "why": "ほかのインスタンスから、すぐには読めません。スナップショットは、ログイン中の情報を渡す仕組みではありません。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "台数が増減するサーバーには、消えて困るものを置かない。セッションは ElastiCache や DynamoDB、ファイルは S3 や EFS に置きます。",
+      "review": [
+        {
+          "path": "alb-autoscaling/docs/09-next-steps.md",
+          "label": "ALB 09：次のステップ"
+        },
+        {
+          "path": "alb-autoscaling/docs/05-auto-scaling.md",
+          "label": "ALB 05：Auto Scaling"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ElastiCache の一般的なユースケース",
+          "url": "https://docs.aws.amazon.com/AmazonElastiCache/latest/dg/elasticache-use-cases.html"
+        },
+        {
+          "title": "スティッキーセッション",
+          "url": "https://docs.aws.amazon.com/elasticloadbalancing/latest/application/edit-target-group-attributes.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q30",
+      "no": 30,
+      "part": 2,
+      "domain": 1,
+      "task": "1.3",
+      "difficulty": "応用",
+      "choose": 2,
+      "question": "ある会社は、本番アカウントの Amazon RDS for MySQL のスナップショットを、検証アカウントに渡して復元したい。DB インスタンスは、AWS マネージドキー（aws/rds）で暗号化されている。暗号化したまま、スナップショットの共有で渡すには、どの手順が必要か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "元のスナップショットの公開範囲を「パブリック」に変え、検証アカウントで復元した後に戻す",
+          "why": "暗号化したスナップショットは、パブリックにできません。できたとしても、本番のデータを全世界に見せることになります。"
+        },
+        {
+          "key": "B",
+          "text": "カスタマーマネージドキーを指定してスナップショットをコピーし、そのコピーを検証アカウントと共有する",
+          "why": "AWS マネージドキーで暗号化したスナップショットは、共有できません。コピーするときに、キーをカスタマーマネージドキーに変えます。"
+        },
+        {
+          "key": "C",
+          "text": "AWS マネージドキー（aws/rds）のキーポリシーに、検証アカウントの ID を書き足す",
+          "why": "AWS マネージドキーのキーポリシーは変えられません。"
+        },
+        {
+          "key": "D",
+          "text": "暗号化を外したスナップショットのコピーを作り、検証アカウントと共有してから暗号化し直す",
+          "why": "暗号化したスナップショットから、暗号化なしのコピーは作れません。「暗号化したまま」という要件にも反します。"
+        },
+        {
+          "key": "E",
+          "text": "カスタマーマネージドキーのキーポリシーで、検証アカウントにキーの使用を許可する",
+          "why": "スナップショットを共有しても、キーを使えなければ復元できません。検証アカウント側でも、使う人の IAM ポリシーでキーの使用を許可します。"
+        }
+      ],
+      "answer": [
+        "B",
+        "E"
+      ],
+      "point": "アカウントをまたいで暗号化したものを渡すときは「データの共有」と「キーの許可」の 2 つが必要。AWS マネージドキーは、ほかのアカウントに使わせられません。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/06-backup-restore.md",
+          "label": "RDS 06：バックアップと復元"
+        },
+        {
+          "path": "kms-secrets-basics/docs/03-kms-basics.md",
+          "label": "KMS と Secrets 03：別アカウントとキー"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "暗号化されたスナップショットの共有",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/share-encrypted-snapshot.html"
+        },
+        {
+          "title": "別のアカウントに KMS キーの使用を許可する",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/key-policy-modifying-external-accounts.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q31",
+      "no": 31,
+      "part": 2,
+      "domain": 3,
+      "task": "3.1",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社の記事管理システムは、3 つのアベイラビリティーゾーン（AZ）にある Linux の EC2 インスタンスで動き、台数は自動で増減する。編集者が上げた画像を、すべてのインスタンスが同じフォルダとして読み書きする必要がある。アプリは、ファイルのロックや追記などの、ふつうのファイル操作を使う。容量は自動で増えるようにしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon EBS の io2 ボリュームを作り、マルチアタッチですべてのインスタンスにつなぐ",
+          "why": "マルチアタッチでつなげるのは、同じ AZ のインスタンスだけです。容量も、自分で決めて増やす必要があります。"
+        },
+        {
+          "key": "B",
+          "text": "Mountpoint for Amazon S3 を使い、S3 バケットをすべてのインスタンスにマウントする",
+          "why": "ファイルとして読むことはできますが、今あるファイルの書きかえや、ファイルのロックには対応していません。"
+        },
+        {
+          "key": "C",
+          "text": "画像を各インスタンスのインスタンスストアに置き、数分ごとに互いにコピーする",
+          "why": "コピーが終わるまで、インスタンスごとに中身が違います。インスタンスストアの中身は、インスタンスが止まると消えます。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon EFS のファイルシステムを作り、すべてのインスタンスからマウントする",
+          "why": "EFS は、複数の AZ の Linux から同時に使える共有のファイルシステムです。容量は、使った分だけ自動で増えます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「複数の AZ」「Linux」「共有のファイル」は EFS。Windows の共有フォルダなら FSx for Windows File Server、計算用に高速なら FSx for Lustre です。S3 のデータをファイルとして共有する「Amazon S3 Files」という新しい機能もあります。",
+      "review": [
+        {
+          "path": "efs-shared-storage/docs/05-efs.md",
+          "label": "EFS 05：EFS を使う"
+        },
+        {
+          "path": "efs-shared-storage/docs/06-efs-options-s3.md",
+          "label": "EFS 06：選択肢と S3"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Amazon EFS とは",
+          "url": "https://docs.aws.amazon.com/efs/latest/ug/whatisefs.html"
+        },
+        {
+          "title": "EBS マルチアタッチ",
+          "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-volumes-multi.html"
+        },
+        {
+          "title": "Mountpoint for Amazon S3",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mountpoint.html"
+        },
+        {
+          "title": "Amazon S3 Files",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-files.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q32",
+      "no": 32,
+      "part": 2,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社の社員 600 人は、社内の ID プロバイダー（SAML 2.0 と SCIM に対応）で毎日ログインしている。会社は AWS Organizations で 25 個のアカウントを使い、社員は部署ごとに違うアカウントを操作する。社員の入社や退社のときに、AWS 側の手作業をなくしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "25 個のアカウントそれぞれに SAML の ID プロバイダーと部署ごとの IAM ロールを作り、社員に使い分けてもらう",
+          "why": "動きますが、25 アカウント分の設定とロールを、自分で作って直し続ける必要があります。Identity Center のほうが手間が少なくなります。"
+        },
+        {
+          "key": "B",
+          "text": "Amazon Cognito のユーザープールを社内の ID プロバイダーとつなぎ、マネジメントコンソールへのログインに使う",
+          "why": "Cognito のユーザープールは、自分で作ったアプリの利用者のための仕組みです。社員が複数の AWS アカウントに入る入り口には向きません。"
+        },
+        {
+          "key": "C",
+          "text": "IAM Identity Center を社内の ID プロバイダーとつなぎ、同期したグループに許可セットを割り当てる",
+          "why": "SCIM は、利用者とグループの情報を自動で同期する決まりです。退社した人は ID プロバイダー側で止めるだけで、AWS にも反映されます。許可セットは、複数のアカウントに同じ権限を配る仕組みです。"
+        },
+        {
+          "key": "D",
+          "text": "管理アカウントに 600 人分の IAM ユーザーを作り、各アカウントのロールを引き受けられるようにする",
+          "why": "入社と退社のたびに、IAM ユーザーを作ったり消したりする手作業が残ります。社内のログインとも別のパスワードになります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "社員が複数の AWS アカウントに入るなら IAM Identity Center。アプリの利用者がログインするなら Cognito。だれがログインするのかで選びます。",
+      "review": [
+        {
+          "path": "iam-basics/docs/09-next-steps.md",
+          "label": "IAM 09：次のステップ"
+        },
+        {
+          "path": "multi-account-governance/README.md",
+          "label": "複数アカウント（応用編）"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "IAM Identity Center とは",
+          "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html"
+        },
+        {
+          "title": "SCIM による自動プロビジョニング",
+          "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/provision-automatically.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q33",
+      "no": 33,
+      "part": 2,
+      "domain": 4,
+      "task": "4.4",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社では、プライベートサブネットの EC2 インスタンスが、毎日 5 TB のログを、同じリージョンの S3 バケットに送っている。通信は NAT ゲートウェイを通っていて、そのデータ処理の料金が高い。インスタンスはプライベートサブネットに置いたままにし、アプリも変えたくない。最も費用を下げられる方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "S3 のインターフェイス VPC エンドポイントを作り、アプリの接続先を変える",
+          "why": "NAT ゲートウェイは通りませんが、エンドポイントの時間料金と、データ処理の料金がかかります。アプリの設定を変える必要もあります。"
+        },
+        {
+          "key": "B",
+          "text": "アベイラビリティーゾーンごとに NAT ゲートウェイを置き、同じ AZ のものを使わせる",
+          "why": "AZ をまたぐ転送の料金は減らせます。しかし、NAT ゲートウェイのデータ処理の料金はそのままで、時間料金は増えます。"
+        },
+        {
+          "key": "C",
+          "text": "S3 のゲートウェイ VPC エンドポイントを作り、サブネットのルートテーブルに関連付ける",
+          "why": "S3 への通信が NAT ゲートウェイを通らなくなり、データ処理の料金がかかりません。ゲートウェイ型のエンドポイントには、追加の料金もかかりません。"
+        },
+        {
+          "key": "D",
+          "text": "ログを大きなファイルにまとめてから、1 日 1 回だけ S3 バケットに送るように変える",
+          "why": "リクエストの回数は減りますが、送る量は同じです。データ処理の料金は変わりません。アプリも変えることになります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "「プライベートサブネットから S3 や DynamoDB」は、まずゲートウェイエンドポイント。追加料金なしで、NAT の料金を減らせます。",
+      "review": [
+        {
+          "path": "vpc-network-basics/docs/05-endpoints-nat.md",
+          "label": "VPC 05：エンドポイントと NAT"
+        },
+        {
+          "path": "cost-optimization-basics/docs/06-redesign.md",
+          "label": "コスト最適化 06：作り直す"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ゲートウェイエンドポイント",
+          "url": "https://docs.aws.amazon.com/vpc/latest/privatelink/gateway-endpoints.html"
+        },
+        {
+          "title": "NAT ゲートウェイの料金",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/nat-gateway-pricing.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q34",
+      "no": 34,
+      "part": 2,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社の社内システムは、1 つのアベイラビリティーゾーン（AZ）にある Amazon RDS for MySQL の DB インスタンスを使っている。AZ に障害が起きても、数分以内に自動で復旧し、アプリの接続先の設定を変えなくてすむようにしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "DB インスタンスの前に Network Load Balancer を置き、ヘルスチェックを付ける",
+          "why": "DB インスタンスは 1 台のままです。止まったら、切り替える先がありません。"
+        },
+        {
+          "key": "B",
+          "text": "自動バックアップの保持期間を 35 日に延ばし、障害のときに復元する",
+          "why": "復元すると、新しい DB インスタンスができます。時間がかかり、接続先の設定も変わります。"
+        },
+        {
+          "key": "C",
+          "text": "別の AZ にリードレプリカを作り、障害のときに昇格させる",
+          "why": "昇格は自分で行う必要があり、エンドポイントも変わります。複製は非同期なので、最後の書き込みが失われることもあります。"
+        },
+        {
+          "key": "D",
+          "text": "DB インスタンスをマルチ AZ 配置に変える",
+          "why": "別の AZ に、同期で複製されるスタンバイが作られます。障害のときは自動で切り替わり、エンドポイントの名前は変わりません。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「止まらないため」はマルチ AZ（同期・自動切り替え）。「読み取りを速くするため」はリードレプリカ（非同期）。目的の違いで選びます。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/06-backup-restore.md",
+          "label": "RDS 06：バックアップと復元"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "RDS のマルチ AZ 配置",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.MultiAZ.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q35",
+      "no": 35,
+      "part": 2,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、AWS Organizations で 40 個のアカウントを管理している。社内の規則により、すべてのメンバーアカウントで、東京と大阪以外のリージョンを使えないようにしたい。各アカウントの管理者も、この制限を外せないようにする必要がある。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "各アカウントの IAM ユーザーとロールに、対象外のリージョンを拒否するポリシーを付けるスクリプトを毎日実行する",
+          "why": "アカウントの管理者は、IAM ポリシーを外せます。新しいロールが作られてからスクリプトが動くまでのすき間もあり、手間もかかります。"
+        },
+        {
+          "key": "B",
+          "text": "対象外のリージョンにあるデフォルト VPC をすべてのアカウントで削除し、ネットワークを使えないようにする",
+          "why": "VPC は作り直せます。また、S3 や Lambda など、VPC がなくても作れるリソースは多くあります。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Config のルールで対象外のリージョンにあるリソースを見つけ、各アカウントの管理者にメールで知らせる",
+          "why": "見つけて知らせるだけで、作ること自体は止められません。求められているのは「使えないようにする」ことです。"
+        },
+        {
+          "key": "D",
+          "text": "対象外のリージョンを拒否する SCP を作り、組織のルートに付ける。IAM などのグローバルサービスは除く",
+          "why": "SCP（サービスコントロールポリシー）は、メンバーアカウントの管理者やルートユーザーにも効く上限です。1 か所で設定すれば全アカウントに効き、アカウントの中からは外せません。`aws:RequestedRegion` という条件キーを使います。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「全アカウントに」「管理者にも外せない」と来たら SCP。SCP は許可を与えないこと、管理アカウントには効かないことも覚えます。",
+      "review": [
+        {
+          "path": "iam-basics/docs/05-evaluation-logic.md",
+          "label": "IAM 05：評価のしくみ"
+        },
+        {
+          "path": "multi-account-governance/README.md",
+          "label": "複数アカウント（応用編）"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "サービスコントロールポリシー（SCP）",
+          "url": "https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_scps.html"
+        },
+        {
+          "title": "リクエストされたリージョンで拒否する例",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_examples_aws_deny-requested-region.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q36",
+      "no": 36,
+      "part": 2,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "あるサービスは、処理のために、いつも EC2 インスタンス 4 台が必要である。3 つのアベイラビリティーゾーン（AZ）を使える。1 つの AZ が丸ごと使えなくなった直後でも、新しいインスタンスの起動を待たずに、4 台で処理を続けたい。費用はできるだけ低くしたい。Auto Scaling グループをどのように設定するのが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 つの AZ を使い、最小の台数を 5 台にする",
+          "why": "2 台・2 台・1 台に分かれます。2 台ある AZ が止まると、残りは 3 台になり、足りません。"
+        },
+        {
+          "key": "B",
+          "text": "3 つの AZ を使い、最小の台数を 6 台にする",
+          "why": "2 台ずつに分かれます。1 つの AZ が止まっても、残りの 2 つの AZ に 4 台が残ります。"
+        },
+        {
+          "key": "C",
+          "text": "3 つの AZ を使い、最小を 4 台、最大を 8 台にする",
+          "why": "障害で減った後に、新しいインスタンスを起動して補います。起動を待つ間は 4 台を下回ります。"
+        },
+        {
+          "key": "D",
+          "text": "2 つの AZ を使い、最小の台数を 8 台にする",
+          "why": "4 台ずつに分かれるので、1 つ止まっても 4 台残ります。しかし、6 台ですむところに 8 台分の費用がかかります。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "必要な台数 ÷（AZ の数 − 1）＝ 1 つの AZ に置く台数。4 ÷ 2 ＝ 2 台なので、2 × 3 ＝ 6 台です。AZ が多いほど、余分に持つ台数は少なくなります。",
+      "review": [
+        {
+          "path": "alb-autoscaling/docs/05-auto-scaling.md",
+          "label": "ALB 05：Auto Scaling"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Auto Scaling の利点（AZ への分散）",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/auto-scaling-benefits.html"
+        },
+        {
+          "title": "静的安定性",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-fault-isolation-boundaries/static-stability.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q37",
+      "no": 37,
+      "part": 2,
+      "domain": 3,
+      "task": "3.2",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある写真共有サイトでは、利用者が写真を上げると、Web サーバーの EC2 インスタンスが、その場で画像を変換する。写真が多い時間は、変換に CPU を使い切り、ページの表示まで遅くなる。変換は数分遅れてもよいが、受け付けた写真を失いたくない。必要な分だけの費用で改善したい。どの組み合わせが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "変換用の Auto Scaling グループを、1 台あたりのキューのメッセージ数を目標にして増減させる",
+          "why": "たまっている仕事の量に合わせて台数が変わります。少ない時間は台数が減り、費用を抑えられます。"
+        },
+        {
+          "key": "B",
+          "text": "写真を S3 に保存し、変換の依頼を Amazon SQS のキューに入れて、別の Auto Scaling グループで処理する",
+          "why": "表示と変換を分けるので、変換が増えてもページは遅くなりません。依頼はキューに残るので、処理が追いつかなくても失われません。"
+        },
+        {
+          "key": "C",
+          "text": "Web サーバーを、写真がいちばん多い時間でも足りる大きなインスタンスタイプに変える",
+          "why": "すいている時間も、大きなインスタンスの料金がかかります。もっと増えたときには、また表示が遅くなります。"
+        },
+        {
+          "key": "D",
+          "text": "Web サーバーの前に Amazon CloudFront を置き、写真のアップロードをキャッシュする",
+          "why": "CloudFront がキャッシュするのは、配信する内容です。アップロードや画像の変換の負荷は減りません。"
+        },
+        {
+          "key": "E",
+          "text": "変換の依頼を Web サーバーのメモリの中のリストに入れ、CPU がすいたときに処理する",
+          "why": "インスタンスが止まったり減ったりすると、依頼が消えます。"
+        }
+      ],
+      "answer": [
+        "A",
+        "B"
+      ],
+      "point": "重い処理は「キューに入れて、後で、別のサーバーで」。働く側の台数は、CPU よりも「1 台あたりの仕事の量」で決めるとうまくいきます。",
+      "review": [
+        {
+          "path": "sqs-sns-decoupling/docs/01-overview.md",
+          "label": "SQS と SNS 01：全体像"
+        },
+        {
+          "path": "alb-autoscaling/docs/06-scaling.md",
+          "label": "ALB 06：スケーリング"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "SQS に基づくスケーリング",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/as-using-sqs-queue.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q38",
+      "no": 38,
+      "part": 2,
+      "domain": 1,
+      "task": "1.3",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある医療系の会社は、検査の結果を Amazon S3 に保存している。保存するときに暗号化し、復号できる人を S3 の権限とは別に管理したい。だれがいつキーを使ったかを記録に残し、必要なときには会社の判断でキーをすぐに無効にできることも求められている。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "バケットのデフォルト暗号化を、カスタマーマネージドキーを使う SSE-KMS にする",
+          "why": "カスタマーマネージドキーは、自分で作って管理する KMS のキーです。キーポリシーで使える人を決められ、無効にもできます。キーの使用は CloudTrail に残ります。"
+        },
+        {
+          "key": "B",
+          "text": "EC2 インスタンスに自作のキー管理サーバーを置き、アプリで暗号化してから S3 に保存する",
+          "why": "要件は満たせますが、キー管理サーバーの運用と保護を、すべて自分で行うことになります。"
+        },
+        {
+          "key": "C",
+          "text": "バケットのデフォルト暗号化を、S3 が管理するキーを使う SSE-S3 にする",
+          "why": "暗号化はされますが、キーは S3 が管理します。使える人を別に決めたり、キーを無効にしたりはできません。"
+        },
+        {
+          "key": "D",
+          "text": "バケットのデフォルト暗号化を、AWS マネージドキー（aws/s3）を使う SSE-KMS にする",
+          "why": "キーの使用は記録されますが、AWS マネージドキーのキーポリシーは変えられず、無効にもできません。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「キーを自分で管理・無効化・記録したい」はカスタマーマネージドキー。SSE-S3、AWS マネージドキー、カスタマーマネージドキーの順に、自分で決められることが増えます。",
+      "review": [
+        {
+          "path": "kms-secrets-basics/docs/04-s3-encryption.md",
+          "label": "KMS と Secrets 04：S3 の暗号化"
+        },
+        {
+          "path": "kms-secrets-basics/docs/03-kms-basics.md",
+          "label": "KMS と Secrets 03：KMS の基本"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "KMS のキーの種類",
+          "url": "https://docs.aws.amazon.com/kms/latest/developerguide/concepts.html"
+        },
+        {
+          "title": "SSE-KMS の使用",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingKMSEncryption.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q39",
+      "no": 39,
+      "part": 2,
+      "domain": 4,
+      "task": "4.3",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、社内の研修用のアプリで、Amazon Aurora PostgreSQL のプロビジョニングされた DB インスタンスを使っている。使われるのは週に数回、1 回 2 時間ほどで、曜日も時刻も決まっていない。使っていない間の計算の料金をなくしたい。最初の接続が 1 分ほど遅れるのはかまわない。人の手で止めたり動かしたりはしたくない。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aurora Serverless に変え、最小の容量を 0.5 ACU にして、自動で小さくさせる",
+          "why": "小さくなりますが、0.5 ACU 分の料金が、使っていない間もずっとかかります。"
+        },
+        {
+          "key": "B",
+          "text": "Aurora Serverless に変え、最小の容量を 0 ACU にして、自動で一時停止させる",
+          "why": "接続がない時間が続くと自動で一時停止し、計算の料金がかからなくなります。次の接続で自動で再開します（ふつう 15 秒ほど。1 日より長く止まっていると、30 秒以上かかることもあります）。ACU は、Aurora Serverless の計算能力の単位です。接続が残っていると止まりません。アプリが接続を開いたままにする場合や、RDS Proxy を使う場合は、一時停止しないことに注意します。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon EventBridge Scheduler で、クラスターを毎日 19 時に止め、毎朝 8 時に動かす",
+          "why": "使う曜日と時刻が決まっていないので、使わない昼間も料金がかかります。夜に使いたいときは使えません。"
+        },
+        {
+          "key": "D",
+          "text": "今の DB インスタンスのまま、1 年のリザーブド DB インスタンスを買う",
+          "why": "割引は受けられますが、使っていない時間の料金も払います。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「たまに使う」「時刻が決まっていない」「再開を少し待てる」は Aurora Serverless の 0 ACU。時刻が決まっているなら、予定で停止と起動をする方法も使えます。",
+      "review": [
+        {
+          "path": "rds-two-tier/docs/09-next-steps.md",
+          "label": "RDS 09：Aurora Serverless の紹介"
+        },
+        {
+          "path": "cost-optimization-basics/docs/06-redesign.md",
+          "label": "コスト最適化 06：作り直す"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Aurora Serverless の自動一時停止と再開",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-serverless-v2-auto-pause.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q40",
+      "no": 40,
+      "part": 2,
+      "domain": 3,
+      "task": "3.4",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある SaaS の会社は、自社の VPC で動く API を、同じリージョンの 200 社の顧客の VPC から、インターネットを通さずに使ってもらいたい。顧客の VPC の IP アドレスの範囲には、自社やほかの顧客と重なるものがある。顧客に見せるのは API だけにし、自社の VPC のほかのサーバーには届かないようにしたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "API をインターネット向けの ALB に置き、顧客の NAT ゲートウェイの IP アドレスだけを許可する",
+          "why": "通信がインターネット向けの入り口を通るので、要件に反します。"
+        },
+        {
+          "key": "B",
+          "text": "顧客の VPC ごとに VPC ピアリングを作り、セキュリティグループで API のポートだけを許可する",
+          "why": "IP アドレスの範囲が重なる VPC とは、ピアリングを作れません。200 本の接続とルートの管理も大変です。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Transit Gateway を作って顧客のアカウントと共有し、すべての VPC をつないでルートを分ける",
+          "why": "IP アドレスの範囲が重なると、正しい行き先へ送れません。ネットワーク全体をつなぐので、見せる範囲も広くなります。"
+        },
+        {
+          "key": "D",
+          "text": "API を Network Load Balancer の後ろに置き、AWS PrivateLink のエンドポイントサービスとして公開する",
+          "why": "顧客は、自分の VPC にエンドポイントを作って使います。見えるのは API だけです。ネットワークどうしをつながないので、IP アドレスの範囲が重なっていても使えます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「1 つのサービスだけを」「ほかの会社の VPC へ」「IP アドレスの重なりがある」は PrivateLink です。",
+      "review": [
+        {
+          "path": "vpc-connectivity/docs/06-privatelink.md",
+          "label": "VPC 接続 06：PrivateLink"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "PrivateLink でサービスを共有する",
+          "url": "https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-share-your-services.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q41",
+      "no": 41,
+      "part": 2,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "あるスタートアップは、スマートフォンのアプリから使う API を、Amazon API Gateway の HTTP API と AWS Lambda で作っている。利用者はメールアドレスとパスワードで登録する。登録、ログイン、パスワードの再設定の仕組みは、自分で作りたくない。ログインしていない人の呼び出しは、Lambda 関数が動く前に断りたい。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon Cognito のユーザープールで利用者を管理し、API Gateway の JWT オーソライザーでトークンを確かめる",
+          "why": "ユーザープールは、登録、ログイン、パスワードの再設定を用意してくれます。JWT オーソライザーは、正しいトークンがない呼び出しを、Lambda 関数を動かす前に断ります。"
+        },
+        {
+          "key": "B",
+          "text": "API Gateway の API キーを 1 つ作ってアプリに入れ、キーのない呼び出しを断るようにする",
+          "why": "API キーは、だれが呼び出したかを確かめる仕組みではありません。HTTP API では API キーの機能も使えません。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon DynamoDB に利用者とパスワードのハッシュを保存し、各 Lambda 関数のはじめに確かめる",
+          "why": "ログインや再設定の仕組みを、自分で作ることになります。確かめるために Lambda 関数が動くので、「動く前に断る」も満たしません。"
+        },
+        {
+          "key": "D",
+          "text": "利用者 1 人ごとに IAM ユーザーを作り、アクセスキーをアプリに入れて、API を IAM 認証にする",
+          "why": "IAM ユーザーは、アプリの利用者のためのものではありません。数の上限があり、アプリの中のアクセスキーは取り出される危険もあります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "アプリの利用者のログインは Cognito のユーザープール。API の入り口でトークンを確かめると、関係ない呼び出しで Lambda が動きません。",
+      "review": [
+        {
+          "path": "serverless-auth-app/docs/04-cognito-login.md",
+          "label": "認証アプリ 04：Cognito のログイン"
+        },
+        {
+          "path": "serverless-auth-app/docs/05-protect-api.md",
+          "label": "認証アプリ 05：API を守る"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "HTTP API の JWT オーソライザー",
+          "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-jwt-authorizer.html"
+        },
+        {
+          "title": "REST API と HTTP API の違い",
+          "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-vs-rest.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q42",
+      "no": 42,
+      "part": 2,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある銀行のシステムは、口座の入出金を Amazon SQS の FIFO キューに入れ、AWS Lambda 関数で処理している。すべてのメッセージに、同じメッセージグループ ID を付けている。利用者が増えると、処理が追いつかず、キューがたまるようになった。同じ口座の取引は順番どおりに処理しなければならないが、違う口座どうしの順番は関係ない。どう直すのが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "メッセージごとに、違うメッセージグループ ID を付ける",
+          "why": "並列に処理できますが、同じ口座の取引も別のグループになり、順番が守られません。"
+        },
+        {
+          "key": "B",
+          "text": "標準キューに変え、可視性タイムアウトを長くする",
+          "why": "標準キューは、順番どおりに届くことを保証しません。可視性タイムアウトは、処理中のメッセージをほかの受け手から隠す時間で、順番とは関係ありません。"
+        },
+        {
+          "key": "C",
+          "text": "Lambda 関数の予約済み同時実行数を増やす",
+          "why": "グループが 1 つだけなので、同時に動く関数は増えません。順番を守るために、前のメッセージが終わるのを待つからです。"
+        },
+        {
+          "key": "D",
+          "text": "メッセージグループ ID に口座番号を使う",
+          "why": "FIFO キューの順番は、グループの中だけで守られます。口座ごとにグループを分けると、同じ口座の順番を守ったまま、違う口座を並列に処理できます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "FIFO キューの「並列の数」は、メッセージグループ ID の数で決まります。順番を守りたい単位（口座、注文、利用者）をグループ ID にします。",
+      "review": [
+        {
+          "path": "sqs-sns-decoupling/docs/04-dlq-fifo.md",
+          "label": "SQS と SNS 04：DLQ と FIFO"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "メッセージグループ ID の使用",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/using-messagegroupid-property.html"
+        },
+        {
+          "title": "FIFO キューの配信の論理",
+          "url": "https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/FIFO-queues-understanding-logic.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q43",
+      "no": 43,
+      "part": 2,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社の Web システムは、ALB、EC2 の Auto Scaling グループ、Amazon RDS for MySQL で動いている。RDS には、アプリの EC2 インスタンスからだけ接続できるようにしたい。EC2 インスタンスは負荷に応じて増減し、IP アドレスが変わる。同じサブネットには、RDS に接続させたくない別のサーバーもある。最も適切な設定はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "RDS のセキュリティグループで、ALB のセキュリティグループを送信元として 3306 番を許可する",
+          "why": "データベースに接続するのは EC2 です。ALB は RDS に接続しないので、アプリの接続は拒否されます。"
+        },
+        {
+          "key": "B",
+          "text": "RDS のセキュリティグループで、アプリの EC2 のセキュリティグループを送信元として 3306 番を許可する",
+          "why": "送信元にセキュリティグループを指定すると、そのグループが付いたインスタンスだけが通ります。台数や IP アドレスが変わっても、設定を直す必要がありません。"
+        },
+        {
+          "key": "C",
+          "text": "RDS のサブネットのネットワーク ACL で、起動中の EC2 の IP アドレスだけを許可し、台数が変わるたびに書きかえる",
+          "why": "増減のたびに書きかえる手間がかかり、書きかえるまでの間は接続できません。ネットワーク ACL はサブネット単位の大まかな制御に使います。"
+        },
+        {
+          "key": "D",
+          "text": "RDS のセキュリティグループで、アプリの EC2 があるサブネットの CIDR を送信元として 3306 番を許可する",
+          "why": "同じサブネットにある、接続させたくない別のサーバーも通ってしまいます。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "増減するサーバーからの通信は、IP アドレスではなく「セキュリティグループを送信元にする」。ALB → EC2 → RDS と、1 段ずつ許可します。",
+      "review": [
+        {
+          "path": "vpc-network-basics/docs/06-sg-nacl-flowlogs.md",
+          "label": "VPC 06：セキュリティグループと NACL"
+        },
+        {
+          "path": "rds-two-tier/docs/03-network.md",
+          "label": "RDS 03：ネットワーク"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "セキュリティグループのルール",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/security-group-rules.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q44",
+      "no": 44,
+      "part": 2,
+      "domain": 3,
+      "task": "3.3",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある会社は、全国の 5 万台のセンサーの値を Amazon DynamoDB に書き込んでいる。パーティションキーは日付（例：2026-12-31）、ソートキーは時刻とセンサー ID をつないだ文字列である。書き込みは 1 秒に 5,000 件ある。テーブルはオンデマンドモードだが、書き込みがスロットリングされる。アプリは「1 台のセンサーの、ある期間の値」を読む。どう直すのが最も適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "プロビジョニングモードに変え、書き込みキャパシティを 10,000 にする",
+          "why": "テーブル全体の量を増やしても、1 つのパーティションの上限（1 秒あたり 1,000 書き込みユニット）は変わりません。同じ日付に集中したままです。"
+        },
+        {
+          "key": "B",
+          "text": "DynamoDB Accelerator（DAX）のクラスターを作り、書き込みを DAX に向ける",
+          "why": "DAX に書いても、すべて DynamoDB のテーブルに書き込まれます。書き込みの集中は減りません。"
+        },
+        {
+          "key": "C",
+          "text": "パーティションキーをセンサー ID、ソートキーを日時にしたテーブルに変える",
+          "why": "書き込みが 5 万個のキーに分かれるので、1 つのパーティションに集中しません。「1 台のセンサーの、ある期間」という読み方も、1 回のクエリでできます。"
+        },
+        {
+          "key": "D",
+          "text": "センサー ID をパーティションキーにしたグローバルセカンダリインデックスを追加する",
+          "why": "読み方には合いますが、元のテーブルの書き込みは同じ日付に集中したままです。インデックスへの書き込みも増えます。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "パーティションキーには「種類が多く、アクセスが散らばる値」を選びます。日付や状態のように、同じ値に集まるものは避けます。",
+      "review": [
+        {
+          "path": "dynamodb-basics/docs/05-write-and-capacity.md",
+          "label": "DynamoDB 05：書き込みとキャパシティ"
+        },
+        {
+          "path": "dynamodb-basics/docs/03-table-and-keys.md",
+          "label": "DynamoDB 03：テーブルとキー"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "パーティションキーの設計",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/bp-partition-key-design.html"
+        },
+        {
+          "title": "バーストとアダプティブキャパシティ",
+          "url": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/burst-adaptive-capacity.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q45",
+      "no": 45,
+      "part": 3,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある工場の古い管理ソフトは、1 台の EC2 インスタンスでしか動かせない。ライセンスは、インスタンス ID とプライベート IP アドレスに結び付いている。AWS 側のハードウェアに故障が起きたとき、この 2 つを変えずに、自動で復旧させたい。データは EBS ボリュームにある。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "毎日 AMI を作っておき、故障したら最新の AMI から新しいインスタンスを起動する",
+          "why": "インスタンス ID が変わります。人が作業するまで復旧しません。"
+        },
+        {
+          "key": "B",
+          "text": "インスタンスステータスチェックの失敗で、CloudWatch アラームの「再起動」アクションを動かす",
+          "why": "インスタンスステータスチェックが見つけるのは、主に OS やソフトウェアの問題です。再起動しても、ふつうは同じハードウェアのままです。"
+        },
+        {
+          "key": "C",
+          "text": "EC2 の自動復旧を使い、システムステータスチェックの失敗で別のハードウェアへ移るようにする",
+          "why": "自動復旧では、インスタンス ID、プライベート IP アドレス、Elastic IP アドレスが変わりません。CloudWatch アラームの「復旧」アクションでも設定できます。メモリの中のデータは失われます。使えるのは対応するインスタンスだけで、復旧が必ず成功するとは限りません。"
+        },
+        {
+          "key": "D",
+          "text": "最小・最大・希望の台数をすべて 1 にした Auto Scaling グループに入れ、故障したら入れかえる",
+          "why": "自動で入れかわりますが、新しいインスタンスになるので、インスタンス ID が変わります。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "システムステータスチェック＝AWS 側の問題 → 復旧。インスタンスステータスチェック＝OS 側の問題 → 再起動。Auto Scaling は「入れかえ」なので ID が変わります。",
+      "review": [
+        {
+          "path": "cloudwatch-monitoring/docs/06-alarms.md",
+          "label": "CloudWatch 06：アラーム"
+        },
+        {
+          "path": "ec2-web-hosting/docs/06-stop-snapshot-ami.md",
+          "label": "EC2 06：停止・スナップショット・AMI"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "インスタンスの自動復旧",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-instance-recover.html"
+        },
+        {
+          "title": "ステータスチェック",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-system-instance-status-check.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q46",
+      "no": 46,
+      "part": 3,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある会社のアプリは、設定ファイルに書いた Amazon RDS for PostgreSQL のパスワードを使っている。監査により、パスワードを暗号化して保管し、30 日ごとに自動で変えることになった。パスワードが変わっても、アプリの設定を手作業で直さずにすむようにしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Secrets Manager に保存して 30 日ごとの自動ローテーションを設定し、アプリは接続のときに取り出す",
+          "why": "Secrets Manager は、シークレットの値とデータベース側のパスワードを、一緒に変えられます。アプリは取り出した値を使うだけなので、設定を直す必要がありません。"
+        },
+        {
+          "key": "B",
+          "text": "設定ファイルを AWS KMS のカスタマーマネージドキーで暗号化し、キーの自動ローテーションを有効にする",
+          "why": "変わるのは KMS のキーの中身だけです。データベースのパスワードは、ずっと同じままです。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Systems Manager Parameter Store の SecureString に保存し、30 日の有効期限のポリシーを設定する",
+          "why": "暗号化はできますが、有効期限のポリシーは、パラメータを削除したり通知したりするものです。データベースのパスワードは変わりません。"
+        },
+        {
+          "key": "D",
+          "text": "パスワードを EC2 の環境変数に入れ、Amazon EventBridge で 30 日ごとに EC2 インスタンスを再起動する",
+          "why": "再起動しても、パスワードは変わりません。環境変数は、サーバーに入れる人から見えてしまう点も問題です。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「パスワードを自動で変える」なら Secrets Manager。KMS のキーのローテーションと、パスワードのローテーションは別のものです。",
+      "review": [
+        {
+          "path": "kms-secrets-basics/docs/06-secrets.md",
+          "label": "KMS と Secrets 06：シークレット"
+        },
+        {
+          "path": "rds-two-tier/docs/05-deploy-app.md",
+          "label": "RDS 05：アプリをつなぐ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "シークレットのローテーション",
+          "url": "https://docs.aws.amazon.com/secretsmanager/latest/userguide/rotating-secrets.html"
+        },
+        {
+          "title": "パラメータポリシー",
+          "url": "https://docs.aws.amazon.com/systems-manager/latest/userguide/parameter-store-policies.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q47",
+      "no": 47,
+      "part": 3,
+      "domain": 4,
+      "task": "4.2",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある会社は、AWS Organizations の複数のアカウントで、12 個のプロジェクトを動かしている。リソースには `Project` というタグを付けているが、Cost Explorer では、プロジェクトごとの費用を見られない。また、月末の見込みの費用がプロジェクトの予算を超えそうになった時点で、担当者にメールを送りたい。どの組み合わせが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CloudWatch の請求アラームを 1 つ作り、アカウント全体の合計額を見張る",
+          "why": "全体の合計だけで、プロジェクトごとには分けられません。月末の見込みではなく、今までの額で判断します。"
+        },
+        {
+          "key": "B",
+          "text": "管理アカウントで、`Project` をコスト配分タグとして有効にする",
+          "why": "タグは、付けただけでは請求のデータに出ません。管理アカウントの請求の画面で有効にすると、Cost Explorer や Budgets で使えるようになります。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Config のルールで、`Project` タグの付いていないリソースを見つける",
+          "why": "タグの付け忘れは見つかりますが、タグはすでに付いています。費用の表示やアラートはできません。"
+        },
+        {
+          "key": "D",
+          "text": "AWS Budgets で、タグで絞った予算をプロジェクトごとに作り、予測額のアラートを設定する",
+          "why": "Budgets は、使った額だけでなく、月末の予測額でも知らせられます。タグで絞れば、プロジェクトごとの予算になります。"
+        },
+        {
+          "key": "E",
+          "text": "AWS Trusted Advisor のコスト最適化のチェックを、毎週担当者が確認する",
+          "why": "使われていないリソースなどのむだを見つける道具です。プロジェクトごとの予算は管理できません。"
+        }
+      ],
+      "answer": [
+        "B",
+        "D"
+      ],
+      "point": "タグは「付ける」だけでなく「コスト配分タグとして有効にする」。有効にしても、画面に出るまで最大 24 時間ほどかかります。",
+      "review": [
+        {
+          "path": "cost-optimization-basics/docs/03-visualize.md",
+          "label": "コスト最適化 03：見える化"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ユーザー定義のコスト配分タグの有効化",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/activating-tags.html"
+        },
+        {
+          "title": "AWS Budgets",
+          "url": "https://docs.aws.amazon.com/cost-management/latest/userguide/budgets-managing-costs.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q48",
+      "no": 48,
+      "part": 3,
+      "domain": 1,
+      "task": "1.3",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある証券会社は、取引の記録を Amazon S3 に 7 年間保存する。規則により、この期間は、ルートユーザーを含むだれも、記録を書きかえたり消したりできないようにしなければならない。バケットは新しく作る。どの設定が要件を満たすか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "バージョニングと MFA Delete を有効にし、MFA デバイスを本社の金庫に保管する",
+          "why": "MFA を使える人は、バージョンを消せます。「だれも消せない」にはなりません。"
+        },
+        {
+          "key": "B",
+          "text": "バケットポリシーで、すべての利用者の `s3:DeleteObject` と `s3:PutObject` を拒否する",
+          "why": "バケットポリシーは、権限のある人が書きかえられます。新しい記録の保存もできなくなります。"
+        },
+        {
+          "key": "C",
+          "text": "S3 オブジェクトロックを有効にし、ガバナンスモードで 7 年の保持期間を設定する",
+          "why": "ガバナンスモードでは、特別な権限（`s3:BypassGovernanceRetention`）を持つ人が、期間の途中でも消せます。"
+        },
+        {
+          "key": "D",
+          "text": "S3 オブジェクトロックを有効にし、コンプライアンスモードで 7 年の保持期間を設定する",
+          "why": "コンプライアンスモードでは、保持期間が終わるまで、ルートユーザーでもそのバージョンを消せません。保持期間を短くすることもできません。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「ルートでも消せない」はコンプライアンスモード。「ふだんは消せないが、特別な人は解除できる」はガバナンスモードです。",
+      "review": [
+        {
+          "path": "s3-storage-management/docs/04-versioning-lifecycle.md",
+          "label": "S3 ストレージ管理 04：バージョニングとライフサイクル"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "S3 オブジェクトロック",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/object-lock.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q49",
+      "no": 49,
+      "part": 3,
+      "domain": 4,
+      "task": "4.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、EC2 と AWS Fargate を、24 時間ほぼ一定の量で使っている。止められない業務のシステムである。これから 1 年の間に、EC2 のインスタンスファミリーを新しい世代に変え、一部を Fargate と AWS Lambda に移す。別のリージョンも使い始めるかもしれない。この計画を変えずに、1 年の契約で費用を下げるには、どれを選ぶのが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "スポットインスタンス",
+          "why": "割引は大きいですが、AWS の都合で途中で止められることがあります。止められない業務には向きません。"
+        },
+        {
+          "key": "B",
+          "text": "Compute Savings Plans",
+          "why": "1 時間あたりの金額を約束する代わりに、割引を受けます。インスタンスファミリーやリージョンが変わっても、Fargate や Lambda に移っても、割引が続きます。"
+        },
+        {
+          "key": "C",
+          "text": "EC2 Instance Savings Plans",
+          "why": "割引は大きめですが、決めたリージョンのインスタンスファミリー 1 つだけに効きます。Fargate と Lambda には効きません。"
+        },
+        {
+          "key": "D",
+          "text": "スタンダードリザーブドインスタンス",
+          "why": "決めた種類の EC2 インスタンスに効く割引です。契約の途中でファミリーを変えられず、Fargate と Lambda にも効きません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「種類やサービスを変えるかもしれない」は Compute Savings Plans。「ずっと同じファミリーとリージョン」なら EC2 Instance Savings Plans のほうが安くなります。",
+      "review": [
+        {
+          "path": "cost-optimization-basics/docs/04-pricing-options.md",
+          "label": "コスト最適化 04：料金の選択肢"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Savings Plans とは",
+          "url": "https://docs.aws.amazon.com/savingsplans/latest/userguide/what-is-savings-plans.html"
+        },
+        {
+          "title": "Savings Plans とリザーブドインスタンス",
+          "url": "https://docs.aws.amazon.com/savingsplans/latest/userguide/sp-ris.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q50",
+      "no": 50,
+      "part": 3,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある会社は、注文システム（ALB、EC2、Amazon Aurora MySQL）を 1 つのリージョンで動かしている。リージョン全体の障害に備えて、別のリージョンで復旧できるようにしたい。失ってよいデータは 1 分以内（RPO）、復旧までの時間は 1 時間以内（RTO）である。ふだんの費用は、できるだけ低くしたい。どの方法が最も適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Aurora のスナップショットを 1 日 1 回別のリージョンへコピーし、災害のときにすべてをテンプレートと復元で作る",
+          "why": "費用は低いですが、最大で 1 日分のデータを失います。RPO の 1 分を満たしません。"
+        },
+        {
+          "key": "B",
+          "text": "同じリージョンの 3 つの AZ に Aurora レプリカと EC2 を増やし、1 つの AZ が止まっても動き続けるようにする",
+          "why": "AZ の障害には強くなりますが、リージョン全体の障害には備えられません。"
+        },
+        {
+          "key": "C",
+          "text": "Aurora Global Database でデータを別のリージョンへ複製し、EC2 と ALB は災害のときにテンプレートから作る",
+          "why": "データだけを常に複製し、サーバーは必要なときに作る「パイロットライト」です。Global Database の遅れはふつう数秒以内なので RPO を満たし、サーバー分の費用はふだんかかりません。"
+        },
+        {
+          "key": "D",
+          "text": "別のリージョンにも同じ台数の EC2 と ALB を常に動かし、Amazon Route 53 で両方のリージョンに通信を分ける",
+          "why": "RTO はとても短くなりますが、サーバーの費用が約 2 倍になります。1 時間まで待てる要件には過剰です。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "災害対策は、安い順に「バックアップと復元 → パイロットライト → ウォームスタンバイ → アクティブ/アクティブ」。RPO と RTO を満たす中で、いちばん安いものを選びます。",
+      "review": [
+        {
+          "path": "backup-dr-drill/docs/01-overview.md",
+          "label": "DR 訓練 01：4 つの戦略"
+        },
+        {
+          "path": "backup-dr-drill/docs/06-cross-region.md",
+          "label": "DR 訓練 06：クロスリージョン"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "クラウドでの災害対策の選択肢",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html"
+        },
+        {
+          "title": "Aurora Global Database の災害対策",
+          "url": "https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/aurora-global-database-disaster-recovery.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q51",
+      "no": 51,
+      "part": 3,
+      "domain": 1,
+      "task": "1.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある小売会社は、外部の監査会社に、自社の AWS アカウントの設定を読み取ってもらうことにした。監査会社は自分の AWS アカウントを持ち、同じ仕組みで多くの顧客を監査している。監査会社が別の顧客にだまされて、自社のアカウントを操作してしまう事故を防ぎたい。長期間使える認証情報は渡したくない。どの方法が適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "読み取り専用の IAM ユーザーを作り、アクセスキーを暗号化したファイルで監査会社に渡して、90 日ごとに交換する",
+          "why": "アクセスキーは、交換するまで使い続けられる長期の認証情報です。暗号化して渡しても、受け取った後に漏れる危険は残ります。"
+        },
+        {
+          "key": "B",
+          "text": "監査会社のアカウントを信頼する IAM ロールを作り、信頼ポリシーの条件で外部 ID を求める",
+          "why": "監査会社はロールを引き受けて、一時的な認証情報だけを受け取ります。外部 ID を条件にすると、別の顧客が自社のロールの ARN を監査会社に伝えても、外部 ID が合わないので引き受けられません。"
+        },
+        {
+          "key": "C",
+          "text": "監査会社のアカウントを信頼する IAM ロールを作り、ロールの ARN を監査会社以外に知らせないようにする",
+          "why": "ARN は秘密の情報ではありません。アカウント ID とロール名が分かれば組み立てられるので、別の顧客にだまされる事故を防げません。"
+        },
+        {
+          "key": "D",
+          "text": "監査会社のアカウントを自社の AWS Organizations の組織に招待し、読み取りを許可する SCP を付ける",
+          "why": "SCP は権限の上限を決めるだけで、許可は与えません。また、多くの顧客を持つ他社のアカウントを、自社の組織に入れるべきではありません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "他社にアクセスしてもらうときは「IAM ロール＋外部 ID」。外部 ID はパスワードではなく、取り違えを防ぐ「合い言葉」です。この事故を「混乱した代理問題」と呼びます。",
+      "review": [
+        {
+          "path": "iam-basics/docs/06-roles-and-audit.md",
+          "label": "IAM 06：ロールと監査"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "第三者が所有する AWS アカウントへのアクセス",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html"
+        },
+        {
+          "title": "混乱した代理問題",
+          "url": "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q52",
+      "no": 52,
+      "part": 3,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社の経費精算は「内容の確認 → 上司の承認 → 振り込み → 通知」の順に進む。確認、振り込み、通知は AWS Lambda 関数で行う。上司の承認には数日かかることがある。失敗した手順だけを再試行し、どの申請がどこまで進んだかを画面で見られるようにしたい。待っている間は、できるだけ料金をかけたくない。最も適切な方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "確認の関数から振り込みと通知の関数を順番に呼び出し、承認がすむまで関数を動かしたまま待たせる",
+          "why": "関数には実行時間の上限があり、動かしたまま数日は待てません。待っている間も、動いている時間として料金がかかります。（途中で止めて待てる「Lambda durable functions」という別の機能もありますが、この選択肢は関数を動かしたまま待たせています。）"
+        },
+        {
+          "key": "B",
+          "text": "AWS Step Functions の標準ワークフローを作り、承認の手順はタスクトークンで返事を待つ",
+          "why": "標準ワークフローは最長 1 年動き、待っている間に関数を動かし続ける必要がありません。手順ごとの再試行を設定でき、進み具合も画面で見られます。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Step Functions の Express ワークフローを作り、承認の手順はタスクトークンで返事を待つ",
+          "why": "Express ワークフローは最長 5 分です。タスクトークンで返事を待つ形も使えません。"
+        },
+        {
+          "key": "D",
+          "text": "手順の間を Amazon SQS のキューでつなぎ、承認がすんでいない申請はメッセージをキューに戻し続ける",
+          "why": "受け取っては戻す処理が、何日もくり返されます。申請がどこまで進んだかを、1 つの画面で見ることもできません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "「何段階もの処理」「人の承認を待つ」「進み具合を見たい」は Step Functions。長く待つなら標準、短くて数が多いなら Express です。",
+      "review": [
+        {
+          "path": "eventbridge-stepfunctions-basics/docs/06-approval.md",
+          "label": "Step Functions 06：承認"
+        },
+        {
+          "path": "eventbridge-stepfunctions-basics/docs/05-retry-catch.md",
+          "label": "Step Functions 05：再試行"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "ワークフローの種類の選び方",
+          "url": "https://docs.aws.amazon.com/step-functions/latest/dg/choosing-workflow-type.html"
+        },
+        {
+          "title": "サービス統合パターン（コールバック）",
+          "url": "https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html"
+        },
+        {
+          "title": "Lambda durable functions",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/durable-functions.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q53",
+      "no": 53,
+      "part": 3,
+      "domain": 3,
+      "task": "3.5",
+      "difficulty": "標準",
+      "choose": 2,
+      "question": "ある会社は、アクセスログを JSON のまま S3 にため、Amazon Athena で調べている。データは 1 日に 200 GB ずつ増える。ほとんどの SQL は、直近 7 日分の、50 列のうち 4 列だけを使う。SQL が遅く、スキャンした量に応じた料金も増えている。速さと料金の両方を改善するには、どの組み合わせが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "S3 バケットで Transfer Acceleration を有効にし、読み取りを速くする",
+          "why": "遠くの利用者と S3 の間の転送を速くする機能です。Athena のスキャンの量は変わりません。"
+        },
+        {
+          "key": "B",
+          "text": "ログを 1 行ごとの小さい JSON ファイルに分け、並列に読めるようにする",
+          "why": "小さいファイルがとても多くなると、ファイルを開く手間が増えて、かえって遅くなります。"
+        },
+        {
+          "key": "C",
+          "text": "ログを Apache Parquet などの列指向の形式に変換して保存する",
+          "why": "列指向の形式では、使う列だけを読めます。50 列のうち 4 列だけなら、スキャンする量が大きく減ります。圧縮もよく効きます。"
+        },
+        {
+          "key": "D",
+          "text": "ログを日付のパーティションに分け、SQL の条件で日付を指定する",
+          "why": "指定した日付のフォルダだけを読みます。7 日分だけを見る SQL で、過去のすべてのログを読まずにすみます。"
+        },
+        {
+          "key": "E",
+          "text": "ログを S3 Glacier Flexible Retrieval に移し、保存の料金を下げる",
+          "why": "取り出すまで読めなくなり、直近の分析に使えません。SQL の速さもスキャンの量も改善しません。"
+        }
+      ],
+      "answer": [
+        "C",
+        "D"
+      ],
+      "point": "Athena を速く安くする基本は「列指向」「パーティション」「圧縮」「ちょうどよいファイルの大きさ」。どれもスキャンする量やむだな手間を減らします。",
+      "review": [
+        {
+          "path": "web-log-dwh/docs/05-athena.md",
+          "label": "ログ分析 05：Athena"
+        },
+        {
+          "path": "web-log-dwh/docs/06-format-compare.md",
+          "label": "ログ分析 06：形式の比較"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Athena のデータの最適化",
+          "url": "https://docs.aws.amazon.com/athena/latest/ug/performance-tuning-data-optimization-techniques.html"
+        },
+        {
+          "title": "Athena でデータをパーティション化する",
+          "url": "https://docs.aws.amazon.com/athena/latest/ug/partitions.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q54",
+      "no": 54,
+      "part": 3,
+      "domain": 4,
+      "task": "4.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社のデータベース用の EC2 インスタンスは、500 GiB の gp2 の EBS ボリュームを使っている。いつも 6,000 IOPS が必要になり、担当者は、ボリュームを 2,000 GiB に増やすことを考えている。データの量は 500 GiB で足りている。インスタンスを止めずに、最も費用を抑えて要件を満たす方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "ボリュームを io2 に変え、500 GiB のまま、IOPS を 6,000 に設定する",
+          "why": "要件は満たしますが、io2 は容量も IOPS も gp3 より高い料金です。特に高い耐久性が必要なときなどに選びます。"
+        },
+        {
+          "key": "B",
+          "text": "ボリュームを st1 に変え、500 GiB のまま、スループットを優先する",
+          "why": "st1 は、大きなデータを順番に読むための HDD です。データベースの細かい読み書きで 6,000 IOPS は出ません。"
+        },
+        {
+          "key": "C",
+          "text": "ボリュームを gp3 に変え、500 GiB のまま、IOPS を 6,000 に設定する",
+          "why": "gp3 は、容量と IOPS を別々に決められます。基本の 3,000 IOPS に、足りない分だけを追加します。種類の変更は、使いながらできます。"
+        },
+        {
+          "key": "D",
+          "text": "ボリュームを gp2 のまま 2,000 GiB に増やし、IOPS を 6,000 にする",
+          "why": "gp2 の IOPS は 1 GiB あたり 3 なので、要件は満たします。しかし、使わない 1,500 GiB 分の料金を払い続けます。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "「IOPS のために容量を増やす」は gp2 時代の方法。今は gp3 で、必要な IOPS だけを追加します。",
+      "review": [
+        {
+          "path": "efs-shared-storage/docs/04-ebs.md",
+          "label": "EFS 04：EBS"
+        },
+        {
+          "path": "cost-optimization-basics/docs/06-redesign.md",
+          "label": "コスト最適化 06：作り直す"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "EBS 汎用 SSD ボリューム",
+          "url": "https://docs.aws.amazon.com/ebs/latest/userguide/general-purpose.html"
+        },
+        {
+          "title": "EBS ボリュームの変更",
+          "url": "https://docs.aws.amazon.com/ebs/latest/userguide/ebs-modify-volume.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q55",
+      "no": 55,
+      "part": 3,
+      "domain": 2,
+      "task": "2.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある通販会社の注文サービスは、「注文確定」「キャンセル」「返品」のイベントを出す。配送、会計、ポイントの 3 チームは、種類や金額の条件に合うイベントだけを受け取りたい。受け取るチームが増えても、注文サービスは変えたくない。障害の後に、過去のイベントをもう一度流せることも必要である。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon EventBridge のイベントバスに送り、ルールの条件で各チームに渡す。アーカイブも有効にする",
+          "why": "ルールに条件を書くと、合うイベントだけがそれぞれのターゲットに届きます。チームが増えたらルールを足すだけです。アーカイブに残したイベントは、期間を指定して再生できます。"
+        },
+        {
+          "key": "B",
+          "text": "注文サービスから 3 チームの API を順番に呼び出し、失敗した呼び出しは記録しておいて後で再試行する",
+          "why": "チームが増えるたびに、注文サービスを直すことになります。1 チームの API が遅いと、注文サービスまで遅くなります。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon SNS の標準トピックに送り、フィルターポリシーを付けた各チームの Amazon SQS キューで受け取る",
+          "why": "条件に合うものだけを受け取ることはできます。しかし、標準トピックには、過去のメッセージをためて流し直す機能がありません（この機能は FIFO トピックだけです）。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon SQS の標準キュー 1 つに送り、3 チームのアプリが同じキューから必要なメッセージを取り出す",
+          "why": "キューのメッセージは、基本的に 1 つの受け手が処理して消します。同じメッセージを、3 チームがそれぞれ受け取る使い方には向きません。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「内容で振り分け」「受け手が増える」「後から再生」がそろったら EventBridge。SQS は 1 つの受け手で確実に処理、SNS は同じものを一斉に配る、と整理します。",
+      "review": [
+        {
+          "path": "eventbridge-stepfunctions-basics/docs/03-eventbridge.md",
+          "label": "EventBridge 03：イベントとルール"
+        },
+        {
+          "path": "sqs-sns-decoupling/docs/06-sns-fanout.md",
+          "label": "SQS と SNS 06：ファンアウト"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "EventBridge のアーカイブと再生",
+          "url": "https://docs.aws.amazon.com/eventbridge/latest/userguide/eb-archive.html"
+        },
+        {
+          "title": "SNS FIFO トピックのメッセージアーカイブ",
+          "url": "https://docs.aws.amazon.com/sns/latest/dg/message-archiving-and-replay-topic-owner.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q56",
+      "no": 56,
+      "part": 3,
+      "domain": 3,
+      "task": "3.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "あるチケット販売サイトは、毎週土曜の 10 時ちょうどに販売を始める。10 時から 10 分間だけ、アクセスがふだんの 20 倍になる。今は CPU 使用率を目標にしたターゲット追跡スケーリングを使っている。しかし、EC2 インスタンスの起動と準備に 5 分かかり、最初の数分はエラーが出る。どのように改善するのが最も適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "スケジュールに基づくスケーリングで、販売の少し前に台数を増やし、終わったら戻す",
+          "why": "増える時刻が分かっているので、先に準備できます。10 時には、必要な台数がそろっています。"
+        },
+        {
+          "key": "B",
+          "text": "ターゲット追跡スケーリングをやめ、CPU のアラームで 1 台ずつ増やすように変える",
+          "why": "1 台ずつ増やすので、今よりも追いつくのが遅くなります。"
+        },
+        {
+          "key": "C",
+          "text": "ターゲット追跡スケーリングをやめ、いつもふだんの 20 倍の台数で動かし続ける",
+          "why": "エラーは出ませんが、10 分のために、1 週間ずっと 20 倍の費用がかかります。"
+        },
+        {
+          "key": "D",
+          "text": "ターゲット追跡スケーリングの CPU 使用率の目標値を、60 % から 40 % に下げる",
+          "why": "少し早く増え始めますが、CPU が上がってから動くことは同じです。起動の 5 分の遅れは残ります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "「決まった時刻に増える」はスケジュールに基づくスケーリング。「いつ増えるか分からない」はターゲット追跡。2 つは組み合わせて使えます。",
+      "review": [
+        {
+          "path": "alb-autoscaling/docs/06-scaling.md",
+          "label": "ALB 06：スケーリング"
+        },
+        {
+          "path": "alb-autoscaling/docs/09-next-steps.md",
+          "label": "ALB 09：次のステップ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "スケジュールに基づくスケーリング",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/ec2-auto-scaling-scheduled-scaling.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q57",
+      "no": 57,
+      "part": 3,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある Web サイトは、ALB と EC2 の Auto Scaling グループで動いている。アプリのプロセスが止まると、ALB はそのインスタンスを「unhealthy」と表示し、通信を送らなくなる。しかし、インスタンスは入れかわらず、残りの台数だけで動き続けている。こわれたインスタンスが自動で入れかわるようにするには、どうすればよいか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CPU 使用率を目標にしたターゲット追跡スケーリングを追加する",
+          "why": "負荷に合わせて台数を変える仕組みです。こわれたインスタンスを見つけて入れかえるものではありません。"
+        },
+        {
+          "key": "B",
+          "text": "Auto Scaling グループで、Elastic Load Balancing のヘルスチェックを有効にする",
+          "why": "はじめの設定では、Auto Scaling グループは EC2 のステータスチェックだけを見ます。ELB のヘルスチェックを有効にすると、ALB が「unhealthy」としたインスタンスも入れかえます。"
+        },
+        {
+          "key": "C",
+          "text": "ALB のターゲットグループで、ヘルスチェックの間隔を短くし、失敗とみなす回数を減らす",
+          "why": "ALB が異常に気づくのが早くなるだけです。Auto Scaling グループには伝わらず、入れかわりません。"
+        },
+        {
+          "key": "D",
+          "text": "Auto Scaling グループで、ヘルスチェックの猶予期間を長くする",
+          "why": "猶予期間は、起動した直後にヘルスチェックを待つ時間です。長くすると、入れかえが遅くなります。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "ALB のヘルスチェックは「通信を送るか」、Auto Scaling のヘルスチェックは「入れかえるか」を決めます。2 つをつなぐのが、この設定です。",
+      "review": [
+        {
+          "path": "alb-autoscaling/docs/05-auto-scaling.md",
+          "label": "ALB 05：Auto Scaling"
+        },
+        {
+          "path": "alb-autoscaling/docs/04-alb.md",
+          "label": "ALB 04：ロードバランサー"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Auto Scaling グループのヘルスチェック",
+          "url": "https://docs.aws.amazon.com/autoscaling/ec2/userguide/health-checks-overview.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q58",
+      "no": 58,
+      "part": 3,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "応用",
+      "choose": 2,
+      "question": "ある学習サービスは、有料会員に HLS 形式の講義動画を配信する。1 本の動画は数百個の小さなファイルに分かれ、S3 バケットに置かれている。会員だけが Amazon CloudFront 経由で見られるようにし、S3 の URL を直接開いても見られないようにしたい。動画ファイルの URL は変えたくない。どの組み合わせが適切か。",
+      "options": [
+        {
+          "key": "A",
+          "text": "CloudFront の地理的制限を有効にし、サービスを提供している国からのアクセスだけを許可する",
+          "why": "国で分けるだけなので、同じ国にいる会員ではない人も見られます。"
+        },
+        {
+          "key": "B",
+          "text": "会員がログインしたときに CloudFront の署名付き Cookie を渡し、ビヘイビアで署名を必須にする",
+          "why": "署名付き Cookie は、1 回渡せば、条件に合う複数のファイルに使えます。ファイルの URL を変えずにすむので、HLS のようにファイルが多い動画に向きます。"
+        },
+        {
+          "key": "C",
+          "text": "CloudFront にオリジンアクセスコントロール（OAC）を設定し、バケットポリシーでこのディストリビューションだけに読み取りを許可する",
+          "why": "S3 への直接のアクセスを断り、CloudFront 経由だけにできます。バケットは非公開のままにします。"
+        },
+        {
+          "key": "D",
+          "text": "S3 の静的ウェブサイトホスティングを有効にし、Referer ヘッダーが自社サイトのときだけ許可する",
+          "why": "Referer は、利用者が簡単に書きかえられます。ウェブサイトのエンドポイントでは OAC も使えません。"
+        },
+        {
+          "key": "E",
+          "text": "動画の数百個のファイルそれぞれに S3 の署名付き URL を作り、再生ページに埋め込む",
+          "why": "CloudFront を通らず、S3 に直接アクセスします。ファイルごとに URL が変わるので、要件に合いません。"
+        }
+      ],
+      "answer": [
+        "B",
+        "C"
+      ],
+      "point": "「S3 を CloudFront だけに」は OAC。「見てよい人だけに」は署名付き URL（ファイル 1 つ）か署名付き Cookie（複数のファイル、URL を変えない）です。",
+      "review": [
+        {
+          "path": "s3-cloudfront-site/docs/04-cloudfront-oac.md",
+          "label": "S3 と CloudFront 04：OAC"
+        },
+        {
+          "path": "s3-cloudfront-site/docs/09-next-steps.md",
+          "label": "S3 と CloudFront 09：次のステップ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "署名付き URL と署名付き Cookie の選び方",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-choosing-signed-urls-cookies.html"
+        },
+        {
+          "title": "S3 オリジンへのアクセスを制限する",
+          "url": "https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q59",
+      "no": 59,
+      "part": 3,
+      "domain": 4,
+      "task": "4.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、工場の検査の写真（1 枚 2 MB ほど）を Amazon S3 に保存している。保存から 30 日間は、毎日何度も見る。30 日を過ぎると、見るのは年に 2〜3 回だが、そのときはすぐに開けなければならない。1 年を過ぎると見ることはほぼなく、取り出しに 1 日かかってもよい。7 年たったら消す。最も費用対効果が高いライフサイクルはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "30 日後に S3 Glacier Instant Retrieval、1 年後に S3 Glacier Deep Archive へ移し、7 年後に消す",
+          "why": "Glacier Instant Retrieval は、保存が安く、ミリ秒で取り出せます。年に数回しか見ないデータに向きます。1 年後は、最も安い Deep Archive で十分です。"
+        },
+        {
+          "key": "B",
+          "text": "30 日後に S3 標準 – 低頻度アクセスへ移してそのまま保存し、7 年後に消す",
+          "why": "すぐに開けますが、1 年を過ぎた後の 6 年間、Deep Archive よりずっと高い保存料金を払い続けます。"
+        },
+        {
+          "key": "C",
+          "text": "30 日後に S3 Glacier Flexible Retrieval、1 年後に S3 Glacier Deep Archive へ移し、7 年後に消す",
+          "why": "Flexible Retrieval は、取り出しに数分から数時間かかります。1 年目の「すぐに開ける」を満たしません。"
+        },
+        {
+          "key": "D",
+          "text": "保存した日に S3 Glacier Deep Archive へ移してそのまま保存し、7 年後に消す",
+          "why": "最初の 30 日も、1 年目も、すぐに開けません。取り出しに半日ほどかかります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "ストレージクラスは「どれくらい見るか」と「どれくらい待てるか」で選びます。Glacier の中でも、Instant Retrieval だけはすぐに開けます。",
+      "review": [
+        {
+          "path": "s3-storage-management/docs/03-storage-classes.md",
+          "label": "S3 ストレージ管理 03：ストレージクラス"
+        },
+        {
+          "path": "s3-storage-management/docs/04-versioning-lifecycle.md",
+          "label": "S3 ストレージ管理 04：ライフサイクル"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "S3 ストレージクラス",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/storage-class-intro.html"
+        },
+        {
+          "title": "アーカイブの取り出しオプション",
+          "url": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/restoring-objects-retrieval-options.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q60",
+      "no": 60,
+      "part": 3,
+      "domain": 1,
+      "task": "1.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある EC サイトは、ALB の後ろの EC2 インスタンスで動いている。検索フォームに SQL インジェクションを試す通信と、少数の IP アドレスからログイン画面への大量のアクセスが見つかった。攻撃元の IP アドレスは日によって変わる。アプリのコードは、すぐには直せない。両方を、できるだけ少ない運用の手間で防ぐ方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Shield Standard の自動の保護に任せ、ALB のアクセスログを有効にして攻撃の回数を記録する",
+          "why": "Shield Standard は、ネットワークの層を中心とした DDoS 攻撃への対策です。SQL インジェクションの中身は調べません。ログは記録するだけで、攻撃を止めません。"
+        },
+        {
+          "key": "B",
+          "text": "攻撃元の IP アドレスを毎日調べ、担当者がネットワーク ACL に拒否のルールを追加していく",
+          "why": "攻撃元が変わるたびに手作業が必要です。IP アドレスで止めるだけなので、SQL インジェクションの中身も見分けられません。"
+        },
+        {
+          "key": "C",
+          "text": "AWS WAF の Web ACL を ALB に関連付け、SQL インジェクション用のマネージドルールとレートベースのルールを使う",
+          "why": "マネージドルールは、AWS が更新してくれる既製のルールです。レートベースのルールは、決めた回数を超えた IP アドレスを自動で止めるので、攻撃元が変わっても追いかける必要がありません。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon GuardDuty を有効にし、見つかった脅威を Amazon SNS でセキュリティ担当のメールに送る",
+          "why": "GuardDuty は、怪しい動きを見つけて知らせるサービスです。Web の攻撃の通信を、その場で止めるものではありません。"
+        }
+      ],
+      "answer": [
+        "C"
+      ],
+      "point": "Web の攻撃（SQL インジェクション・XSS・大量アクセス）は AWS WAF。「検知する GuardDuty」と「止める WAF」を区別します。",
+      "review": [
+        {
+          "path": "alb-autoscaling/docs/09-next-steps.md",
+          "label": "ALB 09：次のステップ"
+        },
+        {
+          "path": "serverless-auth-app/docs/07-waf-mfa-groups.md",
+          "label": "認証アプリ 07：WAF・MFA・グループ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "レートベースのルールの設定",
+          "url": "https://docs.aws.amazon.com/waf/latest/developerguide/waf-rule-statement-type-rate-based-high-level-settings.html"
+        },
+        {
+          "title": "AWS マネージドルールの一覧",
+          "url": "https://docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-list.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q61",
+      "no": 61,
+      "part": 3,
+      "domain": 3,
+      "task": "3.1",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある研究所は、気象のシミュレーションを、数百台の Linux の EC2 インスタンスで並列に計算する。入力のデータは S3 バケットにある。計算の間は、すべてのインスタンスが同じファイルに、1 ミリ秒より短い遅延と、合計で 1 秒あたり数百 GB の速さでアクセスする必要がある。結果は S3 に書き戻す。最も適切なストレージはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Amazon FSx for Windows File Server のファイルシステムを、SSD の設定で作る",
+          "why": "主に Windows の共有フォルダ（SMB）のためのファイルシステムです。数百台の Linux の並列計算には向きません。"
+        },
+        {
+          "key": "B",
+          "text": "AWS Storage Gateway の S3 File Gateway を、EC2 インスタンスの上に作る",
+          "why": "社内のサーバーが S3 をファイルとして使うための入り口です。1 台のゲートウェイを通るので、この速さは出ません。"
+        },
+        {
+          "key": "C",
+          "text": "Amazon EFS のファイルシステムを、Elastic スループットの設定で作る",
+          "why": "多くのインスタンスで共有できますが、1 つのファイルシステムの読み取りは 1 秒あたり数十 GB までです。この計算の速さには足りません。"
+        },
+        {
+          "key": "D",
+          "text": "Amazon FSx for Lustre のファイルシステムを作り、S3 バケットと連携させる",
+          "why": "Lustre は、多くのサーバーで並列に計算するための高速なファイルシステムです。S3 のオブジェクトをファイルとして見せ、結果を S3 に書き戻せます。"
+        }
+      ],
+      "answer": [
+        "D"
+      ],
+      "point": "「HPC（大規模な並列計算）」「S3 と連携」「とても速い共有ファイル」は FSx for Lustre です。",
+      "review": [
+        {
+          "path": "efs-shared-storage/docs/06-efs-options-s3.md",
+          "label": "EFS 06：選択肢と S3"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "Amazon FSx for Lustre とは",
+          "url": "https://docs.aws.amazon.com/fsx/latest/LustreGuide/what-is.html"
+        },
+        {
+          "title": "Amazon EFS のパフォーマンス",
+          "url": "https://docs.aws.amazon.com/efs/latest/ug/performance.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "Q62",
+      "no": 62,
+      "part": 3,
+      "domain": 1,
+      "task": "1.3",
+      "difficulty": "応用",
+      "choose": 1,
+      "question": "ある会社は、AWS Organizations の 30 個のアカウントで、Amazon RDS、Amazon DynamoDB、Amazon EBS を使っている。すべてのアカウントで同じバックアップの決まり（毎日 1 回、35 日保存）をそろえたい。また、本番アカウントの管理者の認証情報が盗まれても、バックアップを消されないようにしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS Backup のポリシーを組織で配り、各アカウントのロックのないボールトに 35 日間保存する",
+          "why": "決まりはそろいますが、バックアップが本番と同じアカウントにあります。盗まれた管理者の権限で消されてしまいます。"
+        },
+        {
+          "key": "B",
+          "text": "AWS Backup のポリシーを組織で配り、ボールトロックを付けた専用アカウントのボールトにもコピーする",
+          "why": "決まりを 1 か所で作り、全アカウントに配れます。別のアカウントにコピーし、コンプライアンスモードのボールトロックを付けると、本番の管理者にもルートユーザーにも消せません。RDS や EBS の暗号化したバックアップを別のアカウントへコピーするには、カスタマーマネージドキーが必要です。"
+        },
+        {
+          "key": "C",
+          "text": "各アカウントで RDS、DynamoDB、EBS の自動バックアップを手作業で設定し、毎月の点検で設定がそろっているか確かめる",
+          "why": "30 アカウント × 3 サービスの設定と点検は大きな手間です。同じアカウントの管理者が消せることも変わりません。"
+        },
+        {
+          "key": "D",
+          "text": "各アカウントに Lambda 関数を置いて毎日スナップショットを作り、同じアカウントで 35 日分だけを残すようにする",
+          "why": "自作の関数を 30 アカウントで保守することになります。スナップショットも、同じアカウントの中なので消されます。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "身代金要求型の攻撃（ランサムウェア）への備えは「別のアカウントにコピー」＋「消せないロック」。たくさんのサービスの決まりをそろえるなら AWS Backup です。",
+      "review": [
+        {
+          "path": "backup-dr-drill/docs/04-backup.md",
+          "label": "DR 訓練 04：バックアップ"
+        },
+        {
+          "path": "backup-dr-drill/docs/09-next-steps.md",
+          "label": "DR 訓練 09：次のステップ"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "AWS Backup ボールトロック",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/vault-lock.html"
+        },
+        {
+          "title": "複数の AWS アカウントのバックアップを管理する",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/manage-cross-account.html"
+        },
+        {
+          "title": "アカウントをまたぐコピー",
+          "url": "https://docs.aws.amazon.com/aws-backup/latest/devguide/create-cross-account-backup.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q63",
+      "no": 63,
+      "part": 3,
+      "domain": 3,
+      "task": "3.5",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、社内の NFS サーバーにある 80 TB のファイルを Amazon S3 に移す。10 Gbps の AWS Direct Connect があり、移行には、そのうち 5 Gbps まで使ってよい。最初の移行の後も、3 か月の間は、毎晩、変わった分だけを送りたい。データが正しく届いたかの確認も自動にしたい。最も運用の手間が少ない方法はどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "AWS DataSync のエージェントを社内に置き、帯域の上限と毎晩の予定を設定したタスクで送る",
+          "why": "DataSync は、変わった分だけの転送、帯域の制限、予定での実行、届いたデータの確認を、まとめて用意しています。80 TB を 5 Gbps で送ると約 36 時間かかるので、最初の 1 回は一晩では終わりません。予定で決められるのは始まる時刻だけです。昼の帯域をもっと減らしたいときは、実行中のタスクの上限を変えます。"
+        },
+        {
+          "key": "B",
+          "text": "AWS DMS のレプリケーションタスクを作り、フルロードと変更データキャプチャ（CDC）で NFS のファイルを送る",
+          "why": "DMS は、データベースのデータを移すサービスです。NFS のファイルサーバーを移行元にはできません。"
+        },
+        {
+          "key": "C",
+          "text": "AWS Storage Gateway のテープゲートウェイを社内に置き、バックアップソフトで毎晩 S3 に送る",
+          "why": "仮想のテープとして保存されるので、S3 のふつうのオブジェクトとして使えません。バックアップソフトも必要です。"
+        },
+        {
+          "key": "D",
+          "text": "社内のサーバーに AWS CLI を入れ、S3 と同期するスクリプトを作って、毎晩の定期実行に登録する",
+          "why": "動きますが、帯域の調整、失敗したときの再試行、確認と記録の仕組みを、自分で作って見守る必要があります。"
+        }
+      ],
+      "answer": [
+        "A"
+      ],
+      "point": "社内のファイルを「移す・定期的に同期する」は DataSync。以前よくあった「物理の装置で運ぶ」Snowball Edge は、新しい利用の受け付けが終わっています。",
+      "review": [
+        {
+          "path": "efs-shared-storage/docs/06-efs-options-s3.md",
+          "label": "EFS 06：選択肢と S3"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "AWS DataSync とは",
+          "url": "https://docs.aws.amazon.com/datasync/latest/userguide/what-is-datasync.html"
+        },
+        {
+          "title": "DataSync タスクの帯域の制限",
+          "url": "https://docs.aws.amazon.com/datasync/latest/userguide/configure-bandwidth.html"
+        },
+        {
+          "title": "Snowball Edge の提供状況の変更",
+          "url": "https://docs.aws.amazon.com/snowball/latest/developer-guide/snowball-edge-availability-change.html"
+        },
+        {
+          "title": "DataSync のタスクの予定",
+          "url": "https://docs.aws.amazon.com/datasync/latest/userguide/task-scheduling.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q64",
+      "no": 64,
+      "part": 3,
+      "domain": 2,
+      "task": "2.2",
+      "difficulty": "標準",
+      "choose": 1,
+      "question": "ある会社は、東京リージョンで EC2 のオンデマンドインスタンスを 200 台動かしている。災害のときは、別のリージョンに同じ台数を起動する計画で、AMI とテンプレートを用意してある。訓練をしたところ、待機側のリージョンで 30 台ほど起動した時点で、vCPU の上限を超えたというエラーが出た。本番の災害で同じことを防ぐには、どうすればよいか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "待機側のリージョンで、インスタンスを起動するアベイラビリティーゾーンを 1 つから 3 つに増やす",
+          "why": "vCPU のクォータはリージョン全体の合計で数えます。AZ を増やしても、上限は同じです。"
+        },
+        {
+          "key": "B",
+          "text": "待機側のリージョンで、オンデマンドインスタンスの vCPU のクォータの引き上げを、前もって申請する",
+          "why": "クォータ（使える量の上限）は、アカウントのリージョンごとに決まっています。待機側は、ふだん使わないので低いままになりがちです。Service Quotas で前もって上げておきます。クォータは「起動してよい量」で、AWS 側の空きを約束するものではありません。空きも確保したいときは、オンデマンドキャパシティ予約を使います（予約の間は、起動しなくても料金がかかります）。"
+        },
+        {
+          "key": "C",
+          "text": "東京リージョンで、オンデマンドインスタンスの vCPU のクォータの引き上げを、前もって申請する",
+          "why": "クォータはリージョンごとに別です。東京を上げても、待機側は変わりません。"
+        },
+        {
+          "key": "D",
+          "text": "待機側のリージョンで使う分も含めて、Compute Savings Plans を 1 年の契約で前もって買っておく",
+          "why": "Savings Plans は料金の割引です。クォータを上げたり、起動できる量を確保したりするものではありません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "災害対策では「待機側のリージョンのクォータ」を必ず確かめます。訓練で実際に起動してみないと、気づきにくい落とし穴です。",
+      "review": [
+        {
+          "path": "backup-dr-drill/docs/07-failover-drill.md",
+          "label": "DR 訓練 07：切り替え訓練"
+        }
+      ],
+      "reviewNote": "この話題は、姉妹教材ではくわしく扱っていません。公式ページも読んでください。",
+      "sources": [
+        {
+          "title": "オンデマンドインスタンスのクォータ",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-on-demand-instances.html"
+        },
+        {
+          "title": "Service Quotas とは",
+          "url": "https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html"
+        },
+        {
+          "title": "オンデマンドキャパシティ予約",
+          "url": "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-capacity-reservations.html"
+        }
+      ],
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "Q65",
+      "no": 65,
+      "part": 3,
+      "domain": 3,
+      "task": "3.2",
+      "difficulty": "基礎",
+      "choose": 1,
+      "question": "ある AWS Lambda 関数（メモリ 128 MB）は、S3 に届いた PDF から文字を取り出す。外部との通信は少なく、ほとんどの時間を計算に使っている。1 件に 40 秒かかるので、もっと速くしたい。使っているメモリは 90 MB ほどである。コードを変えずに、最初に試すべきことはどれか。",
+      "options": [
+        {
+          "key": "A",
+          "text": "関数にプロビジョニングされた同時実行を設定し、いつでも動けるようにする",
+          "why": "起動の遅れ（コールドスタート）を減らす設定です。40 秒の計算そのものは速くなりません。"
+        },
+        {
+          "key": "B",
+          "text": "関数のメモリの設定を増やし、実行時間と料金を比べる",
+          "why": "Lambda の CPU の力は、メモリの設定に比例して増えます。計算が中心の関数は、メモリが足りていても、設定を増やすと速くなります。実行時間が短くなるので、料金があまり変わらないこともあります。"
+        },
+        {
+          "key": "C",
+          "text": "関数のタイムアウトの設定を延ばし、余裕を持って終わるようにする",
+          "why": "タイムアウトは、打ち切るまでの時間です。延ばしても速くなりません。"
+        },
+        {
+          "key": "D",
+          "text": "関数の予約済み同時実行数を増やし、同時に動く数を多くする",
+          "why": "一度に処理できる件数は増えますが、1 件にかかる時間は変わりません。"
+        }
+      ],
+      "answer": [
+        "B"
+      ],
+      "point": "Lambda で CPU を増やす方法は「メモリを増やす」こと。約 1,769 MB で vCPU 1 つ分の力になります。",
+      "review": [
+        {
+          "path": "serverless-api-basics/docs/03-first-lambda.md",
+          "label": "Lambda と API 03：はじめての Lambda"
+        }
+      ],
+      "reviewNote": "",
+      "sources": [
+        {
+          "title": "Lambda 関数のメモリの設定",
+          "url": "https://docs.aws.amazon.com/lambda/latest/dg/configuration-memory.html"
+        }
+      ],
+      "checked": "2026-12-31"
+    }
+  ]
+}

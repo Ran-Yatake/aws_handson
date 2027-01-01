@@ -1,0 +1,41 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_AccountAdmin_0123456789abcdef/ren",
+        "accountId": "444455556666",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::444455556666:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_AccountAdmin_0123456789abcdef",
+            "accountId": "444455556666",
+            "userName": "AWSReservedSSO_AccountAdmin_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T03:11:20Z",
+      "eventSource": "cloudtrail.amazonaws.com",
+      "eventName": "StopLogging",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.25",
+      "userAgent": "aws-cli/2 (sample)",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User: arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_AccountAdmin_0123456789abcdef/ren is not authorized to perform: cloudtrail:StopLogging with an explicit deny in a service control policy",
+      "requestParameters": {
+        "name": "local-trail"
+      },
+      "responseElements": null,
+      "eventID": "sample-0009",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "444455556666",
+      "eventCategory": "Management"
+    }
+  ]
+}

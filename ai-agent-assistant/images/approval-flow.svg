@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="承認の流れ" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>承認の流れ</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1200" height="560" fill="#FFFFFF"/>
+<rect x="40" y="150" width="200" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="330" y="150" width="200" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="620" y="150" width="230" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="940" y="150" width="220" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M242 205 L326 205" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M532 205 L616 205" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M852 205 L936 205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="330" y="350" width="200" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="635" y="350" width="200" height="80" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="950" y="350" width="200" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<path d="M430 262 L430 346" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M735 262 L735 346" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1050 262 L1050 346" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#r)"/>
+<rect x="40" y="470" width="1120" height="60" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">承認の流れ</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">申請は何も変えない。人が承認したときに、もう一度確かめて、1 回だけ実行する</text>
+<text x="140.0" y="188.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">1 申請</text>
+<text x="140.0" y="212.9" font-size="14" fill="#374151" text-anchor="middle">道具が、値を確かめて</text>
+<text x="140.0" y="234.9" font-size="14" fill="#374151" text-anchor="middle">承認待ちを作る</text>
+<text x="430.0" y="188.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">PENDING</text>
+<text x="430.0" y="212.9" font-size="14" fill="#374151" text-anchor="middle">番号・中身・期限</text>
+<text x="430.0" y="234.9" font-size="14" fill="#374151" text-anchor="middle">承認できる人</text>
+<text x="735.0" y="188.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">2 人が中身を見る</text>
+<text x="735.0" y="212.9" font-size="14" fill="#374151" text-anchor="middle">コードが作った説明文</text>
+<text x="735.0" y="234.9" font-size="14" fill="#374151" text-anchor="middle">モデルは通らない</text>
+<text x="1050.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">3 実行（DONE）</text>
+<text x="1050.0" y="212.9" font-size="13" fill="#374151" text-anchor="middle">「確かめる」と「書く」を</text>
+<text x="1050.0" y="233.9" font-size="13" fill="#374151" text-anchor="middle">1 つのトランザクションで</text>
+<text x="894" y="193" font-size="13" fill="#059669" text-anchor="middle">承認</text>
+<text x="430.0" y="384.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">EXPIRED</text>
+<text x="430.0" y="408.9" font-size="14" fill="#374151" text-anchor="middle">期限が過ぎた</text>
+<text x="735.0" y="384.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">REJECTED</text>
+<text x="735.0" y="408.9" font-size="14" fill="#374151" text-anchor="middle">人が却下した</text>
+<text x="1050.0" y="384.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">FAILED</text>
+<text x="1050.0" y="408.9" font-size="14" fill="#374151" text-anchor="middle">もう空いていない</text>
+<text x="442" y="310" font-size="13" fill="#374151" text-anchor="start">10 分か 24 時間</text>
+<text x="760" y="310" font-size="13" fill="#374151" text-anchor="middle">却下</text>
+<text x="1105" y="310" font-size="13" fill="#DC2626" text-anchor="middle">条件に合わない</text>
+<text x="600.0" y="505.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">2 回押されても、2 回目は「PENDING のときだけ」の条件に合わないので、何も起きない</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="580" viewBox="0 0 1300 580" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">フォークからのプルリクエスト</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">外の人のコードと、強い権限を、出会わせない</text>
+  <rect x="40" y="110" width="590" height="430" rx="16" fill="#FAFFFC" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#059669">pull_request（安全に作られている）</text>
+  <rect x="670" y="110" width="590" height="430" rx="16" fill="#FFFBFB" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="690" y="140" font-size="17" font-weight="bold" fill="#DC2626">pull_request_target（組み合わせると危険）</text>
+  <rect x="70" y="170" width="230" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="185.0" y="210.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">外の人のコード</text>
+  <text x="185.0" y="233.8" font-size="14" text-anchor="middle" fill="#4B5563">フォークから届く</text>
+  <rect x="370" y="170" width="230" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="485.0" y="210.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ジョブで動かす</text>
+  <text x="485.0" y="233.8" font-size="14" text-anchor="middle" fill="#4B5563">弱い権限</text>
+  <polyline points="302,215 368,215" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="75" y="320" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="105" y="320" font-size="17" fill="#1F2937">GITHUB_TOKEN は、読むだけ</text>
+  <text x="75" y="356" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="105" y="356" font-size="17" fill="#1F2937">Secrets は渡されない</text>
+  <text x="75" y="392" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="105" y="392" font-size="17" fill="#1F2937">OIDC のトークンも、もらえない</text>
+  <text x="75" y="428" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="105" y="428" font-size="17" fill="#1F2937">初めての人は、承認するまで動かない</text>
+  <text x="75" y="500" font-size="17" font-weight="bold" fill="#059669">→ 悪いコードが動いても、盗むものがない</text>
+  <rect x="700" y="170" width="230" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="815.0" y="210.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">外の人のコード</text>
+  <text x="815.0" y="233.8" font-size="14" text-anchor="middle" fill="#4B5563">checkout で取り出す</text>
+  <rect x="1000" y="170" width="230" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1115.0" y="210.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ジョブで動かす</text>
+  <text x="1115.0" y="233.8" font-size="14" text-anchor="middle" fill="#4B5563">強い権限</text>
+  <polyline points="932,215 998,215" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="705" y="320" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="735" y="320" font-size="17" fill="#1F2937">書き込みもできる GITHUB_TOKEN</text>
+  <text x="705" y="356" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="735" y="356" font-size="17" fill="#1F2937">Secrets も読める</text>
+  <text x="705" y="392" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="735" y="392" font-size="17" fill="#1F2937">npm test で、外の人の命令が動く</text>
+  <text x="705" y="464" font-size="16" fill="#4B5563">2026 年から、GitHub の側でも止める守りが</text>
+  <text x="705" y="488" font-size="16" fill="#4B5563">増えた。それでも、抜け道は残る</text>
+</svg>

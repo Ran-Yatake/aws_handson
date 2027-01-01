@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block main %}
+<section>
+  <h2>新しい注文</h2>
+  <form method="post" action="{{ url_for('create_order') }}">
+    <label>得意先
+      <select name="customer_id">{% for c in customers %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select>
+    </label>
+    <label>商品
+      <select name="product_id">{% for p in products %}<option value="{{ p.id }}">{{ p.name }}（{{ "{:,}".format(p.price) }} 円）</option>{% endfor %}</select>
+    </label>
+    <label>数量 <input name="quantity" type="number" min="1" max="999" value="1" required></label>
+    <label>メモ <input name="memo" maxlength="500"></label>
+    <button {% if readonly %}disabled{% endif %}>登録する</button>
+  </form>
+</section>
+<section>
+  <h2>最近の注文</h2>
+  <p>全部で {{ "{:,}".format(totals.orders) }} 件（いちばん新しい id は {{ totals.last_id }}）</p>
+  <table>
+    <thead><tr><th>注文番号</th><th>得意先</th><th>金額</th><th>状態</th><th>受付</th></tr></thead>
+    <tbody>
+      {% for o in orders %}
+      <tr>
+        <td><a href="{{ url_for('show_order', order_no=o.order_no) }}">{{ o.order_no }}</a></td>
+        <td>{{ o.customer }}</td><td class="num">{{ "{:,}".format(o.amount | int) }} 円</td>
+        <td>{{ o.status }}</td><td>{{ o.created_at }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

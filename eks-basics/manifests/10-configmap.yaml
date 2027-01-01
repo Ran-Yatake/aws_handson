@@ -1,0 +1,11 @@
+# ConfigMap：秘密ではない設定を、イメージの外に置く
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mamezo-config
+  namespace: mamezo
+data:
+  SEASON: spring # spring か summer
+  GREETING: いらっしゃいませ
+  AWS_REGION: ap-northeast-1
+  TODAY_PARAM: /eks-basics/today # 「本日のおすすめ」が入っている Parameter Store の名前

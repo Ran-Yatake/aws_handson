@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">後片付けの順番</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">1 本解決するごとに行う。翌日に持ち越さない</text>
+  <rect x="40" y="150" width="200" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="140.0" y="204.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">手で足したものを戻す</text>
+  <text x="140.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">追加したポリシー・ルール</text>
+  <circle cx="40" cy="150" r="15" fill="#1F2937"/>
+  <text x="40" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="240" y1="210" x2="268" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="270" y="150" width="200" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="370.0" y="204.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">cdk destroy</text>
+  <text x="370.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">番号を指定して削除</text>
+  <circle cx="270" cy="150" r="15" fill="#1F2937"/>
+  <text x="270" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="470" y1="210" x2="498" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="500" y="150" width="200" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="600.0" y="204.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">leftovers.py</text>
+  <text x="600.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">残りがないか調べる</text>
+  <circle cx="500" cy="150" r="15" fill="#1F2937"/>
+  <text x="500" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="700" y1="210" x2="728" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="730" y="150" width="200" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="830.0" y="204.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">コンソールで確認</text>
+  <text x="830.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">EC2・ALB・IP アドレス</text>
+  <circle cx="730" cy="150" r="15" fill="#1F2937"/>
+  <text x="730" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="930" y1="210" x2="958" y2="210" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="960" y="150" width="200" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1060.0" y="204.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">数日後に請求を確認</text>
+  <text x="1060.0" y="226.5" font-size="13" text-anchor="middle" fill="#374151">Billing の画面</text>
+  <circle cx="960" cy="150" r="15" fill="#1F2937"/>
+  <text x="960" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <rect x="40" y="320" width="1120" height="56" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="354.0" font-size="15" text-anchor="start" fill="#374151">4 番（ALB と EC2）と 1 番（EC2）は、消すまで時間課金。KMS のキーは、30 日の待ち期間のあとに消える。</text>
+</svg>

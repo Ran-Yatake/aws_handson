@@ -1,0 +1,95 @@
+name: 前の版を本番に出す
+
+# ① 人がボタンで動かす。戻したい版の「デプロイ」の実行の番号を入力する
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: 戻したい版の「デプロイ」の実行の番号（URL の /actions/runs/ のうしろの数字）
+        required: true
+        type: string
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # ② 入力された番号が、本当に「本番へ出したことのある実行」かを確かめる
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      actions: read # 実行の情報を読むため
+      contents: read
+    outputs:
+      version: ${{ steps.verify.outputs.version }}
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: 実行を確かめる
+        id: verify
+        env:
+          RUN_ID: ${{ inputs.run_id }} # 入力は、環境変数を通して渡す（06 章）
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/verify-run.sh
+
+  # ③ そのときの成果物を、作り直さずに、もう一度本番へ出す
+  deploy-production:
+    needs: verify
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    environment:
+      name: production
+      url: ${{ steps.deploy.outputs.site-url }}
+    permissions:
+      actions: read # 別の実行の成果物を読むため
+      contents: read
+      id-token: write
+    concurrency:
+      group: deploy-production # deploy.yml と同じ名前。本番へのデプロイは、いつも 1 つだけ
+      cancel-in-progress: false
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: 前の実行の成果物を受け取る
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cdk-out
+          path: cdk.out
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+
+      - name: AWS のロールを引き受ける
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/kujira-gha-production
+          aws-region: ap-northeast-1
+          mask-aws-account-id: true
+
+      - name: デプロイする
+        id: deploy
+        run: bash scripts/deploy.sh production
+
+      - name: 動作を確かめる
+        env:
+          SITE_URL: ${{ steps.deploy.outputs.site-url }}
+          VERSION: ${{ needs.verify.outputs.version }}
+        run: node scripts/smoke-test.mjs "$SITE_URL" "$VERSION" production

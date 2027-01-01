@@ -244,7 +244,7 @@ Map の結果は配列で返ります。`$sum($states.result.minutes)` で合計
 
 - **Choice** は分岐、**Parallel** は違う処理の並列、**Map** は配列の件数分のくり返し、**Wait** は待つ。
 - Step Functions は **Lambda なしで** DynamoDB・SNS・SQS・ECS などを直接呼べる。「コードを減らしたい」の正解になりやすい。
-- 長い待ち時間は Lambda（最大 15 分）ではなく、**Step Functions の Wait** に任せる。
+- 長い待ち時間は Lambda（執筆時点で最大 30 分。試験や問題集では 15 分が多い）ではなく、**Step Functions の Wait** に任せる。
 - ジョブの完了を待つなら **`.sync`**、外部や人の返事を待つなら **`.waitForTaskToken`**。
 - ステートマシンには **IAM ロール** が必要。呼び出す API だけを許可する。
 

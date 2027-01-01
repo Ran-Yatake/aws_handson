@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="後片付けの順番と、待ち期間">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">後片付けの順番と、待ち期間</text>
+  <text x="40" y="100" font-size="17" fill="#1F2937" font-weight="bold">その日にすること</text>
+  <rect x="40" y="130" width="200" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="140.0" y="171.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">中を空にする</text>
+  <text x="140.0" y="190.3" font-size="12.5" fill="#4B5563" text-anchor="middle">開発アカウント</text>
+  <circle cx="62" cy="128" r="14" fill="#059669"/>
+  <text x="62" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+  <path d="M242,175 L266,175" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="268" y="130" width="200" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="368.0" y="171.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ログを消す</text>
+  <text x="368.0" y="190.3" font-size="12.5" fill="#4B5563" text-anchor="middle">止める→空に→消す</text>
+  <circle cx="290" cy="128" r="14" fill="#2563EB"/>
+  <text x="290" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+  <path d="M470,175 L494,175" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="496" y="130" width="200" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="596.0" y="171.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ポリシーを外す</text>
+  <text x="596.0" y="190.3" font-size="12.5" fill="#4B5563" text-anchor="middle">外してから消す</text>
+  <circle cx="518" cy="128" r="14" fill="#DB2777"/>
+  <text x="518" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+  <path d="M698,175 L722,175" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="724" y="130" width="200" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="824.0" y="171.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">入口を消す</text>
+  <text x="824.0" y="190.3" font-size="12.5" fill="#4B5563" text-anchor="middle">Identity Center など</text>
+  <circle cx="746" cy="128" r="14" fill="#0D9488"/>
+  <text x="746" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
+  <path d="M926,175 L950,175" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="952" y="130" width="200" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1052.0" y="171.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">アカウントを閉じる</text>
+  <text x="1052.0" y="190.3" font-size="12.5" fill="#4B5563" text-anchor="middle">suzukake-dev</text>
+  <circle cx="974" cy="128" r="14" fill="#DC2626"/>
+  <text x="974" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
+  <text x="40" y="290" font-size="17" fill="#1F2937" font-weight="bold">そのあと</text>
+  <line x1="60" y1="370" x2="1140" y2="370" stroke="#9CA3AF" stroke-width="4"/>
+  <circle cx="90" cy="370" r="11" fill="#DC2626"/>
+  <text x="60" y="342" font-size="16" fill="#DC2626" font-weight="bold">閉じた日</text>
+  <text x="60" y="404" font-size="14" fill="#4B5563">CLOSED と表示される</text>
+  <circle cx="600" cy="370" r="11" fill="#F59E0B"/>
+  <text x="600" y="342" font-size="16" fill="#B45309" font-weight="bold" text-anchor="middle">待っている間</text>
+  <text x="600" y="404" font-size="14" fill="#4B5563" text-anchor="middle">90 日以内なら、開け直せる</text>
+  <circle cx="1060" cy="370" r="11" fill="#059669"/>
+  <text x="1140" y="342" font-size="16" fill="#059669" font-weight="bold" text-anchor="end">約 90 日後</text>
+  <text x="1140" y="404" font-size="14" fill="#4B5563" text-anchor="end">完全に消える</text>
+  <rect x="40" y="440" width="540" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="310.0" y="482.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">この間、できないこと</text>
+  <text x="310.0" y="505.2" font-size="14" fill="#4B5563" text-anchor="middle">組織の削除・アカウントを組織から外すこと</text>
+  <text x="310.0" y="529.2" font-size="14" fill="#4B5563" text-anchor="middle">同じメールアドレスで、新しいアカウントを作ること</text>
+  <rect x="620" y="440" width="540" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="890.0" y="482.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">90 日後にすること</text>
+  <text x="890.0" y="505.2" font-size="14" fill="#4B5563" text-anchor="middle">leftovers.py で確かめて、組織を削除する</text>
+  <text x="890.0" y="529.2" font-size="14" fill="#4B5563" text-anchor="middle">組織を続けるなら、そのままでよい（料金なし）</text>
+</svg>

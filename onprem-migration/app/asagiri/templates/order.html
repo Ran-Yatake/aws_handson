@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block main %}
+<section>
+  <h2>注文 {{ order.order_no }}</h2>
+  <p>{{ order.customer }}（{{ order.area }}）／ 状態：<strong>{{ order.status }}</strong> ／ 受付：{{ order.created_at }}</p>
+  {% if order.memo %}<p>メモ：{{ order.memo }}</p>{% endif %}
+  <table>
+    <thead><tr><th>商品</th><th>数量</th><th>単価</th></tr></thead>
+    <tbody>{% for i in order['items'] %}<tr><td>{{ i.name }}</td><td class="num">{{ i.quantity }}</td><td class="num">{{ "{:,}".format(i.unit_price) }} 円</td></tr>{% endfor %}</tbody>
+  </table>
+  <form method="post" action="{{ url_for('advance_order', order_no=order.order_no) }}"><button {% if readonly %}disabled{% endif %}>次の状態へ進める</button></form>
+  <form method="post" action="{{ url_for('cancel_order', order_no=order.order_no) }}"><button class="danger" {% if readonly %}disabled{% endif %}>注文を取り消す</button></form>
+</section>
+<section>
+  <h2>添付ファイル</h2>
+  <ul>{% for f in order.files %}<li><a href="{{ url_for('download_file', stored_name=f.stored_name) }}">{{ f.original_name }}</a>（{{ f.size }} バイト）</li>{% else %}<li>まだありません</li>{% endfor %}</ul>
+  <form method="post" enctype="multipart/form-data" action="{{ url_for('upload_file', order_no=order.order_no) }}">
+    <label>ファイル（txt・png・jpg・pdf、2 MB まで） <input type="file" name="file" required></label>
+    <button {% if readonly %}disabled{% endif %}>添付する</button>
+  </form>
+</section>
+{% endblock %}

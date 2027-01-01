@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" width="1400" height="420" role="img" aria-label="学習の流れ" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>学習の流れ</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1400" height="420" fill="#FFFFFF"/>
+<rect x="30" y="60" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="302" y="60" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="574" y="60" width="240" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="846" y="60" width="240" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="1118" y="60" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<rect x="1118" y="250" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<rect x="846" y="250" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<rect x="574" y="250" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<rect x="302" y="250" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M272 120 L299 120" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M544 120 L571 120" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M816 120 L843 120" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1088 120 L1115 120" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1238 182 L1238 246" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1116 310 L1089 310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M844 310 L817 310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M572 310 L545 310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="634" y="354" width="120" height="30" rx="15" fill="#DC2626"/>
+<path d="M300 310 L225 310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="150.0" y="114.5" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">01 全体像</text>
+<text x="150.0" y="139.4" font-size="15" fill="#374151" text-anchor="middle">30 分</text>
+<text x="422.0" y="114.5" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">02 事前準備</text>
+<text x="422.0" y="139.4" font-size="15" fill="#374151" text-anchor="middle">45 分</text>
+<text x="694.0" y="114.5" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">03 くり返しを書く</text>
+<text x="694.0" y="139.4" font-size="15" fill="#374151" text-anchor="middle">60 分</text>
+<text x="966.0" y="114.5" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">04 道具・権限・承認</text>
+<text x="966.0" y="139.4" font-size="15" fill="#374151" text-anchor="middle">60 分</text>
+<text x="1238.0" y="114.5" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">05 AgentCore で動かす</text>
+<text x="1238.0" y="139.4" font-size="15" fill="#374151" text-anchor="middle">75 分</text>
+<text x="1238.0" y="304.4" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">06 悪い指示から守る</text>
+<text x="1238.0" y="329.4" font-size="15" fill="#374151" text-anchor="middle">45 分</text>
+<text x="966.0" y="304.4" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">07 評価・上限・記録</text>
+<text x="966.0" y="329.4" font-size="15" fill="#374151" text-anchor="middle">75 分</text>
+<text x="694.0" y="304.4" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">08 後片付け</text>
+<text x="694.0" y="329.4" font-size="15" fill="#374151" text-anchor="middle">20 分</text>
+<text x="422.0" y="304.4" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">09 発展課題</text>
+<text x="422.0" y="329.4" font-size="15" fill="#374151" text-anchor="middle">自由</text>
+<text x="694" y="374" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="700">必ず実施</text>
+<text x="130" y="300" font-size="26" fill="#059669" text-anchor="middle" font-weight="700">ゴール</text>
+<text x="130" y="330" font-size="16" fill="#4B5563" text-anchor="middle">クイズ 10 問</text>
+<text x="30" y="40" font-size="16" fill="#4B5563" text-anchor="start">01〜04 は、ほとんど手元だけ（料金はほぼ 0 円）</text>
+<text x="1240" y="400" font-size="16" fill="#4B5563" text-anchor="middle">05〜08 は、AWS を使う</text>
+</svg>

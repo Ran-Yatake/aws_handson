@@ -1,0 +1,27 @@
+{
+  "_memo": "料金は、東京リージョンから使うときの 100 万トークンあたりの USD（2027 年 1 月に AWS の公開の料金表で確認）。使う前に公式の料金ページで確かめる",
+  "haiku": {
+    "label": "Claude Haiku 5.5（日本の中で処理）",
+    "modelId": "jp.anthropic.claude-haiku-5-5",
+    "inputPer1M": 0.11,
+    "outputPer1M": 0.55
+  },
+  "haiku-global": {
+    "label": "Claude Haiku 5.5（世界のどこかで処理）",
+    "modelId": "global.anthropic.claude-haiku-5-5",
+    "inputPer1M": 0.10,
+    "outputPer1M": 0.50
+  },
+  "nova": {
+    "label": "Amazon Nova 2 Lite（日本の中で処理）",
+    "modelId": "jp.amazon.nova-2-lite-v1:0",
+    "inputPer1M": 0.396,
+    "outputPer1M": 3.311
+  },
+  "sonnet": {
+    "label": "Claude Sonnet 5.6（世界のどこかで処理）",
+    "modelId": "global.anthropic.claude-sonnet-5-6",
+    "inputPer1M": 2.00,
+    "outputPer1M": 10.00
+  }
+}

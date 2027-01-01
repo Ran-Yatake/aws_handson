@@ -1,0 +1,47 @@
+{
+  "orgId": "o-exampleorgid",
+  "managementAccount": "management",
+  "accounts": {
+    "management": { "id": "111122223333", "note": "管理アカウント（組織の親・支払い）" },
+    "log-archive": { "id": "LOG-ACCOUNT-ID", "note": "ログ専用アカウント" },
+    "dev": { "id": "444455556666", "note": "開発アカウント" },
+    "prod": { "id": "123456789012", "note": "本番アカウント" }
+  },
+  "externalAccounts": {
+    "outsider": { "id": "OUTSIDER-ACCOUNT-ID", "note": "すずかけ文具とは関係のない、よその AWS アカウント" }
+  },
+  "root": {
+    "name": "Root",
+    "scp": ["FullAWSAccess", "default-org-protection"],
+    "accounts": ["management"],
+    "children": [
+      {
+        "name": "Security",
+        "scp": ["FullAWSAccess", "guard-baseline"],
+        "rcp": ["RCPFullAWSAccess", "guard-s3"],
+        "accounts": ["log-archive"]
+      },
+      {
+        "name": "Workloads",
+        "scp": ["FullAWSAccess", "guard-baseline", "guard-region"],
+        "rcp": ["RCPFullAWSAccess", "guard-s3"],
+        "children": [
+          {
+            "name": "NonProd",
+            "scp": ["FullAWSAccess", "guard-cost"],
+            "accounts": ["dev"]
+          },
+          {
+            "name": "Prod",
+            "scp": ["FullAWSAccess"],
+            "accounts": ["prod"]
+          }
+        ]
+      },
+      {
+        "name": "PolicyStaging",
+        "scp": ["FullAWSAccess"]
+      }
+    ]
+  }
+}

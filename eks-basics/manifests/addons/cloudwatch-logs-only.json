@@ -1,0 +1,8 @@
+{
+  "containerLogs": { "enabled": true },
+  "containerInsights": { "enabled": false },
+  "otelContainerInsights": { "enabled": false },
+  "applicationSignals": { "enabled": false },
+  "otlp": { "enabled": false },
+  "otelPrometheusMonitor": { "enabled": false }
+}

@@ -1,0 +1,37 @@
+# 実験 3
+# どこがおかしいかは、先にこのファイルを見ないで、kubectl で調べてみましょう
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lab3
+  namespace: mamezo
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: lab3
+  template:
+    metadata:
+      labels:
+        app: lab3
+    spec:
+      containers:
+        - name: web
+          image: 123456789012.dkr.ecr.ap-northeast-1.amazonaws.com/eks-basics-web:v1
+          ports:
+            - name: http
+              containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: mamezo-confg
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 256Mi
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 5

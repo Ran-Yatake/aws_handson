@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="教材の表紙：Terraform 入門" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="630" fill="#F8FAFC"/>
+<rect width="1200" height="12" fill="#9333EA"/>
+<rect x="60" y="56" width="110" height="38" rx="19" fill="#F3E8FF"/>
+<text x="115" y="82" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">応用編</text>
+<text x="60" y="165" font-size="52" fill="#1F2937" font-weight="700">Terraform 入門</text>
+<text x="60" y="228" font-size="42" fill="#1F2937" font-weight="700">同じ構成を CDK と比べながら作ろう</text>
+<text x="60" y="280" font-size="28" fill="#9333EA" font-weight="700">〜state・plan・モジュール〜</text>
+<rect x="60" y="345" width="340" height="94" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="230.0" y="385" font-size="21" fill="#7E22CE" font-weight="700" text-anchor="middle">Terraform（HCL）</text>
+<text x="230.0" y="415" font-size="16" fill="#374151" text-anchor="middle">構成を .tf ファイルで書く</text>
+<rect x="60" y="461" width="340" height="94" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="230.0" y="501" font-size="21" fill="#4338CA" font-weight="700" text-anchor="middle">AWS CDK（TypeScript）</text>
+<text x="230.0" y="531" font-size="16" fill="#374151" text-anchor="middle">同じ構成を、くらべる</text>
+<path d="M412 450 L472 450" fill="none" stroke="#9333EA" stroke-width="4" marker-end="url(#arrP)"/>
+<rect x="486" y="345" width="250" height="210" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="611.0" y="405" font-size="26" fill="#B45309" font-weight="700" text-anchor="middle">plan</text>
+<text x="611.0" y="443" font-size="17" fill="#374151" text-anchor="middle">変える前に、予定を見る</text>
+<text x="611.0" y="479" font-size="17" fill="#374151" text-anchor="middle">+ 作る　~ 変える</text>
+<text x="611.0" y="515" font-size="17" fill="#374151" text-anchor="middle">- 消す　-/+ 作り直す</text>
+<path d="M748 450 L808 450" fill="none" stroke="#9333EA" stroke-width="4" marker-end="url(#arrP)"/>
+<rect x="822" y="345" width="318" height="210" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="981.0" y="404" font-size="24" fill="#047857" font-weight="700" text-anchor="middle">お知らせ掲示板</text>
+<text x="981.0" y="442" font-size="17" fill="#374151" text-anchor="middle">HTTP API・Lambda</text>
+<text x="981.0" y="478" font-size="17" fill="#374151" text-anchor="middle">DynamoDB・S3</text>
+<text x="981.0" y="514" font-size="17" fill="#374151" text-anchor="middle">練習用と本番用</text>
+<text x="60" y="600" font-size="18" fill="#4B5563">ひなた台市民センター（架空）の掲示板を、コードで作って育てる</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="440" viewBox="0 0 1300 440" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">模擬試験の進め方</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">解く → 理由を知る → 教材に戻る → もう一度解く。答えのページは、全部解いてから開く</text>
+  <rect x="41" y="150" width="150" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="116.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">形式を知る</text>
+  <text x="116.0" y="224" font-size="13" text-anchor="middle" fill="#374151">採点の決まり</text>
+  <circle cx="57" cy="150" r="15" fill="#1F2937"/>
+  <text x="57" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="191" y1="205" x2="218" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="219" y="150" width="150" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="294.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#374151">読み方</text>
+  <text x="294.0" y="224" font-size="13" text-anchor="middle" fill="#374151">3 周・例題 3 問</text>
+  <circle cx="235" cy="150" r="15" fill="#1F2937"/>
+  <text x="235" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="369" y1="205" x2="396" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="397" y="150" width="150" height="110" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="472.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#B45309">解く</text>
+  <text x="472.0" y="224" font-size="13" text-anchor="middle" fill="#374151">65 問・130 分</text>
+  <rect x="391" y="135" width="66" height="30" rx="15" fill="#1F2937"/>
+  <text x="424" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03–05</text>
+  <line x1="547" y1="205" x2="574" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="575" y="150" width="150" height="110" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="650.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">答え合わせ</text>
+  <text x="650.0" y="224" font-size="13" text-anchor="middle" fill="#374151">すべての誤答の理由</text>
+  <rect x="569" y="135" width="66" height="30" rx="15" fill="#1F2937"/>
+  <text x="602" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06–08</text>
+  <line x1="725" y1="205" x2="752" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="753" y="150" width="150" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="828.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#B91C1C">弱点を見つける</text>
+  <text x="828.0" y="224" font-size="13" text-anchor="middle" fill="#374151">分野と間違いの種類</text>
+  <circle cx="769" cy="150" r="15" fill="#1F2937"/>
+  <text x="769" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <line x1="903" y1="205" x2="930" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="931" y="150" width="150" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1006.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">間違いノート</text>
+  <text x="1006.0" y="224" font-size="13" text-anchor="middle" fill="#374151">決め手の言葉</text>
+  <circle cx="947" cy="150" r="15" fill="#1F2937"/>
+  <text x="947" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">10</text>
+  <line x1="1081" y1="205" x2="1108" y2="205" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1109" y="150" width="150" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1184.0" y="201" font-size="17" font-weight="bold" text-anchor="middle" fill="#0F766E">教材で復習</text>
+  <text x="1184.0" y="224" font-size="13" text-anchor="middle" fill="#374151">手を動かす</text>
+  <path d="M 1184.0 262 C 1184.0 345, 472.0 345, 472.0 266" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrB)"/>
+  <text x="828.0" y="352" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">1 週間あけて、練習モードでもう一度解く</text>
+  <text x="40" y="410" font-size="14" text-anchor="start" fill="#4B5563">紙で解く人は 11 章（印刷）、授業で使う人は 12 章（講師向けメモ）も見る</text>
+</svg>

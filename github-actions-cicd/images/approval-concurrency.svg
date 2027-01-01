@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="540" viewBox="0 0 1300 540" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">承認と同時実行の制御</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">続けて 3 回マージしたとき（検証環境は順番に。本番は、いちばん新しいものを承認する）</text>
+  <line x1="150" y1="480" x2="1240" y2="480" stroke="#9CA3AF" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="1240" y="508" font-size="15" text-anchor="end" fill="#4B5563">時間</text>
+  <text x="40" y="170" font-size="18" font-weight="bold" fill="#1F2937">変更 1</text>
+  <rect x="150" y="130" width="130" height="64" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="215.0" y="167.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">build</text>
+  <text x="40" y="280" font-size="18" font-weight="bold" fill="#1F2937">変更 2</text>
+  <rect x="330" y="240" width="130" height="64" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="395.0" y="277.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">build</text>
+  <text x="40" y="390" font-size="18" font-weight="bold" fill="#1F2937">変更 3</text>
+  <rect x="510" y="350" width="130" height="64" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="575.0" y="387.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">build</text>
+  <rect x="300" y="130" width="170" height="64" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="385.0" y="167.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証環境へ</text>
+  <polyline points="282,162 298,162" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="480" y="240" width="170" height="64" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="565.0" y="277.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証環境へ</text>
+  <polyline points="462,272 478,272" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="660" y="350" width="170" height="64" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="745.0" y="387.6" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">検証環境へ</text>
+  <polyline points="642,382 658,382" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="490" y="130" width="170" height="64" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="575.0" y="157.8" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">承認待ち</text>
+  <text x="575.0" y="179.3" font-size="13" text-anchor="middle" fill="#4B5563">→ Reject する</text>
+  <polyline points="472,162 488,162" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="670" y="240" width="170" height="64" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="755.0" y="267.9" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">承認待ち</text>
+  <text x="755.0" y="289.4" font-size="13" text-anchor="middle" fill="#4B5563">→ Reject する</text>
+  <polyline points="652,272 668,272" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="850" y="350" width="170" height="64" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="935.0" y="377.9" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">承認待ち</text>
+  <text x="935.0" y="399.4" font-size="13" text-anchor="middle" fill="#4B5563">→ 確かめて承認</text>
+  <polyline points="832,382 848,382" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1050" y="350" width="180" height="64" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1140.0" y="377.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">本番環境へ</text>
+  <text x="1140.0" y="400.1" font-size="14" text-anchor="middle" fill="#4B5563">変更 1〜3 が全部入る</text>
+  <polyline points="1022,382 1048,382" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="870" y="150" font-size="15" font-weight="bold" fill="#DC2626">古いものをあとから承認すると、</text>
+  <text x="870" y="174" font-size="15" font-weight="bold" fill="#DC2626">本番が古い版に戻ってしまう</text>
+  <text x="150" y="455" font-size="16" fill="#4B5563">同じ環境へのデプロイは、いつも 1 つだけ。動いているものは、途中で止めない</text>
+</svg>

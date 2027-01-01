@@ -1,0 +1,29 @@
+version: 2
+updates:
+  # ワークフローで使っているアクション（コミットの SHA と、うしろの # v… を一緒に直してくれる）
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7 # 出たばかりの版は、7 日待ってから提案する
+    groups:
+      actions:
+        patterns: ['*']
+
+  # npm のパッケージ
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      cdk:
+        patterns: ['aws-cdk', 'aws-cdk-lib', 'constructs']
+    ignore:
+      # 大きな版の変更は、人が調べてから上げる
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']

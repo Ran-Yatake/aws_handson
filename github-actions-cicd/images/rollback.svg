@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ロールバックの 3 つの方法</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">まず戻す。それから、main を直す</text>
+  <text x="40" y="150" font-size="18" font-weight="bold" fill="#1F2937">main</text>
+  <line x1="120" y1="145" x2="1230" y2="145" stroke="#6B7280" stroke-width="5"/>
+  <circle cx="200" cy="145" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="6"/>
+  <text x="200" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">fix-env（よい版）</text>
+  <circle cx="520" cy="145" r="13" fill="#FFFFFF" stroke="#DC2626" stroke-width="6"/>
+  <text x="520" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#DC2626">menu-color（失敗）</text>
+  <circle cx="1000" cy="145" r="13" fill="#FFFFFF" stroke="#059669" stroke-width="6"/>
+  <text x="1000" y="120" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">Revert（取り消し）</text>
+  <rect x="110" y="230" width="180" height="75" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="200.0" y="262.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物 A</text>
+  <text x="200.0" y="285.9" font-size="14" text-anchor="middle" fill="#4B5563">30 日のこる</text>
+  <rect x="430" y="230" width="180" height="75" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="520.0" y="262.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物 B</text>
+  <text x="520.0" y="285.9" font-size="14" text-anchor="middle" fill="#4B5563">メニューが見えない</text>
+  <rect x="910" y="230" width="180" height="75" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1000.0" y="262.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">成果物 C</text>
+  <text x="1000.0" y="285.9" font-size="14" text-anchor="middle" fill="#4B5563">A と同じ中身</text>
+  <polyline points="200,162 200,228" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="520,162 520,228" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1000,162 1000,228" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="110" y="420" width="980" height="80" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="130" y="465" font-size="18" font-weight="bold" fill="#059669">本番環境</text>
+  <polyline points="490,307 490,418" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="504" y="360" font-size="16" font-weight="bold" fill="#DC2626">失敗が出た</text>
+  <polyline points="200,307 200,418" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <circle cx="228" cy="355" r="15" fill="#1F2937"/>
+  <text x="228" y="360" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <text x="250" y="360" font-size="16" font-weight="bold" fill="#059669">release.yml で、すぐ戻す</text>
+  <polyline points="1000,307 1000,418" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <circle cx="1028" cy="355" r="15" fill="#1F2937"/>
+  <text x="1028" y="360" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <text x="1050" y="360" font-size="16" font-weight="bold" fill="#059669">いつもの道で直す</text>
+  <text x="130" y="532" font-size="16" fill="#4B5563">③ デプロイそのものが失敗したときは、CloudFormation が自動で前の状態に戻す</text>
+</svg>

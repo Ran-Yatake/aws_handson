@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#4F46E5"/>
+  <rect x="60" y="45" width="120" height="40" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="120.0" y="70.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#C2410C">応用編</text>
+  <text x="60" y="145" font-size="44" font-weight="bold" text-anchor="start" fill="#1F2937">EKS 入門：ECS で作ったアプリを</text>
+  <text x="60" y="203" font-size="44" font-weight="bold" text-anchor="start" fill="#1F2937">Kubernetes で動かそう</text>
+  <text x="60" y="252" font-size="28" font-weight="bold" text-anchor="start" fill="#4F46E5">〜Pod・Service・自動復旧〜</text>
+  <rect x="60" y="330" width="190" height="130" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="155.0" y="379.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">マニフェスト</text>
+  <text x="155.0" y="402.5" font-size="14" text-anchor="middle" fill="#374151">「Pod を 2 つ、</text>
+  <text x="155.0" y="423.5" font-size="14" text-anchor="middle" fill="#374151">いつも動かして」</text>
+  <rect x="340" y="330" width="190" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="435.0" y="380.5" font-size="20" font-weight="bold" text-anchor="middle" fill="#4F46E5">EKS</text>
+  <text x="435.0" y="403.5" font-size="14" text-anchor="middle" fill="#374151">お願いと現実を</text>
+  <text x="435.0" y="424.5" font-size="14" text-anchor="middle" fill="#374151">いつも見くらべる</text>
+  <rect x="620" y="300" width="300" height="190" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="770" y="332" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">ノード（自動で増減）</text>
+  <rect x="645" y="355" width="115" height="105" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="702.5" y="402.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">Pod</text>
+  <text x="702.5" y="424.5" font-size="13" text-anchor="middle" fill="#374151">web</text>
+  <rect x="780" y="355" width="115" height="105" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="837.5" y="402.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">Pod</text>
+  <text x="837.5" y="424.5" font-size="13" text-anchor="middle" fill="#374151">web</text>
+  <rect x="1010" y="330" width="130" height="130" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1075.0" y="390.5" font-size="18" font-weight="bold" text-anchor="middle" fill="#7E22CE">ALB</text>
+  <text x="1075.0" y="412.5" font-size="13" text-anchor="middle" fill="#374151">お客さんの入口</text>
+  <line x1="250" y1="395" x2="338" y2="395" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="294.0" y="383" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">お願い</text>
+  <line x1="530" y1="395" x2="618" y2="395" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="574.0" y="383" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">作る</text>
+  <line x1="1010" y1="395" x2="922" y2="395" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="60" y="570" font-size="16" text-anchor="start" fill="#4B5563">Amazon EKS（Auto Mode）・ Kubernetes ・ Amazon ECR ・ ALB ・ EKS Pod Identity ・ AWS CDK</text>
+</svg>

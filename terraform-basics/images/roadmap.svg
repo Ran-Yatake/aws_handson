@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 520" width="1300" height="520" role="img" aria-label="学習の流れの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1300" height="520" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">学習の流れ</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">全部で 6〜7 時間ほど。05 章か 06 章で区切って、2 日に分けてもかまいません</text>
+<rect x="40" y="130" width="180" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="130.0" y="185" font-size="17" fill="#374151" font-weight="700" text-anchor="middle">全体像</text>
+<text x="130.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">Terraform とは</text>
+<circle cx="58" cy="132" r="15" fill="#1F2937"/>
+<text x="58" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">01</text>
+<path d="M220 190 L245 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="248" y="130" width="180" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="338.0" y="185" font-size="17" fill="#374151" font-weight="700" text-anchor="middle">準備</text>
+<text x="338.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">インストール・HCL</text>
+<circle cx="266" cy="132" r="15" fill="#1F2937"/>
+<text x="266" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">02</text>
+<path d="M428 190 L453 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="456" y="130" width="180" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="546.0" y="185" font-size="17" fill="#7E22CE" font-weight="700" text-anchor="middle">最初の apply</text>
+<text x="546.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">plan・apply・state</text>
+<circle cx="474" cy="132" r="15" fill="#1F2937"/>
+<text x="474" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">03</text>
+<path d="M636 190 L661 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="664" y="130" width="180" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="754.0" y="185" font-size="17" fill="#7E22CE" font-weight="700" text-anchor="middle">掲示板を作る</text>
+<text x="754.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">API・for_each</text>
+<circle cx="682" cy="132" r="15" fill="#1F2937"/>
+<text x="682" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">04</text>
+<path d="M844 190 L869 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="872" y="130" width="180" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="962.0" y="185" font-size="17" fill="#B91C1C" font-weight="700" text-anchor="middle">安全な変更</text>
+<text x="962.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">moved・import</text>
+<circle cx="890" cy="132" r="15" fill="#1F2937"/>
+<text x="890" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">05</text>
+<path d="M1052 190 L1077 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1080" y="130" width="180" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="1170.0" y="185" font-size="17" fill="#047857" font-weight="700" text-anchor="middle">state</text>
+<text x="1170.0" y="209" font-size="13.5" fill="#374151" text-anchor="middle">S3 とロック</text>
+<circle cx="1098" cy="132" r="15" fill="#1F2937"/>
+<text x="1098" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">06</text>
+<rect x="40" y="330" width="180" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="130.0" y="385" font-size="17" fill="#7E22CE" font-weight="700" text-anchor="middle">モジュール</text>
+<text x="130.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">環境を分ける</text>
+<circle cx="58" cy="332" r="15" fill="#1F2937"/>
+<text x="58" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">07</text>
+<path d="M220 390 L245 390" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="248" y="330" width="180" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="338.0" y="385" font-size="17" fill="#C2410C" font-weight="700" text-anchor="middle">ドリフトとテスト</text>
+<text x="338.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">terraform test</text>
+<circle cx="266" cy="332" r="15" fill="#1F2937"/>
+<text x="266" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">08</text>
+<path d="M428 390 L453 390" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="456" y="330" width="180" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="546.0" y="385" font-size="17" fill="#4338CA" font-weight="700" text-anchor="middle">CDK と比べる</text>
+<text x="546.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">選び方</text>
+<circle cx="474" cy="332" r="15" fill="#1F2937"/>
+<text x="474" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">09</text>
+<path d="M636 390 L661 390" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="664" y="330" width="180" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="754.0" y="385" font-size="17" fill="#B91C1C" font-weight="700" text-anchor="middle">後片付け</text>
+<text x="754.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">必ず行う</text>
+<circle cx="682" cy="332" r="15" fill="#1F2937"/>
+<text x="682" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">10</text>
+<path d="M844 390 L869 390" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="872" y="330" width="180" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="962.0" y="385" font-size="17" fill="#374151" font-weight="700" text-anchor="middle">発展課題</text>
+<text x="962.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">次に学ぶこと</text>
+<circle cx="890" cy="332" r="15" fill="#1F2937"/>
+<text x="890" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">11</text>
+<path d="M1052 390 L1077 390" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1080" y="330" width="180" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="1170.0" y="385" font-size="17" fill="#374151" font-weight="700" text-anchor="middle">確認テスト</text>
+<text x="1170.0" y="409" font-size="13.5" fill="#374151" text-anchor="middle">10 問</text>
+<circle cx="1098" cy="332" r="15" fill="#1F2937"/>
+<text x="1098" y="337" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">Q</text>
+<path d="M1170 250 L1170 290 L130 290 L130 326" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="40" y="490" font-size="15" fill="#4B5563">途中でやめるときは、どの章の後でも 10 章の後片付けに進めます（時間課金のものはありません）</text>
+</svg>

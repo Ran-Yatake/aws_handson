@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="SCP は「人」の側、RCP は「資源」の側を守る">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">SCP は「人」の側、RCP は「資源」の側を守る</text>
+  <rect x="40" y="90" width="745" height="400" rx="15" fill="#F9FFFC" stroke="#059669" stroke-width="2"/>
+  <text x="56" y="116" font-size="16" fill="#059669" font-weight="bold">すずかけ文具の組織</text>
+  <rect x="70" y="150" width="200" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="170.0" y="182.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">組織の人・ロール</text>
+  <text x="170.0" y="200.8" font-size="12.5" fill="#4B5563" text-anchor="middle">開発者、管理者</text>
+  <text x="170.0" y="219.8" font-size="12.5" fill="#4B5563" text-anchor="middle">ルートユーザー</text>
+  <rect x="325" y="150" width="130" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="390.0" y="191.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">SCP</text>
+  <text x="390.0" y="210.3" font-size="12.5" fill="#4B5563" text-anchor="middle">人の上限</text>
+  <rect x="70" y="360" width="200" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="170.0" y="401.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">組織の人・ロール</text>
+  <text x="170.0" y="420.3" font-size="12.5" fill="#4B5563" text-anchor="middle">別のアカウントから</text>
+  <rect x="550" y="240" width="220" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="660.0" y="292.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">組織の資源</text>
+  <text x="660.0" y="310.8" font-size="12.5" fill="#4B5563" text-anchor="middle">S3 のバケットなど</text>
+  <text x="660.0" y="329.8" font-size="12.5" fill="#4B5563" text-anchor="middle">本番の注文データ</text>
+  <path d="M272,195 L323,195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M457,195 L660,195 L660,238" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M272,405 L660,405 L660,372" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="300" y="430" font-size="13" fill="#4B5563">どちらの矢印も、SCP と RCP の両方が調べられる</text>
+  <rect x="835" y="250" width="110" height="110" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="890.0" y="301.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">RCP</text>
+  <text x="890.0" y="320.3" font-size="12.5" fill="#4B5563" text-anchor="middle">資源の上限</text>
+  <rect x="985" y="250" width="180" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1075.0" y="292.0" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle">よそのアカウント</text>
+  <text x="1075.0" y="310.3" font-size="12.5" fill="#4B5563" text-anchor="middle">まちがえて公開した</text>
+  <text x="1075.0" y="329.3" font-size="12.5" fill="#4B5563" text-anchor="middle">バケットを読みに来る</text>
+  <path d="M983,305 L947,305" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="810" y="316" font-size="34" fill="#DC2626" font-weight="bold" text-anchor="middle">×</text>
+  <text x="890" y="392" font-size="15" fill="#DC2626" font-weight="bold" text-anchor="middle">ここで止まる</text>
+  <text x="890" y="232" font-size="13" fill="#4B5563" text-anchor="middle">SCP は効かない相手</text>
+  <rect x="40" y="520" width="360" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="220.0" y="561.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">SCP で止めること</text>
+  <text x="220.0" y="580.3" font-size="13.5" fill="#4B5563" text-anchor="middle">リージョン・ログの停止・アクセスキー</text>
+  <rect x="420" y="520" width="360" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="600.0" y="561.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">RCP で止めること</text>
+  <text x="600.0" y="580.3" font-size="13.5" fill="#4B5563" text-anchor="middle">組織の外の人・暗号化しない通信</text>
+  <rect x="800" y="520" width="360" height="90" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="980.0" y="552.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">どちらも効かないもの</text>
+  <text x="980.0" y="570.8" font-size="13.5" fill="#4B5563" text-anchor="middle">管理アカウント</text>
+  <text x="980.0" y="589.8" font-size="13.5" fill="#4B5563" text-anchor="middle">サービスにリンクされたロール</text>
+</svg>

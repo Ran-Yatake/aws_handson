@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="320" rx="8" fill="#1E3A8A"/>
+  <rect x="12" y="12" width="216" height="296" rx="6" fill="none" stroke="#FDE68A" stroke-width="2"/>
+  <text x="120" y="66" font-size="26" font-weight="700" fill="#FDE68A" text-anchor="middle">星空の</text>
+  <text x="120" y="102" font-size="26" font-weight="700" fill="#FDE68A" text-anchor="middle">見かた教室</text>
+  <g fill="#FDE68A"><circle cx="70" cy="150" r="6"/><circle cx="110" cy="180" r="8"/><circle cx="150" cy="160" r="6"/><circle cx="175" cy="205" r="7"/><circle cx="95" cy="230" r="5"/></g><path d="M70 150 L110 180 L150 160 L175 205 M110 180 L95 230" fill="none" stroke="#FDE68A" stroke-width="2"/>
+  <text x="120" y="288" font-size="13" fill="#FDE68A" text-anchor="middle">ひなた台市民センター（架空）</text>
+</svg>

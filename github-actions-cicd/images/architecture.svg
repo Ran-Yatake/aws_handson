@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="850" viewBox="0 0 1400 850" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">完成する構成</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">プルリクエストから本番まで。GitHub には AWS の鍵を置かない</text>
+  <rect x="40" y="110" width="1320" height="310" rx="16" fill="#FAFAFA" stroke="#6B7280" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="140" font-size="17" font-weight="bold" fill="#6B7280">GitHub（公開リポジトリ kujira-gelato）</text>
+  <rect x="60" y="205" width="140" height="150" rx="12" fill="#FFFFFF" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="130.0" y="265.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">開発者</text>
+  <text x="130.0" y="288.3" font-size="14" text-anchor="middle" fill="#4B5563">ブランチで直す</text>
+  <text x="130.0" y="309.3" font-size="14" text-anchor="middle" fill="#4B5563">プルリクエスト</text>
+  <text x="260" y="168" font-size="15" font-weight="bold" fill="#2563EB">pr.yml</text>
+  <rect x="260" y="180" width="210" height="75" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="365.0" y="213.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">test</text>
+  <text x="365.0" y="236.3" font-size="14" text-anchor="middle" fill="#4B5563">型・テスト・テンプレート</text>
+  <rect x="530" y="180" width="210" height="75" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="635.0" y="213.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">diff</text>
+  <text x="635.0" y="236.3" font-size="14" text-anchor="middle" fill="#4B5563">いまの AWS との差分</text>
+  <text x="260" y="308" font-size="15" font-weight="bold" fill="#4F46E5">deploy.yml</text>
+  <rect x="260" y="320" width="170" height="75" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="345.0" y="353.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">build</text>
+  <text x="345.0" y="376.3" font-size="14" text-anchor="middle" fill="#4B5563">1 回だけ作る</text>
+  <rect x="530" y="320" width="210" height="75" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="635.0" y="353.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">deploy-staging</text>
+  <text x="635.0" y="376.3" font-size="14" text-anchor="middle" fill="#4B5563">検証環境へ</text>
+  <rect x="810" y="320" width="150" height="75" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="885.0" y="353.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">承認</text>
+  <text x="885.0" y="376.3" font-size="14" text-anchor="middle" fill="#4B5563">人が確かめる</text>
+  <rect x="1050" y="320" width="220" height="75" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1160.0" y="353.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">deploy-production</text>
+  <text x="1160.0" y="376.3" font-size="14" text-anchor="middle" fill="#4B5563">同じ成果物を本番へ</text>
+  <polyline points="202,240 230,240 230,217 258,217" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="472,217 528,217" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="202,320 230,320 230,357 258,357" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="432,357 528,357" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="742,357 808,357" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="962,357 1048,357" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="772" y="222" font-size="15" fill="#4B5563">テストに通り、差分を見てから、main へマージする</text>
+  <rect x="40" y="490" width="1320" height="330" rx="16" fill="#FFFDFA" stroke="#EA580C" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="520" font-size="17" font-weight="bold" fill="#EA580C">AWS（東京リージョン）</text>
+  <rect x="70" y="545" width="360" height="115" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="250.0" y="587.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">IAM：GitHub を信頼する設定</text>
+  <text x="250.0" y="610.8" font-size="14" text-anchor="middle" fill="#4B5563">OIDC プロバイダーと、ロール 3 つ</text>
+  <text x="250.0" y="631.8" font-size="14" text-anchor="middle" fill="#4B5563">リポジトリ・環境・ブランチでしぼる</text>
+  <rect x="70" y="685" width="360" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="250.0" y="725.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">CDK のブートストラップ ×2</text>
+  <text x="250.0" y="748.3" font-size="14" text-anchor="middle" fill="#4B5563">kjstg（検証）と kjprd（本番）</text>
+  <text x="250.0" y="769.3" font-size="14" text-anchor="middle" fill="#4B5563">CloudFormation の権限も、環境ごとにしぼる</text>
+  <rect x="470" y="545" width="410" height="250" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="490" y="577" font-size="17" font-weight="bold" fill="#0D9488">検証環境  KujiraShop-staging</text>
+  <rect x="490" y="640" width="140" height="80" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="560.0" y="675.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">CloudFront</text>
+  <text x="560.0" y="698.5" font-size="14" text-anchor="middle" fill="#4B5563">入口</text>
+  <rect x="710" y="600" width="150" height="75" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="785.0" y="633.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">S3</text>
+  <text x="785.0" y="656.0" font-size="14" text-anchor="middle" fill="#4B5563">サイトのファイル</text>
+  <rect x="710" y="700" width="150" height="75" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="785.0" y="733.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">Lambda</text>
+  <text x="785.0" y="756.0" font-size="14" text-anchor="middle" fill="#4B5563">API（/api/*）</text>
+  <polyline points="632,665 670,665 670,637 708,637" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="632,695 670,695 670,737 708,737" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="635,397 635,543" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="930" y="545" width="410" height="250" rx="12" fill="#FFFFFF" stroke="#059669" stroke-width="2.5"/>
+  <text x="950" y="577" font-size="17" font-weight="bold" fill="#059669">本番環境  KujiraShop-production</text>
+  <rect x="950" y="640" width="140" height="80" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="1020.0" y="675.5" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">CloudFront</text>
+  <text x="1020.0" y="698.5" font-size="14" text-anchor="middle" fill="#4B5563">入口</text>
+  <rect x="1170" y="600" width="150" height="75" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1245.0" y="633.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">S3</text>
+  <text x="1245.0" y="656.0" font-size="14" text-anchor="middle" fill="#4B5563">サイトのファイル</text>
+  <rect x="1170" y="700" width="150" height="75" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1245.0" y="733.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">Lambda</text>
+  <text x="1245.0" y="756.0" font-size="14" text-anchor="middle" fill="#4B5563">API（/api/*）</text>
+  <polyline points="1092,665 1130,665 1130,637 1168,637" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1092,695 1130,695 1130,737 1168,737" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <polyline points="1160,397 1160,543" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="652" y="460" font-size="15" fill="#4B5563">OIDC で 1 時間の認証情報をもらい、デプロイ</text>
+  <text x="1177" y="460" font-size="15" fill="#4B5563">承認のあとで、同じ手順</text>
+</svg>

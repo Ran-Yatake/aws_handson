@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- このファイルは tools/build.py が exam/questions.json から作ります。手で直さないでください。 -->
+<title>SAA 模擬試験 解答用紙</title>
+<style>
+@page { size: A4; margin: 16mm 14mm 18mm; }
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif; font-size: 10.5pt; line-height: 1.7; color: #111827; background: #fff; max-width: 190mm; margin: 0 auto; padding: 8mm; }
+h1 { font-size: 17pt; margin: 0 0 4mm; }
+h2 { font-size: 13pt; border-bottom: 2px solid #1F2937; padding-bottom: 1mm; margin: 8mm 0 4mm; }
+.note { border: 1px solid #6B7280; border-radius: 3px; padding: 3mm 4mm; margin: 0 0 5mm; }
+.q { break-inside: avoid; margin: 0 0 6mm; }
+.q h3 { font-size: 11pt; margin: 0 0 1mm; }
+.q p { margin: 0 0 1.5mm; }
+.pick { font-weight: bold; white-space: nowrap; }
+ol.opts { list-style: none; margin: 0; padding: 0; }
+ol.opts li { padding-left: 8mm; text-indent: -8mm; margin: 0 0 1mm; }
+ol.opts b { display: inline-block; width: 8mm; text-indent: 0; }
+code { font-family: Consolas, Menlo, monospace; font-size: 0.95em; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #6B7280; padding: 1mm 2mm; text-align: left; vertical-align: top; }
+.sheet { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; }
+.sheet table { font-size: 9.5pt; }
+.sheet td, .sheet th { text-align: center; padding: 0.9mm 1mm; }
+.sheet .marks { letter-spacing: 0.28em; white-space: nowrap; }
+.why { font-size: 9.5pt; margin: 0 0 0.8mm; padding-left: 8mm; text-indent: -8mm; }
+.why b { display: inline-block; width: 8mm; text-indent: 0; }
+.ok { font-weight: bold; }
+.newpage { break-before: page; }
+.screen-only { background: #FEF3C7; border: 1px solid #B45309; padding: 3mm 4mm; margin-bottom: 5mm; }
+@media print { body { padding: 0 1mm; max-width: none; } .screen-only { display: none; } a { color: inherit; text-decoration: none; } }
+</style>
+</head>
+<body>
+<h1>SAA 模擬試験 解答用紙</h1>
+<p class="screen-only">このページは印刷用です。ブラウザーの印刷（Ctrl + P、Mac は ⌘ + P）で、A4・縦・拡大縮小なしを選んでください。この黄色い枠は印刷されません。</p>
+<p>名前：＿＿＿＿＿＿＿＿＿＿　受けた日：＿＿＿＿＿＿　始め：＿＿：＿＿　終わり：＿＿：＿＿</p>
+<p>答えの記号を丸で囲みます。「印」は、迷った問題に ✓ を付けます。★ の付いた問題は 2 つ選びます。</p>
+<div class="sheet">
+<table><caption>第 1 部</caption><thead><tr><th>問</th><th>答え</th><th>印</th><th>採点</th></tr></thead><tbody>
+<tr><td>1</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>2★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>3</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>4</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>5</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>6</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>7★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>8</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>9</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>10</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>11</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>12</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>13</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>14</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>15</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>16★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>17</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>18</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>19</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>20</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>21</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>22</td><td class="marks">ABCD</td><td></td><td></td></tr>
+</tbody></table>
+<table><caption>第 2 部</caption><thead><tr><th>問</th><th>答え</th><th>印</th><th>採点</th></tr></thead><tbody>
+<tr><td>23★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>24</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>25</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>26</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>27</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>28</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>29</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>30★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>31</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>32</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>33</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>34</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>35</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>36</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>37★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>38</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>39</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>40</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>41</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>42</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>43</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>44</td><td class="marks">ABCD</td><td></td><td></td></tr>
+</tbody></table>
+<table><caption>第 3 部</caption><thead><tr><th>問</th><th>答え</th><th>印</th><th>採点</th></tr></thead><tbody>
+<tr><td>45</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>46</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>47★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>48</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>49</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>50</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>51</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>52</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>53★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>54</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>55</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>56</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>57</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>58★</td><td class="marks">ABCDE</td><td></td><td></td></tr>
+<tr><td>59</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>60</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>61</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>62</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>63</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>64</td><td class="marks">ABCD</td><td></td><td></td></tr>
+<tr><td>65</td><td class="marks">ABCD</td><td></td><td></td></tr>
+</tbody></table>
+</div>
+<p></p><table><tbody><tr><th>点数</th><td>セキュア　　/ 19</td><td>弾力性　　/ 17</td><td>高性能　　/ 16</td><td>コスト　　/ 13</td><td>合計　　/ 65</td></tr></tbody></table>
+</body>
+</html>

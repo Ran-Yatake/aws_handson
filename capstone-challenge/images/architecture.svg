@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="800" viewBox="0 0 1300 800" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">模範解答 案 A：サーバーレス</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">使った分だけ払い、急な増加は AWS に任せる。東京リージョン（CloudFront と IAM はグローバル）</text>
+  <rect x="40" y="200" width="150" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="115.0" y="245.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">お客さん</text>
+  <text x="115.0" y="267.0" font-size="13" text-anchor="middle" fill="#374151">ブラウザー</text>
+  <rect x="40" y="560" width="150" height="100" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="115.0" y="605.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">スタッフ</text>
+  <text x="115.0" y="627.0" font-size="13" text-anchor="middle" fill="#374151">staff_list.py</text>
+  <rect x="260" y="200" width="180" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="350.0" y="245.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudFront</text>
+  <text x="350.0" y="267.0" font-size="13" text-anchor="middle" fill="#374151">入口は 1 つ・HTTPS</text>
+  <circle cx="260" cy="200" r="15" fill="#1F2937"/>
+  <text x="260" y="205.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <line x1="190" y1="250" x2="258" y2="250" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="490" y="110" width="780" height="610" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="506" y="136" font-size="16" font-weight="bold" text-anchor="start" fill="#2563EB">東京リージョン</text>
+  <rect x="520" y="155" width="180" height="80" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="610.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">S3（非公開）</text>
+  <text x="610.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">Web 画面</text>
+  <circle cx="520" cy="155" r="15" fill="#1F2937"/>
+  <text x="520" y="160.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <line x1="440" y1="235" x2="518" y2="200" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="468" y="205" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">/ </text>
+  <rect x="520" y="290" width="180" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="610.0" y="324.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">API Gateway</text>
+  <text x="610.0" y="346.5" font-size="13" text-anchor="middle" fill="#374151">HTTP API</text>
+  <text x="610.0" y="366.5" font-size="13" text-anchor="middle" fill="#374151">スロットリング</text>
+  <circle cx="520" cy="290" r="15" fill="#1F2937"/>
+  <text x="520" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <line x1="440" y1="265" x2="518" y2="330" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="462" y="320" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">/api/*</text>
+  <rect x="780" y="290" width="190" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="875.0" y="334.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda</text>
+  <text x="875.0" y="356.5" font-size="13" text-anchor="middle" fill="#374151">reservation-api</text>
+  <circle cx="780" cy="290" r="15" fill="#1F2937"/>
+  <text x="780" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <line x1="700" y1="340" x2="778" y2="340" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="780" y="520" width="190" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="875.0" y="560.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#2563EB">DynamoDB</text>
+  <text x="875.0" y="582.0" font-size="13" text-anchor="middle" fill="#374151">公演・席・予約</text>
+  <text x="875.0" y="602.0" font-size="13" text-anchor="middle" fill="#374151">条件付きの</text>
+  <text x="875.0" y="622.0" font-size="13" text-anchor="middle" fill="#374151">トランザクション</text>
+  <circle cx="780" cy="520" r="15" fill="#1F2937"/>
+  <text x="780" y="525.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <line x1="875" y1="390" x2="875" y2="518" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+  <text x="815" y="460" font-size="13" font-weight="bold" text-anchor="middle" fill="#2563EB">全部か、なしか</text>
+  <rect x="1050" y="290" width="190" height="80" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1145.0" y="324.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B45309">SQS</text>
+  <text x="1145.0" y="346.5" font-size="13" text-anchor="middle" fill="#374151">slip-queue</text>
+  <circle cx="1050" cy="290" r="15" fill="#1F2937"/>
+  <text x="1050" y="295.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">6</text>
+  <line x1="970" y1="330" x2="1048" y2="330" stroke="#374151" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arr)"/>
+  <text x="1009.0" y="318" font-size="13" font-weight="bold" text-anchor="middle" fill="#374151">後で</text>
+  <rect x="1050" y="155" width="190" height="80" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1145.0" y="189.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">DLQ</text>
+  <text x="1145.0" y="211.5" font-size="13" text-anchor="middle" fill="#374151">slip-dlq</text>
+  <line x1="1145" y1="288" x2="1145" y2="238" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="1195" y="268" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626">3 回失敗</text>
+  <rect x="1050" y="430" width="190" height="80" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1145.0" y="464.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">Lambda</text>
+  <text x="1145.0" y="486.5" font-size="13" text-anchor="middle" fill="#374151">slip-worker</text>
+  <circle cx="1050" cy="430" r="15" fill="#1F2937"/>
+  <text x="1050" y="435.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">7</text>
+  <line x1="1145" y1="370" x2="1145" y2="428" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="1050" y1="495" x2="972" y2="550" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+  <text x="1040" y="545" font-size="12" font-weight="bold" text-anchor="middle" fill="#EA580C">用意できた印</text>
+  <line x1="190" y1="610" x2="778" y2="610" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+  <text x="485" y="640" font-size="13" font-weight="bold" text-anchor="middle" fill="#9333EA">IAM の権限で、一覧のインデックスだけを読む（公開 API は通らない）</text>
+  <rect x="520" y="440" width="180" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="610.0" y="480.0" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">CloudWatch</text>
+  <text x="610.0" y="501.0" font-size="12" text-anchor="middle" fill="#374151">ログ・アラーム → SNS</text>
+  <circle cx="520" cy="440" r="15" fill="#1F2937"/>
+  <text x="520" y="445.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">8</text>
+  <line x1="780" y1="385" x2="702" y2="445" stroke="#059669" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrG)"/>
+  <rect x="40" y="740" width="1230" height="44" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="768.0" font-size="15" text-anchor="start" fill="#374151">VPC・サーバー・NAT ゲートウェイ・ロードバランサーは、1 つもない。置いてあるだけの料金は、ほぼかからない</text>
+</svg>

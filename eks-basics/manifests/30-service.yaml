@@ -1,0 +1,14 @@
+# Service：Pod が入れ替わっても変わらない「受付の窓口」
+apiVersion: v1
+kind: Service
+metadata:
+  name: mamezo-web
+  namespace: mamezo
+spec:
+  type: ClusterIP # クラスターの中からだけ使える窓口
+  selector:
+    app: mamezo-web # このラベルが付いた、準備のできた Pod に振り分ける
+  ports:
+    - name: http
+      port: 80 # 窓口のポート
+      targetPort: http # Pod 側のポート（20-deployment.yaml の name: http ＝ 8000）

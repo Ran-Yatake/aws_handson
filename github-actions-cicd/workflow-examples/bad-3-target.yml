@@ -1,0 +1,20 @@
+# ★ 悪い例。使わないでください（06 章）
+name: 悪い例 3 - フォークのコードを強い権限で動かす
+on:
+  pull_request_target: # 秘密の値を読める、強い権限で動く
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }} # 外の人が書いたコード
+          allow-unsafe-pr-checkout: true # 止めてくれるしくみを、わざわざ外している
+      - run: npm ci && npm test # 外の人が書いた命令が、ここで動く
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}

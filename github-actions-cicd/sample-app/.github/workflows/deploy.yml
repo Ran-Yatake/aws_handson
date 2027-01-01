@@ -1,0 +1,157 @@
+name: デプロイ
+
+# ① main が新しくなったら動く
+on:
+  push:
+    branches: [main]
+
+permissions: {}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # ② 1 回だけ作る。ここで作った cdk.out を、検証環境にも本番環境にも使う
+  build:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false # 本番に出すものを作るジョブでは、キャッシュを使わない
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: 型を確かめる
+        run: npm run typecheck
+
+      - name: テストを動かす
+        run: npm test
+
+      - name: テンプレートを作る（版の番号はコミットの ID）
+        run: npx cdk synth --quiet -c version="$GITHUB_SHA"
+
+      - name: 成果物として保存する
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: cdk-out
+          path: cdk.out
+          if-no-files-found: error
+          retention-days: 30 # この日数の間は、前の版として本番に出し直せる
+
+  # ③ 検証環境へ。承認なしで出す
+  deploy-staging:
+    needs: build
+    if: vars.DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    environment:
+      name: staging
+      url: ${{ steps.deploy.outputs.site-url }}
+    permissions:
+      contents: read
+      id-token: write
+    # ④ 同じ環境へのデプロイを、同時に 2 つ動かさない。動いているものは途中で止めない
+    concurrency:
+      group: deploy-staging
+      cancel-in-progress: false
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: 成果物を受け取る
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cdk-out
+          path: cdk.out
+
+      # ⑤ 鍵の代わりに、OIDC で短い時間だけの認証情報をもらう
+      - name: AWS のロールを引き受ける
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/kujira-gha-staging
+          aws-region: ap-northeast-1
+          mask-aws-account-id: true
+
+      - name: デプロイする
+        id: deploy
+        run: bash scripts/deploy.sh staging
+
+      # ⑥ デプロイが「成功」でも、サイトが動いているとは限らない。外から見て確かめる
+      - name: 動作を確かめる
+        env:
+          SITE_URL: ${{ steps.deploy.outputs.site-url }}
+        run: node scripts/smoke-test.mjs "$SITE_URL" "$GITHUB_SHA" staging
+
+  # ⑦ 本番環境へ。environment「production」の承認が終わるまで、始まらない
+  deploy-production:
+    needs: deploy-staging
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    environment:
+      name: production
+      url: ${{ steps.deploy.outputs.site-url }}
+    permissions:
+      contents: read
+      id-token: write
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: 成果物を受け取る（検証環境に出したものと同じ）
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: cdk-out
+          path: cdk.out
+
+      - name: AWS のロールを引き受ける
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/kujira-gha-production
+          aws-region: ap-northeast-1
+          mask-aws-account-id: true
+
+      - name: デプロイする
+        id: deploy
+        run: bash scripts/deploy.sh production
+
+      - name: 動作を確かめる
+        env:
+          SITE_URL: ${{ steps.deploy.outputs.site-url }}
+        run: node scripts/smoke-test.mjs "$SITE_URL" "$GITHUB_SHA" production

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 560" width="1300" height="560" role="img" aria-label="後片付けの順番の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1300" height="560" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">後片付けの順番</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">使う側から先に消します。本番用は、守りを外す作業が先に必要です</text>
+<rect x="40" y="130" width="270" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="175.0" y="179" font-size="18" fill="#374151" font-weight="700" text-anchor="middle">練習用のスタック</text>
+<text x="175.0" y="203" font-size="14" fill="#374151" text-anchor="middle">MikazukiLabReplace</text>
+<text x="175.0" y="225" font-size="14" fill="#374151" text-anchor="middle">MikazukiLabRollback</text>
+<circle cx="40" cy="130" r="15" fill="#1F2937"/>
+<text x="40" y="135" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<path d="M310 195 L352 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="356" y="130" width="270" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="491.0" y="179" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">開発用</text>
+<text x="491.0" y="203" font-size="14" fill="#374151" text-anchor="middle">MikazukiDev-Api</text>
+<text x="491.0" y="225" font-size="14" fill="#374151" text-anchor="middle">→ MikazukiDev-Data</text>
+<circle cx="356" cy="130" r="15" fill="#1F2937"/>
+<text x="356" y="135" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<path d="M626 195 L668 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="672" y="130" width="270" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="807.0" y="179" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">本番用の守りを外す</text>
+<text x="807.0" y="203" font-size="14" fill="#374151" text-anchor="middle">スタックの終了保護</text>
+<text x="807.0" y="225" font-size="14" fill="#374151" text-anchor="middle">（削除の防止）を無効に</text>
+<circle cx="672" cy="130" r="15" fill="#1F2937"/>
+<text x="672" y="135" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<path d="M942 195 L984 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="988" y="130" width="272" height="130" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="1124.0" y="179" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">本番用</text>
+<text x="1124.0" y="203" font-size="14" fill="#374151" text-anchor="middle">MikazukiProd-Api</text>
+<text x="1124.0" y="225" font-size="14" fill="#374151" text-anchor="middle">→ MikazukiProd-Data</text>
+<circle cx="988" cy="130" r="15" fill="#1F2937"/>
+<text x="988" y="135" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<path d="M1124 260 L1124 322" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="988" y="326" width="272" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="1124.0" y="375" font-size="17" fill="#C2410C" font-weight="700" text-anchor="middle">残ったデータを手で消す</text>
+<text x="1124.0" y="399" font-size="13.5" fill="#374151" text-anchor="middle">DynamoDB の表（削除保護を外す）</text>
+<text x="1124.0" y="421" font-size="13.5" fill="#374151" text-anchor="middle">S3 のバケット（空にする）</text>
+<circle cx="988" cy="326" r="15" fill="#1F2937"/>
+<text x="988" y="331" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">5</text>
+<path d="M988 391 L946 391" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="672" y="326" width="270" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="807.0" y="375" font-size="18" fill="#1D4ED8" font-weight="700" text-anchor="middle">ロググループを確かめる</text>
+<text x="807.0" y="399" font-size="14" fill="#374151" text-anchor="middle">自動で作られたものが</text>
+<text x="807.0" y="421" font-size="14" fill="#374151" text-anchor="middle">残ることがある</text>
+<circle cx="672" cy="326" r="15" fill="#1F2937"/>
+<text x="672" y="331" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">6</text>
+<path d="M672 391 L630 391" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="356" y="326" width="270" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="491.0" y="375" font-size="18" fill="#4338CA" font-weight="700" text-anchor="middle">確認</text>
+<text x="491.0" y="399" font-size="14" fill="#374151" text-anchor="middle">tools/leftovers.py</text>
+<text x="491.0" y="421" font-size="14" fill="#374151" text-anchor="middle">（読むだけ）</text>
+<circle cx="356" cy="326" r="15" fill="#1F2937"/>
+<text x="356" y="331" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">7</text>
+<rect x="40" y="326" width="270" height="130" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="175.0" y="375" font-size="18" fill="#374151" font-weight="700" text-anchor="middle">残してよいもの</text>
+<text x="175.0" y="399" font-size="13" fill="#374151" text-anchor="middle">CDKToolkit（ほかの教材でも使う）</text>
+<text x="175.0" y="421" font-size="13" fill="#374151" text-anchor="middle">表の自動バックアップ（35 日で消える）</text>
+<text x="40" y="510" font-size="15" fill="#B91C1C" font-weight="700">本番用のデータは RETAIN（残す）にしたので、スタックを消しても残ります。それが正しい動きです。</text>
+</svg>

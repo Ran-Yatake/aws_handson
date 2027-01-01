@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="S3 の state とロックの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">state を S3 に置く</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">1 つの記録をみんなで使い、ロックで同時の作業を防ぎます</text>
+<rect x="40" y="150" width="260" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="170.0" y="200" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">A さんの PC</text>
+<text x="170.0" y="224" font-size="14" fill="#374151" text-anchor="middle">terraform apply</text>
+<rect x="40" y="400" width="260" height="110" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="170.0" y="450" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">B さんの PC</text>
+<text x="170.0" y="474" font-size="14" fill="#374151" text-anchor="middle">terraform apply</text>
+<rect x="480" y="115" width="680" height="450" rx="14" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="496" y="141" font-size="18" fill="#047857" font-weight="700">S3 バケット（hinata-tfstate-…）</text>
+<rect x="520" y="175" width="360" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="700.0" y="220" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">practice/terraform.tfstate</text>
+<text x="700.0" y="244" font-size="14" fill="#374151" text-anchor="middle">state の本体（バージョニングで前の版も残る）</text>
+<rect x="520" y="375" width="360" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="700.0" y="414" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">practice/terraform.tfstate.tflock</text>
+<text x="700.0" y="438" font-size="14" fill="#374151" text-anchor="middle">ロックのファイル</text>
+<text x="700.0" y="460" font-size="14" fill="#374151" text-anchor="middle">作業の間だけ、ここにある</text>
+<path d="M300 190 L516 190" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="390" y="176" font-size="14" fill="#047857" font-weight="700" text-anchor="middle">② 読む・書く</text>
+<path d="M300 235 L400 235 L400 405 L516 405" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+<text x="390" y="325" font-size="14" fill="#047857" font-weight="700" text-anchor="end">① 先に作る</text>
+<path d="M300 455 L516 455" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+<text x="400" y="482" font-size="14" fill="#B91C1C" font-weight="700" text-anchor="middle">③ もうある</text>
+<text x="520" y="520" font-size="15" fill="#B91C1C" font-weight="700">→ B さんは「ロックされています」で止まる</text>
+<rect x="920" y="175" width="210" height="310" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="1025.0" y="270" font-size="17" fill="#374151" font-weight="700" text-anchor="middle">条件付き書き込み</text>
+<text x="1025.0" y="294" font-size="14" fill="#374151" text-anchor="middle">「まだ無いときだけ</text>
+<text x="1025.0" y="316" font-size="14" fill="#374151" text-anchor="middle">作る」という</text>
+<text x="1025.0" y="338" font-size="14" fill="#374151" text-anchor="middle">S3 の機能を使う</text>
+<text x="1025.0" y="360" font-size="14" fill="#374151" text-anchor="middle"></text>
+<text x="1025.0" y="382" font-size="14" fill="#374151" text-anchor="middle">DynamoDB の表は</text>
+<text x="1025.0" y="404" font-size="14" fill="#374151" text-anchor="middle">もういらない</text>
+</svg>

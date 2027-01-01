@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 500" width="1100" height="500" role="img" aria-label="道具の設計の 4 つのポイント" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>道具の設計の 4 つのポイント</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1100" height="500" fill="#FFFFFF"/>
+<rect x="40" y="120" width="240" height="140" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="40" y="290" width="240" height="110" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2.5"/>
+<rect x="300" y="120" width="240" height="140" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="300" y="290" width="240" height="110" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2.5"/>
+<rect x="560" y="120" width="240" height="140" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="560" y="290" width="240" height="110" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2.5"/>
+<rect x="820" y="120" width="240" height="140" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<rect x="820" y="290" width="240" height="110" rx="12" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="2.5"/>
+<path d="M160 262 L160 286" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M420 262 L420 286" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M680 262 L680 286" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M940 262 L940 286" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="40" y="425" width="1020" height="50" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">道具の設計の 4 つのポイント</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">モデルに見えるのは、名前・説明・入力の形・返ってきた結果だけ</text>
+<text x="160.0" y="185.5" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">1 名前</text>
+<text x="160.0" y="210.5" font-size="15" fill="#374151" text-anchor="middle">することが分かる動詞</text>
+<text x="160.0" y="338.4" font-size="14" fill="#374151" text-anchor="middle">○ request_room_booking</text>
+<text x="160.0" y="360.4" font-size="14" fill="#374151" text-anchor="middle">× do_room</text>
+<text x="420.0" y="174.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">2 説明</text>
+<text x="420.0" y="199.0" font-size="15" fill="#374151" text-anchor="middle">いつ使うか</text>
+<text x="420.0" y="222.0" font-size="15" fill="#374151" text-anchor="middle">いつ使わないか</text>
+<text x="420.0" y="338.4" font-size="14" fill="#374151" text-anchor="middle">○ 部屋が決まっていないとき</text>
+<text x="420.0" y="360.4" font-size="14" fill="#374151" text-anchor="middle">× 部屋の道具です</text>
+<text x="680.0" y="174.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">3 入力の形</text>
+<text x="680.0" y="199.0" font-size="15" fill="#374151" text-anchor="middle">自由に書ける所を減らす</text>
+<text x="680.0" y="222.0" font-size="15" fill="#374151" text-anchor="middle">届いた値も、もう一度見る</text>
+<text x="680.0" y="338.4" font-size="14" fill="#374151" text-anchor="middle">○ 4 つの ID から選ぶ</text>
+<text x="680.0" y="360.4" font-size="14" fill="#374151" text-anchor="middle">× 何でも書ける文字列</text>
+<text x="940.0" y="185.5" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">4 エラー</text>
+<text x="940.0" y="210.5" font-size="15" fill="#374151" text-anchor="middle">次にどうするかを教える</text>
+<text x="940.0" y="338.4" font-size="14" fill="#374151" text-anchor="middle">○ ほかの部屋を探して</text>
+<text x="940.0" y="360.4" font-size="14" fill="#374151" text-anchor="middle">× Exception: 400</text>
+<text x="550.0" y="456.3" font-size="18" fill="#1F2937" text-anchor="middle" font-weight="700">いちばん確実なのは、危ない道具を渡さないこと</text>
+</svg>

@@ -1,0 +1,40 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::123456789012:assumed-role/OrganizationAccountAccessRole/breakglass-1",
+        "accountId": "123456789012",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::123456789012:role/OrganizationAccountAccessRole",
+            "accountId": "123456789012",
+            "userName": "OrganizationAccountAccessRole"
+          },
+          "attributes": {
+            "mfaAuthenticated": "true"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T06:31:55Z",
+      "eventSource": "dynamodb.amazonaws.com",
+      "eventName": "RestoreTableFromBackup",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.77",
+      "userAgent": "Mozilla/5.0 (sample)",
+      "requestParameters": {
+        "targetTableName": "stock-items",
+        "backupArn": "arn:aws:dynamodb:ap-northeast-1:123456789012:table/stock-items/backup/example"
+      },
+      "responseElements": null,
+      "eventID": "sample-0014",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "eventCategory": "Management"
+    }
+  ]
+}

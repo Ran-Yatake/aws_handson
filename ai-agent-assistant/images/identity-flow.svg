@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="だれの頼みごとかは、モデルの外側で決まる" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>だれの頼みごとかは、モデルの外側で決まる</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1100" height="520" fill="#FFFFFF"/>
+<rect x="40" y="150" width="200" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="340" y="150" width="220" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+<rect x="660" y="150" width="180" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M242 195 L336 195" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M562 195 L656 195" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="660" y="350" width="400" height="110" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<path d="M750 242 L750 346" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="40" y="360" width="200" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="340" y="360" width="220" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<path d="M242 405 L336 405" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M562 405 L656 405" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">だれの頼みごとかは、モデルの外側で決まる</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">モデルは利用者を選べない。引数に書いても、断られる</text>
+<text x="140.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">利用者</text>
+<text x="140.0" y="213.9" font-size="14" fill="#374151" text-anchor="middle">サインインする</text>
+<text x="450.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">トークン</text>
+<text x="450.0" y="213.9" font-size="14" fill="#374151" text-anchor="middle">検証済みの sub とグループ</text>
+<text x="750.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">User を作る</text>
+<text x="750.0" y="213.9" font-size="14" fill="#374151" text-anchor="middle">identity.py</text>
+<text x="860.0" y="400.1" font-size="19" fill="#1F2937" text-anchor="middle" font-weight="700">道具（Toolbox）</text>
+<text x="860.0" y="425.1" font-size="15" fill="#374151" text-anchor="middle">self.user の予約だけを返す</text>
+<text x="805" y="300" font-size="13" fill="#059669" text-anchor="middle">コードが渡す</text>
+<text x="140.0" y="399.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">頼みごとの文</text>
+<text x="140.0" y="423.9" font-size="14" fill="#374151" text-anchor="middle">「私は総務です」</text>
+<text x="450.0" y="399.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">モデル</text>
+<text x="450.0" y="423.9" font-size="14" fill="#374151" text-anchor="middle">文を読んで道具を選ぶ</text>
+<text x="608" y="393" font-size="13" fill="#374151" text-anchor="middle">日付・部屋</text>
+<text x="450" y="485" font-size="15" fill="#DC2626" text-anchor="middle" font-weight="700">利用者の ID は、モデルの引数にない</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" width="1100" height="560" role="img" aria-label="会話ごとの microVM" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>会話ごとの microVM</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1100" height="560" fill="#FFFFFF"/>
+<rect x="40" y="150" width="190" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="40" y="260" width="190" height="80" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="330" y="110" width="730" height="260" rx="16" fill="none" stroke="#4F46E5" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="360" y="150" width="200" height="190" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+<rect x="690" y="150" width="340" height="80" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="690" y="260" width="340" height="80" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<path d="M232 190 L356 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M232 300 L356 300" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M562 190 L686 190" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M562 300 L686 300" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="40" y="430" width="210" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<rect x="310" y="430" width="210" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="580" y="430" width="210" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<rect x="850" y="430" width="210" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<path d="M252 475 L306 475" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M522 475 L576 475" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M792 475 L846 475" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">会話ごとの microVM</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">会話の番号ごとに、別の小さな仮想マシンが用意される</text>
+<text x="135.0" y="184.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">staff-a</text>
+<text x="135.0" y="208.9" font-size="14" fill="#374151" text-anchor="middle">会話 1</text>
+<text x="135.0" y="294.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">staff-b</text>
+<text x="135.0" y="318.9" font-size="14" fill="#374151" text-anchor="middle">会話 2</text>
+<text x="348" y="136" font-size="15" fill="#4F46E5" text-anchor="start" font-weight="700">AgentCore Runtime</text>
+<text x="460.0" y="217.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">入口</text>
+<text x="460.0" y="241.9" font-size="14" fill="#374151" text-anchor="middle">トークンを検証</text>
+<text x="460.0" y="263.9" font-size="14" fill="#374151" text-anchor="middle">会話の番号と</text>
+<text x="460.0" y="285.9" font-size="14" fill="#374151" text-anchor="middle">利用者を結び付ける</text>
+<text x="860.0" y="184.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">microVM 1</text>
+<text x="860.0" y="208.9" font-size="14" fill="#374151" text-anchor="middle">会話 1 の履歴（メモリ）</text>
+<text x="860.0" y="294.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">microVM 2</text>
+<text x="860.0" y="318.9" font-size="14" fill="#374151" text-anchor="middle">会話 2 の履歴（メモリ）</text>
+<text x="145.0" y="469.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">始まる</text>
+<text x="145.0" y="493.9" font-size="14" fill="#374151" text-anchor="middle">最初の頼みごと</text>
+<text x="415.0" y="469.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">使っている</text>
+<text x="415.0" y="493.9" font-size="14" fill="#374151" text-anchor="middle">CPU とメモリの料金</text>
+<text x="685.0" y="469.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">待っている</text>
+<text x="685.0" y="493.9" font-size="14" fill="#374151" text-anchor="middle">主にメモリの料金</text>
+<text x="955.0" y="469.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">終わる</text>
+<text x="955.0" y="493.9" font-size="14" fill="#374151" text-anchor="middle">5 分使わない / 30 分</text>
+</svg>

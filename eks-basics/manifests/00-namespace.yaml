@@ -1,0 +1,5 @@
+# 名前空間（Namespace）：クラスターの中の「仕切り」。この教材のものは、全部ここに入れる
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: mamezo

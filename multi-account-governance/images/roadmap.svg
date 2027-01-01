@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="学習の流れ">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">学習の流れ</text>
+  <rect x="40" y="90" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="160" y="126" font-size="24" fill="#2563EB" font-weight="bold" text-anchor="middle">01</text>
+  <text x="160" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">全体像</text>
+  <text x="160" y="186" font-size="14" fill="#4B5563" text-anchor="middle">なぜ分けるのか</text>
+  <rect x="310" y="90" width="240" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="430" y="126" font-size="24" fill="#DC2626" font-weight="bold" text-anchor="middle">02</text>
+  <text x="430" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">始める前に</text>
+  <text x="430" y="186" font-size="14" fill="#4B5563" text-anchor="middle">コースを選ぶ</text>
+  <rect x="580" y="90" width="240" height="120" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="700" y="126" font-size="24" fill="#7C3AED" font-weight="bold" text-anchor="middle">03</text>
+  <text x="700" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">ポリシーの重なり</text>
+  <text x="700" y="186" font-size="14" fill="#4B5563" text-anchor="middle">手元の道具で 18 問</text>
+  <rect x="850" y="90" width="240" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="970" y="126" font-size="24" fill="#059669" font-weight="bold" text-anchor="middle">04</text>
+  <text x="970" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">組織と OU</text>
+  <text x="970" y="186" font-size="14" fill="#4B5563" text-anchor="middle">分け方を設計する</text>
+  <rect x="1120" y="90" width="240" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1240" y="126" font-size="24" fill="#0D9488" font-weight="bold" text-anchor="middle">05</text>
+  <text x="1240" y="158" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">サインイン</text>
+  <text x="1240" y="186" font-size="14" fill="#4B5563" text-anchor="middle">許可セットと SSO</text>
+  <rect x="1120" y="270" width="240" height="120" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="1240" y="306" font-size="24" fill="#DB2777" font-weight="bold" text-anchor="middle">06</text>
+  <text x="1240" y="338" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">ルールを広げる</text>
+  <text x="1240" y="366" font-size="14" fill="#4B5563" text-anchor="middle">試し用の OU から</text>
+  <rect x="850" y="270" width="240" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="970" y="306" font-size="24" fill="#EA580C" font-weight="bold" text-anchor="middle">07</text>
+  <text x="970" y="338" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">ログの集約</text>
+  <text x="970" y="366" font-size="14" fill="#4B5563" text-anchor="middle">消したのはだれ？</text>
+  <rect x="580" y="270" width="240" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="700" y="306" font-size="24" fill="#F59E0B" font-weight="bold" text-anchor="middle">08</text>
+  <text x="700" y="338" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">緊急用・請求</text>
+  <text x="700" y="366" font-size="14" fill="#4B5563" text-anchor="middle">もしもの入口</text>
+  <rect x="310" y="270" width="240" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="430" y="306" font-size="24" fill="#6B7280" font-weight="bold" text-anchor="middle">09</text>
+  <text x="430" y="338" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">後片付け</text>
+  <text x="430" y="366" font-size="14" fill="#4B5563" text-anchor="middle">90 日の待ち期間</text>
+  <rect x="40" y="270" width="240" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="160" y="306" font-size="24" fill="#2563EB" font-weight="bold" text-anchor="middle">10</text>
+  <text x="160" y="338" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">まとめ・テスト</text>
+  <text x="160" y="366" font-size="14" fill="#4B5563" text-anchor="middle">発展課題と 10 問</text>
+  <path d="M282,150 L308,150" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M552,150 L578,150" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M822,150 L848,150" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M1092,150 L1118,150" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M1240,212 L1240,268" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M308,330 L282,330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M578,330 L552,330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M848,330 L822,330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M1118,330 L1092,330" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+</svg>

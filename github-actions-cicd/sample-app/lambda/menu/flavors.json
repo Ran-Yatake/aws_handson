@@ -1,0 +1,7 @@
+[
+  { "id": "shio-milk", "name": "潮風ミルク", "description": "ほんのり塩味の、いちばん人気", "price": 420 },
+  { "id": "yuzu", "name": "ゆずと はちみつ", "description": "さっぱりした香り", "price": 450 },
+  { "id": "hojicha", "name": "ほうじ茶", "description": "香ばしくて、甘さひかえめ", "price": 450 },
+  { "id": "kurogoma", "name": "黒ごま", "description": "ねっとり、こくがある", "price": 480 },
+  { "id": "ichigo", "name": "つぶつぶいちご", "description": "果肉が半分", "price": 500 }
+]

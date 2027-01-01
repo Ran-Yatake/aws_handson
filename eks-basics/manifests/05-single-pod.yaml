@@ -1,0 +1,20 @@
+# Pod を 1 つだけ、じかに作る（04 章の実験用。消すと、そのまま消える）
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hitori
+  namespace: mamezo
+  labels:
+    app: hitori
+spec:
+  containers:
+    - name: web
+      image: 123456789012.dkr.ecr.ap-northeast-1.amazonaws.com/eks-basics-web:v1
+      ports:
+        - containerPort: 8000
+      resources:
+        requests:
+          cpu: 100m
+          memory: 128Mi
+        limits:
+          memory: 256Mi

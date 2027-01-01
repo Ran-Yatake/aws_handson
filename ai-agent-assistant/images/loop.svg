@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="道具を使うくり返し" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>道具を使うくり返し</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1100" height="520" fill="#FFFFFF"/>
+<rect x="40" y="210" width="170" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="300" y="200" width="220" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<rect x="620" y="200" width="200" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="900" y="200" width="160" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M212 260 L296 260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M522 260 L616 260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M822 260 L896 260" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="600" y="400" width="240" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<path d="M720 322 L720 396" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M598 445 L410 445 L410 324" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="600" y="110" width="240" height="50" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<path d="M720 198 L720 164" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#r)"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">道具を使うくり返し</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">モデルは「使いたい」と言うだけ。実行するのは、いつもプログラム</text>
+<text x="125.0" y="254.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">利用者</text>
+<text x="125.0" y="278.9" font-size="14" fill="#374151" text-anchor="middle">頼みごとを書く</text>
+<text x="410.0" y="243.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">モデルを呼ぶ</text>
+<text x="410.0" y="267.9" font-size="14" fill="#374151" text-anchor="middle">これまでの会話を</text>
+<text x="410.0" y="289.9" font-size="14" fill="#374151" text-anchor="middle">すべて送る</text>
+<text x="720.0" y="254.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">stopReason は？</text>
+<text x="720.0" y="278.9" font-size="14" fill="#374151" text-anchor="middle">モデルの返事を見る</text>
+<text x="980.0" y="254.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">答えを見せる</text>
+<text x="980.0" y="278.9" font-size="14" fill="#374151" text-anchor="middle">終わり</text>
+<text x="859" y="248" font-size="13" fill="#059669" text-anchor="middle">end_turn</text>
+<text x="720.0" y="439.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">道具を実行する</text>
+<text x="720.0" y="463.9" font-size="14" fill="#374151" text-anchor="middle">確かめる・断る・記録する</text>
+<text x="762" y="364" font-size="13" fill="#374151" text-anchor="middle">tool_use</text>
+<text x="495" y="435" font-size="13" fill="#374151" text-anchor="middle">結果を toolResult で返す</text>
+<text x="720.0" y="140.6" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="700">止める</text>
+<text x="785" y="186" font-size="13" fill="#DC2626" text-anchor="middle">そのほか・上限</text>
+</svg>

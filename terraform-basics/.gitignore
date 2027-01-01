@@ -1,0 +1,21 @@
+# Terraform：状態（state）・部品・計画のファイルは、共有しない
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+.build/
+*.tfbackend
+crash.log
+# .terraform.lock.hcl は、版をそろえるために、共有する（ここには書かない）
+
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+node_modules/
+cdk.out/
+cdk.context.json
+
+.env

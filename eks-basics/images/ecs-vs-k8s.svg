@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="690" viewBox="0 0 1200 690" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">ECS の言葉と Kubernetes の言葉</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">同じ「まめぞう和菓子店」を、別の言葉でたのむ</text>
+  <text x="270" y="125" font-size="22" font-weight="bold" text-anchor="middle" fill="#C2410C">ECS</text>
+  <text x="930" y="125" font-size="22" font-weight="bold" text-anchor="middle" fill="#4F46E5">Kubernetes（EKS）</text>
+  <text x="600" y="125" font-size="18" font-weight="bold" text-anchor="middle" fill="#374151">役目</text>
+  <rect x="60" y="145" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="175.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">タスク定義</text>
+  <rect x="720" y="145" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="175.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Pod のひな形（template）</text>
+  <line x1="482" y1="185" x2="718" y2="185" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="172" font-size="15" text-anchor="middle" fill="#374151">コンテナの設計図</text>
+  <rect x="60" y="209" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="239.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">タスク</text>
+  <rect x="720" y="209" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="239.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Pod</text>
+  <line x1="482" y1="249" x2="718" y2="249" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="236" font-size="15" text-anchor="middle" fill="#374151">動いている 1 つ</text>
+  <rect x="60" y="273" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="303.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">サービス</text>
+  <rect x="720" y="273" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="303.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Deployment</text>
+  <line x1="482" y1="313" x2="718" y2="313" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="300" font-size="15" text-anchor="middle" fill="#374151">数を保つ・入れ替える</text>
+  <rect x="60" y="337" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="367.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">ターゲットグループ</text>
+  <rect x="720" y="337" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="367.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Service</text>
+  <line x1="482" y1="377" x2="718" y2="377" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="364" font-size="15" text-anchor="middle" fill="#374151">行き先の名簿</text>
+  <rect x="60" y="401" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="431.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">ALB（自分で作る）</text>
+  <rect x="720" y="401" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="431.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">Ingress → ALB を自動で作る</text>
+  <line x1="482" y1="441" x2="718" y2="441" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="428" font-size="15" text-anchor="middle" fill="#374151">お客さんの入口</text>
+  <rect x="60" y="465" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="495.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">タスクロール</text>
+  <rect x="720" y="465" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="495.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">ServiceAccount ＋ Pod Identity</text>
+  <line x1="482" y1="505" x2="718" y2="505" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="492" font-size="15" text-anchor="middle" fill="#374151">アプリの権限</text>
+  <rect x="60" y="529" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="559.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">環境変数・secrets</text>
+  <rect x="720" y="529" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="559.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">ConfigMap・Secret</text>
+  <line x1="482" y1="569" x2="718" y2="569" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="556" font-size="15" text-anchor="middle" fill="#374151">設定と秘密</text>
+  <rect x="60" y="593" width="420" height="50" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="270.0" y="623.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#C2410C">Service Auto Scaling</text>
+  <rect x="720" y="593" width="420" height="50" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="930.0" y="623.0" font-size="17" font-weight="bold" text-anchor="middle" fill="#4F46E5">HorizontalPodAutoscaler</text>
+  <line x1="482" y1="633" x2="718" y2="633" stroke="#374151" stroke-width="1.5"/>
+  <text x="600" y="620" font-size="15" text-anchor="middle" fill="#374151">数を増減する</text>
+</svg>

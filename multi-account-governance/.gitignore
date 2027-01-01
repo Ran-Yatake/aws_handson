@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 実習で作るファイル（ダウンロードしたログ、自分で書いた問題）
+my-logs/
+lab/my-*.json
+policies/**/my-*.json
+
+.env

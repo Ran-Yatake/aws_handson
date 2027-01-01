@@ -1,0 +1,2 @@
+# libraries for the AgentCore Runtime ZIP (collected with pip by the CDK in infra)
+boto3>=1.42.21,<2

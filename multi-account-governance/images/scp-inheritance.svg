@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="SCP は、すべての段で調べられる">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">SCP は、すべての段で調べられる</text>
+  <text x="150" y="100" font-size="15" fill="#4B5563" font-weight="bold" text-anchor="middle">段</text>
+  <text x="420" y="100" font-size="15" fill="#059669" font-weight="bold" text-anchor="middle">許可（すべての段に必要）</text>
+  <text x="720" y="100" font-size="15" fill="#DC2626" font-weight="bold" text-anchor="middle">Deny（下の段の全部に効く）</text>
+  <rect x="50" y="118" width="200" height="72" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="150.0" y="160.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Root</text>
+  <rect x="310" y="118" width="220" height="72" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="420.0" y="150.5" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">FullAWSAccess</text>
+  <text x="420.0" y="168.8" font-size="12.5" fill="#4B5563" text-anchor="middle">ある</text>
+  <rect x="580" y="118" width="280" height="72" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="720.0" y="159.6" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="middle">default-org-protection</text>
+  <path d="M150,192 L150,234" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M420,192 L420,234" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M720,192 L720,234" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="50" y="236" width="200" height="72" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="150.0" y="278.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">Workloads</text>
+  <rect x="310" y="236" width="220" height="72" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="420.0" y="268.5" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">FullAWSAccess</text>
+  <text x="420.0" y="286.8" font-size="12.5" fill="#4B5563" text-anchor="middle">ある</text>
+  <rect x="580" y="236" width="280" height="72" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="720.0" y="277.6" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="middle">guard-baseline・guard-region</text>
+  <path d="M150,310 L150,352" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M420,310 L420,352" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M720,310 L720,352" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="50" y="354" width="200" height="72" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="150.0" y="396.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">NonProd</text>
+  <rect x="310" y="354" width="220" height="72" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="420.0" y="386.5" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">FullAWSAccess</text>
+  <text x="420.0" y="404.8" font-size="12.5" fill="#4B5563" text-anchor="middle">ある</text>
+  <rect x="580" y="354" width="280" height="72" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="720.0" y="395.6" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="middle">guard-cost</text>
+  <path d="M150,428 L150,470" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M420,428 L420,470" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M720,428 L720,470" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <rect x="50" y="472" width="200" height="72" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="150.0" y="514.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">開発アカウント</text>
+  <rect x="310" y="472" width="220" height="72" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="420.0" y="504.5" font-size="15" fill="#1F2937" font-weight="bold" text-anchor="middle" font-family="Consolas,'Courier New',monospace">FullAWSAccess</text>
+  <text x="420.0" y="522.8" font-size="12.5" fill="#4B5563" text-anchor="middle">ある</text>
+  <rect x="580" y="472" width="280" height="72" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="720.0" y="513.6" font-size="14" fill="#1F2937" font-weight="bold" text-anchor="middle">（なし）</text>
+  <rect x="900" y="118" width="260" height="190" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="1030.0" y="171.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">許可は「かつ」</text>
+  <text x="1030.0" y="194.2" font-size="14" fill="#4B5563" text-anchor="middle">Root から順番に</text>
+  <text x="1030.0" y="218.2" font-size="14" fill="#4B5563" text-anchor="middle">全部の段で許可が必要</text>
+  <text x="1030.0" y="242.2" font-size="14" fill="#4B5563" text-anchor="middle">1 段でも外すと</text>
+  <text x="1030.0" y="266.2" font-size="14" fill="#4B5563" text-anchor="middle">そこで途切れる</text>
+  <rect x="900" y="354" width="260" height="190" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1030.0" y="407.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">Deny は「1 つでも」</text>
+  <text x="1030.0" y="430.2" font-size="14" fill="#4B5563" text-anchor="middle">どの段に付けても</text>
+  <text x="1030.0" y="454.2" font-size="14" fill="#4B5563" text-anchor="middle">下のアカウント全部に効く</text>
+  <text x="1030.0" y="478.2" font-size="14" fill="#4B5563" text-anchor="middle"></text>
+  <text x="1030.0" y="502.2" font-size="14" fill="#4B5563" text-anchor="middle">例外は条件で書く</text>
+  <text x="50" y="592" font-size="16" fill="#7C3AED" font-weight="bold">管理アカウントは、この表の外。どの段に付けた SCP も効かない</text>
+</svg>

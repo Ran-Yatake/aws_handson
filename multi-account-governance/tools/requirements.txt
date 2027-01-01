@@ -1,0 +1,3 @@
+# used only by leftovers.py (course A cleanup check)
+# policy_lab.py and trail_report.py need only the standard library
+boto3[crt]>=1.42.21

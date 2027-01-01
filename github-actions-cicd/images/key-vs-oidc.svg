@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="560" viewBox="0 0 1300 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">鍵を置く方法と、OIDC の違い</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">合鍵を渡しておくか、来るたびに身分証を見せてもらうか</text>
+  <rect x="40" y="115" width="590" height="405" rx="16" fill="#FFFBFB" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="60" y="145" font-size="17" font-weight="bold" fill="#DC2626">アクセスキーを置く（使わない）</text>
+  <rect x="670" y="115" width="590" height="405" rx="16" fill="#FAFFFC" stroke="#059669" stroke-width="2" stroke-dasharray="8 5"/>
+  <text x="690" y="145" font-size="17" font-weight="bold" fill="#059669">OIDC（この教材）</text>
+  <rect x="70" y="180" width="200" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="170.0" y="230.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">GitHub</text>
+  <text x="170.0" y="253.8" font-size="14" text-anchor="middle" fill="#4B5563">Secrets に鍵を保存</text>
+  <rect x="400" y="180" width="200" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="500.0" y="230.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">AWS</text>
+  <text x="500.0" y="253.8" font-size="14" text-anchor="middle" fill="#4B5563">鍵が合えば通す</text>
+  <polyline points="272,235 398,235" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+  <text x="335" y="220" font-size="15" font-weight="bold" text-anchor="middle" fill="#DC2626">同じ鍵</text>
+  <text x="75" y="350" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="105" y="350" font-size="17" fill="#1F2937">消すまで、ずっと使える</text>
+  <text x="75" y="388" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="105" y="388" font-size="17" fill="#1F2937">もれたら、だれでも、どこからでも使える</text>
+  <text x="75" y="426" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="105" y="426" font-size="17" fill="#1F2937">だれが使ったのか、分かりにくい</text>
+  <text x="75" y="464" font-size="17" font-weight="bold" fill="#DC2626">✕</text>
+  <text x="105" y="464" font-size="17" fill="#1F2937">新しくする作業を、忘れやすい</text>
+  <rect x="700" y="180" width="200" height="110" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="800.0" y="230.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">GitHub</text>
+  <text x="800.0" y="253.8" font-size="14" text-anchor="middle" fill="#4B5563">証明書を発行する</text>
+  <rect x="1030" y="180" width="200" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1130.0" y="230.8" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">AWS（STS）</text>
+  <text x="1130.0" y="253.8" font-size="14" text-anchor="middle" fill="#4B5563">中身を確かめる</text>
+  <polyline points="902,215 1028,215" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <polyline points="1028,260 902,260" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <text x="965" y="203" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">証明書</text>
+  <text x="965" y="284" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">1 時間だけ</text>
+  <text x="705" y="350" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="735" y="350" font-size="17" fill="#1F2937">GitHub に、鍵を何も置かない</text>
+  <text x="705" y="388" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="735" y="388" font-size="17" fill="#1F2937">1 時間で切れる</text>
+  <text x="705" y="426" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="735" y="426" font-size="17" fill="#1F2937">リポジトリ・環境・ブランチでしぼれる</text>
+  <text x="705" y="464" font-size="17" font-weight="bold" fill="#059669">✓</text>
+  <text x="735" y="464" font-size="17" fill="#1F2937">どこから来たかが、AWS の記録に残る</text>
+</svg>

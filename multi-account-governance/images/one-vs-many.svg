@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="1 つに全部入れたときと、分けたとき">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">1 つに全部入れたときと、分けたとき</text>
+  <rect x="40" y="90" width="480" height="500" rx="15" fill="#FFFBFB" stroke="#DC2626" stroke-width="2"/>
+  <text x="56" y="116" font-size="16" fill="#DC2626" font-weight="bold">前：1 つのアカウント</text>
+  <rect x="80" y="135" width="400" height="66" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="280.0" y="164.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">本番のネットショップ</text>
+  <text x="280.0" y="183.3" font-size="12.5" fill="#4B5563" text-anchor="middle">お客様が使う</text>
+  <rect x="80" y="217" width="400" height="66" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="280.0" y="246.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">開発中の新しい画面</text>
+  <text x="280.0" y="265.3" font-size="12.5" fill="#4B5563" text-anchor="middle">毎日、作ったり消したり</text>
+  <rect x="80" y="299" width="400" height="66" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="280.0" y="328.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">在庫システム</text>
+  <text x="280.0" y="347.3" font-size="12.5" fill="#4B5563" text-anchor="middle">社内で使う</text>
+  <rect x="80" y="381" width="400" height="66" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="280.0" y="410.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">操作の記録（ログ）</text>
+  <text x="280.0" y="429.3" font-size="12.5" fill="#4B5563" text-anchor="middle">だれでも止められる</text>
+  <text x="280" y="488" font-size="17" fill="#DC2626" font-weight="bold" text-anchor="middle">開発のまちがいが、本番に届く</text>
+  <text x="280" y="518" font-size="15" fill="#4B5563" text-anchor="middle">ログを止められる・費用が混ざる</text>
+  <text x="280" y="546" font-size="15" fill="#4B5563" text-anchor="middle">権限の条件が、どんどん複雑になる</text>
+  <path d="M532,340 L588,340" fill="none" stroke="#374151" stroke-width="5" marker-end="url(#arr)"/>
+  <rect x="600" y="90" width="560" height="500" rx="15" fill="#F9FFFC" stroke="#059669" stroke-width="2"/>
+  <text x="616" y="116" font-size="16" fill="#059669" font-weight="bold">後：役割ごとにアカウントを分ける</text>
+  <rect x="760" y="132" width="240" height="68" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2.5"/>
+  <text x="880.0" y="162.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">管理</text>
+  <text x="880.0" y="181.3" font-size="12.5" fill="#4B5563" text-anchor="middle">支払いと、組織のルール</text>
+  <line x1="880" y1="200" x2="880" y2="232" stroke="#374151" stroke-width="2.5"/>
+  <line x1="710" y1="232" x2="1050" y2="232" stroke="#374151" stroke-width="2.5"/>
+  <rect x="630" y="262" width="160" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="710.0" y="314.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">ログ</text>
+  <text x="710.0" y="332.8" font-size="12.5" fill="#4B5563" text-anchor="middle">記録を保管</text>
+  <text x="710.0" y="351.8" font-size="12.5" fill="#4B5563" text-anchor="middle">止められない</text>
+  <rect x="800" y="262" width="160" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="880.0" y="314.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">開発</text>
+  <text x="880.0" y="332.8" font-size="12.5" fill="#4B5563" text-anchor="middle">試す場所</text>
+  <text x="880.0" y="351.8" font-size="12.5" fill="#4B5563" text-anchor="middle">本物のデータなし</text>
+  <rect x="970" y="262" width="160" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="1050.0" y="314.4" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">本番</text>
+  <text x="1050.0" y="332.8" font-size="12.5" fill="#4B5563" text-anchor="middle">お客様が使う</text>
+  <text x="1050.0" y="351.8" font-size="12.5" fill="#4B5563" text-anchor="middle">入れる人は少し</text>
+  <path d="M710,232 L710,260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M880,232 L880,260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <path d="M1050,232 L1050,260" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="880" y="440" font-size="17" fill="#059669" font-weight="bold" text-anchor="middle">まちがいが、アカウントの中で止まる</text>
+  <text x="880" y="474" font-size="15" fill="#4B5563" text-anchor="middle">ログは、別の場所で守られる</text>
+  <text x="880" y="502" font-size="15" fill="#4B5563" text-anchor="middle">費用は、環境ごとに分かる</text>
+  <text x="880" y="544" font-size="14" fill="#6B7280" text-anchor="middle">そのかわり、アカウントをまとめる仕組みが必要になる</text>
+</svg>

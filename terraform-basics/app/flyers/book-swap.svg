@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320" width="240" height="320" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="320" rx="8" fill="#D1FAE5"/>
+  <rect x="12" y="12" width="216" height="296" rx="6" fill="none" stroke="#065F46" stroke-width="2"/>
+  <text x="120" y="66" font-size="26" font-weight="700" fill="#065F46" text-anchor="middle">本の</text>
+  <text x="120" y="102" font-size="26" font-weight="700" fill="#065F46" text-anchor="middle">交換会</text>
+  <rect x="60" y="150" width="50" height="70" rx="4" fill="#059669"/><rect x="130" y="150" width="50" height="70" rx="4" fill="#0D9488"/><path d="M75 242 h85 m-10 -8 l10 8 l-10 8" fill="none" stroke="#065F46" stroke-width="4"/>
+  <text x="120" y="288" font-size="13" fill="#065F46" text-anchor="middle">ひなた台市民センター（架空）</text>
+</svg>

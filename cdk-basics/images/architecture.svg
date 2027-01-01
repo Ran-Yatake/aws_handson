@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 790" width="1300" height="790" role="img" aria-label="完成する構成の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1300" height="790" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">完成する構成</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">1 つの設計図（CDK のコード）から、同じ形の環境を 2 つ作ります</text>
+<rect x="40" y="115" width="300" height="96" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="190.0" y="158" font-size="18" fill="#4338CA" font-weight="700" text-anchor="middle">CDK のコード</text>
+<text x="190.0" y="182" font-size="14" fill="#374151" text-anchor="middle">infra/（TypeScript）</text>
+<circle cx="40" cy="115" r="15" fill="#1F2937"/>
+<text x="40" y="120" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<path d="M340 163 L478 163" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="409" y="150" font-size="14" fill="#374151" font-weight="700" text-anchor="middle">cdk synth</text>
+<rect x="482" y="115" width="300" height="96" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="632.0" y="158" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">テンプレートとアセット</text>
+<text x="632.0" y="182" font-size="14" fill="#374151" text-anchor="middle">cdk.out/</text>
+<circle cx="482" cy="115" r="15" fill="#1F2937"/>
+<text x="482" y="120" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<path d="M782 163 L920 163" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="851" y="150" font-size="14" fill="#374151" font-weight="700" text-anchor="middle">cdk deploy</text>
+<rect x="924" y="115" width="336" height="96" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="1092.0" y="158" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">CloudFormation</text>
+<text x="1092.0" y="182" font-size="14" fill="#374151" text-anchor="middle">スタックを 4 つ作る</text>
+<circle cx="924" cy="115" r="15" fill="#1F2937"/>
+<text x="924" y="120" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<line x1="1092" y1="211" x2="1092" y2="244" stroke="#374151" stroke-width="2.5"/>
+<line x1="335" y1="244" x2="1092" y2="244" stroke="#374151" stroke-width="2.5"/>
+<path d="M335 244 L335 284" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M965 244 L965 284" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="40" y="288" width="590" height="470" rx="14" fill="none" stroke="#059669" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="56" y="314" font-size="18" fill="#047857" font-weight="700">MikazukiDev</text>
+<rect x="60" y="372" width="110" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="115.0" y="417" font-size="16" fill="#374151" font-weight="700" text-anchor="middle">利用者</text>
+<text x="115.0" y="441" font-size="14" fill="#374151" text-anchor="middle">ブラウザ</text>
+<rect x="210" y="330" width="400" height="170" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<path d="M170 422 L230 422" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="234" y="356" font-size="14" fill="#374151" font-weight="700">MikazukiDev-Api（作り直せるもの）</text>
+<rect x="234" y="372" width="140" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="304.0" y="417" font-size="16" fill="#7E22CE" font-weight="700" text-anchor="middle">HTTP API</text>
+<text x="304.0" y="441" font-size="14" fill="#374151" text-anchor="middle">GET だけ</text>
+<path d="M374 422 L430 422" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="434" y="372" width="156" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="512.0" y="417" font-size="16" fill="#C2410C" font-weight="700" text-anchor="middle">Lambda</text>
+<text x="512.0" y="441" font-size="14" fill="#374151" text-anchor="middle">256 MB</text>
+<rect x="60" y="560" width="550" height="180" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="76" y="592" font-size="14" fill="#374151" font-weight="700">MikazukiDev-Data</text>
+<text x="76" y="614" font-size="14" fill="#374151" font-weight="700">データを持つもの</text>
+<rect x="234" y="600" width="170" height="76" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="319.0" y="633" font-size="16" fill="#1D4ED8" font-weight="700" text-anchor="middle">DynamoDB</text>
+<text x="319.0" y="657" font-size="13" fill="#374151" text-anchor="middle">Books（本のデータ）</text>
+<rect x="424" y="600" width="170" height="76" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="509.0" y="633" font-size="16" fill="#047857" font-weight="700" text-anchor="middle">S3</text>
+<text x="509.0" y="657" font-size="13" fill="#374151" text-anchor="middle">Covers（表紙）</text>
+<path d="M480 472 L480 530 L319 530 L319 598" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M540 472 L540 598" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="310" y="520" font-size="14" fill="#374151" font-weight="700" text-anchor="middle">読むだけの権限</text>
+<text x="335" y="716" font-size="15" fill="#047857" font-weight="700" text-anchor="middle">スタックと一緒に、データも消える</text>
+<rect x="670" y="288" width="590" height="470" rx="14" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="9 6"/>
+<text x="686" y="314" font-size="18" fill="#B91C1C" font-weight="700">MikazukiProd</text>
+<rect x="690" y="372" width="110" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="745.0" y="417" font-size="16" fill="#374151" font-weight="700" text-anchor="middle">利用者</text>
+<text x="745.0" y="441" font-size="14" fill="#374151" text-anchor="middle">ブラウザ</text>
+<rect x="840" y="330" width="400" height="170" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<path d="M800 422 L860 422" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="864" y="356" font-size="14" fill="#374151" font-weight="700">MikazukiProd-Api（作り直せるもの）</text>
+<rect x="864" y="372" width="140" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="934.0" y="417" font-size="16" fill="#7E22CE" font-weight="700" text-anchor="middle">HTTP API</text>
+<text x="934.0" y="441" font-size="14" fill="#374151" text-anchor="middle">GET だけ</text>
+<path d="M1004 422 L1060 422" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="1064" y="372" width="156" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="1142.0" y="417" font-size="16" fill="#C2410C" font-weight="700" text-anchor="middle">Lambda</text>
+<text x="1142.0" y="441" font-size="14" fill="#374151" text-anchor="middle">512 MB</text>
+<rect x="690" y="560" width="550" height="180" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="706" y="592" font-size="14" fill="#374151" font-weight="700">MikazukiProd-Data</text>
+<text x="706" y="614" font-size="14" fill="#374151" font-weight="700">データを持つもの</text>
+<rect x="864" y="600" width="170" height="76" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="949.0" y="633" font-size="16" fill="#1D4ED8" font-weight="700" text-anchor="middle">DynamoDB</text>
+<text x="949.0" y="657" font-size="13" fill="#374151" text-anchor="middle">Books（本のデータ）</text>
+<rect x="1054" y="600" width="170" height="76" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="1139.0" y="633" font-size="16" fill="#047857" font-weight="700" text-anchor="middle">S3</text>
+<text x="1139.0" y="657" font-size="13" fill="#374151" text-anchor="middle">Covers（表紙）</text>
+<path d="M1110 472 L1110 530 L949 530 L949 598" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<path d="M1170 472 L1170 598" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="940" y="520" font-size="14" fill="#374151" font-weight="700" text-anchor="middle">読むだけの権限</text>
+<text x="965" y="716" font-size="15" fill="#B91C1C" font-weight="700" text-anchor="middle">データは残す・削除保護・35 日前まで戻せる</text>
+</svg>

@@ -1,0 +1,43 @@
+# ★ この 3 つを作ると、AWS に本物の ALB ができる（時間課金）。消す順番は 08 章
+# ① ALB の細かい設定（EKS Auto Mode 専用の種類）
+apiVersion: eks.amazonaws.com/v1
+kind: IngressClassParams
+metadata:
+  name: mamezo-alb
+spec:
+  scheme: internet-facing # インターネットから見える ALB にする
+---
+# ② 「Ingress を見たら、だれが、どの設定で作るか」
+apiVersion: networking.k8s.io/v1
+kind: IngressClass
+metadata:
+  name: mamezo-alb
+spec:
+  controller: eks.amazonaws.com/alb # EKS Auto Mode に組み込みの係
+  parameters:
+    apiGroup: eks.amazonaws.com
+    kind: IngressClassParams
+    name: mamezo-alb
+---
+# ③ 入口のルール。「/ に来た人は、Service の mamezo-web へ」
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: mamezo-web
+  namespace: mamezo
+  annotations:
+    alb.ingress.kubernetes.io/healthcheck-path: /readyz
+    alb.ingress.kubernetes.io/healthcheck-interval-seconds: "10"
+    alb.ingress.kubernetes.io/healthy-threshold-count: "2"
+spec:
+  ingressClassName: mamezo-alb
+  rules:
+    - http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: mamezo-web
+                port:
+                  name: http

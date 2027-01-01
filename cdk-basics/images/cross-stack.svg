@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="強い参照と弱い参照の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">スタックをまたぐ参照</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">データのスタックの「表の名前」を、API のスタックが使います</text>
+<text x="40" y="135" font-size="19" fill="#1D4ED8" font-weight="700">強い参照（この教材の設定）</text>
+<rect x="40" y="151" width="330" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="205.0" y="191" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">MikazukiDev-Data</text>
+<text x="205.0" y="215" font-size="14" fill="#374151" text-anchor="middle">Export（書き出す）</text>
+<rect x="830" y="151" width="330" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="995.0" y="191" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">MikazukiDev-Api</text>
+<text x="995.0" y="215" font-size="14" fill="#374151" text-anchor="middle">Fn::ImportValue</text>
+<path d="M370 196 L826 196" fill="none" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrB)"/>
+<text x="598" y="183" font-size="15" fill="#374151" font-weight="700" text-anchor="middle">表の名前・バケットの名前と ARN</text>
+<text x="40" y="275" font-size="16" fill="#374151">使われている間は、元の値を変えたり消したりできない</text>
+<text x="40" y="303" font-size="16" fill="#1F2937" font-weight="700">→ 守られる。その代わり、外すときは 2 回以上に分けてデプロイする</text>
+<text x="40" y="370" font-size="19" fill="#C2410C" font-weight="700">弱い参照（新しい cdk init の設定）</text>
+<rect x="40" y="386" width="330" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="205.0" y="426" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">MikazukiDev-Data</text>
+<text x="205.0" y="450" font-size="14" fill="#374151" text-anchor="middle">ふつうの Output</text>
+<rect x="830" y="386" width="330" height="90" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="995.0" y="426" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">MikazukiDev-Api</text>
+<text x="995.0" y="450" font-size="14" fill="#374151" text-anchor="middle">Fn::GetStackOutput</text>
+<path d="M370 431 L826 431" fill="none" stroke="#EA580C" stroke-width="2.5" marker-end="url(#arrO)"/>
+<text x="598" y="418" font-size="15" fill="#374151" font-weight="700" text-anchor="middle">表の名前・バケットの名前と ARN</text>
+<text x="40" y="510" font-size="16" fill="#374151">デプロイしたときの値を読むだけ。元が変わっても、自動では伝わらない</text>
+<text x="40" y="538" font-size="16" fill="#1F2937" font-weight="700">→ 外しやすい。その代わり、元を先に消しても止めてくれない</text>
+</svg>

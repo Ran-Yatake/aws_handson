@@ -1,0 +1,104 @@
+name: プルリクエストの検査
+
+# ① いつ動くか：main に向けたプルリクエストを、作ったとき・更新したとき
+on:
+  pull_request:
+    branches: [main]
+
+# ② 権限は、まず「なし」にして、ジョブごとに必要な分だけ足す
+permissions: {}
+
+# ③ 同じプルリクエストに新しいコミットが来たら、古い検査は途中で止める
+concurrency:
+  group: pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  # ④ テスト。AWS にはつながない
+  test:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read # コードを読むため
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: npm # ダウンロードしたパッケージを、次の実行でも使う
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: 型を確かめる
+        run: npm run typecheck
+
+      - name: テストを動かす
+        run: npm test
+
+      - name: テンプレートを作る
+        run: npx cdk synth --quiet -c version="$GITHUB_SHA"
+
+      - name: テンプレートを次のジョブへ渡す
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: pr-cdk-out
+          path: cdk.out
+          if-no-files-found: error
+          retention-days: 3
+
+  # ⑤ いま AWS にあるものとの差分を表示する（読み取りだけのロールを使う）
+  diff:
+    needs: test
+    # フォークと Dependabot のプルリクエストには AWS のロールを使わせないので、はじめから動かさない
+    if: >-
+      vars.DEPLOY_ENABLED == 'true' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login != 'dependabot[bot]'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      id-token: write # OIDC のトークンをもらうため
+    steps:
+      - name: コードを取り出す
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node.js を用意する
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: パッケージを入れる
+        run: npm ci --ignore-scripts
+
+      - name: テンプレートを受け取る
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: pr-cdk-out
+          path: cdk.out
+
+      - name: AWS のロールを引き受ける（読み取りだけ）
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          role-to-assume: arn:aws:iam::${{ secrets.AWS_ACCOUNT_ID }}:role/kujira-gha-diff
+          aws-region: ap-northeast-1
+          mask-aws-account-id: true
+
+      - name: 検証環境との差分
+        run: bash scripts/show-diff.sh staging
+
+      - name: 本番環境との差分
+        run: bash scripts/show-diff.sh production

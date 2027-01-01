@@ -1,0 +1,18 @@
+# ★ 悪い例。使わないでください（06 章）
+name: 悪い例 2 - 題名の検査
+on:
+  pull_request:
+    types: [opened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  title:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      # 題名の文字が、そのままスクリプトの一部になる
+      - run: |
+          title="${{ github.event.pull_request.title }}"
+          if [[ ${#title} -lt 5 ]]; then echo "題名が短すぎます"; exit 1; fi

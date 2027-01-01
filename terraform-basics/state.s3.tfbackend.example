@@ -1,0 +1,3 @@
+# 06 章：このファイルを「state.s3.tfbackend」という名前でコピーし、
+# terraform/bootstrap の出力（state_bucket_name）に出た名前に書きかえます。
+bucket = "hinata-tfstate-ここを書きかえる"

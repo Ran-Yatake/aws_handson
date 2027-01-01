@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="社内の頼みごとを引き受ける AI エージェントを作ろう" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>社内の頼みごとを引き受ける AI エージェントを作ろう</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1200" height="630" fill="#F0F9FF"/>
+<rect x="60" y="290" width="230" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="390" y="270" width="240" height="190" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<rect x="730" y="290" width="180" height="150" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="1000" y="290" width="150" height="150" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M292 365 L386 365" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M632 365 L726 365" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M912 365 L996 365" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="90" y="505" width="300" height="60" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<rect x="450" y="505" width="300" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<rect x="810" y="505" width="300" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<text x="600" y="95" font-size="44" fill="#1F2937" text-anchor="middle" font-weight="700">社内の頼みごとを引き受ける</text>
+<text x="600" y="155" font-size="50" fill="#1D4ED8" text-anchor="middle" font-weight="700">AI エージェントを作ろう</text>
+<text x="600" y="202" font-size="26" fill="#4B5563" text-anchor="middle">〜 道具・権限・評価 〜</text>
+<text x="175.0" y="348.7" font-size="22" fill="#1F2937" text-anchor="middle" font-weight="700">利用者</text>
+<text x="175.0" y="374.7" font-size="16" fill="#374151" text-anchor="middle">「明日の 14 時、</text>
+<text x="175.0" y="398.7" font-size="16" fill="#374151" text-anchor="middle">会議室を取って」</text>
+<text x="510.0" y="337.4" font-size="24" fill="#1F2937" text-anchor="middle" font-weight="700">エージェント</text>
+<text x="510.0" y="363.4" font-size="16" fill="#374151" text-anchor="middle">道具で調べて</text>
+<text x="510.0" y="387.4" font-size="16" fill="#374151" text-anchor="middle">申請を作る</text>
+<text x="510.0" y="411.4" font-size="16" fill="#374151" text-anchor="middle">（書く権限はない）</text>
+<text x="820.0" y="348.7" font-size="22" fill="#1F2937" text-anchor="middle" font-weight="700">人の承認</text>
+<text x="820.0" y="374.7" font-size="16" fill="#374151" text-anchor="middle">中身を見て</text>
+<text x="820.0" y="398.7" font-size="16" fill="#374151" text-anchor="middle">はい / いいえ</text>
+<text x="1075.0" y="348.7" font-size="22" fill="#1F2937" text-anchor="middle" font-weight="700">実行</text>
+<text x="1075.0" y="374.7" font-size="16" fill="#374151" text-anchor="middle">予約が</text>
+<text x="1075.0" y="398.7" font-size="16" fill="#374151" text-anchor="middle">確定する</text>
+<text x="240.0" y="541.3" font-size="18" fill="#1F2937" text-anchor="middle" font-weight="700">調べる道具と、頼む道具</text>
+<text x="600.0" y="541.3" font-size="18" fill="#1F2937" text-anchor="middle" font-weight="700">悪い指示から守る</text>
+<text x="960.0" y="541.3" font-size="18" fill="#1F2937" text-anchor="middle" font-weight="700">38 問で、自動で採点</text>
+<text x="600" y="606" font-size="17" fill="#4B5563" text-anchor="middle">Amazon Bedrock × AgentCore Runtime × Guardrails × Cognito × DynamoDB</text>
+</svg>

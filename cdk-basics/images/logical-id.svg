@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="論理 ID が変わるときの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">construct ID を変えると、別のものになる</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">名前を直しただけのつもりでも、CloudFormation には「古いものがなくなり、新しいものが増えた」と見えます</text>
+<rect x="40" y="120" width="330" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="205.0" y="160" font-size="18" fill="#374151" font-weight="700" text-anchor="middle">変更前のコード</text>
+<text x="205.0" y="184" font-size="15" fill="#374151" text-anchor="middle" font-family="Consolas,Menlo,monospace">new TableV2(stack, 'MemoTable')</text>
+<path d="M370 165 L446 165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="450" y="120" width="300" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="600.0" y="160" font-size="18" fill="#1D4ED8" font-weight="700" text-anchor="middle">論理 ID</text>
+<text x="600.0" y="184" font-size="15" fill="#374151" text-anchor="middle" font-family="Consolas,Menlo,monospace">MemoTable68FB2B69</text>
+<path d="M750 165 L826 165" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="830" y="120" width="330" height="90" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="995.0" y="160" font-size="18" fill="#1D4ED8" font-weight="700" text-anchor="middle">本物の表 A</text>
+<text x="995.0" y="184" font-size="14" fill="#374151" text-anchor="middle">メモが 3 件入っている</text>
+<rect x="40" y="300" width="330" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="205.0" y="340" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">変更後のコード</text>
+<text x="205.0" y="364" font-size="14" fill="#374151" text-anchor="middle" font-family="Consolas,Menlo,monospace">new TableV2(stack, 'StoreMemoTable')</text>
+<path d="M370 345 L446 345" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="450" y="300" width="300" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="600.0" y="340" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">論理 ID</text>
+<text x="600.0" y="364" font-size="15" fill="#374151" text-anchor="middle" font-family="Consolas,Menlo,monospace">StoreMemoTableBAB8C1E5</text>
+<path d="M750 345 L826 345" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="830" y="300" width="330" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="995.0" y="340" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">本物の表 B（新しい）</text>
+<text x="995.0" y="364" font-size="14" fill="#374151" text-anchor="middle">中身は 0 件</text>
+<text x="995" y="250" font-size="17" fill="#B91C1C" font-weight="700" text-anchor="middle">✕ 表 A は、中身ごと消される</text>
+<rect x="40" y="430" width="1120" height="140" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="60" y="462" font-size="17" fill="#1F2937" font-weight="700">CloudFormation の仕事の順番</text>
+<circle cx="80" cy="500" r="15" fill="#1F2937"/>
+<text x="80" y="505" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<text x="108" y="506" font-size="16" fill="#374151">表 B を作る</text>
+<circle cx="300" cy="500" r="15" fill="#1F2937"/>
+<text x="300" y="505" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<text x="328" y="506" font-size="16" fill="#374151">出力などの参照を、表 B に付け替える</text>
+<circle cx="720" cy="500" r="15" fill="#1F2937"/>
+<text x="720" y="505" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<text x="748" y="506" font-size="16" fill="#374151">使われなくなった表 A を消す（RETAIN なら残す）</text>
+<text x="60" y="550" font-size="16" fill="#047857" font-weight="700">防ぎ方：データを持つものの ID は変えない・テストで見張る・RETAIN と削除保護を付ける</text>
+</svg>

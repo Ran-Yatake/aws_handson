@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+node_modules/
+cdk.out/
+cdk.context.json
+outputs.json
+
+# 評価の結果（手元で作られる）
+eval/results/
+
+# エディタ・OS
+.vscode/
+.DS_Store

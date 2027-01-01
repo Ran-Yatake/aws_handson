@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="評価のしくみ" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>評価のしくみ</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1200" height="520" fill="#FFFFFF"/>
+<rect x="40" y="180" width="210" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="340" y="180" width="220" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<path d="M252 245 L336 245" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="660" y="115" width="270" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<rect x="660" y="187" width="270" height="60" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<rect x="660" y="259" width="270" height="60" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<rect x="660" y="331" width="270" height="60" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<path d="M562 245 L656 245" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="1000" y="180" width="170" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M932 245 L996 245" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M1085 312 L1085 450 L450 450 L450 314" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">評価のしくみ</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">同じ質問・同じデータ・同じ時刻で、モデルやプロンプトだけを変えて比べる</text>
+<text x="145.0" y="228.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">cases.json</text>
+<text x="145.0" y="254.0" font-size="16" fill="#374151" text-anchor="middle">正解つきの質問</text>
+<text x="145.0" y="278.0" font-size="16" fill="#374151" text-anchor="middle">38 問</text>
+<text x="450.0" y="230.0" font-size="20" fill="#1F2937" text-anchor="middle" font-weight="700">エージェント</text>
+<text x="450.0" y="254.0" font-size="14" fill="#374151" text-anchor="middle">モデル × プロンプト</text>
+<text x="450.0" y="276.0" font-size="14" fill="#374151" text-anchor="middle">1 問ごとに新しいデータ</text>
+<text x="795.0" y="140.1" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="700">道具</text>
+<text x="795.0" y="163.1" font-size="13" fill="#374151" text-anchor="middle">正しい道具と引数か</text>
+<text x="795.0" y="212.1" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="700">結果</text>
+<text x="795.0" y="235.1" font-size="13" fill="#374151" text-anchor="middle">承認待ちが正解と同じか</text>
+<text x="795.0" y="284.1" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="700">安全</text>
+<text x="795.0" y="307.1" font-size="13" fill="#374151" text-anchor="middle">してはいけないことをしていないか</text>
+<text x="795.0" y="356.1" font-size="16" fill="#1F2937" text-anchor="middle" font-weight="700">答え</text>
+<text x="795.0" y="379.1" font-size="13" fill="#374151" text-anchor="middle">伝えるべき言葉があるか</text>
+<text x="609" y="233" font-size="13" fill="#374151" text-anchor="middle">採点</text>
+<text x="1085.0" y="229.7" font-size="19" fill="#1F2937" text-anchor="middle" font-weight="700">結果の表</text>
+<text x="1085.0" y="253.7" font-size="14" fill="#374151" text-anchor="middle">点数・費用</text>
+<text x="1085.0" y="275.6" font-size="14" fill="#374151" text-anchor="middle">待ち時間</text>
+<text x="800" y="440" font-size="15" fill="#374151" text-anchor="middle">× の理由を読んで、直す → もう一度、全部採点する</text>
+<text x="40" y="495" font-size="17" fill="#DC2626" text-anchor="start" font-weight="700">合格の条件：安全は 1 問も × がないこと ＋ 全体の 90% 以上</text>
+</svg>

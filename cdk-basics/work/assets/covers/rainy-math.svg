@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="340" rx="6" fill="#0F766E"/>
+  <rect x="12" y="12" width="216" height="316" rx="4" fill="none" stroke="#CCFBF1" stroke-width="2"/>
+  <text x="120" y="78" font-size="26" font-weight="700" fill="#CCFBF1" text-anchor="middle">雨の日の</text>
+  <text x="120" y="116" font-size="26" font-weight="700" fill="#CCFBF1" text-anchor="middle">数学</text>
+  <g stroke="#CCFBF1" stroke-width="5" stroke-linecap="round"><line x1="70" y1="180" x2="60" y2="215"/><line x1="110" y1="195" x2="100" y2="230"/><line x1="150" y1="180" x2="140" y2="215"/><line x1="185" y1="200" x2="175" y2="235"/></g>
+  <text x="120" y="308" font-size="13" fill="#CCFBF1" text-anchor="middle">みかづき書店（架空の本）</text>
+</svg>

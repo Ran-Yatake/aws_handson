@@ -1,0 +1,20 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyLargeInstancesWrong",
+      "Effect": "Deny",
+      "Action": "ec2:RunInstances",
+      "Resource": "*",
+      "Condition": {
+        "StringNotLike": {
+          "ec2:InstanceType": [
+            "*.nano",
+            "*.micro",
+            "*.small"
+          ]
+        }
+      }
+    }
+  ]
+}

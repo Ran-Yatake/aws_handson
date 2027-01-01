@@ -1,0 +1,34 @@
+name: OIDC の中身を見る
+
+# 学習用。GitHub が発行するトークンに、何が書いてあるかを見る（AWS にはつながない）
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  without-environment:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node scripts/show-oidc-claims.mjs
+
+  # 同じワークフローでも、environment を付けると sub が変わる
+  with-staging:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    environment: staging
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: node scripts/show-oidc-claims.mjs

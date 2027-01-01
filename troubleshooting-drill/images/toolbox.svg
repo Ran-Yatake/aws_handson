@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">道具の早見図</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">知りたいことから、最初に開く道具を選ぶ</text>
+  <rect x="40" y="120" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="172.5" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">届いているか</text>
+  <line x1="172" y1="182" x2="172" y2="208" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="212" width="265" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="172.5" y="256.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#2563EB">curl・開発者ツール</text>
+  <text x="172.5" y="278.5" font-size="13" text-anchor="middle" fill="#374151">状態コード、ヘッダー、待ち時間</text>
+  <rect x="325" y="120" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="457.5" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">中で何が起きたか</text>
+  <line x1="457" y1="182" x2="457" y2="208" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="325" y="212" width="265" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="457.5" y="256.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#C2410C">CloudWatch Logs</text>
+  <text x="457.5" y="278.5" font-size="13" text-anchor="middle" fill="#374151">エラーの文、Lambda の REPORT 行</text>
+  <rect x="610" y="120" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="742.5" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">いつから・どのくらい</text>
+  <line x1="742" y1="182" x2="742" y2="208" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="212" width="265" height="100" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="742.5" y="256.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#0F766E">メトリクス</text>
+  <text x="742.5" y="278.5" font-size="13" text-anchor="middle" fill="#374151">回数、時間、たまった数</text>
+  <rect x="895" y="120" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1027.5" y="154.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">だれが何を変えたか</text>
+  <line x1="1027" y1="182" x2="1027" y2="208" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="895" y="212" width="265" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="1027.5" y="256.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#7E22CE">CloudTrail の履歴</text>
+  <text x="1027.5" y="278.5" font-size="13" text-anchor="middle" fill="#374151">変更の時刻と操作した人（90 日）</text>
+  <rect x="40" y="370" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="172.5" y="404.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">権限は足りるか</text>
+  <line x1="172" y1="432" x2="172" y2="458" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="40" y="462" width="265" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="172.5" y="506.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">IAM ポリシーシミュレーター</text>
+  <text x="172.5" y="528.5" font-size="13" text-anchor="middle" fill="#374151">許可か拒否か、効いた文</text>
+  <rect x="325" y="370" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="457.5" y="404.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">経路はあるか</text>
+  <line x1="457" y1="432" x2="457" y2="458" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="325" y="462" width="265" height="100" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="457.5" y="506.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#4F46E5">Reachability Analyzer</text>
+  <text x="457.5" y="528.5" font-size="13" text-anchor="middle" fill="#374151">止めている部品（1 回ごとに有料）</text>
+  <rect x="610" y="370" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="742.5" y="404.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">通信は来ているか</text>
+  <line x1="742" y1="432" x2="742" y2="458" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="610" y="462" width="265" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="742.5" y="506.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#059669">VPC フローログ</text>
+  <text x="742.5" y="528.5" font-size="13" text-anchor="middle" fill="#374151">ACCEPT と REJECT（ログ料金）</text>
+  <rect x="895" y="370" width="265" height="60" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="2.5"/>
+  <text x="1027.5" y="404.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">設定はどうなっているか</text>
+  <line x1="1027" y1="432" x2="1027" y2="458" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="895" y="462" width="265" height="100" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="1027.5" y="506.5" font-size="16" font-weight="bold" text-anchor="middle" fill="#374151">各サービスの画面</text>
+  <text x="1027.5" y="528.5" font-size="13" text-anchor="middle" fill="#374151">まず読む。変えるのは最後</text>
+</svg>

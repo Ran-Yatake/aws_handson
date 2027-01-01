@@ -1,0 +1,2 @@
+# Windows でも Mac でも、改行を LF にそろえる（GitHub Actions の Linux で動かすため）
+* text=auto eol=lf

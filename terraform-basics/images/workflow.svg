@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Terraform のコマンドの流れの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="470" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">Terraform の 1 周</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">変えるたびに、左から右へ進みます</text>
+<rect x="40" y="130" width="250" height="130" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="165.0" y="180" font-size="21" fill="#374151" font-weight="700" text-anchor="middle">init</text>
+<text x="165.0" y="204" font-size="14" fill="#374151" text-anchor="middle">部品（provider）を入れる</text>
+<text x="165.0" y="226" font-size="14" fill="#374151" text-anchor="middle">最初と、版や部品を変えたとき</text>
+<circle cx="58" cy="132" r="15" fill="#1F2937"/>
+<text x="58" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">1</text>
+<path d="M290 195 L326 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="130" width="250" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="455.0" y="180" font-size="21" fill="#1D4ED8" font-weight="700" text-anchor="middle">fmt・validate</text>
+<text x="455.0" y="204" font-size="14" fill="#374151" text-anchor="middle">形をそろえ、まちがいを探す</text>
+<text x="455.0" y="226" font-size="14" fill="#374151" text-anchor="middle">AWS にはつながない</text>
+<circle cx="348" cy="132" r="15" fill="#1F2937"/>
+<text x="348" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">2</text>
+<path d="M580 195 L616 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="620" y="130" width="250" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="745.0" y="180" font-size="21" fill="#B45309" font-weight="700" text-anchor="middle">plan</text>
+<text x="745.0" y="204" font-size="14" fill="#374151" text-anchor="middle">予定を見る</text>
+<text x="745.0" y="226" font-size="14" fill="#374151" text-anchor="middle">何も変えない</text>
+<circle cx="638" cy="132" r="15" fill="#1F2937"/>
+<text x="638" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">3</text>
+<path d="M870 195 L906 195" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="910" y="130" width="250" height="130" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="1035.0" y="180" font-size="21" fill="#047857" font-weight="700" text-anchor="middle">apply</text>
+<text x="1035.0" y="204" font-size="14" fill="#374151" text-anchor="middle">本物を変える</text>
+<text x="1035.0" y="226" font-size="14" fill="#374151" text-anchor="middle">yes と答えたときだけ</text>
+<circle cx="928" cy="132" r="15" fill="#1F2937"/>
+<text x="928" y="137" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="middle">4</text>
+<path d="M1035 260 L1035 330 L455 330 L455 264" fill="none" stroke="#9333EA" stroke-width="2.5" marker-end="url(#arrP)"/>
+<text x="745" y="320" font-size="15" fill="#7E22CE" font-weight="700" text-anchor="middle">.tf を書きかえて、もう一度</text>
+<rect x="330" y="375" width="540" height="64" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="600.0" y="402" font-size="17" fill="#B91C1C" font-weight="700" text-anchor="middle">destroy：全部消す</text>
+<text x="600.0" y="426" font-size="14" fill="#374151" text-anchor="middle">後片付けのとき。先に予定が出るのは、plan と同じ</text>
+</svg>

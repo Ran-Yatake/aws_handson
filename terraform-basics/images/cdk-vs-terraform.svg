@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="CDK と Terraform の比較の図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">CDK と Terraform の道すじ</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">同じ本物を作りますが、間に入るものと、記録の置き場所が違います</text>
+<text x="40" y="136" font-size="22" fill="#4338CA" font-weight="700">CDK</text>
+<rect x="40" y="150" width="250" height="100" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="165.0" y="195" font-size="18" fill="#4338CA" font-weight="700" text-anchor="middle">コード</text>
+<text x="165.0" y="219" font-size="15" fill="#374151" text-anchor="middle">TypeScript など</text>
+<path d="M290 200 L326 200" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="150" width="250" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="455.0" y="195" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">テンプレート</text>
+<text x="455.0" y="219" font-size="15" fill="#374151" text-anchor="middle">cdk synth</text>
+<path d="M580 200 L616 200" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="620" y="150" width="250" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="745.0" y="195" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">CloudFormation</text>
+<text x="745.0" y="219" font-size="15" fill="#374151" text-anchor="middle">AWS の中で動く</text>
+<path d="M870 200 L906 200" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="910" y="150" width="250" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="1035.0" y="195" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">本物</text>
+<text x="1035.0" y="219" font-size="15" fill="#374151" text-anchor="middle">AWS</text>
+<text x="40" y="366" font-size="22" fill="#7E22CE" font-weight="700">Terraform</text>
+<rect x="40" y="380" width="250" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="165.0" y="425" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">コード</text>
+<text x="165.0" y="449" font-size="15" fill="#374151" text-anchor="middle">HCL（.tf）</text>
+<path d="M290 430 L326 430" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="330" y="380" width="250" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="455.0" y="425" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">予定</text>
+<text x="455.0" y="449" font-size="15" fill="#374151" text-anchor="middle">terraform plan</text>
+<path d="M580 430 L616 430" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="620" y="380" width="250" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="745.0" y="425" font-size="18" fill="#C2410C" font-weight="700" text-anchor="middle">provider</text>
+<text x="745.0" y="449" font-size="15" fill="#374151" text-anchor="middle">あなたの PC で動く</text>
+<path d="M870 430 L906 430" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="910" y="380" width="250" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="1035.0" y="425" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">本物</text>
+<text x="1035.0" y="449" font-size="15" fill="#374151" text-anchor="middle">AWS</text>
+<text x="620" y="290" font-size="16" fill="#4338CA" font-weight="700" text-anchor="middle">記録は、CloudFormation が持つ（スタック）。失敗したら、自動で巻き戻す</text>
+<text x="620" y="520" font-size="16" fill="#7E22CE" font-weight="700" text-anchor="middle">記録は、自分で持つ（state）。失敗したら、できたところまでが残る</text>
+</svg>

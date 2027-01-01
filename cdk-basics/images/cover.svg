@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="教材の表紙：CDK 入門" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="630" fill="#F8FAFC"/>
+<rect width="1200" height="12" fill="#2563EB"/>
+<rect x="60" y="56" width="110" height="38" rx="19" fill="#E0E7FF"/>
+<text x="115" y="82" font-size="18" fill="#4F46E5" font-weight="700" text-anchor="middle">入門編</text>
+<text x="60" y="165" font-size="52" fill="#1F2937" font-weight="700">CDK 入門</text>
+<text x="60" y="228" font-size="42" fill="#1F2937" font-weight="700">AWS の構成をコードで育てよう</text>
+<text x="60" y="280" font-size="28" fill="#2563EB" font-weight="700">〜差分・テスト・環境分け〜</text>
+<rect x="60" y="345" width="330" height="210" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="82" y="398" font-size="18" fill="#3730A3" font-weight="700" font-family="Consolas,Menlo,monospace">new s3.Bucket(this, 'Covers')</text>
+<text x="82" y="436" font-size="18" fill="#3730A3" font-weight="700" font-family="Consolas,Menlo,monospace">new TableV2(this, 'Books')</text>
+<text x="82" y="474" font-size="18" fill="#3730A3" font-weight="700" font-family="Consolas,Menlo,monospace">table.grants.readData(fn)</text>
+<text x="82" y="512" font-size="18" fill="#3730A3" font-weight="700" font-family="Consolas,Menlo,monospace">new BooksStage(app, 'Dev')</text>
+<path d="M402 450 L462 450" fill="none" stroke="#2563EB" stroke-width="4" marker-end="url(#arrB)"/>
+<rect x="476" y="345" width="240" height="210" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="596.0" y="407" font-size="22" fill="#B45309" font-weight="700" text-anchor="middle">cdk synth</text>
+<text x="596.0" y="443" font-size="17" fill="#374151" text-anchor="middle">設計図（テンプレート）</text>
+<text x="596.0" y="477" font-size="17" fill="#374151" text-anchor="middle">cdk diff で見比べる</text>
+<text x="596.0" y="511" font-size="17" fill="#374151" text-anchor="middle">テストで確かめる</text>
+<path d="M728 450 L788 450" fill="none" stroke="#2563EB" stroke-width="4" marker-end="url(#arrB)"/>
+<rect x="802" y="345" width="338" height="94" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="971.0" y="385" font-size="21" fill="#047857" font-weight="700" text-anchor="middle">開発用の環境</text>
+<text x="971.0" y="415" font-size="16" fill="#374151" text-anchor="middle">消してよい・小さい</text>
+<rect x="802" y="461" width="338" height="94" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="971.0" y="501" font-size="21" fill="#B91C1C" font-weight="700" text-anchor="middle">本番用の環境</text>
+<text x="971.0" y="531" font-size="16" fill="#374151" text-anchor="middle">データを守る</text>
+<text x="60" y="600" font-size="18" fill="#4B5563">みかづき書店（架空）の「おすすめ本 API」を育てながら学ぶ</text>
+</svg>

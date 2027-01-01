@@ -1,0 +1,3 @@
+# [crt] is required to read credentials from "aws login"
+# 1.42.94 or later: needed for IncludeManagedResources (EKS Auto Mode nodes)
+boto3[crt]>=1.42.94

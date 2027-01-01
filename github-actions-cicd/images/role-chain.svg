@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="560" viewBox="0 0 1360 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" fill="#1F2937">ロールを引き受ける道のり</text>
+  <text x="40" y="85" font-size="15" fill="#4B5563">入口のロールができるのは「次のロールに着替えること」だけ（検証環境の例）</text>
+  <rect x="40" y="170" width="210" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="145.0" y="215.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">ジョブ</text>
+  <text x="145.0" y="238.3" font-size="14" text-anchor="middle" fill="#4B5563">deploy-staging</text>
+  <text x="145.0" y="259.3" font-size="14" text-anchor="middle" fill="#4B5563">（main だけ）</text>
+  <circle cx="44" cy="170" r="15" fill="#1F2937"/>
+  <text x="44" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">1</text>
+  <polyline points="252,230 308,230" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="310" y="170" width="230" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="425.0" y="215.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">kujira-gha-staging</text>
+  <text x="425.0" y="238.3" font-size="14" text-anchor="middle" fill="#4B5563">できること：</text>
+  <text x="425.0" y="259.3" font-size="14" text-anchor="middle" fill="#4B5563">AssumeRole だけ</text>
+  <circle cx="314" cy="170" r="15" fill="#1F2937"/>
+  <text x="314" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">2</text>
+  <polyline points="542,230 598,230" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="600" y="170" width="230" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="715.0" y="214.9" font-size="17" font-weight="bold" text-anchor="middle" fill="#1F2937">cdk-kjstg-deploy-role</text>
+  <text x="715.0" y="237.9" font-size="14" text-anchor="middle" fill="#4B5563">CloudFormation に</text>
+  <text x="715.0" y="258.9" font-size="14" text-anchor="middle" fill="#4B5563">作成を頼む</text>
+  <circle cx="604" cy="170" r="15" fill="#1F2937"/>
+  <text x="604" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">3</text>
+  <polyline points="832,230 888,230" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="890" y="170" width="200" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="990.0" y="215.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">cfn-exec-role</text>
+  <text x="990.0" y="238.3" font-size="14" text-anchor="middle" fill="#4B5563">CloudFormation が使う</text>
+  <text x="990.0" y="259.3" font-size="14" text-anchor="middle" fill="#4B5563">権限をしぼってある</text>
+  <circle cx="894" cy="170" r="15" fill="#1F2937"/>
+  <text x="894" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">4</text>
+  <polyline points="1092,230 1148,230" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="1150" y="170" width="170" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1235.0" y="215.3" font-size="18" font-weight="bold" text-anchor="middle" fill="#1F2937">お店のスタック</text>
+  <text x="1235.0" y="238.3" font-size="14" text-anchor="middle" fill="#4B5563">S3・CloudFront</text>
+  <text x="1235.0" y="259.3" font-size="14" text-anchor="middle" fill="#4B5563">Lambda</text>
+  <circle cx="1154" cy="170" r="15" fill="#1F2937"/>
+  <text x="1154" y="175" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">5</text>
+  <text x="280" y="150" font-size="15" text-anchor="middle" fill="#4B5563">OIDC</text>
+  <text x="570" y="150" font-size="15" text-anchor="middle" fill="#4B5563">着替え</text>
+  <text x="860" y="150" font-size="15" text-anchor="middle" fill="#4B5563">渡す</text>
+  <text x="1120" y="150" font-size="15" text-anchor="middle" fill="#4B5563">作る</text>
+  <polyline points="425,292 425,400 598,400" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+  <rect x="600" y="355" width="290" height="90" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="745.0" y="395.1" font-size="16" font-weight="bold" text-anchor="middle" fill="#1F2937">cdk-kjstg-file-publishing-role</text>
+  <text x="745.0" y="418.1" font-size="14" text-anchor="middle" fill="#4B5563">ファイルを S3 に置く</text>
+  <rect x="40" y="480" width="1280" height="52" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="60" y="512" font-size="16" font-weight="bold" fill="#1F2937">✕ 本番用のロール（cdk-kjprd-…）には着替えられない。S3 や Lambda を、入口のロールから直接さわることもできない</text>
+</svg>

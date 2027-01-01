@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+node_modules/
+cdk.out/
+cdk.context.json
+outputs.json
+
+# エディタ・OS
+.vscode/
+.DS_Store
+
+# 04 章で作る、信頼ポリシーの写し
+tools/my-*.json

@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+node_modules/
+cdk.out/
+cdk.context.json
+
+# cdk deploy --outputs-file で書き出すファイル
+outputs*.json
+
+.env

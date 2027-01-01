@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 850" width="1300" height="850" role="img" aria-label="全体構成図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<title>全体構成図</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#374151"/></marker><marker id="as" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#374151"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#DC2626"/></marker><marker id="rs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#DC2626"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#059669"/></marker><marker id="gs" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M10 0L0 5L10 10z" fill="#059669"/></marker></defs>
+<rect width="1300" height="850" fill="#FFFFFF"/>
+<rect x="30" y="330" width="170" height="130" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="260" y="110" width="1010" height="710" rx="16" fill="none" stroke="#6B7280" stroke-width="2" stroke-dasharray="8 5"/>
+<rect x="300" y="160" width="230" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+<path d="M115 328 L115 205 L296 205" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="300" y="310" width="230" height="170" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<path d="M202 395 L296 395" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="660" y="150" width="250" height="90" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<rect x="980" y="150" width="260" height="90" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<path d="M415 308 L415 275 L785 275 L785 244" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M532 345 L1110 345 L1110 244" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="660" y="385" width="250" height="90" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+<path d="M532 430 L656 430" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="980" y="425" width="260" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<path d="M532 465 L600 465 L600 500 L976 500" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="660" y="545" width="250" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<path d="M415 482 L415 590 L656 590" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="300" y="690" width="230" height="90" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+<path d="M115 462 L115 735 L296 735" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<rect x="660" y="690" width="250" height="90" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<path d="M532 735 L656 735" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+<path d="M785 688 L785 639" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M912 735 L945 735 L945 455 L914 455" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="1040" y="690" width="200" height="90" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" text-anchor="start" font-weight="700">全体構成図</text>
+<text x="40" y="85" font-size="15" fill="#4B5563" text-anchor="start">頼みごとが通る道（①〜⑤）と、承認が通る道（⑥〜⑦）は別。予約を書けるのは、承認の Lambda だけ</text>
+<text x="115.0" y="390.6" font-size="19" fill="#1F2937" text-anchor="middle" font-weight="700">利用者</text>
+<text x="115.0" y="414.6" font-size="14" fill="#374151" text-anchor="middle">tools/chat.py</text>
+<text x="278" y="136" font-size="15" fill="#6B7280" text-anchor="start" font-weight="700">AWS（東京リージョン）</text>
+<text x="415.0" y="199.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">Amazon Cognito</text>
+<text x="415.0" y="223.9" font-size="14" fill="#374151" text-anchor="middle">利用者・総務グループ</text>
+<text x="200" y="193" font-size="13" fill="#374151" text-anchor="middle">① サインイン</text>
+<text x="415.0" y="367.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">AgentCore Runtime</text>
+<text x="415.0" y="391.9" font-size="14" fill="#374151" text-anchor="middle">会話ごとの microVM</text>
+<text x="415.0" y="413.9" font-size="14" fill="#374151" text-anchor="middle">トークンを検証してから</text>
+<text x="415.0" y="435.9" font-size="14" fill="#374151" text-anchor="middle">プログラムを動かす</text>
+<text x="228" y="383" font-size="13" fill="#374151" text-anchor="middle">② 頼む</text>
+<text x="785.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">Bedrock Guardrails</text>
+<text x="785.0" y="213.9" font-size="14" fill="#374151" text-anchor="middle">悪い指示を見つける</text>
+<text x="1110.0" y="189.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">Bedrock のモデル</text>
+<text x="1110.0" y="213.9" font-size="14" fill="#374151" text-anchor="middle">Haiku / Nova / Sonnet</text>
+<text x="600" y="266" font-size="13" fill="#374151" text-anchor="middle">③ 調べる</text>
+<text x="960" y="336" font-size="13" fill="#374151" text-anchor="middle">④ 考える（道具を選ぶ）</text>
+<text x="785.0" y="424.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">データの表</text>
+<text x="785.0" y="448.9" font-size="14" fill="#374151" text-anchor="middle">部屋・備品・予約</text>
+<text x="594" y="418" font-size="13" fill="#059669" text-anchor="middle">⑤ 読むだけ</text>
+<text x="1110.0" y="464.9" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">使ったトークンの表</text>
+<text x="1110.0" y="488.9" font-size="14" fill="#374151" text-anchor="middle">1 人 1 日の上限</text>
+<text x="720" y="520" font-size="13" fill="#374151" text-anchor="middle">数を足す</text>
+<text x="785.0" y="585.0" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">承認待ちの表</text>
+<text x="785.0" y="609.0" font-size="14" fill="#374151" text-anchor="middle">有効期限つき</text>
+<text x="535" y="580" font-size="13" fill="#374151" text-anchor="middle">⑤ 申請を 1 件作る</text>
+<text x="415.0" y="730.0" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">API Gateway</text>
+<text x="415.0" y="754.0" font-size="14" fill="#374151" text-anchor="middle">トークンを検証</text>
+<text x="185" y="724" font-size="13" fill="#374151" text-anchor="middle">⑥ 人が承認する</text>
+<text x="785.0" y="730.0" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">承認の Lambda</text>
+<text x="785.0" y="754.0" font-size="14" fill="#374151" text-anchor="middle">もう一度、全部確かめる</text>
+<text x="990" y="615" font-size="13" fill="#059669" text-anchor="middle">⑦ 確定</text>
+<text x="990" y="633" font-size="13" fill="#059669" text-anchor="middle">（書ける）</text>
+<text x="1140.0" y="719.0" font-size="17" fill="#1F2937" text-anchor="middle" font-weight="700">CloudWatch Logs</text>
+<text x="1140.0" y="743.0" font-size="14" fill="#374151" text-anchor="middle">Runtime と Lambda から</text>
+<text x="1140.0" y="765.0" font-size="14" fill="#374151" text-anchor="middle">文は残さない</text>
+</svg>

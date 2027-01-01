@@ -1,0 +1,23 @@
+# HorizontalPodAutoscaler：CPU の忙しさを見て、Pod の数を 2〜6 の間で変える
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: mamezo-web
+  namespace: mamezo
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: mamezo-web
+  minReplicas: 2
+  maxReplicas: 6 # 上限を必ず決める（お金の上限にもなる）
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target:
+          type: Utilization
+          averageUtilization: 50 # requests（100m）の 50% ＝ 1 Pod あたり 50m を目標にする
+  behavior:
+    scaleDown:
+      stabilizationWindowSeconds: 120 # 減らすのは 2 分ようすを見てから（既定は 300 秒）

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="リクエストが許可されるまでの 7 つの段">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">リクエストが許可されるまでの 7 つの段</text>
+  <rect x="30" y="150" width="142" height="110" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="101.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">明示的な Deny</text>
+  <text x="101.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">どこかで当たる？</text>
+  <circle cx="101.0" cy="128" r="14" fill="#DC2626"/>
+  <text x="101.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">1</text>
+  <path d="M173,205 L192,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M101.0,262 L101.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="194" y="150" width="142" height="110" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="265.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">RCP</text>
+  <text x="265.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">資源の上限</text>
+  <circle cx="265.0" cy="128" r="14" fill="#DB2777"/>
+  <text x="265.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">2</text>
+  <path d="M337,205 L356,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M265.0,262 L265.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="358" y="150" width="142" height="110" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="429.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">SCP</text>
+  <text x="429.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">人の上限</text>
+  <circle cx="429.0" cy="128" r="14" fill="#DB2777"/>
+  <text x="429.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">3</text>
+  <path d="M501,205 L520,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M429.0,262 L429.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="522" y="150" width="142" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="593.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">リソースベース</text>
+  <text x="593.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">資源の側の許可</text>
+  <circle cx="593.0" cy="128" r="14" fill="#2563EB"/>
+  <text x="593.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">4</text>
+  <path d="M665,205 L684,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M593.0,262 L593.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="686" y="150" width="142" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="757.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">ID ベース</text>
+  <text x="757.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">人の側の許可</text>
+  <circle cx="757.0" cy="128" r="14" fill="#2563EB"/>
+  <text x="757.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">5</text>
+  <path d="M829,205 L848,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M757.0,262 L757.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="850" y="150" width="142" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="921.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">境界</text>
+  <text x="921.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">ロールの上限</text>
+  <circle cx="921.0" cy="128" r="14" fill="#059669"/>
+  <text x="921.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">6</text>
+  <path d="M993,205 L1012,205" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+  <path d="M921.0,262 L921.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="1014" y="150" width="142" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="1085.0" y="201.7" font-size="15.5" fill="#1F2937" font-weight="bold" text-anchor="middle">セッション</text>
+  <text x="1085.0" y="220.1" font-size="12.5" fill="#4B5563" text-anchor="middle">今回だけの上限</text>
+  <circle cx="1085.0" cy="128" r="14" fill="#059669"/>
+  <text x="1085.0" y="133.5" font-size="15" fill="#FFFFFF" font-weight="bold" text-anchor="middle">7</text>
+  <path d="M1085.0,262 L1085.0,338" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-dasharray="7 5" marker-end="url(#arrR)"/>
+  <rect x="30" y="340" width="1126" height="56" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="593" y="375" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">どこか 1 つで止まれば「拒否」。Deny と書いていなくても、許可がなければ拒否（暗黙の拒否）</text>
+  <text x="30" y="96" font-size="14" fill="#4B5563">緑の矢印：次の段へ　　赤い点線：ここで拒否　　最後の段まで通れば「許可」</text>
+  <rect x="30" y="425" width="550" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="305.0" y="471.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">同じアカウントの中</text>
+  <text x="305.0" y="490.3" font-size="13.5" fill="#4B5563" text-anchor="middle">4 と 5 は、多くの場合、どちらか 1 つに許可があればよい</text>
+  <rect x="606" y="425" width="550" height="100" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="881.0" y="471.9" font-size="16" fill="#1F2937" font-weight="bold" text-anchor="middle">アカウントをまたぐとき</text>
+  <text x="881.0" y="490.3" font-size="13.5" fill="#4B5563" text-anchor="middle">4 と 5 の両方に、許可が必要</text>
+</svg>

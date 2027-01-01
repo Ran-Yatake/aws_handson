@@ -1,0 +1,109 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "444455556666",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::444455556666:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "444455556666",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T01:42:05Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "errorCode": "Client.UnauthorizedOperation",
+      "errorMessage": "User: arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi is not authorized to perform: ec2:RunInstances with an explicit deny in a service control policy",
+      "requestParameters": {
+        "instanceType": "m7i.4xlarge"
+      },
+      "responseElements": null,
+      "eventID": "sample-0005",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "444455556666",
+      "eventCategory": "Management"
+    },
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "444455556666",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::444455556666:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "444455556666",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T01:44:51Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "requestParameters": {
+        "instanceType": "t3.micro"
+      },
+      "responseElements": null,
+      "eventID": "sample-0006",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "444455556666",
+      "eventCategory": "Management"
+    },
+    {
+      "eventVersion": "1.11",
+      "userIdentity": {
+        "type": "AssumedRole",
+        "arn": "arn:aws:sts::444455556666:assumed-role/AWSReservedSSO_Developer_0123456789abcdef/aoi",
+        "accountId": "444455556666",
+        "sessionContext": {
+          "sessionIssuer": {
+            "type": "Role",
+            "arn": "arn:aws:iam::444455556666:role/aws-reserved/sso.amazonaws.com/ap-northeast-1/AWSReservedSSO_Developer_0123456789abcdef",
+            "accountId": "444455556666",
+            "userName": "AWSReservedSSO_Developer_0123456789abcdef"
+          },
+          "attributes": {
+            "mfaAuthenticated": "false"
+          }
+        }
+      },
+      "eventTime": "2026-12-01T01:50:12Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "DescribeInstances",
+      "awsRegion": "ap-northeast-1",
+      "sourceIPAddress": "203.0.113.10",
+      "userAgent": "aws-cli/2 (sample)",
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "sample-0007",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "444455556666",
+      "eventCategory": "Management"
+    }
+  ]
+}

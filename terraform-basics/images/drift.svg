@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="ドリフトの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="560" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">ドリフトの 3 つの直し方</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">手作業で変わったところを見つけたら、どちらに合わせるかを決めます</text>
+<rect x="20" y="110" width="290" height="380" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<rect x="40" y="130" width="250" height="100" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+<text x="165.0" y="175" font-size="18" fill="#7E22CE" font-weight="700" text-anchor="middle">設定（.tf）</text>
+<text x="165.0" y="199" font-size="14" fill="#374151" text-anchor="middle">memory_size = 256</text>
+<rect x="40" y="370" width="250" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="165.0" y="415" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">本物（手で変えた）</text>
+<text x="165.0" y="439" font-size="14" fill="#374151" text-anchor="middle">512 MB</text>
+<path d="M165 230 L165 366" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+<text x="180" y="305" font-size="16" fill="#B91C1C" font-weight="700">ずれ</text>
+<rect x="440" y="120" width="720" height="110" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="800.0" y="160" font-size="20" fill="#047857" font-weight="700" text-anchor="middle">設定に合わせる</text>
+<text x="800.0" y="184" font-size="15.5" fill="#374151" text-anchor="middle">terraform apply</text>
+<text x="800.0" y="206" font-size="15.5" fill="#374151" text-anchor="middle">本物が 256 に戻る。いちばん多い</text>
+<line x1="360" y1="175" x2="360" y2="300" stroke="#374151" stroke-width="2.5"/>
+<path d="M360 175 L436 175" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="440" y="255" width="720" height="110" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="800.0" y="295" font-size="20" fill="#1D4ED8" font-weight="700" text-anchor="middle">本物に合わせる</text>
+<text x="800.0" y="319" font-size="15.5" fill="#374151" text-anchor="middle">.tf を 512 に直す → plan</text>
+<text x="800.0" y="341" font-size="15.5" fill="#374151" text-anchor="middle">No changes になれば、そろった</text>
+<path d="M360 310 L436 310" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="440" y="390" width="720" height="110" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="800.0" y="430" font-size="20" fill="#C2410C" font-weight="700" text-anchor="middle">これからは見ない</text>
+<text x="800.0" y="454" font-size="15.5" fill="#374151" text-anchor="middle">lifecycle の ignore_changes</text>
+<text x="800.0" y="476" font-size="15.5" fill="#374151" text-anchor="middle">ほかの仕組みが変える値だけに使う</text>
+<line x1="360" y1="445" x2="360" y2="300" stroke="#374151" stroke-width="2.5"/>
+<path d="M360 445 L436 445" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="310" y1="310" x2="360" y2="310" stroke="#374151" stroke-width="2.5"/>
+</svg>

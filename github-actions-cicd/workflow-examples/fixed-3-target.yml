@@ -1,0 +1,19 @@
+# bad-3-target.yml を直したもの。pull_request なら、フォークには秘密の値も書き込みの権限も渡らない
+name: 直した例 3 - フォークのコードは弱い権限で動かす
+on:
+  pull_request:
+    branches: [main]
+
+permissions: {}
+
+jobs:
+  test:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: npm ci --ignore-scripts && npm test

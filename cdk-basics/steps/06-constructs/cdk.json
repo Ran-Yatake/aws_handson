@@ -1,0 +1,11 @@
+{
+  "app": "npx ts-node --prefer-ts-exts bin/app.ts",
+  "versionReporting": false,
+  "watch": {
+    "include": ["**"],
+    "exclude": ["README.md", "cdk*.json", "outputs*.json", "**/*.d.ts", "**/*.js", "test", "node_modules"]
+  },
+  "context": {
+    "@aws-cdk/core:defaultCrossStackReferences": "strong"
+  }
+}

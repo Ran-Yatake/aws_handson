@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+infra/node_modules/
+infra/cdk.out/
+infra/cdk.context.json
+
+# 自分の設計メモ（templates/ をコピーして書く場所。提出するときは講師の指示に従う）
+my-design/
+
+.env

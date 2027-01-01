@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="500" viewBox="0 0 1300 500" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9333EA"/></marker>
+  </defs>
+  <text x="40" y="55" font-size="28" font-weight="bold" text-anchor="start" fill="#1F2937">学習の流れ</text>
+  <text x="40" y="85" font-size="15" text-anchor="start" fill="#4B5563">03〜08 章は 1 日で続けて行う（クラスターの料金が、時間でかかるため）</text>
+  <rect x="40" y="150" width="128" height="120" rx="12" fill="#F3F4F6" stroke="#6B7280" stroke-width="2.5"/>
+  <text x="104.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#374151">全体像</text>
+  <text x="104.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">言葉の対応表</text>
+  <circle cx="58" cy="150" r="15" fill="#1F2937"/>
+  <text x="58" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">01</text>
+  <line x1="168" y1="210" x2="179" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="180" y="150" width="128" height="120" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="244.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#B45309">準備</text>
+  <text x="244.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">イメージ v1・v2</text>
+  <circle cx="198" cy="150" r="15" fill="#1F2937"/>
+  <text x="198" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">02</text>
+  <line x1="308" y1="210" x2="319" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="320" y="150" width="128" height="120" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+  <text x="384.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#4F46E5">クラスター</text>
+  <text x="384.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">アクセスエントリ</text>
+  <circle cx="338" cy="150" r="15" fill="#1F2937"/>
+  <text x="338" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">03</text>
+  <line x1="448" y1="210" x2="459" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="460" y="150" width="128" height="120" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+  <text x="524.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#C2410C">アプリ</text>
+  <text x="524.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">Pod・Service</text>
+  <circle cx="478" cy="150" r="15" fill="#1F2937"/>
+  <text x="478" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">04</text>
+  <line x1="588" y1="210" x2="599" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="600" y="150" width="128" height="120" rx="12" fill="#F3E8FF" stroke="#9333EA" stroke-width="2.5"/>
+  <text x="664.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#7E22CE">公開</text>
+  <text x="664.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">ALB・権限・EBS</text>
+  <circle cx="618" cy="150" r="15" fill="#1F2937"/>
+  <text x="618" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">05</text>
+  <line x1="728" y1="210" x2="739" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="740" y="150" width="128" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="804.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#2563EB">更新と拡張</text>
+  <text x="804.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">プローブ・HPA</text>
+  <circle cx="758" cy="150" r="15" fill="#1F2937"/>
+  <text x="758" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">06</text>
+  <line x1="868" y1="210" x2="879" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="880" y="150" width="128" height="120" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+  <text x="944.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#059669">壊して直す</text>
+  <text x="944.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">7 つの故障</text>
+  <circle cx="898" cy="150" r="15" fill="#1F2937"/>
+  <text x="898" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">07</text>
+  <line x1="1008" y1="210" x2="1019" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1020" y="150" width="128" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="1084.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#B91C1C">後片付け</text>
+  <text x="1084.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">必ず実施</text>
+  <circle cx="1038" cy="150" r="15" fill="#1F2937"/>
+  <text x="1038" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">08</text>
+  <line x1="1148" y1="210" x2="1159" y2="210" stroke="#374151" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="1160" y="150" width="128" height="120" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+  <text x="1224.0" y="204.5" font-size="15" font-weight="bold" text-anchor="middle" fill="#0F766E">発展課題</text>
+  <text x="1224.0" y="225.5" font-size="12" text-anchor="middle" fill="#374151">困ったとき</text>
+  <circle cx="1178" cy="150" r="15" fill="#1F2937"/>
+  <text x="1178" y="155.4" font-size="15" font-weight="bold" text-anchor="middle" fill="#FFFFFF">09</text>
+  <path d="M 322 300 L 322 315 L 1146 315 L 1146 300" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="734" y="345" font-size="16" font-weight="bold" text-anchor="middle" fill="#B91C1C">★ この間、時間課金が続く（およそ 1 時間 25〜63 円）</text>
+  <rect x="40" y="385" width="1220" height="70" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="1.5"/>
+  <text x="60" y="426.0" font-size="15" text-anchor="start" fill="#374151">01・02 章は前の日までに。03〜08 章は、朝に始めて 6〜7 時間。途中でやめる日は、どの章からでも 08 章へ</text>
+</svg>

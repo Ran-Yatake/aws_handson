@@ -1,0 +1,24 @@
+{
+  "name": "cdk-basics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CDK 入門：AWS の構成をコードで育てよう（教材用）",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.0.0",
+    "aws-cdk": "^2.1149.0",
+    "jest": "^30.0.0",
+    "ts-jest": "^29.4.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.278.0",
+    "constructs": "^10.8.1",
+    "source-map-support": "^0.5.21"
+  }
+}

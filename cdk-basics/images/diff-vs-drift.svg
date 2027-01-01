@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="cdk diff と cdk drift の違いの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">diff と drift は、比べる相手が違う</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">コンソールで手を加えると、「本物」だけがずれます</text>
+<rect x="40" y="200" width="300" height="130" rx="12" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5"/>
+<text x="190.0" y="249" font-size="18" fill="#4338CA" font-weight="700" text-anchor="middle">コード</text>
+<text x="190.0" y="273" font-size="14" fill="#374151" text-anchor="middle">いま手元にあるもの</text>
+<text x="190.0" y="295" font-size="14" fill="#374151" text-anchor="middle">メモリ：256</text>
+<rect x="450" y="200" width="300" height="130" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="600.0" y="249" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">テンプレート</text>
+<text x="600.0" y="273" font-size="14" fill="#374151" text-anchor="middle">最後にデプロイしたもの</text>
+<text x="600.0" y="295" font-size="14" fill="#374151" text-anchor="middle">メモリ：256</text>
+<rect x="860" y="200" width="300" height="130" rx="12" fill="#FFEDD5" stroke="#EA580C" stroke-width="2.5"/>
+<text x="1010.0" y="249" font-size="18" fill="#C2410C" font-weight="700" text-anchor="middle">本物の Lambda</text>
+<text x="1010.0" y="273" font-size="14" fill="#374151" text-anchor="middle">手で変えられた！</text>
+<text x="1010.0" y="295" font-size="14" fill="#374151" text-anchor="middle">メモリ：512</text>
+<path d="M190 196 L190 150 L560 150 L560 196" fill="none" stroke="#2563EB" stroke-width="3"/>
+<text x="375" y="138" font-size="18" fill="#1D4ED8" font-weight="700" text-anchor="middle">cdk diff：違いなし</text>
+<path d="M640 196 L640 150 L1010 150 L1010 196" fill="none" stroke="#DC2626" stroke-width="3"/>
+<text x="825" y="138" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">cdk drift：違いを見つける</text>
+<rect x="40" y="390" width="1120" height="160" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="60" y="424" font-size="18" fill="#1F2937" font-weight="700">見つけた後の選び方</text>
+<text x="60" y="458" font-size="16.5" fill="#374151">A. 手の変更が間違い　→ cdk deploy --revert-drift で、本物をテンプレートに合わせる</text>
+<text x="60" y="492" font-size="16.5" fill="#374151">B. 手の変更が正しい　→ コードを 512 に直して、デプロイする（次の人にも伝わる）</text>
+<text x="60" y="526" font-size="16.5" fill="#047857" font-weight="700">どちらの場合も、最後は「コードが正しい」状態にそろえる</text>
+</svg>

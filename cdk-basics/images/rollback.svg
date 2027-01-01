@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="ロールバックの流れの図" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#374151"/></marker><marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#DC2626"/></marker><marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#059669"/></marker><marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/></marker><marker id="arrO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/></marker><marker id="arrP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9333EA"/></marker><marker id="arrX" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9CA3AF"/></marker></defs>
+<rect width="1200" height="600" fill="#FFFFFF"/>
+<text x="40" y="55" font-size="28" fill="#1F2937" font-weight="700">更新が失敗したときの流れ</text>
+<text x="40" y="85" font-size="15" fill="#4B5563">途中で失敗すると、先に変えたものも、自動で元に戻します（ロールバック）</text>
+<rect x="40" y="130" width="220" height="100" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+<text x="150.0" y="175" font-size="18" fill="#1D4ED8" font-weight="700" text-anchor="middle">デプロイ開始</text>
+<text x="150.0" y="199" font-size="13" fill="#374151" text-anchor="middle">UPDATE_IN_PROGRESS</text>
+<path d="M260 180 L316 180" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="320" y="130" width="220" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="430.0" y="175" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">① Greeting</text>
+<text x="430.0" y="199" font-size="14" fill="#374151" text-anchor="middle">v1 → v2　成功</text>
+<path d="M540 180 L596 180" fill="none" stroke="#374151" stroke-width="2.5" marker-end="url(#arr)"/>
+<rect x="600" y="130" width="220" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="710.0" y="175" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">② Limit</text>
+<text x="710.0" y="199" font-size="14" fill="#374151" text-anchor="middle">10 → ten　失敗！</text>
+<path d="M820 180 L876 180" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+<rect x="880" y="130" width="280" height="100" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+<text x="1020" y="174" font-size="18" fill="#B91C1C" font-weight="700" text-anchor="middle">ロールバック開始</text>
+<text x="1020" y="202" font-size="12.5" fill="#374151" text-anchor="middle">UPDATE_ROLLBACK_IN_PROGRESS</text>
+<path d="M1020 230 L1020 296" fill="none" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+<rect x="880" y="300" width="280" height="100" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2.5"/>
+<text x="1020.0" y="345" font-size="18" fill="#B45309" font-weight="700" text-anchor="middle">① を元に戻す</text>
+<text x="1020.0" y="369" font-size="14" fill="#374151" text-anchor="middle">v2 → v1</text>
+<path d="M880 350 L824 350" fill="none" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+<rect x="540" y="300" width="280" height="100" rx="12" fill="#D1FAE5" stroke="#059669" stroke-width="2.5"/>
+<text x="680.0" y="345" font-size="18" fill="#047857" font-weight="700" text-anchor="middle">元の状態に戻った</text>
+<text x="680.0" y="369" font-size="13" fill="#374151" text-anchor="middle">UPDATE_ROLLBACK_COMPLETE</text>
+<text x="40" y="336" font-size="16" fill="#374151">原因を探すときは、</text>
+<text x="40" y="362" font-size="16" fill="#B91C1C" font-weight="700">時刻の順で「最初の FAILED」を見る。</text>
+<text x="40" y="388" font-size="16" fill="#374151">後の失敗は、巻き添えのことが多い。</text>
+<rect x="40" y="440" width="1120" height="135" rx="12" fill="#F9FAFB" stroke="#D1D5DB" stroke-width="1.5"/>
+<text x="60" y="472" font-size="17" fill="#1F2937" font-weight="700">終わりの状態と、次にすること</text>
+<text x="60" y="502" font-size="15" fill="#1F2937" font-weight="700">ROLLBACK_COMPLETE</text>
+<text x="330" y="502" font-size="15.5" fill="#374151">最初の作成で失敗した。更新はできないので、消してから作り直す</text>
+<text x="60" y="528" font-size="15" fill="#1F2937" font-weight="700">UPDATE_ROLLBACK_COMPLETE</text>
+<text x="330" y="528" font-size="15.5" fill="#374151">前の状態に戻っている。直して、もう一度デプロイする</text>
+<text x="60" y="554" font-size="15" fill="#1F2937" font-weight="700">UPDATE_ROLLBACK_FAILED</text>
+<text x="330" y="554" font-size="15.5" fill="#374151">戻すのにも失敗した。原因を取り除いて cdk rollback</text>
+</svg>

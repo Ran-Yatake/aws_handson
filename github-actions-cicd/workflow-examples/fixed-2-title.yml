@@ -1,0 +1,18 @@
+# bad-2-title.yml を直したもの
+name: 直した例 2 - 題名の検査
+on:
+  pull_request:
+    types: [opened, edited]
+
+permissions: {}
+
+jobs:
+  title:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      # 環境変数を通すと、題名は「ただの文字」として渡る。使うときは "" で囲む
+      - env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: |
+          if [[ ${#TITLE} -lt 5 ]]; then echo "題名が短すぎます"; exit 1; fi

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif" role="img" aria-label="重なった部分だけが、実際に使える権限になる">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <text x="40" y="52" font-size="28" fill="#1F2937" font-weight="bold">重なった部分だけが、実際に使える権限になる</text>
+  <circle cx="400" cy="270" r="170" fill="#FCE7F3" fill-opacity="0.55" stroke="#DB2777" stroke-width="2.5"/>
+  <circle cx="300" cy="430" r="170" fill="#DBEAFE" fill-opacity="0.55" stroke="#2563EB" stroke-width="2.5"/>
+  <circle cx="500" cy="430" r="170" fill="#D1FAE5" fill-opacity="0.55" stroke="#059669" stroke-width="2.5"/>
+  <text x="400" y="165" font-size="20" fill="#DB2777" font-weight="bold" text-anchor="middle">SCP</text>
+  <text x="400" y="190" font-size="13" fill="#4B5563" text-anchor="middle">アカウントの上限</text>
+  <text x="215" y="480" font-size="18" fill="#2563EB" font-weight="bold" text-anchor="middle">ID ベース</text>
+  <text x="215" y="504" font-size="13" fill="#4B5563" text-anchor="middle">この人への許可</text>
+  <text x="585" y="480" font-size="18" fill="#059669" font-weight="bold" text-anchor="middle">境界</text>
+  <text x="585" y="504" font-size="13" fill="#4B5563" text-anchor="middle">このロールの上限</text>
+  <text x="400" y="376" font-size="20" fill="#1F2937" font-weight="bold" text-anchor="middle">使える</text>
+  <text x="400" y="400" font-size="12.5" fill="#4B5563" text-anchor="middle">全部が重なった所</text>
+  <rect x="740" y="110" width="420" height="120" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="950.0" y="153.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">許可を与えるポリシー</text>
+  <text x="950.0" y="175.4" font-size="14" fill="#4B5563" text-anchor="middle">ID ベース（ロール・許可セットなど）</text>
+  <text x="950.0" y="198.4" font-size="14" fill="#4B5563" text-anchor="middle">リソースベース（バケットポリシーなど）</text>
+  <rect x="740" y="255" width="420" height="150" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2.5"/>
+  <text x="950.0" y="302.3" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">上限を決めるポリシー</text>
+  <text x="950.0" y="323.9" font-size="14" fill="#4B5563" text-anchor="middle">SCP・RCP（アカウントや OU）</text>
+  <text x="950.0" y="346.9" font-size="14" fill="#4B5563" text-anchor="middle">境界（1 つのロール）</text>
+  <text x="950.0" y="369.9" font-size="14" fill="#4B5563" text-anchor="middle">セッションポリシー（1 回のサインイン）</text>
+  <rect x="740" y="430" width="420" height="120" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5"/>
+  <text x="950.0" y="473.8" font-size="17" fill="#1F2937" font-weight="bold" text-anchor="middle">明示的な Deny</text>
+  <text x="950.0" y="495.4" font-size="14" fill="#4B5563" text-anchor="middle">どのポリシーに書いてあっても</text>
+  <text x="950.0" y="518.4" font-size="14" fill="#4B5563" text-anchor="middle">当たれば、必ず拒否</text>
+  <text x="740" y="592" font-size="15" fill="#1F2937" font-weight="bold">上限だけがあっても、許可がなければ使えない</text>
+</svg>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ほたる市民ホール 座席予約（学習用）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ほたる市民ホール 座席予約</h1>
+    <p>学習用の架空のサイトです。<strong>本物の名前は入れないでください</strong>（例：テスト太郎）。</p>
+  </header>
+  <main>
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <section>
+      <h2>1. 公演を選ぶ</h2>
+      <div id="events" class="events"></div>
+    </section>
+
+    <section id="seat-section" hidden>
+      <h2>2. 席を選ぶ（4 席まで）</h2>
+      <p id="event-title"></p>
+      <div class="stage">ステージ</div>
+      <div id="seats"></div>
+      <p class="legend"><span class="box"></span>空席 <span class="box picked"></span>選択中 <span class="box taken"></span>予約済み</p>
+
+      <h2>3. 予約する</h2>
+      <form id="form">
+        <label>お名前（20 文字まで） <input id="name" maxlength="20" required autocomplete="off" placeholder="テスト太郎"></label>
+        <p>選んだ席：<span id="picked">なし</span></p>
+        <button type="submit" id="submit">予約する</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>予約の確認とキャンセル</h2>
+      <form id="lookup">
+        <label>予約番号 <input id="reservation-id" required autocomplete="off" placeholder="R-..."></label>
+        <button type="submit">確認する</button>
+      </form>
+      <div id="reservation"></div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

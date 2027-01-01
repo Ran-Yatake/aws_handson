@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="340" rx="6" fill="#7E22CE"/>
+  <rect x="12" y="12" width="216" height="316" rx="4" fill="none" stroke="#F3E8FF" stroke-width="2"/>
+  <text x="120" y="78" font-size="26" font-weight="700" fill="#F3E8FF" text-anchor="middle">夜ふかしの</text>
+  <text x="120" y="116" font-size="26" font-weight="700" fill="#F3E8FF" text-anchor="middle">台所</text>
+  <rect x="75" y="205" width="90" height="50" rx="8" fill="#F3E8FF"/><rect x="65" y="192" width="110" height="10" rx="5" fill="#F3E8FF"/><path d="M100 182 q8 -12 0 -22 M125 182 q8 -12 0 -22" stroke="#F3E8FF" stroke-width="4" fill="none"/>
+  <text x="120" y="308" font-size="13" fill="#F3E8FF" text-anchor="middle">みかづき書店（架空の本）</text>
+</svg>

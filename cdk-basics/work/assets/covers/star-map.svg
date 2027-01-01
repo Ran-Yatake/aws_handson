@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 340" width="240" height="340" font-family="'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Meiryo,sans-serif">
+  <rect width="240" height="340" rx="6" fill="#0F172A"/>
+  <rect x="12" y="12" width="216" height="316" rx="4" fill="none" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="120" y="78" font-size="26" font-weight="700" fill="#BFDBFE" text-anchor="middle">はじめての</text>
+  <text x="120" y="116" font-size="26" font-weight="700" fill="#BFDBFE" text-anchor="middle">星図</text>
+  <g fill="#BFDBFE"><circle cx="60" cy="190" r="6"/><circle cx="105" cy="230" r="6"/><circle cx="150" cy="195" r="6"/><circle cx="185" cy="250" r="6"/></g><polyline points="60,190 105,230 150,195 185,250" fill="none" stroke="#BFDBFE" stroke-width="2"/>
+  <text x="120" y="308" font-size="13" fill="#BFDBFE" text-anchor="middle">みかづき書店（架空の本）</text>
+</svg>

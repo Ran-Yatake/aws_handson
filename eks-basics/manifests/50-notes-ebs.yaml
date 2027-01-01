@@ -1,0 +1,74 @@
+# ★ PersistentVolumeClaim を使うと、AWS に本物の EBS ボリュームができる（消し方は 08 章）
+# ① どんなディスクを作るか
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: mamezo-gp3
+provisioner: ebs.csi.eks.amazonaws.com # EKS Auto Mode に組み込みの係
+volumeBindingMode: WaitForFirstConsumer # 使う Pod が決まってから、同じ AZ に作る
+reclaimPolicy: Delete # PVC を消したら、EBS も消す
+parameters:
+  type: gp3
+  encrypted: "true"
+---
+# ② 「1 GiB のディスクをください」という申込書
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: mamezo-notes
+  namespace: mamezo
+spec:
+  storageClassName: mamezo-gp3
+  accessModes: ["ReadWriteOnce"]
+  resources:
+    requests:
+      storage: 1Gi
+---
+# ③ 起動するたびに、ディスクのメモ帳へ 1 行書く Pod
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mamezo-notes
+  namespace: mamezo
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate # 1 台にしか付けられないディスクなので、古い Pod を止めてから作る
+  selector:
+    matchLabels:
+      app: mamezo-notes
+  template:
+    metadata:
+      labels:
+        app: mamezo-notes
+    spec:
+      terminationGracePeriodSeconds: 5
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001 # ディスクに書けるように、グループを合わせる
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: notes
+          image: 123456789012.dkr.ecr.ap-northeast-1.amazonaws.com/eks-basics-web:v1
+          command: ["sh", "-c"]
+          args:
+            - echo "$(date) $(hostname) が起動しました" >> /data/notes.txt; cat /data/notes.txt; exec sleep infinity
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          resources:
+            requests:
+              cpu: 50m
+              memory: 32Mi
+            limits:
+              memory: 64Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities:
+              drop: ["ALL"]
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: mamezo-notes

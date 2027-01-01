@@ -1,0 +1,18 @@
+# ★ 悪い例。使わないでください（06 章）
+name: 悪い例 1 - 鍵を置いたデプロイ
+on:
+  push: # どのブランチでも動いてしまう
+
+permissions: write-all # 必要のない権限まで、全部付いている
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7 # 版の名前は、あとから別のコミットに付けかえられる
+      - uses: aws-actions/configure-aws-credentials@main # 開発中のものを、そのまま使っている
+        with:
+          aws-region: ap-northeast-1
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }} # もれたら、消すまで使われ続ける
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      - run: npm ci && npx cdk deploy --all --require-approval never

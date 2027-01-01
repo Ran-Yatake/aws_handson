@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+
+# CDK / Node
+node_modules/
+cdk.out/
+cdk.context.json
+outputs.json
+
+# 06 章で取り込む CA 証明書（公開してよいものだが、人ごとに違う）
+infra/certs/*.crt
+
+# エディタ・OS
+.vscode/
+.DS_Store

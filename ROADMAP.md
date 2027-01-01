@@ -1,9 +1,9 @@
 # 学習ロードマップ
 
-この教材集は、入門編 18 本と応用編 18 本の **全 36 本** です。このページでは、どの順番で進めるとよいかを目的別に案内します。
+この教材集は、入門編 19 本、応用編 24 本、総合演習 2 本、模擬試験 1 本の **全 46 本** です。このページでは、どの順番で進めるとよいかを目的別に案内します。
 
 - **AWS がはじめての人**：下の「基本コース」を STEP 1 から順に進めてください。
-- **SAA の試験を受ける人**：「[SAA の出題分野から選ぶ](#saa-の出題分野から選ぶ)」で、弱い分野の教材を選べます。
+- **SAA の試験を受ける人**：「[SAA の出題分野から選ぶ](#saa-の出題分野から選ぶ)」で、弱い分野の教材を選べます。自分の弱い分野は、[SAA 模擬試験](saa-mock-exam/README.md) で確かめられます。
 - **作りたいものがある人**：「[作りたいものから選ぶ](#作りたいものから選ぶ)」から、応用編と、その前にやっておくとよい入門編が分かります。
 
 > [!CAUTION]
@@ -18,12 +18,16 @@ flowchart TD
   S3 --> S4["STEP 4<br>サーバーを持たない作り方<br>Lambda・SQS・Step Functions・Fargate"]
   S4 --> S5["STEP 5<br>安全に、むだなく運用する<br>CloudWatch・KMS・コスト"]
   S5 --> S6["STEP 6<br>ネットワークを広げる<br>Route 53・VPC 間接続"]
-  S6 --> A["応用編へ"]
+  S6 --> S7["STEP 7<br>構成をコードで育てる<br>CDK"]
+  S7 --> T["総合演習 1<br>壊れた環境を直す"]
+  T --> C["総合演習 2<br>要件から設計して作る"]
+  C --> A["応用編へ"]
+  C --> E["SAA 模擬試験<br>65 問で実力を測る"]
 ```
 
-## 基本コース（入門編 18 本）
+## 基本コース（入門編 19 本）
 
-入門編は 1 本 3〜5 時間が目安です。ECS と Fargate の教材だけは少し長く、5 時間 20 分ほどかかります。1 日 1 本のペースなら、1 か月弱で一通り終わります。
+入門編は 1 本 3〜5 時間が目安です。ECS と Fargate の教材は 5 時間 20 分ほど、CDK 入門は 5〜6 時間ほどと、少し長めです。1 日 1 本のペースなら、1 か月弱で一通り終わります。
 
 ### STEP 1：土台を作る
 
@@ -79,6 +83,31 @@ flowchart TD
 > [!NOTE]
 > 17 は、自分のドメインがなくても進められるコースがあります。18 は時間課金のリソースを使うので、まとまった時間が取れる日に行ってください。
 
+### STEP 7：構成をコードで育てる
+
+| 順番 | 教材 | ここで身につくこと |
+|---|---|---|
+| 19 | [CDK 入門：AWS の構成をコードで育てよう](cdk-basics/README.md) | 差分を読んで安全に変える方法、テスト、開発用と本番用の分け方 |
+
+> [!TIP]
+> この教材だけは、コンソールではなく、はじめからコード（TypeScript）で進めます。文法は必要な分だけ説明しています。10 の Lambda と API Gateway を終えていれば、先に取り組んでもかまいません。
+
+### 仕上げ：総合演習と模擬試験
+
+学んだことを、手順書なしで使います。先に「直す」、次に「作る」の順がおすすめです。SAA を受ける人は、最後に「測る」で仕上げます。
+
+**1. 直す**
+
+[トラブルシューティング演習：壊れた AWS を直そう](troubleshooting-drill/README.md) は、架空の運用代行会社の新人として、問い合わせ票だけを手がかりに故障を直す演習です。初級から上級まで 10 本と、故障が重なった総合問題があります。1 本 30〜75 分で、好きな番号だけ選べます。全体では 15〜18 時間ほどです。STEP の途中でも、[番号ごとの前提](troubleshooting-drill/README.md#対象と前提になる入門編) を終えていれば挑戦できます。
+
+**2. 作る**
+
+[総合演習：要件から設計して作ろう](capstone-challenge/README.md) は、入門編の卒業課題です。架空の市民ホールの要件書を読み、チケット予約サイトを自分で設計して作ります。手順書はありませんが、段階的なヒント、受け入れテスト、2 つの案の模範解答があります。全体で 16〜22 時間ほどなので、何日かに分けて進めてください。AWS に作らず、設計だけを練習する進め方もあります。
+
+**3. 測る**
+
+[SAA 模擬試験：65 問で実力を測ろう](saa-mock-exam/README.md) は、本番と同じ 65 問・130 分の、この教材集オリジナルの問題です。ブラウザで動くアプリが、分野ごとに採点します。すべての選択肢に解説があり、復習する章へのリンクも付いています。AWS の料金はかかりません。
+
 ## 時間がない人の最短コース（6 本）
 
 代表的な構成だけを先に体験したいときは、次の 6 本を順に進めてください。
@@ -103,11 +132,11 @@ flowchart TD
 
 1 つの教材が複数の分野にまたがることもあります。表では、いちばん関係の深い分野に入れています。
 
-**試験前の使い方**：入門編の各教材には 10 問の確認テスト（`docs/quiz.md`）があります。先に確認テストだけを解き、間違えた教材の本文に戻ると、弱いところを短い時間で補えます。
+**試験前の使い方**：入門編の各教材には 10 問の確認テスト（`docs/quiz.md`）があります。先に確認テストだけを解き、間違えた教材の本文に戻ると、弱いところを短い時間で補えます。全体の力は、[SAA 模擬試験](saa-mock-exam/README.md) で測ってください。
 
 ## 作りたいものから選ぶ
 
-応用編は CDK でインフラを作ります。CDK がはじめてなら、入門編の 07 章「答え合わせ」を 2〜3 本やってから進むと楽です。
+応用編は主に CDK でインフラを作ります。CDK がはじめてなら、先に [CDK 入門](cdk-basics/README.md) を終えておくと楽です。
 
 ### Web アプリを作りたい
 
@@ -124,6 +153,7 @@ flowchart TD
 | 応用編 | 先にやっておくとよい入門編 |
 |---|---|
 | [社内手順書 Q&A アシスタント](manual-qa-assistant/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[IAM](iam-basics/README.md) |
+| [社内の頼みごとを引き受ける AI エージェントを作ろう](ai-agent-assistant/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[IAM](iam-basics/README.md)・[DynamoDB](dynamodb-basics/README.md) |
 | [書類の自動読み取りと承認ワークフロー](document-workflow/README.md) | [EventBridge と Step Functions](eventbridge-stepfunctions-basics/README.md) |
 | [AI コールセンター](ai-contact-center/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[DynamoDB](dynamodb-basics/README.md) |
 
@@ -144,13 +174,26 @@ flowchart TD
 | [位置情報トラッキング](location-tracker/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[DynamoDB](dynamodb-basics/README.md) |
 | [工場ラインの異常検知シミュレーション](factory-digital-twin/README.md) | 先に応用編の[デスク環境モニター](iot-desk-monitor/README.md) |
 
+### デプロイや構成の管理を自動化したい
+
+| 応用編 | 先にやっておくとよい入門編 |
+|---|---|
+| [GitHub Actions で自動デプロイしよう](github-actions-cicd/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[IAM](iam-basics/README.md)・[CDK 入門](cdk-basics/README.md) |
+| [Terraform 入門：同じ構成を CDK と比べながら作ろう](terraform-basics/README.md) | [Lambda と API Gateway](serverless-api-basics/README.md)・[CDK 入門](cdk-basics/README.md) |
+| [EKS 入門：ECS で作ったアプリを Kubernetes で動かそう](eks-basics/README.md) | [ECS と Fargate](ecs-fargate-basics/README.md)・[VPC](vpc-network-basics/README.md) |
+
+> [!WARNING]
+> EKS は、クラスターを置いておくだけで 1 時間ごとに料金がかかります。1 日で後片付けまで終えられる日に始めてください。
+
 ### 止まらない・安全な運用をしたい
 
 | 応用編 | 先にやっておくとよい入門編 |
 |---|---|
 | [わざと壊して学ぶ障害訓練](chaos-drill/README.md) | [ECS と Fargate](ecs-fargate-basics/README.md)・[CloudWatch](cloudwatch-monitoring/README.md) |
 | [セキュリティ監視と自動対処](security-auto-remediation/README.md) | [IAM](iam-basics/README.md)・[EventBridge と Step Functions](eventbridge-stepfunctions-basics/README.md) |
+| [複数アカウントを安全に管理しよう](multi-account-governance/README.md) | [IAM](iam-basics/README.md)（AWS に何も作らずに学べる B コースもあります） |
 | [バックアップと災害復旧（DR）訓練](backup-dr-drill/README.md) | [Route 53 と ACM](route53-acm-https/README.md)・[DynamoDB](dynamodb-basics/README.md)・[Lambda と API Gateway](serverless-api-basics/README.md) |
+| [古いサーバーを AWS へ引っ越そう](onprem-migration/README.md) | [VPC とネットワーク](vpc-network-basics/README.md)・[EC2 と RDS](rds-two-tier/README.md)（1 日で続けて進める教材です。時間ごとの料金がかかります） |
 
 ## 進めるときのコツ
 
